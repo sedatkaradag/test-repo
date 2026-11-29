@@ -17,7 +17,7 @@
   "review": "Independent reviewer approved: Arabic checked word by word and mark by mark, English and reference match, caption OK",
   "flags": [],
   "integrity": "passed",
-  "status": "audio_pending",
+  "status": "ready",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -142,6 +142,16 @@
       "035033",
       "035034"
     ],
-    "done": false
+    "done": true,
+    "failed": false,
+    "tried": [],
+    "seconds": 31.3,
+    "video_seconds": 34.5,
+    "verse_seconds": [
+      17.21,
+      14.13
+    ],
+    "timing": "verse by verse",
+    "added_at": "2026-11-29T05:51:02+00:00"
   }
 }
