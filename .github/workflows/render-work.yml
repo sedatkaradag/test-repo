@@ -37,7 +37,7 @@ jobs:
         run: |
           set -a; . render/job.env; set +a
           start=$(date +%s)
-          python render/zz3d.py -- kaaba.blend frames ${{ matrix.part.f0 }} ${{ matrix.part.f1 }} $PCT $SAMPLES 2>&1 | grep -E "Saved|done|rror" | tail -400
+          python render/${SCRIPT:-zz3d.py} -- kaaba.blend frames ${{ matrix.part.f0 }} ${{ matrix.part.f1 }} $PCT $SAMPLES 2>&1 | grep -E "Saved|done|rror" | tail -400
           echo "seconds $(( $(date +%s) - start ))"
           ls frames | wc -l
       - name: keep the frames if anything below fails
