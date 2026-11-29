@@ -1,0 +1,111 @@
+{
+"text": "In 1950, a litre held about four thousand five hundred milligrams of salts.",
+"tokens": [
+{
+"text": "In",
+"ws": " ",
+"ph": "\u026an",
+"start": 0.25,
+"end": 0.35
+},
+{
+"text": "1950",
+"ws": "",
+"ph": "n\u02ccInt\u02c8i\u02d0n f\u02c8\u026afti",
+"start": 0.35,
+"end": 1.55
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 1.55,
+"end": 1.712
+},
+{
+"text": "a",
+"ws": " ",
+"ph": "\u0250",
+"start": 1.712,
+"end": 1.837
+},
+{
+"text": "litre",
+"ws": " ",
+"ph": "l\u02c8i\u02d0t\u0259",
+"start": 1.837,
+"end": 2.312
+},
+{
+"text": "held",
+"ws": " ",
+"ph": "h\u02c8\u025bld",
+"start": 2.312,
+"end": 2.562
+},
+{
+"text": "about",
+"ws": " ",
+"ph": "\u0259b\u02c8Wt",
+"start": 2.562,
+"end": 2.9
+},
+{
+"text": "four",
+"ws": " ",
+"ph": "f\u02c8\u0254\u02d0",
+"start": 2.9,
+"end": 3.212
+},
+{
+"text": "thousand",
+"ws": " ",
+"ph": "\u03b8\u02c8Wz\u1d4and",
+"start": 3.212,
+"end": 3.663
+},
+{
+"text": "five",
+"ws": " ",
+"ph": "f\u02c8Iv",
+"start": 3.663,
+"end": 4.0
+},
+{
+"text": "hundred",
+"ws": " ",
+"ph": "h\u02c8\u028cnd\u0279\u0259d",
+"start": 4.0,
+"end": 4.375
+},
+{
+"text": "milligrams",
+"ws": " ",
+"ph": "m\u02c8\u026al\u026a\u0261\u0279amz",
+"start": 4.375,
+"end": 5.0
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u0252v",
+"start": 5.0,
+"end": 5.175
+},
+{
+"text": "salts",
+"ws": "",
+"ph": "s\u02c8\u0252lts",
+"start": 5.175,
+"end": 6.0
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 6.0,
+"end": 6.175
+}
+],
+"duration": 6.275
+}

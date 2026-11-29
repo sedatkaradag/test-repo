@@ -1,0 +1,90 @@
+{
+"text": "Sheikh Sudays once revealed that King Salman called him and asked:",
+"tokens": [
+{
+"text": "Sheikh",
+"ws": " ",
+"ph": "\u0283\u02c8Ak",
+"start": 0.275,
+"end": 0.562
+},
+{
+"text": "Sudays",
+"ws": " ",
+"ph": "s\u02c8u\u02d0dAz",
+"start": 0.562,
+"end": 1.35
+},
+{
+"text": "once",
+"ws": " ",
+"ph": "w\u02c8\u028cns",
+"start": 1.35,
+"end": 1.675
+},
+{
+"text": "revealed",
+"ws": " ",
+"ph": "\u0279\u026av\u02c8i\u02d0ld",
+"start": 1.675,
+"end": 2.325
+},
+{
+"text": "that",
+"ws": " ",
+"ph": "\u00f0at",
+"start": 2.325,
+"end": 2.525
+},
+{
+"text": "King",
+"ws": " ",
+"ph": "k\u02c8\u026a\u014b",
+"start": 2.525,
+"end": 2.788
+},
+{
+"text": "Salman",
+"ws": " ",
+"ph": "s\u0259lm\u02c8\u0251\u02d0n",
+"start": 2.788,
+"end": 3.312
+},
+{
+"text": "called",
+"ws": " ",
+"ph": "k\u02c8\u0254\u02d0ld",
+"start": 3.312,
+"end": 3.612
+},
+{
+"text": "him",
+"ws": " ",
+"ph": "h\u02cc\u026am",
+"start": 3.612,
+"end": 3.962
+},
+{
+"text": "and",
+"ws": " ",
+"ph": "and",
+"start": 3.962,
+"end": 4.15
+},
+{
+"text": "asked",
+"ws": "",
+"ph": "\u02c8\u0251\u02d0skt",
+"start": 4.15,
+"end": 4.975
+},
+{
+"text": ":",
+"ws": "",
+"ph": ":",
+"start": 4.975,
+"end": 5.175
+}
+],
+"duration": 5.275
+}

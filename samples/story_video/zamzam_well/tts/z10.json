@@ -1,0 +1,125 @@
+{
+"text": "Its source is the rain on the mountains of Makkah, soaking slowly through the rock.",
+"tokens": [
+{
+"text": "Its",
+"ws": " ",
+"ph": "\u02cc\u026ats",
+"start": 0.225,
+"end": 0.438
+},
+{
+"text": "source",
+"ws": " ",
+"ph": "s\u02c8\u0254\u02d0s",
+"start": 0.438,
+"end": 1.038
+},
+{
+"text": "is",
+"ws": " ",
+"ph": "\u026az",
+"start": 1.038,
+"end": 1.2
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 1.2,
+"end": 1.337
+},
+{
+"text": "rain",
+"ws": " ",
+"ph": "\u0279\u02c8An",
+"start": 1.337,
+"end": 1.775
+},
+{
+"text": "on",
+"ws": " ",
+"ph": "\u02cc\u0252n",
+"start": 1.775,
+"end": 1.887
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 1.887,
+"end": 1.975
+},
+{
+"text": "mountains",
+"ws": " ",
+"ph": "m\u02c8Wnt\u026anz",
+"start": 1.975,
+"end": 2.55
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u0252v",
+"start": 2.55,
+"end": 2.7
+},
+{
+"text": "Makkah",
+"ws": "",
+"ph": "m\u02c8ak\u0251\u02d0",
+"start": 2.7,
+"end": 3.5
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 3.5,
+"end": 3.638
+},
+{
+"text": "soaking",
+"ws": " ",
+"ph": "s\u02c8Qk\u026a\u014b",
+"start": 3.638,
+"end": 4.138
+},
+{
+"text": "slowly",
+"ws": " ",
+"ph": "sl\u02c8Qli",
+"start": 4.138,
+"end": 4.75
+},
+{
+"text": "through",
+"ws": " ",
+"ph": "\u03b8\u0279u\u02d0",
+"start": 4.75,
+"end": 5.025
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 5.025,
+"end": 5.162
+},
+{
+"text": "rock",
+"ws": "",
+"ph": "\u0279\u02c8\u0252k",
+"start": 5.162,
+"end": 5.875
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 5.875,
+"end": 6.1
+}
+],
+"duration": 6.2
+}

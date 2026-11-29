@@ -1,0 +1,139 @@
+{
+"text": "On top, about fourteen metres of sand and gravel. Below, seventeen metres of solid rock.",
+"tokens": [
+{
+"text": "On",
+"ws": " ",
+"ph": "\u02cc\u0252n",
+"start": 0.225,
+"end": 0.412
+},
+{
+"text": "top",
+"ws": "",
+"ph": "t\u02c8\u0252p",
+"start": 0.412,
+"end": 0.825
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 0.825,
+"end": 0.9
+},
+{
+"text": "about",
+"ws": " ",
+"ph": "\u0259b\u02c8Wt",
+"start": 0.9,
+"end": 1.238
+},
+{
+"text": "fourteen",
+"ws": " ",
+"ph": "f\u02cc\u0254\u02d0t\u02c8i\u02d0n",
+"start": 1.238,
+"end": 1.775
+},
+{
+"text": "metres",
+"ws": " ",
+"ph": "m\u02c8i\u02d0t\u0259z",
+"start": 1.775,
+"end": 2.175
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u0252v",
+"start": 2.175,
+"end": 2.337
+},
+{
+"text": "sand",
+"ws": " ",
+"ph": "s\u02c8and",
+"start": 2.337,
+"end": 2.788
+},
+{
+"text": "and",
+"ws": " ",
+"ph": "and",
+"start": 2.788,
+"end": 2.925
+},
+{
+"text": "gravel",
+"ws": "",
+"ph": "\u0261\u0279\u02c8av\u1d4al",
+"start": 2.925,
+"end": 3.675
+},
+{
+"text": ".",
+"ws": " ",
+"ph": ".",
+"start": 3.675,
+"end": 3.788
+},
+{
+"text": "Below",
+"ws": "",
+"ph": "b\u026al\u02c8Q",
+"start": 3.788,
+"end": 4.375
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 4.375,
+"end": 4.513
+},
+{
+"text": "seventeen",
+"ws": " ",
+"ph": "s\u02cc\u025bvnt\u02c8i\u02d0n",
+"start": 4.513,
+"end": 5.175
+},
+{
+"text": "metres",
+"ws": " ",
+"ph": "m\u02c8i\u02d0t\u0259z",
+"start": 5.175,
+"end": 5.625
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u0252v",
+"start": 5.625,
+"end": 5.8
+},
+{
+"text": "solid",
+"ws": " ",
+"ph": "s\u02c8\u0252l\u026ad",
+"start": 5.8,
+"end": 6.2
+},
+{
+"text": "rock",
+"ws": "",
+"ph": "\u0279\u02c8\u0252k",
+"start": 6.2,
+"end": 6.875
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 6.875,
+"end": 7.075
+}
+],
+"duration": 7.175
+}

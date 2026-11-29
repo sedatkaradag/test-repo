@@ -1,0 +1,118 @@
+{
+"text": "Yet every year it gives water to millions, and it has never run dry.",
+"tokens": [
+{
+"text": "Yet",
+"ws": " ",
+"ph": "j\u02c8\u025bt",
+"start": 0.25,
+"end": 0.487
+},
+{
+"text": "every",
+"ws": " ",
+"ph": "\u02c8\u025bv\u0259\u0279i",
+"start": 0.487,
+"end": 0.838
+},
+{
+"text": "year",
+"ws": " ",
+"ph": "j\u02c8\u026a\u0259",
+"start": 0.838,
+"end": 1.15
+},
+{
+"text": "it",
+"ws": " ",
+"ph": "\u026at",
+"start": 1.15,
+"end": 1.275
+},
+{
+"text": "gives",
+"ws": " ",
+"ph": "\u0261\u02c8\u026avz",
+"start": 1.275,
+"end": 1.562
+},
+{
+"text": "water",
+"ws": " ",
+"ph": "w\u02c8\u0254\u02d0t\u0259",
+"start": 1.562,
+"end": 1.988
+},
+{
+"text": "to",
+"ws": " ",
+"ph": "t\u0259",
+"start": 1.988,
+"end": 2.125
+},
+{
+"text": "millions",
+"ws": "",
+"ph": "m\u02c8\u026alj\u0259nz",
+"start": 2.125,
+"end": 2.975
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 2.975,
+"end": 3.075
+},
+{
+"text": "and",
+"ws": " ",
+"ph": "and",
+"start": 3.075,
+"end": 3.188
+},
+{
+"text": "it",
+"ws": " ",
+"ph": "\u026at",
+"start": 3.188,
+"end": 3.263
+},
+{
+"text": "has",
+"ws": " ",
+"ph": "haz",
+"start": 3.263,
+"end": 3.438
+},
+{
+"text": "never",
+"ws": " ",
+"ph": "n\u02c8\u025bv\u0259",
+"start": 3.438,
+"end": 3.812
+},
+{
+"text": "run",
+"ws": " ",
+"ph": "\u0279\u02c8\u028cn",
+"start": 3.812,
+"end": 4.162
+},
+{
+"text": "dry",
+"ws": "",
+"ph": "d\u0279\u02c8I",
+"start": 4.162,
+"end": 4.925
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 4.925,
+"end": 5.125
+}
+],
+"duration": 5.225
+}

@@ -1,0 +1,104 @@
+{
+"text": "In a dry valley, there is a well only thirty metres deep.",
+"tokens": [
+{
+"text": "In",
+"ws": " ",
+"ph": "\u026an",
+"start": 0.25,
+"end": 0.35
+},
+{
+"text": "a",
+"ws": " ",
+"ph": "\u0250",
+"start": 0.35,
+"end": 0.463
+},
+{
+"text": "dry",
+"ws": " ",
+"ph": "d\u0279\u02c8I",
+"start": 0.463,
+"end": 0.863
+},
+{
+"text": "valley",
+"ws": "",
+"ph": "v\u02c8ali",
+"start": 0.863,
+"end": 1.525
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 1.525,
+"end": 1.65
+},
+{
+"text": "there",
+"ws": " ",
+"ph": "\u00f0\u025b\u02d0",
+"start": 1.65,
+"end": 1.825
+},
+{
+"text": "is",
+"ws": " ",
+"ph": "\u026az",
+"start": 1.825,
+"end": 1.95
+},
+{
+"text": "a",
+"ws": " ",
+"ph": "\u0250",
+"start": 1.95,
+"end": 2.062
+},
+{
+"text": "well",
+"ws": " ",
+"ph": "w\u02c8\u025bl",
+"start": 2.062,
+"end": 2.413
+},
+{
+"text": "only",
+"ws": " ",
+"ph": "\u02c8Qnli",
+"start": 2.413,
+"end": 2.775
+},
+{
+"text": "thirty",
+"ws": " ",
+"ph": "\u03b8\u02c8\u025c\u02d0ti",
+"start": 2.775,
+"end": 3.212
+},
+{
+"text": "metres",
+"ws": " ",
+"ph": "m\u02c8i\u02d0t\u0259z",
+"start": 3.212,
+"end": 3.663
+},
+{
+"text": "deep",
+"ws": "",
+"ph": "d\u02c8i\u02d0p",
+"start": 3.663,
+"end": 4.35
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 4.35,
+"end": 4.55
+}
+],
+"duration": 4.65
+}

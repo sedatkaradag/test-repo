@@ -1,0 +1,146 @@
+{
+"text": "It seems I notice a change in the taste of Zamzam water. Are you adding anything to it?",
+"tokens": [
+{
+"text": "It",
+"ws": " ",
+"ph": "\u02cc\u026at",
+"start": 0.225,
+"end": 0.412
+},
+{
+"text": "seems",
+"ws": " ",
+"ph": "s\u02c8i\u02d0mz",
+"start": 0.412,
+"end": 0.8
+},
+{
+"text": "I",
+"ws": " ",
+"ph": "\u02ccI",
+"start": 0.8,
+"end": 0.963
+},
+{
+"text": "notice",
+"ws": " ",
+"ph": "n\u02c8Qt\u026as",
+"start": 0.963,
+"end": 1.512
+},
+{
+"text": "a",
+"ws": " ",
+"ph": "\u0250",
+"start": 1.512,
+"end": 1.65
+},
+{
+"text": "change",
+"ws": " ",
+"ph": "\u02a7\u02c8An\u02a4",
+"start": 1.65,
+"end": 2.15
+},
+{
+"text": "in",
+"ws": " ",
+"ph": "\u026an",
+"start": 2.15,
+"end": 2.263
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 2.263,
+"end": 2.388
+},
+{
+"text": "taste",
+"ws": " ",
+"ph": "t\u02c8Ast",
+"start": 2.388,
+"end": 3.025
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u0252v",
+"start": 3.025,
+"end": 3.212
+},
+{
+"text": "Zamzam",
+"ws": " ",
+"ph": "z\u02c8amzam",
+"start": 3.212,
+"end": 3.763
+},
+{
+"text": "water",
+"ws": "",
+"ph": "w\u02c8\u0254\u02d0t\u0259",
+"start": 3.763,
+"end": 4.575
+},
+{
+"text": ".",
+"ws": " ",
+"ph": ".",
+"start": 4.575,
+"end": 4.725
+},
+{
+"text": "Are",
+"ws": " ",
+"ph": "\u02cc\u0251\u02d0",
+"start": 4.725,
+"end": 4.875
+},
+{
+"text": "you",
+"ws": " ",
+"ph": "ju\u02d0",
+"start": 4.875,
+"end": 5.037
+},
+{
+"text": "adding",
+"ws": " ",
+"ph": "\u02c8ad\u026a\u014b",
+"start": 5.037,
+"end": 5.412
+},
+{
+"text": "anything",
+"ws": " ",
+"ph": "\u02c8\u025bn\u026a\u03b8\u026a\u014b",
+"start": 5.412,
+"end": 5.912
+},
+{
+"text": "to",
+"ws": " ",
+"ph": "t\u028a",
+"start": 5.912,
+"end": 6.138
+},
+{
+"text": "it",
+"ws": "",
+"ph": "\u026at",
+"start": 6.138,
+"end": 6.625
+},
+{
+"text": "?",
+"ws": "",
+"ph": "?",
+"start": 6.625,
+"end": 6.8
+}
+],
+"duration": 6.9
+}

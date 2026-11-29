@@ -254,3 +254,13 @@ sonrakinin başlangıcına kadar parlar (`word_times.json`). Şıklarda isim alt
 büyük altın tırnaklar Arapçaya aittir: açılış Arapçanın sağ üstünde, kapanış Arapçanın sol altında (mealin değil;
 mealin kendi küçük tırnakları var). Arapça en fazla 2 satır, sığmazsa küçülür. Kesim: align başlangıcı + baştaki sessizliği atla; Minşavi "kāle bel"i nefes almadan okuyor,
 bu yüzden 2. tur "قال"dan başlar, İngilizcesi "He said, …". Her kesim ses tanımayla doğrulandı.
+
+## Format: Zemzem kesit anlatımı (29 Kas) — `samples/story_video/zamzam_well/`
+
+Referans: @festigotur DgQKu1YPuOe (70 sn, 3D kesit, Türkçe seslendirme, kelime kelime altyazı). Bizde: çizilmiş 2D kesit (kamera
+yakınlaşır/uzaklaşır), İngilizce TTS (bm_george 0.95, `tts/`), alt üçte birde kelime kelime altyazı (konuşulan kelime altın), sol
+üstte küçük kaynak etiketi, "Illustration, not to scale", sonda bizim kapanış. Ses: yalnızca anlatım. 88 sn.
+Bilgiler doğrulandı (make.py başında kaynaklar): Okaz (Kral Selman–Sudais telefonu), Saudipedia/Okaz (1979 dalgıçlı temizlik),
+al-Azraqi/Asharq Al-Awsat (Kâbe, Safa, Merve yönünden üç çatlak; referans "Kâbe ve Ecyad" diyordu), Al-Barakah ve ark. 2017
+(≈14 m kum-çakıl, ≈17 m kaya, pompa testi −10 m/11 dk, dağlardan beslenme, tuz 4.500→500 mg/l). Kokoro "Sudais"i "SOO-dize"
+okuyor: metinde "Sudays" yazılır.

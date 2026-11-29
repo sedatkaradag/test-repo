@@ -1,0 +1,97 @@
+{
+"text": "Have you noticed its taste change? Tell us in the comments.",
+"tokens": [
+{
+"text": "Have",
+"ws": " ",
+"ph": "h\u02ccav",
+"start": 0.225,
+"end": 0.35
+},
+{
+"text": "you",
+"ws": " ",
+"ph": "ju\u02d0",
+"start": 0.35,
+"end": 0.475
+},
+{
+"text": "noticed",
+"ws": " ",
+"ph": "n\u02c8Qt\u026ast",
+"start": 0.475,
+"end": 0.95
+},
+{
+"text": "its",
+"ws": " ",
+"ph": "\u026ats",
+"start": 0.95,
+"end": 1.163
+},
+{
+"text": "taste",
+"ws": " ",
+"ph": "t\u02c8Ast",
+"start": 1.163,
+"end": 1.6
+},
+{
+"text": "change",
+"ws": "",
+"ph": "\u02a7\u02c8An\u02a4",
+"start": 1.6,
+"end": 2.3
+},
+{
+"text": "?",
+"ws": " ",
+"ph": "?",
+"start": 2.3,
+"end": 2.462
+},
+{
+"text": "Tell",
+"ws": " ",
+"ph": "t\u02c8\u025bl",
+"start": 2.462,
+"end": 2.688
+},
+{
+"text": "us",
+"ws": " ",
+"ph": "\u02cc\u028cs",
+"start": 2.688,
+"end": 2.875
+},
+{
+"text": "in",
+"ws": " ",
+"ph": "\u026an",
+"start": 2.875,
+"end": 2.987
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 2.987,
+"end": 3.075
+},
+{
+"text": "comments",
+"ws": "",
+"ph": "k\u02c8\u0252m\u025bnts",
+"start": 3.075,
+"end": 3.95
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 3.95,
+"end": 4.125
+}
+],
+"duration": 4.225
+}
