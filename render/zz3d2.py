@@ -166,7 +166,9 @@ def M(x, y, z): return Vector((WX + x * U, WY + y * U, Z0 + z * U))      # metre
 PC = Vector((WX - PS / 2, WY - PS / 2))
 def pit(extra=0.0): return box("pit", (PC.x - extra / 2 + 0.0, PC.y - extra / 2, Z0 - PD / 2 + 0.3), (PS + extra, PS + extra, PD + 0.6))
 
-floor = bpy.data.objects["Plane"]; FLOOR_MAT = floor.data.materials[0]
+floor = bpy.data.objects["Plane"]
+_dg = bpy.context.evaluated_depsgraph_get(); _hit = S.ray_cast(_dg, Vector((WX - 1, WY - 1, 30)), Vector((0, 0, -1)))
+FLOOR_MAT = _hit[4].material_slots[_hit[4].data.polygons[_hit[3]].material_index].material if _hit[0] else floor.data.materials[0]   # the mataf's own material
 cut(floor, pit(), hole_tolerant=True)
 ground = box("zz_ground_block", (0, -20, Z0 - 0.0015 - 22 * U), (140, 140, 44 * U), M_SOIL); cut(ground, pit())
 cut(ground, cyl("bore", 1.55 * U, 14.2 * U, (WX, WY, Z0 - 7.0 * U)))
@@ -189,7 +191,15 @@ PIPES = []
 for dx, dy in ((0.35, 0.75), (0.75, 0.3), (0.2, 0.25), (0.6, 0.62)):
     o = cyl("zz_pipe", 0.07 * U, 26 * U, M(dx, dy, -10), M_PIPE, 16); PIPES.append(o)
 # a floor-coloured lid that shrinks to open the pit (and grows back at the end)
-lid = box("zz_lid", (PC.x, PC.y, Z0 + 0.0008), (PS + 0.01, PS + 0.01, 0.0012)); lid.data.materials.append(FLOOR_MAT)
+# the lid is a square frame whose hole grows from the centre (the pit opens) and shrinks back at the end
+H = (PS + 0.01) / 2
+lme = bpy.data.meshes.new("zz_lid"); lme.from_pydata([(-H, -H, 0), (H, -H, 0), (H, H, 0), (-H, H, 0), (-1e-4, -1e-4, 0), (1e-4, -1e-4, 0), (1e-4, 1e-4, 0), (-1e-4, 1e-4, 0)], [],
+                                                    [(0, 1, 5, 4), (1, 2, 6, 5), (2, 3, 7, 6), (3, 0, 4, 7)])
+lid = bpy.data.objects.new("zz_lid", lme); S.collection.objects.link(lid); lid.location = (PC.x, PC.y, Z0 + 0.0006); lme.materials.append(FLOOR_MAT)
+def lid_open(k):                                  # k = 1: fully open (no lid), 0: closed
+    h = max(1e-4, min(H - 1e-4, H * k))
+    for i, (sx, sy) in zip(range(4, 8), ((-1, -1), (1, -1), (1, 1), (-1, 1))): lme.vertices[i].co = (sx * h, sy * h, 0)
+    lme.update()
 
 # land and hills around the model (illustrative)
 bm = bmesh.new(); bmesh.ops.create_grid(bm, x_segments=200, y_segments=200, size=900)
@@ -267,7 +277,7 @@ def apply(t):
     p, a, lens = pose(t); st = state(t)
     cam.location = p; cam.rotation_euler = (a - p).to_track_quat("-Z", "Y").to_euler(); cam.data.lens = lens; cam.data.clip_start = 0.02; cam.data.clip_end = 2000
     water_top(st["lvl"]); VEINS.default_value = st["veins"]; GLOW.default_value = st["glow"]
-    lid.scale = (max(st["lid"], 0.0005), max(st["lid"], 0.0005), 1); lid.hide_render = st["lid"] < 0.001
+    lid_open(1 - st["lid"]); lid.hide_render = st["lid"] < 0.001
     for o in PIPES: o.hide_render = not st["pipes"]
     torch.data.energy = 3.0 * st["torch"]; torch.location = M(0.3, 0.3, st["tz"])
     if BG: BG.inputs[1].default_value = BG_STRENGTH * 0.7 * st["sky"]

@@ -17,7 +17,7 @@ jobs:
       - id: p
         run: |
           set -a; . render/job.env; set +a
-          echo "matrix=$(python3 render/plan.py $FIRST $LAST $CHUNKS)" >> "$GITHUB_OUTPUT"
+          if [ -n "$RANGES" ]; then m=$(python3 render/plan.py --ranges $RANGES $CHUNKS); else m=$(python3 render/plan.py $FIRST $LAST $CHUNKS); fi; echo "matrix=$m" >> "$GITHUB_OUTPUT"
   render:
     needs: plan
     strategy:
