@@ -1,0 +1,50 @@
+name: render-work
+# Temporary, branch render-work only: renders the Zamzam 3D plates with Blender (bpy, Cycles CPU), free on the public repo.
+# Model: release model-haram/kaaba.blend ("Masjid al-Haram" by Mostafa 1001, Fab, CC-BY).
+# Writes only branches render-out-<k> (one mp4 per chunk). Approved by the owner on 29 Nov 2026.
+on:
+  push:
+    branches: [render-work]
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          set -a; . render/job.env; set +a
+          echo "matrix=$(python3 render/plan.py $FIRST $LAST $CHUNKS)" >> "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJson(needs.plan.outputs.matrix) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 ffmpeg > /dev/null
+      - run: pip install -q bpy==5.3.0
+      - run: curl -sSL -o kaaba.blend https://github.com/${{ github.repository }}/releases/download/model-haram/kaaba.blend && ls -la kaaba.blend
+      - name: render frames ${{ matrix.part.f0 }}-${{ matrix.part.f1 }}
+        run: |
+          set -a; . render/job.env; set +a
+          start=$(date +%s)
+          python render/zz3d.py -- kaaba.blend frames ${{ matrix.part.f0 }} ${{ matrix.part.f1 }} $PCT $SAMPLES 2>&1 | grep -E "Saved|done|rror" | tail -400
+          echo "seconds $(( $(date +%s) - start ))"
+          ls frames | wc -l
+      - name: encode and push to branch render-out-${{ matrix.part.k }}
+        run: |
+          mkdir out
+          ffmpeg -v error -framerate 30 -start_number ${{ matrix.part.f0 }} -i frames/f_%05d.jpg -c:v libx264 -preset veryfast -crf 14 -pix_fmt yuv420p out/part.mp4
+          echo '${{ toJson(matrix.part) }}' > out/part.json
+          cd out && git init -q -b o && git config user.name render && git config user.email render@users.noreply.github.com
+          git add -A && git commit -qm "render part ${{ matrix.part.k }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:render-out-${{ matrix.part.k }}
