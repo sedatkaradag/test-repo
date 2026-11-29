@@ -11,7 +11,7 @@ from mathutils import Vector, noise
 
 argv = sys.argv[sys.argv.index("--") + 1:]
 BLEND, OUT, F0, F1 = argv[0], argv[1], int(argv[2]), int(argv[3])
-PCT = int(argv[4]) if len(argv) > 4 else 50
+PCT = float(argv[4]) if len(argv) > 4 else 50.0
 SAMPLES = int(argv[5]) if len(argv) > 5 else 16
 STEP = int(argv[6]) if len(argv) > 6 else 1
 FPS = 30
@@ -25,7 +25,7 @@ for o in bpy.data.objects:                       # the file's subdivision at ren
 S.render.engine = "CYCLES"; S.cycles.device = "CPU"; S.cycles.samples = SAMPLES; S.cycles.use_denoising = True
 S.cycles.use_adaptive_sampling = True; S.cycles.adaptive_threshold = 0.05
 S.render.use_simplify = True; S.cycles.texture_limit_render = "2048"
-S.render.resolution_x, S.render.resolution_y, S.render.resolution_percentage = 1080, 1920, PCT
+S.render.resolution_x, S.render.resolution_y, S.render.resolution_percentage = round(1080 * PCT / 200) * 2, round(1920 * PCT / 200) * 2, 100   # even sizes for x264
 S.render.use_persistent_data = True; S.render.image_settings.file_format = "JPEG"; S.render.image_settings.quality = 93
 S.cycles.max_bounces = 4; S.cycles.diffuse_bounces = 2; S.cycles.glossy_bounces = 2; S.cycles.transmission_bounces = 4; S.cycles.volume_bounces = 0
 for o in list(S.objects):

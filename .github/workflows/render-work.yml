@@ -40,10 +40,14 @@ jobs:
           python render/zz3d.py -- kaaba.blend frames ${{ matrix.part.f0 }} ${{ matrix.part.f1 }} $PCT $SAMPLES 2>&1 | grep -E "Saved|done|rror" | tail -400
           echo "seconds $(( $(date +%s) - start ))"
           ls frames | wc -l
+      - name: keep the frames if anything below fails
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: "frames-${{ matrix.part.k }}", path: frames, retention-days: 3, compression-level: 0}
       - name: encode and push to branch render-out-${{ matrix.part.k }}
         run: |
           mkdir out
-          ffmpeg -v error -framerate 30 -start_number ${{ matrix.part.f0 }} -i frames/f_%05d.jpg -c:v libx264 -preset veryfast -crf 14 -pix_fmt yuv420p out/part.mp4
+          ffmpeg -v error -framerate 30 -start_number ${{ matrix.part.f0 }} -i frames/f_%05d.jpg -vf "scale=trunc(iw/2)*2:trunc(ih/2)*2" -c:v libx264 -preset veryfast -crf 14 -pix_fmt yuv420p out/part.mp4
           echo '${{ toJson(matrix.part) }}' > out/part.json
           cd out && git init -q -b o && git config user.name render && git config user.email render@users.noreply.github.com
           git add -A && git commit -qm "render part ${{ matrix.part.k }}"
