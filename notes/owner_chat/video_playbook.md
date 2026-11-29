@@ -264,3 +264,15 @@ Bilgiler doğrulandı (make.py başında kaynaklar): Okaz (Kral Selman–Sudais 
 al-Azraqi/Asharq Al-Awsat (Kâbe, Safa, Merve yönünden üç çatlak; referans "Kâbe ve Ecyad" diyordu), Al-Barakah ve ark. 2017
 (≈14 m kum-çakıl, ≈17 m kaya, pompa testi −10 m/11 dk, dağlardan beslenme, tuz 4.500→500 mg/l). Kokoro "Sudais"i "SOO-dize"
 okuyor: metinde "Sudays" yazılır.
+
+## Format: Zemzem 3D (29 Kas) — `samples/story_video/zamzam_3d/`
+
+Sahibi 2D'yi beğenmedi ("örnekteki gibi 3D"). Referansın modeli bulundu: Fab "Masjid al-Haram" (Mostafa 1001, ücretsiz, CC-BY →
+videoda "3D model: Mostafa 1001 (Fab, CC-BY)" yazılır). Sahibi indirip release `model-haram/kaaba.blend` olarak yükledi (433 MB).
+Model ölçeği: 1 birim = 6 m; mataf zemini z=0.282. Dosyanın subsurf'ü render'da belleği patlatıyor → `zz3d.py` hepsini 0 yapar.
+`zz3d.py`: modeli açar, çukur + kum/kaya kesiti + kuyu + su + üç çatlak + çevre tepeler ekler, kamera çekimleri SHOTS listesinde
+(2D videonun anlatım zamanlarına göre); `ZZ_PROJ=proj.json` ile render etmeden her karede sahne noktalarının ekran konumunu yazar.
+Render GitHub'da: `render-work` dalı (sahibinin onayı 29 Kas), `render/job.env` (kare aralığı, parça sayısı, %67, 12 sample),
+her parça `render-out-<k>` dalına mp4. Koşucu ~13–25 sn/kare; ücretsiz hesapta aynı anda ~20 iş → parça sayısı 19 olmalı.
+`make3d.py <out> <plates.mp4>`: zamzam_well'in metni/sesi/kaynakları + plaka üstüne etiketler (kuyu, çatlak yönleri, katman
+parantezleri, pompa testi −m, yağmur, sızma, tuz parçacıkları), kapanış.
