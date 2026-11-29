@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Poppins'; src: url('file://__REPO__/samples/story_video/kahf_turning/fonts/Poppins-Bold.ttf'); font-weight: 700; }
+@font-face { font-family: 'Poppins'; src: url('file://__REPO__/samples/story_video/kahf_turning/fonts/Poppins-Medium.ttf'); font-weight: 500; }
+@font-face { font-family: 'Garamond'; src: url('file://__REPO__/assets/fonts/EBGaramond[wght].ttf'); font-weight: 400 800; }
+@font-face { font-family: 'Marcellus'; src: url('file://__REPO__/assets/fonts/Marcellus-Regular.ttf'); }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #071b17; }
+canvas { position: absolute; left: 0; top: 0; }
+.abs { position: absolute; left: 0; right: 0; text-align: center; }
+#cap { top: 1370px; padding: 0 80px; font: 700 54px/1.28 Poppins; color: rgba(244,239,226,.35); text-shadow: 0 3px 18px rgba(0,0,0,.6); }
+#cap span.on { color: #f4efe2; } #cap span.now { color: #f2c862; }
+#capbg { position: absolute; left: 0; right: 0; top: 1240px; height: 520px; background: linear-gradient(180deg, rgba(5,18,15,0), rgba(5,18,15,.78) 40%, rgba(5,18,15,.85)); }
+.card { position: absolute; left: 110px; right: 110px; border-radius: 26px; background: rgba(8,28,23,.88); border: 2px solid rgba(232,198,106,.7); box-shadow: 0 18px 50px rgba(0,0,0,.45); padding: 30px 40px 34px; opacity: 0; }
+#call { top: 210px; }
+#call .h { font: 700 24px Poppins; letter-spacing: 3px; color: #e8c66a; } #call .h b { font-size: 26px; margin-right: 10px; }
+#call .q { font: italic 500 46px/1.3 Garamond; color: #f4efe2; margin-top: 14px; }
+.src { position: absolute; left: 60px; top: 150px; font: 500 21px Poppins; color: rgba(240,236,224,.75); border-left: 4px solid #e8c66a; padding: 4px 14px; background: rgba(5,18,15,.55); border-radius: 0 10px 10px 0; opacity: 0; }
+.badge { position: absolute; left: 50%; transform: translateX(-50%); top: 220px; text-align: center; border-radius: 22px; background: rgba(8,28,23,.9); border: 2px solid rgba(232,198,106,.8); padding: 14px 44px 18px; opacity: 0; }
+.badge .s { font: 700 20px Poppins; letter-spacing: 5px; color: rgba(240,236,224,.7); } .badge .n { font: 700 92px/1 Poppins; color: #f2c862; margin-top: 6px; }
+.badge .u { font: 500 22px Poppins; color: rgba(240,236,224,.75); margin-top: 6px; }
+#salt { top: 200px; } #salt .n { font-size: 110px; }
+#ask { top: 330px; left: 50%; transform: translateX(-50%); }
+#ask .n { font-size: 58px; color: #f4efe2; } #ask .u { color: #e8c66a; }
+#note { position: absolute; right: 40px; top: 44px; font: 500 18px/1.4 Poppins; text-align: right; color: rgba(240,236,224,.55); }
+#mark { position: absolute; left: 0; right: 0; top: 1820px; text-align: center; font: 21px Marcellus; letter-spacing: 6px; color: rgba(201,176,122,.75); }
+#logoBox { position: absolute; left: 0; right: 0; top: 560px; text-align: center; opacity: 0; }
+#logoBox .frame { width: 560px; height: 360px; overflow: hidden; margin: 0 auto; position: relative; }
+#logoBox img { position: absolute; left: 0; top: -104px; width: 560px; visibility: hidden; }
+#logoBg { position: absolute; inset: 0; background: #08201b url('file://__REPO__/assets/reel_background.png') center/cover; opacity: 0; }
+</style></head>
+<body>
+<img id="plate" style="position:absolute;left:0;top:0;width:1080px;height:1920px"><canvas id="cv" width="1080" height="1920"></canvas>
+<div id="capbg"></div>
+<div class="abs" id="cap"></div>
+<div class="src" id="src"></div>
+<div class="card" id="call"><div class="h"><b>☎</b>KING SALMAN → SHEIKH SUDAIS</div><div class="q">“It seems I notice a change in the taste of Zamzam water. Are you adding anything to it?”</div></div>
+<div class="badge" id="yr"><div class="s">YEAR</div><div class="n">1979</div></div>
+<div class="badge" id="salt"><div class="s" id="saltS">1950</div><div class="n" id="saltN">4,500</div><div class="u">mg of dissolved salts per litre</div></div>
+<div class="badge" id="ask"><div class="n">Have you noticed?</div><div class="u">Tell us in the comments</div></div>
+<div id="note">3D illustration · section and well position approximate<br>3D model: Mostafa 1001 (Fab, CC-BY)</div>
+<div id="mark">THE HALAL ALGORITHM</div>
+<div id="logoBg"></div>
+<div id="logoBox"><div class="frame" id="logoFrame"></div>
+  <div style="font-family:Marcellus;letter-spacing:8px;color:#e8c66a;font-size:44px;margin-top:40px">THE HALAL ALGORITHM</div>
+  <div style="font-family:Marcellus;letter-spacing:4px;color:#f6efdc;font-size:34px;margin-top:44px;border:2px solid #e8c66a;display:inline-block;padding:14px 38px;border-radius:40px">+ FOLLOW</div></div>
+<script>
+const D = __DATA__;
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+const ramp = (t, t0, d = .4) => ease((t - t0) / d);
+const win = (t, a, b, f = .4) => ramp(t, a, f) * (1 - ramp(t, b - f, f));
+const lerp = (a, b, k) => a + (b - a) * k;
+const rnd = (i, k = 0) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); };
+const cv = $("cv"), g = cv.getContext("2d");
+const L = Object.fromEntries(D.lines.map(l => [l.id, l]));   // narration lines with t0, t1
+const T = id => L[id].t0, E = id => L[id].t1;
+
+// ---------- the 3D plate (Blender) and points projected from the scene, per frame ----------
+const plate = $("plate");
+const NF = D.plate_frames;
+const PJ = f => D.proj[String(Math.min(f, D.proj_last))];
+function box(x, y, w, h, r) { g.beginPath(); g.roundRect(x, y, w, h, r); }
+function tag(x, y, title, sub, col, a, align = "left") {
+  if (a <= 0) return;
+  g.save(); g.globalAlpha = a; g.font = "700 38px Poppins"; const w1 = g.measureText(title).width; g.font = "500 32px Poppins"; const w2 = sub ? g.measureText(sub).width : 0;
+  const w = Math.max(w1, w2) + 48, h = sub ? 112 : 66; let x0 = align === "left" ? x : align === "right" ? x - w : x - w / 2;
+  x0 = clamp(x0, 40, 1040 - w); const y0 = clamp(y - h / 2, 120, 1800);
+  g.fillStyle = "rgba(8,24,20,.84)"; box(x0, y0, w, h, 20); g.fill(); g.strokeStyle = "rgba(232,198,106,.55)"; g.lineWidth = 2; g.stroke();
+  g.fillStyle = col; g.font = "700 38px Poppins"; g.textBaseline = "middle"; g.fillText(title, x0 + 24, y0 + (sub ? 36 : 34));
+  if (sub) { g.fillStyle = "#f4efe2"; g.font = "500 32px Poppins"; g.fillText(sub, x0 + 24, y0 + 80); }
+  g.restore();
+}
+function bracket(x, y0, y1, col, k) {
+  if (k <= 0) return; const yk = lerp(y0, y1, ease(k * 1.4));
+  g.save(); g.strokeStyle = col; g.globalAlpha = Math.min(1, k * 3); g.lineWidth = 5; g.shadowColor = "rgba(0,0,0,.6)"; g.shadowBlur = 8;
+  g.beginPath(); g.moveTo(x, y0); g.lineTo(x, yk); g.moveTo(x - 16, y0); g.lineTo(x + 16, y0); g.moveTo(x - 16, yk); g.lineTo(x + 16, yk); g.stroke(); g.restore();
+}
+function overlays(t, f) {
+  const P = PJ(f);
+  // the well, from above
+  const aw = win(t, 3.2, 11.0, .5);
+  if (aw > 0 && P.well_top[2] > 0) { const [x, y] = P.well_top; g.save(); g.globalAlpha = aw; g.strokeStyle = "#f2c862"; g.lineWidth = 4; g.shadowColor = "rgba(0,0,0,.6)"; g.shadowBlur = 8;
+    g.beginPath(); g.arc(x, y, 12, 0, 7); g.stroke(); g.beginPath(); g.moveTo(x, y - 14); g.lineTo(x, y - 150); g.stroke(); g.restore(); tag(x, y - 190, "ZAMZAM WELL", "about 30 m deep", "#f2c862", aw, "center"); }
+  // the three fissures
+  const af = win(t, T("z07") + .8, E("z07") + .4, .4);
+  if (af > 0) [["f1", "from the Kaaba", 0], ["f2", "from Safa", .5], ["f3", "from Marwah", 1.0]].forEach(([k, s, d]) => {
+    const [x, y] = P[k]; const a = af * ramp(t, T("z07") + .8 + d * 2.2, .4); tag(x < 540 ? 60 : 1020, clamp(y - 70, 300, 1180), s, null, "#9fdcff", a, x < 540 ? "left" : "right"); });
+  // the layers
+  const al = win(t, T("z08") - .2, E("z08") + .5, .4);
+  if (al > 0) { const xl = P.surf_l[0] + 60;
+    bracket(xl, P.surf_l[1], P.sr_l[1], "#f4efe2", ramp(t, T("z08"), 1.2)); bracket(xl, P.sr_l[1], P.bot_l[1], "#f4efe2", ramp(t, L.z08.half + T("z08"), 1.2));
+    tag(xl + 26, (P.surf_l[1] + P.sr_l[1]) / 2, "SAND & GRAVEL", "about 14 m", "#f2c862", al * ramp(t, T("z08") + .5, .4));
+    tag(xl + 26, P.sr_l[1] + 120, "ROCK (DIORITE)", "about 17 m", "#f2c862", al * ramp(t, L.z08.half + T("z08") + .5, .4)); }
+  // pump test: the level falls ~10 m, holds, comes back
+  const ap = win(t, T("z09") + .2, E("z09") + .3, .4);
+  if (ap > 0) { const ppm = (P.well_bot[1] - P.well_top[1]) / 31, drop = (P.wl[1] - P.wl0[1]) / ppm, x = P.wr0[0] + 40;
+    g.save(); g.globalAlpha = ap; g.setLineDash([14, 10]); g.strokeStyle = "rgba(244,239,226,.85)"; g.lineWidth = 3; g.beginPath(); g.moveTo(P.wl0[0] - 30, P.wl0[1]); g.lineTo(x + 60, P.wl0[1]); g.stroke(); g.setLineDash([]);
+    if (drop > .3) { g.strokeStyle = "#7fd6ff"; g.lineWidth = 5; g.beginPath(); g.moveTo(x + 30, P.wl0[1]); g.lineTo(x + 30, P.wl[1]); g.moveTo(x + 18, P.wl[1] - 14); g.lineTo(x + 30, P.wl[1]); g.lineTo(x + 42, P.wl[1] - 14); g.stroke(); }
+    g.restore(); if (drop > .8) tag(x + 60, (P.wl0[1] + P.wl[1]) / 2, `−${Math.round(drop)} m`, null, "#7fd6ff", ap, "left"); }
+  // rain over the mountains
+  const ar = win(t, 51.0, 55.4, .3);
+  if (ar > 0) { g.save(); g.globalAlpha = .55 * ar; g.strokeStyle = "rgba(220,235,255,1)"; g.lineWidth = 2.2;
+    for (let i = 0; i < 340; i++) { const x = rnd(i, 40) * 1300 - 100, y = (rnd(i, 41) * 2100 + t * 1500 * (0.8 + rnd(i, 42) * .4)) % 2100 - 100; g.beginPath(); g.moveTo(x, y); g.lineTo(x - 9, y + 52); g.stroke(); }
+    g.restore(); }
+  // seeping through the rock into the well
+  const as = win(t, 55.4, E("z11") + .3, .4);
+  if (as > 0) { g.save(); g.globalAlpha = as; g.fillStyle = "#8fd8ff"; g.shadowColor = "#5fc4ff"; g.shadowBlur = 14;
+    for (let i = 0; i < 70; i++) { const ph = (rnd(i, 7) + (t - 55.4) * (.16 + rnd(i, 8) * .1)) % 1, side = rnd(i, 9) < .5 ? -1 : 1;
+      const x0 = lerp(P.surf_l[0], P.surf_r[0], rnd(i, 10)), xs = side < 0 ? P.wl0[0] - 6 : P.wr0[0] + 6;
+      const y = lerp(P.surf_l[1] + 10, lerp(P.sr_l[1] + 80, P.bot_l[1] - 60, rnd(i, 11)), ph), x = ph < .55 ? x0 : lerp(x0, xs, ease((ph - .55) / .45));
+      g.globalAlpha = as * Math.min(1, ph * 6, (1 - ph) * 6); g.beginPath(); g.arc(x, y, 7, 0, 7); g.fill(); }
+    g.restore(); }
+  // dissolved salts in the water: fewer as the counter falls
+  const am = win(t, T("z12") - .2, E("z13") + .4, .4);
+  if (am > 0) { const k = ramp(t, T("z13"), 1.4), n = Math.round(lerp(150, 17, k)); g.save(); g.fillStyle = "rgba(255,255,255,.9)";
+    const xl = P.wl0[0], xr = P.wr0[0], top = Math.max(P.wl0[1], 0), bot = Math.min(P.cl[1], 1920);
+    for (let i = 0; i < n; i++) { const x = lerp(xl + 8, xr - 8, rnd(i, 21)), y = top + ((rnd(i, 22) * (bot - top) - t * 40 * (0.4 + rnd(i, 23))) % (bot - top) + (bot - top)) % (bot - top);
+      g.globalAlpha = am * (.5 + .5 * rnd(i, 24)); g.beginPath(); g.arc(x, y, 3 + 4 * rnd(i, 25), 0, 7); g.fill(); }
+    g.restore(); }
+}
+
+// captions: the line being spoken, word by word
+const cap = $("cap");
+let capLine = null, capSpans = [];
+function captions(t) {
+  const l = D.lines.find(l => t >= l.t0 - .15 && t < l.t1 + .25);
+  if (!l) { cap.style.opacity = 0; return; }
+  if (capLine !== l.id) { capLine = l.id; cap.innerHTML = l.words.map(w => `<span>${w.w}</span>`).join(" "); capSpans = [...cap.children]; }
+  cap.style.opacity = ramp(t, l.t0 - .15, .2) * (1 - ramp(t, l.t1 + .05, .2));
+  capSpans.forEach((s, i) => { const w = l.words[i]; s.className = t >= w.s ? (t < (l.words[i + 1]?.s ?? l.t1) ? "now" : "on") : ""; });
+}
+
+const logoImgs = D.logo_frames.map(s => { const i = document.createElement("img"); i.src = "file://" + s; $("logoFrame").appendChild(i); return i; });
+async function render(t) {
+  const f = Math.round(t * 30), pf = Math.min(f, NF - 1), src = `file://${D.plate_dir}/p_${String(pf).padStart(5, "0")}.jpg`;
+  if (plate.dataset.src !== src) { plate.src = src; plate.dataset.src = src; await plate.decode().catch(() => 0); }
+  g.clearRect(0, 0, 1080, 1920);
+  overlays(t, f);
+  captions(t);
+  const S = (id, s) => { $("src").textContent = s; };
+  const srcs = [["z03", "z04", "Source: Okaz (as told by Sheikh Sudais)"], ["z06", "z06", "Source: Saudipedia; Okaz/Saudi Gazette"], ["z07", "z07", "Sources: al-Azraqi via Saudipedia; Asharq Al-Awsat"],
+    ["z08", "z09", "Source: Al-Barakah et al., Applied Water Science, 2017"], ["z10", "z13", "Source: Al-Barakah et al., Applied Water Science, 2017"]];
+  let sa = 0; for (const [a, b, s] of srcs) { const v = win(t, T(a), E(b) + .3, .4); if (v > 0) { $("src").textContent = s; sa = v; } } $("src").style.opacity = sa;
+  $("call").style.opacity = win(t, T("z03") + .5, E("z04") + .5, .5); $("call").style.transform = `translateY(${(1 - ramp(t, T("z03") + .5, .5)) * 30}px)`;
+  $("yr").style.opacity = win(t, T("z06"), E("z06") + .4, .4);
+  const so = win(t, T("z12"), E("z13") + .4, .4); $("salt").style.opacity = so;
+  const k = ramp(t, T("z13"), 1.4); $("saltN").textContent = (Math.round(lerp(4500, 500, k) / 10) * 10).toLocaleString("en-US"); $("saltS").textContent = k > .5 ? "2015" : "1950";
+  $("saltN").style.color = k > .5 ? "#7fd6ff" : "#f2c862";
+  $("ask").style.opacity = win(t, T("z15"), D.logo, .4);
+  const out = 1 - ramp(t, D.logo - .4, .4); $("note").style.opacity = .9 * out; $("mark").style.opacity = out;
+  $("logoBg").style.opacity = ramp(t, D.logo - .4, .4); $("logoBox").style.opacity = ramp(t, D.logo, .4);
+  const fr = clamp(Math.floor((t - D.logo) * 30), 0, logoImgs.length - 1); logoImgs.forEach((im, i) => im.style.visibility = i === fr ? "visible" : "hidden");
+}
+window.render = render;
+window.ready = Promise.all([document.fonts.ready, ...logoImgs.map(i => i.decode().catch(() => 0))]).then(() => render(0)).then(() => true);
+</script></body></html>
