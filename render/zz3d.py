@@ -39,6 +39,14 @@ PW, PL, PD = 18 * U, 18 * U, 36 * U              # pit width (x), length (toward
 WATER_TOP = -4.0                                 # metres below the floor (illustrative)
 
 # keep the model's haze above ground only
+fm = bpy.data.materials.get("fog")
+if fm:
+    for n in fm.node_tree.nodes:
+        if n.bl_idname == "ShaderNodeVolumePrincipled": n.inputs["Density"].default_value = 0.0045
+S.view_settings.exposure = -0.3
+looks = [e.identifier for e in S.view_settings.bl_rna.properties["look"].enum_items]
+for lk in ("Filmic - Medium High Contrast", "Medium High Contrast", "AgX - Medium High Contrast"):
+    if lk in looks: S.view_settings.look = lk; break
 fog = bpy.data.objects.get("Cube.047")
 if fog:
     mw = fog.matrix_world; inv = mw.inverted()
@@ -219,6 +227,7 @@ def pose(t):
     raise ValueError(t)
 
 FRAMES = [int(x) for x in os.environ['ZZ_FRAMES'].split(',')] if os.environ.get('ZZ_FRAMES') else range(F0, F1 + 1, STEP)
+PROJ = {} if os.environ.get('ZZ_PROJ') else None
 for f in FRAMES:
     t = f / FPS
     p, a, lens, clip = pose(t)
@@ -231,5 +240,16 @@ for f in FRAMES:
         else: lvl = WATER_TOP - 10 * (1 - ease((t - 48.0) / 2.2))
     water_top(lvl)
     fissures(0.0 if t < 28.5 else min(1.0, (t - 28.5) / 2.0))
+    if PROJ is not None:
+        from bpy_extras.object_utils import world_to_camera_view as w2c
+        bpy.context.view_layer.update(); row = {}
+        pts = dict(well_top=M(0, 0, 0), well_bot=M(0, 0, -31), sr_l=M(-9, 0, -14), sr_r=M(9, 0, -14), surf_l=M(-9, 0, 0), surf_r=M(9, 0, 0),
+                   bot_l=M(-9, 0, -31), bot_r=M(9, 0, -31), wl=M(-1.21, 0, lvl), wr=M(1.21, 0, lvl), wl0=M(-1.21, 0, WATER_TOP), wr0=M(1.21, 0, WATER_TOP),
+                   f1=M(-8.8, 0, -17), f2=M(8.8, 0, -19), f3=M(-8.8, 0, -28.5), cl=M(-1.21, 0, -31), cr=M(1.21, 0, -31))
+        for k, v in pts.items():
+            c = w2c(S, cam, v); row[k] = [round(c.x * 1080, 1), round((1 - c.y) * 1920, 1), round(c.z, 2)]
+        PROJ[f] = row; continue
     S.render.filepath = os.path.join(OUT, f"f_{f:05d}.jpg"); bpy.ops.render.render(write_still=True)
+if PROJ is not None:
+    import json; json.dump(PROJ, open(os.environ["ZZ_PROJ"], "w"))
 print("done", F0, F1)
