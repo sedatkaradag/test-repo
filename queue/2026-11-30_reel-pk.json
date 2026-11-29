@@ -1,0 +1,129 @@
+{
+  "entry_id": "quran:57:28",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Hadid 57:28",
+  "slot": "2026-11-30_reel-pk",
+  "publish_at": "2026-11-30T15:25:19Z",
+  "local_slot": "2026-11-30 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-11-30_reel-pk.jpg",
+  "video": "queue/2026-11-30_reel-pk.mp4",
+  "cover": "queue/2026-11-30_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "Need a light to walk by? Read this\n\nAllah calls the believers to fear Him and believe in His Messenger, and says He will give them a double share of His mercy, a light by which they walk, and forgiveness. He is All-Forgiving, Most Merciful.\n\nSurah Al-Hadid 57:28\n\nWhich step will you take toward that light tonight?\n\n#mercyofallah #nur #surahhadid #taqwa\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "O you who believe, fear Allah and believe in His Messenger; He will give you a double share of His mercy, and will give you a light by which you walk, and forgive you, for Allah is All-Forgiving, Most Merciful (Surah Al-Hadid 57:28)",
+  "theme": "light and mercy / a double share of mercy and a light to walk by",
+  "review": "Independent reviewer approved: Arabic checked word by word and mark by mark, English and reference match, caption OK",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:57:28",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Need a light to walk by? Read this",
+    "hook_lines": [
+      "Need a light to walk by?",
+      "Read this"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "057028",
+        "lines": [
+          "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَءَامِنُواْ بِرَسُولِهِۦ",
+          "يُؤۡتِكُمۡ كِفۡلَيۡنِ مِن رَّحۡمَتِهِۦ وَيَجۡعَل لَّكُمۡ نُورٗا",
+          "تَمۡشُونَ بِهِۦ وَيَغۡفِرۡ لَكُمۡۚ وَٱللَّهُ غَفُورٞ رَّحِيمٞ ٢٨"
+        ],
+        "y": 598.0,
+        "meal": [
+          "O you who believe, fear Allah and believe in His",
+          "Messenger; He will give you a double share of",
+          "His mercy, and will give you a light by which you",
+          "walk, and forgive you, for Allah is All-Forgiving,",
+          "Most Merciful."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1000.0,
+    "full": "O you who believe, fear Allah and believe in His Messenger; He will give you a double share of His mercy, and will give you a light by which you walk, and forgive you, for Allah is All-Forgiving, Most Merciful.",
+    "full_lines": [
+      "O you who believe, fear Allah and believe in His",
+      "Messenger; He will give you a double share of",
+      "His mercy, and will give you a light by which you",
+      "walk, and forgive you, for Allah is All-Forgiving,",
+      "Most Merciful."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Hadid 57:28",
+    "ref_y": 1339.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Which step will you take toward that light tonight?",
+    "cta_lines": [
+      "Which step will you take toward that light",
+      "tonight?"
+    ],
+    "cta_size": 48,
+    "line_y": 1397.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "2d14a07d2d303286bf3d2630",
+  "created_at": "2026-11-29T05:46:18+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "057028"
+    ],
+    "done": false
+  }
+}

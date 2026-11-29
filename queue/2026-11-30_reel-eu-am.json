@@ -1,0 +1,130 @@
+{
+  "entry_id": "quran:34:37",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Saba 34:37",
+  "slot": "2026-11-30_reel-eu-am",
+  "publish_at": "2026-11-30T07:16:21Z",
+  "local_slot": "2026-11-30 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-11-30_reel-eu-am.jpg",
+  "video": "queue/2026-11-30_reel-eu-am.mp4",
+  "cover": "queue/2026-11-30_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "What really brings you closer to Allah\n\nAllah tells us it is not wealth or children that bring us closer to Him, but faith and righteous deeds, with a multiple reward and safety in the lofty mansions. Start this Monday with one deed for Him.\n\nSurah Saba 34:37\n\nPick one small deed today and do it only for Allah.\n\n#closertoallah #righteousdeeds #surahsaba #mondayreminder\n\nRecitation: Mahmoud Khalil Al-Husary",
+  "alt_text": "It is not your wealth or your children that bring you closer to Us; but those who believe and do righteous deeds, it is they who will have a multiple reward for what they did, and they will be safe in the lofty mansions (Surah Saba 34:37)",
+  "theme": "closer to Allah / not wealth or children but faith and deeds (Monday)",
+  "review": "Independent reviewer approved: Arabic checked word by word and mark by mark, English and reference match, caption OK",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:34:37",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "What really brings you closer to Allah",
+    "hook_lines": [
+      "What really brings you",
+      "closer to Allah"
+    ],
+    "hook_size": 82,
+    "arabic_size": 58,
+    "verses": [
+      {
+        "ayah": "034037",
+        "lines": [
+          "وَمَآ أَمۡوَٰلُكُمۡ وَلَآ أَوۡلَٰدُكُم بِٱلَّتِي تُقَرِّبُكُمۡ عِندَنَا",
+          "زُلۡفَىٰٓ إِلَّا مَنۡ ءَامَنَ وَعَمِلَ صَٰلِحٗا فَأُوْلَٰٓئِكَ لَهُمۡ جَزَآءُ",
+          "ٱلضِّعۡفِ بِمَا عَمِلُواْ وَهُمۡ فِي ٱلۡغُرُفَٰتِ ءَامِنُونَ ٣٧"
+        ],
+        "y": 696.8,
+        "meal": [
+          "It is not your wealth or your children that bring you closer to Us;",
+          "but those who believe and do righteous deeds, it is they who will",
+          "have a multiple reward for what they did, and they will be safe in",
+          "the lofty mansions."
+        ]
+      }
+    ],
+    "meal_size": 34,
+    "meal_y": 1065.8,
+    "full": "It is not your wealth or your children that bring you closer to Us; but those who believe and do righteous deeds, it is they who will have a multiple reward for what they did, and they will be safe in the lofty mansions.",
+    "full_lines": [
+      "It is not your wealth or your children that bring you closer to Us;",
+      "but those who believe and do righteous deeds, it is they who will",
+      "have a multiple reward for what they did, and they will be safe in",
+      "the lofty mansions."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Saba 34:37",
+    "ref_y": 1273.8,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Pick one small deed today and do it only for Allah.",
+    "cta_lines": [
+      "Pick one small deed today and do it only for Allah."
+    ],
+    "cta_size": 36,
+    "line_y": 1331.8,
+    "handle_y": 1394.8,
+    "handle_size": 27
+  },
+  "layout_hash": "8d99212508a1143ff8ca0111",
+  "created_at": "2026-11-29T05:45:44+00:00",
+  "audio": {
+    "reciter": "Husary_128kbps",
+    "reciter_name": "Mahmoud Khalil Al-Husary",
+    "ayahs": [
+      "034037"
+    ],
+    "done": false
+  }
+}

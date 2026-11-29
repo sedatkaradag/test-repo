@@ -1,0 +1,121 @@
+{
+  "entry_id": "quran:42:5",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Ash-Shura 42:5",
+  "slot": "2026-11-30_reel-us",
+  "publish_at": "2026-12-01T01:27:04Z",
+  "local_slot": "2026-11-30 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-11-30_reel-us.jpg",
+  "video": "queue/2026-11-30_reel-us.mp4",
+  "cover": "queue/2026-11-30_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "The angels are seeking forgiveness for people on earth\n\nAllah describes the heavens almost bursting apart in awe of Him, while the angels glorify their Lord and seek forgiveness for those on earth. Indeed, He is the All-Forgiving, Most Merciful. End your day by asking Him too.\n\nSurah Ash-Shura 42:5\n\nSay astaghfirullah before you sleep tonight.\n\n#istighfar #angels #surahshura #nightreminder\n\nRecitation: Mishary Alafasy",
+  "alt_text": "The heavens almost burst apart above them [in awe of Him], and the angels glorify the praises of their Lord, and seek forgiveness for those on earth. Indeed, Allah is the All-Forgiving, Most Merciful (Surah Ash-Shura 42:5)",
+  "theme": "istighfar / the angels seek forgiveness for those on earth",
+  "review": "Independent reviewer approved: Arabic checked word by word and mark by mark, English and reference match, caption OK",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:42:5",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "The angels are seeking forgiveness for people on earth",
+    "hook_lines": [
+      "The angels are seeking",
+      "forgiveness for people on",
+      "earth"
+    ],
+    "hook_size": 82,
+    "arabic_size": 68,
+    "verses": [
+      {
+        "ayah": "042005",
+        "lines": [
+          "تَكَادُ ٱلسَّمَٰوَٰتُ يَتَفَطَّرۡنَ مِن فَوۡقِهِنَّۚ وَٱلۡمَلَٰٓئِكَةُ",
+          "يُسَبِّحُونَ بِحَمۡدِ رَبِّهِمۡ وَيَسۡتَغۡفِرُونَ لِمَن فِي",
+          "ٱلۡأَرۡضِۗ أَلَآ إِنَّ ٱللَّهَ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ ٥"
+        ],
+        "y": 719.8,
+        "meal": [
+          "The heavens almost burst apart above them [in awe of",
+          "Him], and the angels glorify the praises of their Lord,",
+          "and seek forgiveness for those on earth. Indeed, Allah",
+          "is the All-Forgiving, Most Merciful."
+        ]
+      }
+    ],
+    "meal_size": 42,
+    "meal_y": 1145.8,
+    "full": "The heavens almost burst apart above them [in awe of Him], and the angels glorify the praises of their Lord, and seek forgiveness for those on earth. Indeed, Allah is the All-Forgiving, Most Merciful.",
+    "full_lines": [
+      "The heavens almost burst apart above them [in awe of",
+      "Him], and the angels glorify the praises of their Lord,",
+      "and seek forgiveness for those on earth. Indeed, Allah",
+      "is the All-Forgiving, Most Merciful."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Ash-Shura 42:5",
+    "ref_y": 1397.8,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Say astaghfirullah before you sleep tonight.",
+    "cta_lines": [
+      "Say astaghfirullah before you sleep tonight."
+    ],
+    "cta_size": 44,
+    "line_y": 1455.8,
+    "handle_y": 1529.8,
+    "handle_size": 27
+  },
+  "layout_hash": "c616a5c96b9dbf45a6e5b363",
+  "created_at": "2026-11-29T05:47:54+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "042005"
+    ],
+    "done": false
+  }
+}
