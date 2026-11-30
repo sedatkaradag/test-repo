@@ -282,3 +282,6 @@ köşeden kesit (kuyu iki duvarın birleştiği köşede, kamera çapraz), açı
 parçalar + turuncu altı çizili anahtar kelime, ince altın ölçü çizgileri. Seslendirme "Sudays" der, altyazı "Sudais" yazar
 (v1'de altyazıda "Sudays" çıkmıştı — hata). Render: koşucularda ~55–80 sn/kare (%67, 12 sample); 3 saatlik iş sınırına
 takılan parçalar `ONLY=…` + `PRIOR_RUN=<run id>` ile kaldıkları yerden devam eder (kareler artifact olarak saklanır).
+Kokoro'da "Allah": varsayılan okuma (ˈalə) çok hızlı "ala" gibi geçiyor. `[Allah](/ˈɑlˌlɑː/)` (çift l) "alala" oldu — sahibi
+kızdı. Sahibinin dinleyip seçtiği: `[Allah](/ʌlˈɑːh/)` (zamzam z14). Okunuş denemesini tahminle değil, birkaç kısa ses
+dosyası gönderip sahibine seçtirerek yap.
