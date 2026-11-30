@@ -1,0 +1,90 @@
+{
+"text": "embroidered with the Shahada and some of the names of [Allah](/\u028cl\u02c8\u0251\u02d0h/).",
+"tokens": [
+{
+"text": "embroidered",
+"ws": " ",
+"ph": "\u026amb\u0279\u02c8Yd\u0259d",
+"start": 0.25,
+"end": 0.95
+},
+{
+"text": "with",
+"ws": " ",
+"ph": "w\u026a\u00f0",
+"start": 0.95,
+"end": 1.125
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 1.125,
+"end": 1.262
+},
+{
+"text": "Shahada",
+"ws": " ",
+"ph": "\u0283\u0259h\u02c8\u0251\u02d0d\u0259",
+"start": 1.262,
+"end": 2.212
+},
+{
+"text": "and",
+"ws": " ",
+"ph": "and",
+"start": 2.212,
+"end": 2.413
+},
+{
+"text": "some",
+"ws": " ",
+"ph": "s\u02cc\u028cm",
+"start": 2.413,
+"end": 2.638
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u0252v",
+"start": 2.638,
+"end": 2.712
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 2.712,
+"end": 2.837
+},
+{
+"text": "names",
+"ws": " ",
+"ph": "n\u02c8Amz",
+"start": 2.837,
+"end": 3.475
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u0252v",
+"start": 3.475,
+"end": 3.663
+},
+{
+"text": "Allah",
+"ws": "",
+"ph": "\u028cl\u02c8\u0251\u02d0h",
+"start": 3.663,
+"end": 4.525
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 4.525,
+"end": 4.775
+}
+],
+"duration": 4.875
+}

@@ -1,0 +1,125 @@
+{
+"text": "At its top, lights shine into the Kaaba, and air-conditioning vents keep it cool.",
+"tokens": [
+{
+"text": "At",
+"ws": " ",
+"ph": "\u02ccat",
+"start": 0.225,
+"end": 0.375
+},
+{
+"text": "its",
+"ws": " ",
+"ph": "\u026ats",
+"start": 0.375,
+"end": 0.588
+},
+{
+"text": "top",
+"ws": "",
+"ph": "t\u02c8\u0252p",
+"start": 0.588,
+"end": 1.05
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 1.05,
+"end": 1.163
+},
+{
+"text": "lights",
+"ws": " ",
+"ph": "l\u02c8Its",
+"start": 1.163,
+"end": 1.538
+},
+{
+"text": "shine",
+"ws": " ",
+"ph": "\u0283\u02c8In",
+"start": 1.538,
+"end": 1.863
+},
+{
+"text": "into",
+"ws": " ",
+"ph": "\u02c8\u026antu\u02d0",
+"start": 1.863,
+"end": 2.062
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 2.062,
+"end": 2.163
+},
+{
+"text": "Kaaba",
+"ws": "",
+"ph": "k\u02c8\u0251\u02d0b\u0259",
+"start": 2.163,
+"end": 2.85
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 2.85,
+"end": 2.975
+},
+{
+"text": "and",
+"ws": " ",
+"ph": "and",
+"start": 2.975,
+"end": 3.138
+},
+{
+"text": "air-conditioning",
+"ws": " ",
+"ph": "\u02cc\u025b\u02d0k\u0259nd\u02c8\u026a\u0283\u1d4an\u026a\u014b",
+"start": 3.138,
+"end": 3.875
+},
+{
+"text": "vents",
+"ws": " ",
+"ph": "v\u02c8\u025bnts",
+"start": 3.875,
+"end": 4.275
+},
+{
+"text": "keep",
+"ws": " ",
+"ph": "k\u02c8i\u02d0p",
+"start": 4.275,
+"end": 4.525
+},
+{
+"text": "it",
+"ws": " ",
+"ph": "\u026at",
+"start": 4.525,
+"end": 4.688
+},
+{
+"text": "cool",
+"ws": "",
+"ph": "k\u02c8u\u02d0l",
+"start": 4.688,
+"end": 5.475
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 5.475,
+"end": 5.65
+}
+],
+"duration": 5.75
+}

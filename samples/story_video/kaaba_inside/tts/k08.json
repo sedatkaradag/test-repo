@@ -1,0 +1,69 @@
+{
+"text": "In Sahih al-Bukhari, Abdullah ibn Umar said:",
+"tokens": [
+{
+"text": "In",
+"ws": " ",
+"ph": "\u026an",
+"start": 0.25,
+"end": 0.412
+},
+{
+"text": "Sahih",
+"ws": " ",
+"ph": "s\u02c8ah\u026a",
+"start": 0.412,
+"end": 0.787
+},
+{
+"text": "al-Bukhari",
+"ws": "",
+"ph": "\u02c8alb\u02c8\u028ck\u0251\u02d0\u0279i",
+"start": 0.787,
+"end": 1.725
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 1.725,
+"end": 1.863
+},
+{
+"text": "Abdullah",
+"ws": " ",
+"ph": "\u02c8abd\u028cl\u0259",
+"start": 1.863,
+"end": 2.413
+},
+{
+"text": "ibn",
+"ws": " ",
+"ph": "\u02c8\u026ab\u0259n",
+"start": 2.413,
+"end": 2.812
+},
+{
+"text": "Umar",
+"ws": " ",
+"ph": "j\u02c8u\u02d0m\u0259",
+"start": 2.812,
+"end": 3.188
+},
+{
+"text": "said",
+"ws": "",
+"ph": "s\u02c8\u025bd",
+"start": 3.188,
+"end": 3.825
+},
+{
+"text": ":",
+"ws": "",
+"ph": ":",
+"start": 3.825,
+"end": 4.025
+}
+],
+"duration": 4.125
+}

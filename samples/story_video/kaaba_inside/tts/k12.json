@@ -1,0 +1,132 @@
+{
+"text": "Outside, the door of the Kaaba sits about two and a quarter metres above the Mataf.",
+"tokens": [
+{
+"text": "Outside",
+"ws": "",
+"ph": "\u02ccWts\u02c8Id",
+"start": 0.25,
+"end": 0.925
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 0.925,
+"end": 1.0
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 1.0,
+"end": 1.137
+},
+{
+"text": "door",
+"ws": " ",
+"ph": "d\u02c8\u0254\u02d0",
+"start": 1.137,
+"end": 1.413
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u0252v",
+"start": 1.413,
+"end": 1.488
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 1.488,
+"end": 1.613
+},
+{
+"text": "Kaaba",
+"ws": " ",
+"ph": "k\u02c8\u0251\u02d0b\u0259",
+"start": 1.613,
+"end": 2.112
+},
+{
+"text": "sits",
+"ws": " ",
+"ph": "s\u02c8\u026ats",
+"start": 2.112,
+"end": 2.388
+},
+{
+"text": "about",
+"ws": " ",
+"ph": "\u0259b\u02c8Wt",
+"start": 2.388,
+"end": 2.725
+},
+{
+"text": "two",
+"ws": " ",
+"ph": "t\u02c8u\u02d0",
+"start": 2.725,
+"end": 3.45
+},
+{
+"text": "and",
+"ws": " ",
+"ph": "and",
+"start": 3.45,
+"end": 3.587
+},
+{
+"text": "a",
+"ws": " ",
+"ph": "\u0250",
+"start": 3.587,
+"end": 3.65
+},
+{
+"text": "quarter",
+"ws": " ",
+"ph": "kw\u02c8\u0254\u02d0t\u0259",
+"start": 3.65,
+"end": 4.0
+},
+{
+"text": "metres",
+"ws": " ",
+"ph": "m\u02c8i\u02d0t\u0259z",
+"start": 4.0,
+"end": 4.7
+},
+{
+"text": "above",
+"ws": " ",
+"ph": "\u0259b\u02c8\u028cv",
+"start": 4.7,
+"end": 5.05
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 5.05,
+"end": 5.15
+},
+{
+"text": "Mataf",
+"ws": "",
+"ph": "m\u02c8ataf",
+"start": 5.15,
+"end": 6.075
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 6.075,
+"end": 6.275
+}
+],
+"duration": 6.375
+}

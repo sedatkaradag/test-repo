@@ -1,0 +1,202 @@
+{
+"text": "One of its old pillars, from Abdullah ibn al-Zubayr's rebuilding in the year sixty-five of the Hijrah, is now shown in an exhibition in Makkah.",
+"tokens": [
+{
+"text": "One",
+"ws": " ",
+"ph": "w\u02c8\u028cn",
+"start": 0.25,
+"end": 0.388
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u0252v",
+"start": 0.388,
+"end": 0.463
+},
+{
+"text": "its",
+"ws": " ",
+"ph": "\u026ats",
+"start": 0.463,
+"end": 0.65
+},
+{
+"text": "old",
+"ws": " ",
+"ph": "\u02c8Qld",
+"start": 0.65,
+"end": 0.963
+},
+{
+"text": "pillars",
+"ws": "",
+"ph": "p\u02c8\u026al\u0259z",
+"start": 0.963,
+"end": 1.7
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 1.7,
+"end": 1.8
+},
+{
+"text": "from",
+"ws": " ",
+"ph": "f\u0279\u0252m",
+"start": 1.8,
+"end": 2.013
+},
+{
+"text": "Abdullah",
+"ws": " ",
+"ph": "\u02c8abd\u028cl\u0259",
+"start": 2.013,
+"end": 2.538
+},
+{
+"text": "ibn",
+"ws": " ",
+"ph": "\u02c8\u026ab\u0259n",
+"start": 2.538,
+"end": 2.913
+},
+{
+"text": "al-Zubayr's",
+"ws": " ",
+"ph": "\u02c8alzj\u02c8u\u02d0bA\u0259z",
+"start": 2.913,
+"end": 3.913
+},
+{
+"text": "rebuilding",
+"ws": " ",
+"ph": "\u0279\u026ab\u02c8\u026ald\u026a\u014b",
+"start": 3.913,
+"end": 4.55
+},
+{
+"text": "in",
+"ws": " ",
+"ph": "\u026an",
+"start": 4.55,
+"end": 4.662
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 4.662,
+"end": 4.787
+},
+{
+"text": "year",
+"ws": " ",
+"ph": "j\u02c8\u026a\u0259",
+"start": 4.787,
+"end": 5.15
+},
+{
+"text": "sixty-five",
+"ws": " ",
+"ph": "s\u02c8\u026akstif\u02ccIv",
+"start": 5.15,
+"end": 5.862
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u0252v",
+"start": 5.862,
+"end": 5.938
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 5.938,
+"end": 6.025
+},
+{
+"text": "Hijrah",
+"ws": "",
+"ph": "h\u02c8\u026a\u02a4\u0279\u0259",
+"start": 6.025,
+"end": 6.775
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 6.775,
+"end": 6.912
+},
+{
+"text": "is",
+"ws": " ",
+"ph": "\u026az",
+"start": 6.912,
+"end": 7.075
+},
+{
+"text": "now",
+"ws": " ",
+"ph": "n\u02c8W",
+"start": 7.075,
+"end": 7.388
+},
+{
+"text": "shown",
+"ws": " ",
+"ph": "\u0283\u02c8Qn",
+"start": 7.388,
+"end": 8.15
+},
+{
+"text": "in",
+"ws": " ",
+"ph": "\u026an",
+"start": 8.15,
+"end": 8.287
+},
+{
+"text": "an",
+"ws": " ",
+"ph": "\u0250n",
+"start": 8.287,
+"end": 8.375
+},
+{
+"text": "exhibition",
+"ws": " ",
+"ph": "\u02cc\u025bks\u026ab\u02c8\u026a\u0283\u1d4an",
+"start": 8.375,
+"end": 9.188
+},
+{
+"text": "in",
+"ws": " ",
+"ph": "\u026an",
+"start": 9.188,
+"end": 9.35
+},
+{
+"text": "Makkah",
+"ws": "",
+"ph": "m\u02c8ak\u0251\u02d0",
+"start": 9.35,
+"end": 10.25
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 10.25,
+"end": 10.4
+}
+],
+"duration": 10.5
+}

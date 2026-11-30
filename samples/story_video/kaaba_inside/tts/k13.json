@@ -1,0 +1,209 @@
+{
+"text": "So, to go in, a staircase is brought up to it. It is made of teak, and it weighs six thousand five hundred kilograms!",
+"tokens": [
+{
+"text": "So",
+"ws": "",
+"ph": "s\u02ccQ",
+"start": 0.275,
+"end": 0.425
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 0.425,
+"end": 0.475
+},
+{
+"text": "to",
+"ws": " ",
+"ph": "t\u0259",
+"start": 0.475,
+"end": 0.6
+},
+{
+"text": "go",
+"ws": " ",
+"ph": "\u0261\u02ccQ",
+"start": 0.6,
+"end": 0.85
+},
+{
+"text": "in",
+"ws": "",
+"ph": "\u02c8\u026an",
+"start": 0.85,
+"end": 1.25
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 1.25,
+"end": 1.363
+},
+{
+"text": "a",
+"ws": " ",
+"ph": "\u0250",
+"start": 1.363,
+"end": 1.488
+},
+{
+"text": "staircase",
+"ws": " ",
+"ph": "st\u02c8\u025b\u02d0kAs",
+"start": 1.488,
+"end": 2.15
+},
+{
+"text": "is",
+"ws": " ",
+"ph": "\u026az",
+"start": 2.15,
+"end": 2.312
+},
+{
+"text": "brought",
+"ws": " ",
+"ph": "b\u0279\u02c8\u0254\u02d0t",
+"start": 2.312,
+"end": 2.587
+},
+{
+"text": "up",
+"ws": " ",
+"ph": "\u02cc\u028cp",
+"start": 2.587,
+"end": 2.775
+},
+{
+"text": "to",
+"ws": " ",
+"ph": "t\u028a",
+"start": 2.775,
+"end": 2.962
+},
+{
+"text": "it",
+"ws": "",
+"ph": "\u026at",
+"start": 2.962,
+"end": 3.45
+},
+{
+"text": ".",
+"ws": " ",
+"ph": ".",
+"start": 3.45,
+"end": 3.55
+},
+{
+"text": "It",
+"ws": " ",
+"ph": "\u02cc\u026at",
+"start": 3.55,
+"end": 3.725
+},
+{
+"text": "is",
+"ws": " ",
+"ph": "\u026az",
+"start": 3.725,
+"end": 3.888
+},
+{
+"text": "made",
+"ws": " ",
+"ph": "m\u02ccAd",
+"start": 3.888,
+"end": 4.188
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u0252v",
+"start": 4.188,
+"end": 4.338
+},
+{
+"text": "teak",
+"ws": "",
+"ph": "t\u02c8i\u02d0k",
+"start": 4.338,
+"end": 4.975
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 4.975,
+"end": 5.075
+},
+{
+"text": "and",
+"ws": " ",
+"ph": "and",
+"start": 5.075,
+"end": 5.188
+},
+{
+"text": "it",
+"ws": " ",
+"ph": "\u026at",
+"start": 5.188,
+"end": 5.275
+},
+{
+"text": "weighs",
+"ws": " ",
+"ph": "w\u02c8Az",
+"start": 5.275,
+"end": 5.575
+},
+{
+"text": "six",
+"ws": " ",
+"ph": "s\u02c8\u026aks",
+"start": 5.575,
+"end": 5.9
+},
+{
+"text": "thousand",
+"ws": " ",
+"ph": "\u03b8\u02c8Wz\u1d4and",
+"start": 5.9,
+"end": 6.312
+},
+{
+"text": "five",
+"ws": " ",
+"ph": "f\u02c8Iv",
+"start": 6.312,
+"end": 6.612
+},
+{
+"text": "hundred",
+"ws": " ",
+"ph": "h\u02c8\u028cnd\u0279\u0259d",
+"start": 6.612,
+"end": 6.975
+},
+{
+"text": "kilograms",
+"ws": "",
+"ph": "k\u02c8\u026al\u0259\u0261\u0279amz",
+"start": 6.975,
+"end": 8.0
+},
+{
+"text": "!",
+"ws": "",
+"ph": "!",
+"start": 8.0,
+"end": 8.2
+}
+],
+"duration": 8.3
+}

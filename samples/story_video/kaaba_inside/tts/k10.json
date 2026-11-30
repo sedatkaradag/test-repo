@@ -1,0 +1,132 @@
+{
+"text": "In the north-east corner is Bab al-Tawbah, the Door of Repentance, made of pure gold.",
+"tokens": [
+{
+"text": "In",
+"ws": " ",
+"ph": "\u026an",
+"start": 0.275,
+"end": 0.362
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 0.362,
+"end": 0.45
+},
+{
+"text": "north-east",
+"ws": " ",
+"ph": "n\u02cc\u0254\u02d0\u03b8\u02c8i\u02d0st",
+"start": 0.45,
+"end": 1.05
+},
+{
+"text": "corner",
+"ws": " ",
+"ph": "k\u02c8\u0254\u02d0n\u0259",
+"start": 1.05,
+"end": 1.65
+},
+{
+"text": "is",
+"ws": " ",
+"ph": "\u026az",
+"start": 1.65,
+"end": 1.837
+},
+{
+"text": "Bab",
+"ws": " ",
+"ph": "b\u02c8ab",
+"start": 1.837,
+"end": 2.138
+},
+{
+"text": "al-Tawbah",
+"ws": "",
+"ph": "\u02c8alt\u02c8\u0254\u02d0b\u0259",
+"start": 2.138,
+"end": 2.975
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 2.975,
+"end": 3.1
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 3.1,
+"end": 3.237
+},
+{
+"text": "Door",
+"ws": " ",
+"ph": "d\u02c8\u0254\u02d0",
+"start": 3.237,
+"end": 3.575
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u0252v",
+"start": 3.575,
+"end": 3.725
+},
+{
+"text": "Repentance",
+"ws": "",
+"ph": "\u0279\u026ap\u02c8\u025bnt\u1d4ans",
+"start": 3.725,
+"end": 4.7
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 4.7,
+"end": 4.8
+},
+{
+"text": "made",
+"ws": " ",
+"ph": "m\u02ccAd",
+"start": 4.8,
+"end": 5.037
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u0252v",
+"start": 5.037,
+"end": 5.162
+},
+{
+"text": "pure",
+"ws": " ",
+"ph": "pj\u02c8\u028a\u0259",
+"start": 5.162,
+"end": 5.513
+},
+{
+"text": "gold",
+"ws": "",
+"ph": "\u0261\u02c8Qld",
+"start": 5.513,
+"end": 6.325
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 6.325,
+"end": 6.525
+}
+],
+"duration": 6.625
+}

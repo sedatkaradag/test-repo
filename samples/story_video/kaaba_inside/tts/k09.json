@@ -1,0 +1,370 @@
+{
+"text": "I asked Bilal when he came out, What did the Prophet, peace be upon him, do? He replied, He offered prayer with one pillar to his left and one to his right and three behind. In those days the Kaaba was supported by six pillars.",
+"tokens": [
+{
+"text": "I",
+"ws": " ",
+"ph": "\u02ccI",
+"start": 0.25,
+"end": 0.4
+},
+{
+"text": "asked",
+"ws": " ",
+"ph": "\u02c8\u0251\u02d0skt",
+"start": 0.4,
+"end": 0.7
+},
+{
+"text": "Bilal",
+"ws": " ",
+"ph": "b\u026al\u02c8\u0251\u02d0l",
+"start": 0.7,
+"end": 1.137
+},
+{
+"text": "when",
+"ws": " ",
+"ph": "w\u02cc\u025bn",
+"start": 1.137,
+"end": 1.262
+},
+{
+"text": "he",
+"ws": " ",
+"ph": "hi\u02d0",
+"start": 1.262,
+"end": 1.375
+},
+{
+"text": "came",
+"ws": " ",
+"ph": "k\u02c8Am",
+"start": 1.375,
+"end": 1.625
+},
+{
+"text": "out",
+"ws": "",
+"ph": "\u02c8Wt",
+"start": 1.625,
+"end": 2.125
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 2.125,
+"end": 2.225
+},
+{
+"text": "What",
+"ws": " ",
+"ph": "w\u02cc\u0252t",
+"start": 2.225,
+"end": 2.388
+},
+{
+"text": "did",
+"ws": " ",
+"ph": "d\u02c8\u026ad",
+"start": 2.388,
+"end": 2.513
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 2.513,
+"end": 2.638
+},
+{
+"text": "Prophet",
+"ws": "",
+"ph": "p\u0279\u02c8\u0252f\u026at",
+"start": 2.638,
+"end": 3.225
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 3.225,
+"end": 3.337
+},
+{
+"text": "peace",
+"ws": " ",
+"ph": "p\u02c8i\u02d0s",
+"start": 3.337,
+"end": 3.65
+},
+{
+"text": "be",
+"ws": " ",
+"ph": "bi\u02d0",
+"start": 3.65,
+"end": 3.825
+},
+{
+"text": "upon",
+"ws": " ",
+"ph": "\u0259p\u02c8\u0252n",
+"start": 3.825,
+"end": 4.175
+},
+{
+"text": "him",
+"ws": "",
+"ph": "h\u02cc\u026am",
+"start": 4.175,
+"end": 4.375
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 4.375,
+"end": 4.425
+},
+{
+"text": "do",
+"ws": "",
+"ph": "d\u02c8u\u02d0",
+"start": 4.425,
+"end": 5.1
+},
+{
+"text": "?",
+"ws": " ",
+"ph": "?",
+"start": 5.1,
+"end": 5.2
+},
+{
+"text": "He",
+"ws": " ",
+"ph": "h\u02cci\u02d0",
+"start": 5.2,
+"end": 5.35
+},
+{
+"text": "replied",
+"ws": "",
+"ph": "\u0279\u026apl\u02c8Id",
+"start": 5.35,
+"end": 6.125
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 6.125,
+"end": 6.225
+},
+{
+"text": "He",
+"ws": " ",
+"ph": "h\u02cci\u02d0",
+"start": 6.225,
+"end": 6.375
+},
+{
+"text": "offered",
+"ws": " ",
+"ph": "\u02c8\u0252f\u0259d",
+"start": 6.375,
+"end": 6.713
+},
+{
+"text": "prayer",
+"ws": " ",
+"ph": "p\u0279\u02c8A\u0259",
+"start": 6.713,
+"end": 7.1
+},
+{
+"text": "with",
+"ws": " ",
+"ph": "w\u026a\u00f0",
+"start": 7.1,
+"end": 7.275
+},
+{
+"text": "one",
+"ws": " ",
+"ph": "w\u02c8\u028cn",
+"start": 7.275,
+"end": 7.5
+},
+{
+"text": "pillar",
+"ws": " ",
+"ph": "p\u02c8\u026al\u0259",
+"start": 7.5,
+"end": 7.775
+},
+{
+"text": "to",
+"ws": " ",
+"ph": "t\u0259",
+"start": 7.775,
+"end": 7.9
+},
+{
+"text": "his",
+"ws": " ",
+"ph": "h\u026az",
+"start": 7.9,
+"end": 8.075
+},
+{
+"text": "left",
+"ws": " ",
+"ph": "l\u02c8\u025bft",
+"start": 8.075,
+"end": 8.725
+},
+{
+"text": "and",
+"ws": " ",
+"ph": "and",
+"start": 8.725,
+"end": 8.875
+},
+{
+"text": "one",
+"ws": " ",
+"ph": "w\u02c8\u028cn",
+"start": 8.875,
+"end": 9.1
+},
+{
+"text": "to",
+"ws": " ",
+"ph": "t\u0259",
+"start": 9.1,
+"end": 9.225
+},
+{
+"text": "his",
+"ws": " ",
+"ph": "h\u026az",
+"start": 9.225,
+"end": 9.412
+},
+{
+"text": "right",
+"ws": " ",
+"ph": "\u0279\u02c8It",
+"start": 9.412,
+"end": 9.838
+},
+{
+"text": "and",
+"ws": " ",
+"ph": "and",
+"start": 9.838,
+"end": 10.012
+},
+{
+"text": "three",
+"ws": " ",
+"ph": "\u03b8\u0279\u02c8i\u02d0",
+"start": 10.012,
+"end": 10.25
+},
+{
+"text": "behind",
+"ws": "",
+"ph": "b\u026ah\u02c8Ind",
+"start": 10.25,
+"end": 11.25
+},
+{
+"text": ".",
+"ws": " ",
+"ph": ".",
+"start": 11.25,
+"end": 11.387
+},
+{
+"text": "In",
+"ws": " ",
+"ph": "\u026an",
+"start": 11.387,
+"end": 11.525
+},
+{
+"text": "those",
+"ws": " ",
+"ph": "\u00f0Qz",
+"start": 11.525,
+"end": 11.8
+},
+{
+"text": "days",
+"ws": " ",
+"ph": "d\u02c8Az",
+"start": 11.8,
+"end": 12.325
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 12.325,
+"end": 12.463
+},
+{
+"text": "Kaaba",
+"ws": " ",
+"ph": "k\u02c8\u0251\u02d0b\u0259",
+"start": 12.463,
+"end": 12.85
+},
+{
+"text": "was",
+"ws": " ",
+"ph": "w\u0252z",
+"start": 12.85,
+"end": 13.0
+},
+{
+"text": "supported",
+"ws": " ",
+"ph": "s\u0259p\u02c8\u0254\u02d0t\u026ad",
+"start": 13.0,
+"end": 13.575
+},
+{
+"text": "by",
+"ws": " ",
+"ph": "bI",
+"start": 13.575,
+"end": 13.8
+},
+{
+"text": "six",
+"ws": " ",
+"ph": "s\u02c8\u026aks",
+"start": 13.8,
+"end": 14.137
+},
+{
+"text": "pillars",
+"ws": "",
+"ph": "p\u02c8\u026al\u0259z",
+"start": 14.137,
+"end": 14.975
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 14.975,
+"end": 15.15
+}
+],
+"duration": 15.25
+}

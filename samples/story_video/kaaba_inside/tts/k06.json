@@ -1,0 +1,139 @@
+{
+"text": "A beam runs between them, and some of the gifts given to the Kaaba hang from it.",
+"tokens": [
+{
+"text": "A",
+"ws": " ",
+"ph": "\u0250",
+"start": 0.25,
+"end": 0.338
+},
+{
+"text": "beam",
+"ws": " ",
+"ph": "b\u02c8i\u02d0m",
+"start": 0.338,
+"end": 0.787
+},
+{
+"text": "runs",
+"ws": " ",
+"ph": "\u0279\u02c8\u028cnz",
+"start": 0.787,
+"end": 1.175
+},
+{
+"text": "between",
+"ws": " ",
+"ph": "b\u026atw\u02c8i\u02d0n",
+"start": 1.175,
+"end": 1.65
+},
+{
+"text": "them",
+"ws": "",
+"ph": "\u00f0\u02cc\u025bm",
+"start": 1.65,
+"end": 2.175
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 2.175,
+"end": 2.275
+},
+{
+"text": "and",
+"ws": " ",
+"ph": "and",
+"start": 2.275,
+"end": 2.413
+},
+{
+"text": "some",
+"ws": " ",
+"ph": "s\u02cc\u028cm",
+"start": 2.413,
+"end": 2.638
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u0252v",
+"start": 2.638,
+"end": 2.712
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 2.712,
+"end": 2.837
+},
+{
+"text": "gifts",
+"ws": " ",
+"ph": "\u0261\u02c8\u026afts",
+"start": 2.837,
+"end": 3.425
+},
+{
+"text": "given",
+"ws": " ",
+"ph": "\u0261\u02c8\u026av\u1d4an",
+"start": 3.425,
+"end": 3.8
+},
+{
+"text": "to",
+"ws": " ",
+"ph": "t\u0259",
+"start": 3.8,
+"end": 3.925
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 3.925,
+"end": 4.062
+},
+{
+"text": "Kaaba",
+"ws": " ",
+"ph": "k\u02c8\u0251\u02d0b\u0259",
+"start": 4.062,
+"end": 4.65
+},
+{
+"text": "hang",
+"ws": " ",
+"ph": "h\u02c8a\u014b",
+"start": 4.65,
+"end": 5.013
+},
+{
+"text": "from",
+"ws": " ",
+"ph": "f\u0279\u0252m",
+"start": 5.013,
+"end": 5.25
+},
+{
+"text": "it",
+"ws": "",
+"ph": "\u026at",
+"start": 5.25,
+"end": 5.775
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 5.775,
+"end": 5.975
+}
+],
+"duration": 6.075
+}

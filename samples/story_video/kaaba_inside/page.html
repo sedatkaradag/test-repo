@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Poppins'; src: url('file://__REPO__/samples/story_video/kahf_turning/fonts/Poppins-Bold.ttf'); font-weight: 700; }
+@font-face { font-family: 'Poppins'; src: url('file://__REPO__/samples/story_video/kahf_turning/fonts/Poppins-Medium.ttf'); font-weight: 500; }
+@font-face { font-family: 'Hafs'; src: url('file://__REPO__/assets/fonts/KFGQPC-UthmanicHafs-v18.ttf'); }
+@font-face { font-family: 'Amiri'; src: url('file://__REPO__/assets/fonts/Amiri-Bold.ttf'); }
+@font-face { font-family: 'Marcellus'; src: url('file://__REPO__/assets/fonts/Marcellus-Regular.ttf'); }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #06101f; }
+canvas { position: absolute; left: 0; top: 0; }
+#vig { position: absolute; inset: 0; background: radial-gradient(ellipse 90% 75% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.5) 100%),
+  linear-gradient(180deg, rgba(4,8,20,.45), rgba(4,8,20,0) 16%, rgba(4,8,20,0) 58%, rgba(4,8,20,.5)); }
+#mark { position: absolute; left: 0; right: 0; top: 64px; text-align: center; font: 24px Marcellus; letter-spacing: 7px; color: rgba(232,205,140,.92); text-shadow: 0 2px 10px rgba(0,0,0,.6); }
+#title { position: absolute; left: 0; right: 0; top: 210px; text-align: center; opacity: 0; }
+#title .ar { font: 110px/1.2 Amiri; color: #f0c766; text-shadow: 0 4px 30px rgba(0,0,0,.6), 0 0 40px rgba(240,190,90,.35); direction: rtl; }
+#title .en { font: 700 34px Poppins; letter-spacing: 10px; color: #fff; margin-top: 4px; text-shadow: 0 2px 14px rgba(0,0,0,.7); }
+#cap { position: absolute; left: 0; right: 0; top: 1300px; text-align: center; padding: 0 70px; font: 700 64px/1.3 Poppins; color: #fff; text-shadow: 0 3px 6px rgba(0,0,0,.55), 0 6px 30px rgba(0,0,0,.6); }
+#cap span { opacity: 0; display: inline-block; margin: 0 6px; padding: 0 12px; border-radius: 14px; }
+#cap span.on { opacity: 1; } #cap span.now { background: #f0c050; color: #1b1406; text-shadow: none; box-shadow: 0 6px 24px rgba(0,0,0,.35); }
+.src { position: absolute; left: 60px; top: 132px; font: 500 21px Poppins; color: rgba(240,236,224,.85); border-left: 4px solid #e8c66a; padding: 4px 14px; background: rgba(6,12,28,.55); border-radius: 0 10px 10px 0; opacity: 0; }
+#card { position: absolute; left: 80px; right: 80px; top: 240px; border-radius: 26px; background: rgba(8,14,32,.86); border: 2px solid rgba(232,198,106,.55);
+  box-shadow: 0 18px 50px rgba(0,0,0,.45); padding: 30px 42px 34px; opacity: 0; }
+#card .h { font: 700 24px Poppins; letter-spacing: 4px; color: #e8c66a; }
+#card .w { font: 500 30px Poppins, Amiri; color: rgba(240,236,224,.75); margin-top: 16px; }
+#card .q { font: 700 42px/1.34 Poppins, Amiri; color: #fff; margin-top: 10px; }
+#card .q span { opacity: .3; } #card .q span.on { opacity: 1; }
+#verse { position: absolute; left: 50px; right: 50px; top: 170px; text-align: center; opacity: 0; }
+#verse .ar { font: 400 76px/1.85 Hafs; direction: rtl; color: rgba(243,192,79,.32); }
+#verse .m { font: 500 36px/1.4 Poppins; color: #f4efe2; margin-top: 18px; text-shadow: 0 2px 12px rgba(0,0,0,.7); }
+#verse .r { font: 700 26px Poppins; letter-spacing: 5px; color: #e8c66a; margin-top: 26px; }
+#verse .r2 { font: 500 24px Poppins; color: rgba(240,236,224,.85); margin-top: 6px; }
+#verse .line { width: 280px; height: 2px; background: linear-gradient(90deg, transparent, #e8c66a, transparent); margin: 24px auto 0; }
+#note { position: absolute; right: 34px; bottom: 26px; font: 500 16px Poppins; text-align: right; color: rgba(240,236,224,.6); }
+#logoBox { position: absolute; left: 0; right: 0; top: 560px; text-align: center; opacity: 0; }
+#logoBox .frame { width: 560px; height: 360px; overflow: hidden; margin: 0 auto; position: relative; }
+#logoBox img { position: absolute; left: 0; top: -104px; width: 560px; visibility: hidden; }
+#logoBg { position: absolute; inset: 0; background: #08201b url('file://__REPO__/assets/reel_background.png') center/cover; opacity: 0; }
+</style></head>
+<body>
+<canvas id="pc" width="1080" height="1920"></canvas>
+<div id="vig"></div>
+<canvas id="cv" width="1080" height="1920"></canvas>
+<div id="mark">THE HALAL ALGORITHM</div>
+<div id="title"><div class="ar">داخل الكعبة</div><div class="en">INSIDE THE KAABA</div></div>
+<div class="src" id="src"></div>
+<div id="card"><div class="h">SAHIH AL-BUKHARI 505</div><div class="w" id="cw"></div><div class="q" id="cq"></div></div>
+<div id="verse"><div class="ar" id="var"></div><div class="m" id="vm"></div><div class="line"></div><div class="r" id="vr"></div><div class="r2">Recited by Sheikh Yasser Al-Dosari</div></div>
+<div id="cap"></div>
+<div id="note">Illustration · Haram 3D model: Mostafa 1001 (Fab, CC-BY) · lamps: cha (Sketchfab, CC-BY)</div>
+<div id="logoBg"></div>
+<div id="logoBox"><div class="frame" id="logoFrame"></div>
+  <div style="font-family:Marcellus;letter-spacing:8px;color:#e8c66a;font-size:44px;margin-top:40px">THE HALAL ALGORITHM</div>
+  <div style="font-family:Marcellus;letter-spacing:4px;color:#f6efdc;font-size:34px;margin-top:44px;border:2px solid #e8c66a;display:inline-block;padding:14px 38px;border-radius:40px">+ FOLLOW</div></div>
+<script>
+const D = __DATA__;
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+const ramp = (t, t0, d = .4) => ease((t - t0) / d);
+const win = (t, a, b, f = .4) => ramp(t, a, f) * (1 - ramp(t, b - f, f));
+const lerp = (a, b, k) => a + (b - a) * k;
+const rnd = (i, k = 0) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); };
+const g = $("cv").getContext("2d"), pc = $("pc").getContext("2d");
+const L = Object.fromEntries(D.lines.map(l => [l.id, l])); const T = id => L[id].t0, E = id => L[id].t1;
+const PJ = f => D.proj[String(clamp(f, 0, D.nplates - 1))] || {};
+const CUTS = ["k02", "k03", "k04", "k05", "k06", "k07", "k08", "k10", "k11", "k12"].map(T);
+
+// ---------- plates, with a short blur across each cut ----------
+const cache = new Map(), ok = im => im && im.complete && im.naturalWidth > 0;
+function plate(i) { i = clamp(i, 0, D.nplates - 1); if (!cache.has(i)) { const im = new Image(); im.src = `file://${D.plate_dir}/p_${String(i).padStart(5, "0")}.jpg`;
+  cache.set(i, im.decode().then(() => im).catch(() => im)); if (cache.size > 40) cache.delete(cache.keys().next().value); } return cache.get(i); }
+async function drawPlate(t) {
+  const f = Math.round(t * 30), near = CUTS.some(c => Math.abs(t - c) < .14);
+  const ims = await Promise.all((near ? [-3, -2, -1, 0, 1, 2, 3] : [0]).map(d => plate(f + d)));
+  pc.globalAlpha = 1; if (ok(ims[0])) pc.drawImage(ims[0], 0, 0, 1080, 1920);
+  ims.slice(1).forEach((im, i) => { if (ok(im)) { pc.globalAlpha = 1 / (i + 2); pc.drawImage(im, 0, 0, 1080, 1920); } }); pc.globalAlpha = 1;
+}
+
+// ---------- drawing helpers ----------
+function rr(x, y, w, h, r) { g.beginPath(); g.roundRect(x, y, w, h, r); }
+function pill(x, y, text, a, align = "center", col = "#fff") {
+  if (a <= 0) return; g.save(); g.globalAlpha = a; g.font = "700 27px Poppins"; g.letterSpacing = "3px";
+  const w = g.measureText(text).width + 46, h = 56; let x0 = align === "left" ? x : align === "right" ? x - w : x - w / 2; x0 = clamp(x0, 30, 1050 - w);
+  g.fillStyle = "rgba(8,14,32,.84)"; rr(x0, y - h / 2, w, h, 28); g.fill(); g.strokeStyle = "rgba(232,198,106,.7)"; g.lineWidth = 2; g.stroke();
+  g.fillStyle = col; g.textBaseline = "middle"; g.fillText(text, x0 + 23, y + 1); g.restore();
+}
+function big(x, y, num, sub, a, size = 140) {
+  if (a <= 0) return; g.save(); g.globalAlpha = a; g.textAlign = "center"; g.textBaseline = "alphabetic";
+  const gr = g.createLinearGradient(0, y - size, 0, y); gr.addColorStop(0, "#fff1c4"); gr.addColorStop(.55, "#f0c050"); gr.addColorStop(1, "#b98322");
+  g.font = `700 ${size}px Poppins`; g.shadowColor = "rgba(0,0,0,.55)"; g.shadowBlur = 24; g.fillStyle = gr; g.fillText(num, x, y);
+  if (sub) { g.shadowBlur = 10; g.font = "700 28px Poppins"; g.letterSpacing = "5px"; g.fillStyle = "#fff"; g.fillText(sub, x, y + 52); }
+  g.restore();
+}
+function ruler(x0, y0, x1, y1, a, col = "#f0c050") {
+  if (a <= 0) return; const k = ease(clamp(a * 1.4)); const xe = lerp(x0, x1, k), ye = lerp(y0, y1, k);
+  g.save(); g.globalAlpha = Math.min(1, a * 2); g.strokeStyle = col; g.lineWidth = 3; g.shadowColor = "rgba(0,0,0,.6)"; g.shadowBlur = 6;
+  const nx = -(y1 - y0), ny = x1 - x0, nl = Math.hypot(nx, ny) || 1, ux = nx / nl * 14, uy = ny / nl * 14;
+  g.beginPath(); g.moveTo(x0, y0); g.lineTo(xe, ye); g.moveTo(x0 - ux, y0 - uy); g.lineTo(x0 + ux, y0 + uy); g.moveTo(xe - ux, ye - uy); g.lineTo(xe + ux, ye + uy); g.stroke(); g.restore();
+}
+function src(t) {
+  const S = [[T("k02"), E("k03") + .3, "Source: Saudipedia; Al Jazeera"], [T("k04"), E("k04") + .3, "Source: Saudipedia"], [T("k05"), E("k05") + .3, "Source: Saudipedia; Makkah newspaper"],
+    [T("k06"), E("k06") + .3, "Source: Saudipedia"], [T("k07"), E("k07") + .3, "Source: Arab News"], [T("k10"), E("k11") + .3, "Source: Saudipedia; Saudi Gazette"],
+    [T("k12"), E("k12") + .3, "Source: Saudi Press Agency"], [T("k13"), E("k14") + .3, "Source: Saudi Press Agency (via Arab News)"]];
+  const s = S.find(([a, b]) => t >= a - .1 && t < b); const el = $("src");
+  if (s) { if (el.textContent !== s[2]) el.textContent = s[2]; el.style.opacity = win(t, s[0], s[1], .3); } else el.style.opacity = 0;
+}
+
+// ---------- labels per shot ----------
+function overlays(t, f) {
+  const P = PJ(f), at = (k, d = 0) => P[k] && P[k][2] > 0 ? P[k] : null;
+  // inside: about 10 m by 8 m
+  let a = win(t, T("k02") + .6, E("k02") + .4);
+  if (a > 0 && at("c_sw") && at("c_se") && at("c_ne")) {
+    ruler(P.c_sw[0], P.c_sw[1] + 26, P.c_se[0], P.c_se[1] + 26, ramp(t, T("k02") + .6, 1.2)); ruler(P.c_se[0] + 26, P.c_se[1], P.c_ne[0] + 26, P.c_ne[1], ramp(t, T("k02") + 1.4, 1.2));
+    pill((P.c_sw[0] + P.c_se[0]) / 2, (P.c_sw[1] + P.c_se[1]) / 2 + 80, "≈ 8 M", a * ramp(t, T("k02") + 1.4, .4), "center", "#f0c050");
+    pill((P.c_se[0] + P.c_ne[0]) / 2 + 60, (P.c_se[1] + P.c_ne[1]) / 2, "≈ 10 M", a * ramp(t, T("k02") + 2.2, .4), "left", "#f0c050");
+  }
+  a = win(t, T("k03") + .6, E("k03") + .4); pill(540, 1120, "MARBLE", a * (1 - ramp(t, T("k03") + 3.4, .4)), "center", "#fff");
+  pill(540, 520, "GREEN SILK", win(t, T("k03") + 3.6, E("k03") + .4), "center", "#7ee0a0");
+  pill(540, 760, "THE INNER KISWAH", win(t, T("k04") + .3, E("k04") + .3));
+  a = win(t, T("k05") + .4, E("k05") + .3);
+  if (a > 0) { pill(540, 470, "3 WOODEN PILLARS", a * (1 - ramp(t, T("k05") + 4.2, .4)));
+    if (at("p_mid")) { const [x, y] = P.p_mid; big(clamp(x + 230, 300, 820), clamp(y - 40, 470, 1100), "44 CM", "ACROSS, ABOUT", win(t, T("k05") + 4.4, E("k05") + .3), 96); } }
+  if (at("runner")) pill(P.runner[0], clamp(P.runner[1] - 80, 260, 1150), "GIFTS TO THE KAABA", win(t, T("k06") + 2.4, E("k06") + .3));
+  a = win(t, T("k07") + .5, E("k07") + .4);
+  if (a > 0) { big(540, 380, "65 AH", "IBN AL-ZUBAYR'S REBUILDING", a * ramp(t, T("k07") + 2.0, .5), 150);
+    pill(540, 1180, "NOW IN A MAKKAH EXHIBITION", a * ramp(t, T("k07") + 6.2, .5)); }
+  // six columns of light: the House on six pillars
+  a = ramp(t, T("k09") + 11.2, 1.4) * (1 - ramp(t, E("k09") + .4, .5));
+  if (a > 0) {
+    g.save(); g.globalCompositeOperation = "lighter";
+    for (let i = 0; i < 6; i++) { const b = P[`b${i}b`], tp = P[`b${i}t`]; if (!b || !tp || b[2] <= 0) continue;
+      const k = clamp(a * 1.5 - i * .08), w = 46, len = Math.hypot(tp[0] - b[0], tp[1] - b[1]), ang = Math.atan2(tp[1] - b[1], tp[0] - b[0]);
+      g.save(); g.translate(b[0], b[1]); g.rotate(ang);
+      const ga = g.createLinearGradient(0, -w, 0, w); ga.addColorStop(0, "rgba(255,205,120,0)"); ga.addColorStop(.5, `rgba(255,215,140,${.85 * k})`); ga.addColorStop(1, "rgba(255,205,120,0)");
+      g.fillStyle = ga; g.fillRect(0, -w, len, 2 * w);
+      const gb = g.createLinearGradient(0, 0, len, 0); gb.addColorStop(0, "rgba(0,0,0,0)"); gb.addColorStop(1, "rgba(0,0,0,0)");
+      g.restore();
+      const rg = g.createRadialGradient(b[0], b[1], 0, b[0], b[1], 70); rg.addColorStop(0, `rgba(255,220,150,${.8 * k})`); rg.addColorStop(1, "rgba(255,220,150,0)"); g.fillStyle = rg; g.fillRect(b[0] - 70, b[1] - 70, 140, 140); }
+    g.restore(); big(840, 1060, "6", "PILLARS", a, 170);
+  }
+  if (at("tawbah")) { pill(P.tawbah[0], P.tawbah[1] - 120, "BAB AL-TAWBAH", win(t, T("k10") + 1.0, E("k10") + .3)); pill(P.tawbah[0], P.tawbah[1] + 470, "PURE GOLD", win(t, T("k10") + 4.2, E("k10") + .3), "center", "#f0c050"); }
+  pill(540, 420, "TO THE ROOF", win(t, T("k11") + .8, E("k11") + .5));
+  // outside: the door ~2.25 m above the mataf
+  a = win(t, T("k12") + 1.6, E("k12") + .4);
+  if (a > 0 && at("mataf") && at("sill")) { ruler(P.mataf[0], P.mataf[1], P.sill[0], P.sill[1], ramp(t, T("k12") + 1.6, 1.2));
+    big(540, 520, "2.25 M", "ABOVE THE MATAF", a * ramp(t, T("k12") + 2.6, .4), 110); }
+  a = win(t, T("k13") + 4.6, E("k13") + .5); big(540, 470, "6,500 KG", "TEAK STAIRCASE", a, 130);
+  if (at("lamp")) pill(P.lamp[0], P.lamp[1] - 120, "LIGHT AND COOLING", win(t, T("k14") + .8, E("k14") + .4));
+  // warm lights of the crowd, outside at night
+  const bk = (t < T("k02") ? 1 - ramp(t, T("k02") - .5, .5) : 0) + (t > T("k12") ? ramp(t, T("k12"), .6) : 0);
+  if (bk > 0) { g.save(); g.globalCompositeOperation = "lighter";
+    for (let i = 0; i < 70; i++) { const x = rnd(i, 1) * 1080 + Math.sin(t * .3 + i) * 12, y = 1380 + rnd(i, 2) * 540, r = 6 + rnd(i, 3) * 22, tw = .5 + .5 * Math.sin(t * 2 + i * 1.7);
+      const rg = g.createRadialGradient(x, y, 0, x, y, r); rg.addColorStop(0, `rgba(255,214,150,${.35 * bk * tw})`); rg.addColorStop(1, "rgba(255,214,150,0)"); g.fillStyle = rg; g.fillRect(x - r, y - r, 2 * r, 2 * r); }
+    g.restore(); }
+}
+
+// ---------- captions: up to four words, the current one in a gold pill ----------
+function chunks(l) {
+  if (l._ch) return l._ch; const out = []; let cur = [];
+  l.words.forEach((w, i) => { cur.push(i); const end = /[,.?!:;]$/.test(w.w); if (cur.length >= 4 || (end && cur.length >= 2) || i === l.words.length - 1) { out.push(cur); cur = []; } });
+  return (l._ch = out);
+}
+let capKey = null, capSpans = [];
+function captions(t) {
+  const cap = $("cap"); const l = D.lines.find(l => t >= l.t0 - .05 && t < l.t1 + .3 && l.id !== "k09");
+  if (!l || t >= D.verse.t0) { cap.style.opacity = 0; return; }
+  const ch = chunks(l); let ci = 0; ch.forEach((c, i) => { if (t >= l.words[c[0]].s - .05) ci = i; });
+  const key = l.id + ":" + ci;
+  if (capKey !== key) { capKey = key; cap.innerHTML = ch[ci].map(i => `<span>${l.words[i].w}</span>`).join(""); capSpans = [...cap.children]; }
+  cap.style.opacity = 1 - ramp(t, l.t1 + .1, .2);
+  let now = -1; ch[ci].forEach((wi, j) => { if (t >= l.words[wi].s - .03) now = j; });
+  capSpans.forEach((s, j) => { s.className = j <= now ? (j === now ? "on now" : "on") : ""; });
+}
+
+// ---------- the hadith card ----------
+$("cw").textContent = D.hadith.who + " …";
+$("cq").innerHTML = D.hadith.quote.split(" ").map(w => `<span>${w}</span>`).join(" ");
+const qSpans = [...$("cq").children];
+function card(t) {
+  $("card").style.opacity = win(t, T("k08") + .2, E("k09") + .6, .5);
+  qSpans.forEach((s, i) => s.className = t >= D.hadith.times[i] - .03 ? "on" : "");
+}
+
+// ---------- the verse: words light up as recited (our standard glow) ----------
+$("var").innerHTML = D.verse.words.map(w => `<span>${w}</span>`).join(" ") + ` <span style="color:rgba(243,192,79,.7)">${D.verse.num}</span>`;
+const vSpans = [...$("var").children].slice(0, D.verse.words.length);
+$("vm").textContent = D.verse.meaning; $("vr").textContent = D.verse.ref.toUpperCase();
+function verse(t) {
+  $("verse").style.opacity = win(t, D.verse.t0 - .6, D.logo, .6);
+  vSpans.forEach((s, i) => { const st = D.verse.times[i][0], en = i + 1 < vSpans.length ? D.verse.times[i + 1][0] : D.verse.t1;
+    const k1 = ramp(t, st - .15, .35), k2 = ramp(t, st - .15, .35) * (1 - ramp(t, en - .1, .7));
+    s.style.color = `rgba(${243 + 12 * k2},${192 + 51 * k2},${79 + 128 * k2},${.32 + .68 * k1})`; s.style.textShadow = `0 0 ${28 * k2}px rgba(255,214,120,${.85 * k2})`; });
+}
+
+const logoImgs = D.logo_frames.map(s => { const i = document.createElement("img"); i.src = "file://" + s; $("logoFrame").appendChild(i); return i; });
+async function render(t) {
+  const f = Math.round(t * 30);
+  await drawPlate(t); g.clearRect(0, 0, 1080, 1920);
+  overlays(t, f); src(t); captions(t); card(t); verse(t);
+  $("title").style.opacity = win(t, .3, T("k02") - .2, .5);
+  const out = 1 - ramp(t, D.logo - .4, .4); $("note").style.opacity = .9 * out; $("mark").style.opacity = out;
+  $("logoBg").style.opacity = ramp(t, D.logo - .4, .4); $("logoBox").style.opacity = ramp(t, D.logo, .4);
+  const fr = clamp(Math.floor((t - D.logo) * 30), 0, logoImgs.length - 1); logoImgs.forEach((im, i) => im.style.visibility = i === fr ? "visible" : "hidden");
+}
+window.render = render;
+window.ready = Promise.all([document.fonts.ready, ...logoImgs.map(i => i.decode().catch(() => 0))]).then(() => render(0)).then(() => true);
+</script>
+</body></html>
