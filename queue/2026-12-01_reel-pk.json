@@ -1,0 +1,120 @@
+{
+  "entry_id": "quran:4:69",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah An-Nisaa 4:69",
+  "slot": "2026-12-01_reel-pk",
+  "publish_at": "2026-12-01T15:27:57Z",
+  "local_slot": "2026-12-01 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-01_reel-pk.jpg",
+  "video": "queue/2026-12-01_reel-pk.mp4",
+  "cover": "queue/2026-12-01_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "The best company you could ever hope for\n\nAllah tells us that those who obey Allah and the Messenger will be with those He has blessed: the prophets, the people of truth, the martyrs and the righteous. What excellent companions they are.\n\nSurah An-Nisaa 4:69\n\nName one friend who brings you closer to Allah.\n\n#goodcompany #righteousfriends #surahnisa #companionship\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Those who obey Allah and the Messenger will be with those whom Allah has blessed: the prophets, the people of truth, the martyrs, and the righteous. What excellent companions they are (Surah An-Nisaa 4:69)",
+  "theme": "good company / with the prophets and the righteous",
+  "review": "Independent reviewer approved: Arabic checked (card + Reel frame), English/reference match, caption OK",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:4:69",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "The best company you could ever hope for",
+    "hook_lines": [
+      "The best company you",
+      "could ever hope for"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "004069",
+        "lines": [
+          "وَمَن يُطِعِ ٱللَّهَ وَٱلرَّسُولَ فَأُوْلَٰٓئِكَ مَعَ ٱلَّذِينَ أَنۡعَمَ",
+          "ٱللَّهُ عَلَيۡهِم مِّنَ ٱلنَّبِيِّـۧنَ وَٱلصِّدِّيقِينَ وَٱلشُّهَدَآءِ",
+          "وَٱلصَّٰلِحِينَۚ وَحَسُنَ أُوْلَٰٓئِكَ رَفِيقٗا ٦٩"
+        ],
+        "y": 598.0,
+        "meal": [
+          "Those who obey Allah and the Messenger will be",
+          "with those whom Allah has blessed: the",
+          "prophets, the people of truth, the martyrs, and",
+          "the righteous. What excellent companions they",
+          "are"
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1000.0,
+    "full": "Those who obey Allah and the Messenger will be with those whom Allah has blessed: the prophets, the people of truth, the martyrs, and the righteous. What excellent companions they are",
+    "full_lines": [
+      "Those who obey Allah and the Messenger will be",
+      "with those whom Allah has blessed: the",
+      "prophets, the people of truth, the martyrs, and",
+      "the righteous. What excellent companions they",
+      "are"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah An-Nisaa 4:69",
+    "ref_y": 1339.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Name one friend who brings you closer to Allah.",
+    "cta_lines": [
+      "Name one friend who brings you closer to",
+      "Allah."
+    ],
+    "cta_size": 48,
+    "line_y": 1397.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "6f4ab459afca4875117330d1",
+  "created_at": "2026-11-30T05:45:34+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "004069"
+    ],
+    "done": false
+  }
+}

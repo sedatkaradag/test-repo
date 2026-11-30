@@ -1,0 +1,113 @@
+{
+  "entry_id": "quran:29:60",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Ankaboot 29:60",
+  "slot": "2026-12-01_reel-eu-am",
+  "publish_at": "2026-12-01T07:17:42Z",
+  "local_slot": "2026-12-01 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-01_reel-eu-am.jpg",
+  "video": "queue/2026-12-01_reel-eu-am.mp4",
+  "cover": "queue/2026-12-01_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Who provides for creatures that carry no provision?\n\nAllah reminds us how many creatures cannot carry their own provision, yet it is Allah Who provides for them and for you, and He is the All-Hearing, the All-Knowing. Go to work this Tuesday with that trust.\n\nSurah Al-Ankaboot 29:60\n\nSave this for the morning your provision feels uncertain.\n\n#rizq #provision #surahankabut #tuesdaymotivation\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "How many creatures there are that cannot carry their provisions! It is Allah Who provides for them and for you, and He is the All-Hearing, the All-Knowing (Surah Al-Ankaboot 29:60)",
+  "theme": "provision / Allah provides for every creature (Tuesday)",
+  "review": "Independent reviewer approved: Arabic checked (card + Reel frame), English/reference match, caption OK",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:29:60",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Who provides for creatures that carry no provision?",
+    "hook_lines": [
+      "Who provides for creatures",
+      "that carry no provision?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 78,
+    "verses": [
+      {
+        "ayah": "029060",
+        "lines": [
+          "وَكَأَيِّن مِّن دَآبَّةٖ لَّا تَحۡمِلُ رِزۡقَهَا ٱللَّهُ",
+          "يَرۡزُقُهَا وَإِيَّاكُمۡۚ وَهُوَ ٱلسَّمِيعُ ٱلۡعَلِيمُ ٦٠"
+        ],
+        "y": 650.4,
+        "meal": [
+          "How many creatures there are that cannot carry",
+          "their provisions! It is Allah Who provides for",
+          "them and for you, and He is the All-Hearing, the",
+          "All-Knowing."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 984.4,
+    "full": "How many creatures there are that cannot carry their provisions! It is Allah Who provides for them and for you, and He is the All-Hearing, the All-Knowing.",
+    "full_lines": [
+      "How many creatures there are that cannot carry",
+      "their provisions! It is Allah Who provides for",
+      "them and for you, and He is the All-Hearing, the",
+      "All-Knowing."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Ankaboot 29:60",
+    "ref_y": 1260.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Save this for the morning your provision feels uncertain.",
+    "cta_lines": [
+      "Save this for the morning your provision feels",
+      "uncertain."
+    ],
+    "cta_size": 48,
+    "line_y": 1318.4,
+    "handle_y": 1464.4,
+    "handle_size": 27
+  },
+  "layout_hash": "b3c6301e7c14fce2f986766f",
+  "created_at": "2026-11-30T05:45:03+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "029060"
+    ],
+    "done": false
+  }
+}

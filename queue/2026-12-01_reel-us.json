@@ -1,0 +1,161 @@
+{
+  "entry_id": "quran:36:55-58",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Yaseen 36:55-58",
+  "slot": "2026-12-01_reel-us",
+  "publish_at": "2026-12-02T01:28:47Z",
+  "local_slot": "2026-12-01 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-01_reel-us.jpg",
+  "video": "queue/2026-12-01_reel-us.mp4",
+  "cover": "queue/2026-12-01_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "Paradise with your spouse, and a word of peace\n\nAllah describes the people of Paradise busy enjoying themselves, they and their spouses reclining on couches in the shade, with fruits and all they ask for, and then Peace, a word from a Most Merciful Lord. Rest tonight with that hope.\n\nSurah Yaseen 36:55-58\n\nSend this to your spouse before you sleep tonight.\n\n#jannah #surahyasin #muslimcouple #peaceofheart\n\nRecitation: Ahmed Al-Ajmi",
+  "alt_text": "Indeed, on that Day the people of Paradise will be busy enjoying themselves; they and their spouses will be reclining on couches in the shade. They will have therein fruits and all what they ask for. “Peace”: a word from a Most Merciful Lord (Surah Yaseen 36:55-58)",
+  "theme": "spouses in Paradise / Peace, a word from a Merciful Lord",
+  "review": "Independent reviewer approved: Arabic checked (card + Reel frame), English/reference match, caption OK",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:36:55-58",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Paradise with your spouse, and a word of peace",
+    "hook_lines": [
+      "Paradise with your spouse,",
+      "and a word of peace"
+    ],
+    "hook_size": 82,
+    "arabic_size": 62,
+    "verses": [
+      {
+        "ayah": "036055",
+        "lines": [
+          "إِنَّ أَصۡحَٰبَ ٱلۡجَنَّةِ ٱلۡيَوۡمَ فِي شُغُلٖ فَٰكِهُونَ ٥٥"
+        ],
+        "y": 595.6,
+        "meal": [
+          "Indeed, on that Day the people of Paradise will be",
+          "busy enjoying themselves;"
+        ]
+      },
+      {
+        "ayah": "036056",
+        "lines": [
+          "هُمۡ وَأَزۡوَٰجُهُمۡ فِي ظِلَٰلٍ عَلَى ٱلۡأَرَآئِكِ مُتَّكِـُٔونَ ٥٦"
+        ],
+        "y": 715.6,
+        "meal": [
+          "they and their spouses will be reclining on couches in",
+          "the shade."
+        ]
+      },
+      {
+        "ayah": "036057",
+        "lines": [
+          "لَهُمۡ فِيهَا فَٰكِهَةٞ وَلَهُم مَّا يَدَّعُونَ ٥٧"
+        ],
+        "y": 835.6,
+        "meal": [
+          "They will have therein fruits and all what they ask for."
+        ]
+      },
+      {
+        "ayah": "036058",
+        "lines": [
+          "سَلَٰمٞ قَوۡلٗا مِّن رَّبّٖ رَّحِيمٖ ٥٨"
+        ],
+        "y": 955.6,
+        "meal": [
+          "“Peace”: a word from a Most Merciful Lord."
+        ]
+      }
+    ],
+    "meal_size": 42,
+    "meal_y": 1105.6,
+    "full": "Indeed, on that Day the people of Paradise will be busy enjoying themselves; they and their spouses will be reclining on couches in the shade. They will have therein fruits and all what they ask for. “Peace”: a word from a Most Merciful Lord.",
+    "full_lines": [
+      "Indeed, on that Day the people of Paradise will be",
+      "busy enjoying themselves; they and their spouses will",
+      "be reclining on couches in the shade. They will have",
+      "therein fruits and all what they ask for. “Peace”: a",
+      "word from a Most Merciful Lord."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "ref": "Surah Yaseen 36:55-58",
+    "ref_y": 1414.6,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to your spouse before you sleep tonight.",
+    "cta_lines": [
+      "Send this to your spouse before you sleep tonight."
+    ],
+    "cta_size": 44,
+    "line_y": 1472.6,
+    "handle_y": 1546.6,
+    "handle_size": 27
+  },
+  "layout_hash": "64dee555e12b52945f8175bb",
+  "created_at": "2026-11-30T05:46:30+00:00",
+  "audio": {
+    "reciter": "ahmed_ibn_ali_al_ajamy_128kbps",
+    "reciter_name": "Ahmed Al-Ajmi",
+    "ayahs": [
+      "036055",
+      "036056",
+      "036057",
+      "036058"
+    ],
+    "done": false
+  }
+}
