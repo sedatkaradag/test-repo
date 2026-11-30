@@ -48,6 +48,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 - 14 Kas, Husary (tilavet) + TTS bm_george: Al-Kahf 18:18 (sağa sola çevrilme, köpek) — paylaşıldı.
 - 19 Kas, kâri yok (TTS anlatım): A to Z Islamic Quiz Part 1 (13 harf, 13 soru; peygamberler, sahabe, Kur'an; ayet yok) — paylaşıldı.
 - 20 Kas, kâri yok (TTS anlatım): A to Z Islamic Quiz Part 2 (diğer 12 harf, 12 soru; peygamberler, sahabe, Kur'an; ayet yok) — paylaşıldı.
+- 30 Kas, kâri yok (TTS anlatım, 3D kesit): Zemzem kuyusu neden kurumuyor (ayet/hadis yok) — paylaşıldı.
 
 **Ayet Reels · kelime kelime**
 - 16 Kas, Alafasy: Az-Zukhruf 43:68-70 (eşlerinizle birlikte cennete) — paylaşıldı.
@@ -91,6 +92,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 | 2026-11-22 15:56 | Guess the Surah (93,5 sn) | 18:46, 107:4-5, 20:14, 62:10 · Alafasy | Can you name all 4 Surahs? The last one is hard. | — | — | — | — | — | — | — | — |
 | 2026-11-23 14:31 | Guess the Surah (81,6 sn) | 17:24, 112:3-4, 29:69, 23:115 · Alafasy | Can you name all 4 Surahs? The last one is hard. | — | — | — | — | — | — | — | — |
 | 2026-11-25 12:47 | Animasyon · tilavet (quiz, 75,4 sn) | 21:87, 12:18, 37:102 · Alafasy, Minshawi, Husary | Who said it? 3 quotes from the Qur'an, 3 reciters. | — | — | — | — | — | — | — | — |
+| 2026-11-30 16:30 | 3D animasyon · İngilizce TTS anlatım (88,1 sn) | Zemzem kuyusu (3D kesit) · ayet yok | Why has Zamzam never run dry? | — | — | — | — | — | — | — | — |
 
 İlk iki quiz için uygulama içi ek istatistikler (tutma eğrisi, kaynak, takip) `notes/strategy.md` →
 "Elle yapılan testler" bölümünde.
@@ -387,4 +389,19 @@ Recitation: Mishary Alafasy · Mohamed Siddiq Al-Minshawi · Mahmoud Khalil Al-H
 Follow @thehalalalgorithm for more.
 
 #quran #whosaidit #quranquiz #islamicquiz #prophets #islam #muslim #quranrecitation
+```
+
+**Zamzam, 30 Kasım** (sahibinin panelde onayladığı caption; 16:30 UTC'de paylaşıldı)
+```
+Why has Zamzam never run dry?
+
+A well only about 30 metres deep, in a dry valley, giving water to millions every year. King Salman once called Sheikh Sudais to ask whether something was being added to it, because its taste seemed to change.
+
+The answer is under the ground: about 14 m of sand and gravel over 17 m of rock, cracks that let the water in, and the rain that falls on the mountains of Makkah. In 1950 a litre held about 4,500 mg of salts; in 2015 about 500, a change researchers link to rainfall.
+
+Have you noticed its taste change? Tell us in the comments.
+
+Sources: Okaz; Saudipedia; Al-Barakah et al., Applied Water Science (2017). 3D illustration; section and well position approximate. 3D model: Mostafa 1001 (Fab, CC-BY).
+
+#zamzam #makkah #kaaba #umrah #hajj #islamicfacts #muslim #islam
 ```
