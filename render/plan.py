@@ -13,4 +13,6 @@ if sys.argv[1] == "--ranges":
 else:
     a, b, n = map(int, sys.argv[1:4]); out = split(a, b, n)
     for p in out: p["k"] = int(p["k"])
+    only = sys.argv[4] if len(sys.argv) > 4 and sys.argv[4] else ""
+    if only: out = [p for p in out if str(p["k"]) in only.split(",")]
     print(json.dumps(out))

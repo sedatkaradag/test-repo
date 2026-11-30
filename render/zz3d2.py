@@ -297,7 +297,9 @@ for f in FRAMES:
             c = w2c(S, cam, v); row[k] = [round(c.x * 1080, 1), round((1 - c.y) * 1920, 1), round(c.z, 2)]
         row["whip"] = any(a <= t <= b for a, b in WHIPS); row["lvl"] = round(st["lvl"], 2)
         PROJ[f] = row; continue
-    S.render.filepath = os.path.join(OUT, f"f_{f:05d}.jpg"); bpy.ops.render.render(write_still=True)
+    fp = os.path.join(OUT, f"f_{f:05d}.jpg")
+    if os.path.exists(fp) and os.path.getsize(fp) > 1000: continue          # already rendered (frames carried over from an earlier run)
+    S.render.filepath = fp; bpy.ops.render.render(write_still=True)
 if PROJ is not None:
     json.dump(PROJ, open(os.environ["ZZ_PROJ"], "w"))
 print("done", F0, F1)
