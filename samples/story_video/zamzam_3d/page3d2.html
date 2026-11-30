@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Poppins'; src: url('file://__REPO__/samples/story_video/kahf_turning/fonts/Poppins-Bold.ttf'); font-weight: 700; }
+@font-face { font-family: 'Poppins'; src: url('file://__REPO__/samples/story_video/kahf_turning/fonts/Poppins-Medium.ttf'); font-weight: 500; }
+@font-face { font-family: 'Garamond'; src: url('file://__REPO__/assets/fonts/EBGaramond[wght].ttf'); font-weight: 400 800; }
+@font-face { font-family: 'Marcellus'; src: url('file://__REPO__/assets/fonts/Marcellus-Regular.ttf'); }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #071b17; }
+canvas { position: absolute; left: 0; top: 0; }
+.abs { position: absolute; left: 0; right: 0; text-align: center; }
+#cap { top: 1060px; padding: 0 90px; font: 700 66px/1.22 Poppins; color: #fff; text-shadow: 0 2px 4px rgba(0,0,0,.55), 0 4px 30px rgba(0,0,0,.55); }
+#cap span { transition: none; opacity: .22; } #cap span.on { opacity: 1; } #cap span.key { color: #f7a531; text-decoration: underline; text-decoration-thickness: 6px; text-underline-offset: 12px; }
+#vig { position: absolute; inset: 0; background: radial-gradient(ellipse 85% 70% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.55) 100%), linear-gradient(180deg, rgba(0,0,0,.18), rgba(0,0,0,0) 18%, rgba(0,0,0,0) 50%, rgba(0,0,0,.42)); }
+#grade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,32,48,.75), rgba(20,32,48,.35) 45%, rgba(20,32,48,.15)); mix-blend-mode: multiply; opacity: 0; }
+.card { position: absolute; left: 90px; right: 90px; border-radius: 26px; background: rgba(18,18,16,.78); border: 2px solid rgba(232,198,106,.45); box-shadow: 0 18px 50px rgba(0,0,0,.45); padding: 30px 40px 34px; opacity: 0; }
+#call { top: 240px; }
+#call .h { font: 700 24px Poppins; letter-spacing: 3px; color: #e8c66a; } #call .h b { font-size: 26px; margin-right: 10px; }
+#call .q { font: 700 46px/1.28 Poppins; color: #fff; margin-top: 14px; }
+.src { position: absolute; left: 90px; top: 172px; font: 500 21px Poppins; color: rgba(240,236,224,.75); border-left: 4px solid #e8c66a; padding: 4px 14px; background: rgba(5,18,15,.55); border-radius: 0 10px 10px 0; opacity: 0; }
+.badge { position: absolute; left: 50%; transform: translateX(-50%); top: 230px; text-align: center; border-radius: 22px; background: rgba(18,18,16,.8); border: 2px solid rgba(232,198,106,.6); padding: 14px 44px 18px; opacity: 0; }
+.badge .s { font: 700 20px Poppins; letter-spacing: 5px; color: rgba(240,236,224,.7); } .badge .n { font: 700 92px/1 Poppins; color: #f2c862; margin-top: 6px; }
+.badge .u { font: 500 22px Poppins; color: rgba(240,236,224,.75); margin-top: 6px; }
+#salt { top: 250px; } #salt .n { font-size: 116px; }
+#ask { top: 330px; left: 50%; transform: translateX(-50%); white-space: nowrap; }
+#ask .n { font-size: 58px; color: #f4efe2; } #ask .u { color: #e8c66a; }
+#note { position: absolute; right: 34px; bottom: 26px; font: 500 17px Poppins; text-align: right; color: rgba(240,236,224,.6); }
+#mark { position: absolute; left: 0; right: 0; top: 1600px; text-align: center; font: 21px Marcellus; letter-spacing: 6px; color: rgba(201,176,122,.75); }
+#logoBox { position: absolute; left: 0; right: 0; top: 560px; text-align: center; opacity: 0; }
+#logoBox .frame { width: 560px; height: 360px; overflow: hidden; margin: 0 auto; position: relative; }
+#logoBox img { position: absolute; left: 0; top: -104px; width: 560px; visibility: hidden; }
+#logoBg { position: absolute; inset: 0; background: #08201b url('file://__REPO__/assets/reel_background.png') center/cover; opacity: 0; }
+</style></head>
+<body>
+<canvas id="pc" width="1080" height="1920" style="position:absolute;left:0;top:0"></canvas><img id="plate" style="display:none"><canvas id="cv" width="1080" height="1920"></canvas>
+<div id="grade"></div><div id="vig"></div>
+<div class="abs" id="cap"></div>
+<div class="src" id="src"></div>
+<div class="card" id="call"><div class="h"><b>☎</b>KING SALMAN → SHEIKH SUDAIS</div><div class="q">“It seems I notice a change in the taste of Zamzam water. Are you adding anything to it?”</div></div>
+<div class="badge" id="yr"><div class="s">YEAR</div><div class="n">1979</div></div>
+<div class="badge" id="salt"><div class="s" id="saltS">1950</div><div class="n" id="saltN">4,500</div><div class="u">mg of dissolved salts per litre</div></div>
+<div class="badge" id="ask"><div class="n">Have you noticed?</div><div class="u">Tell us in the comments</div></div>
+<div id="note">Section and well position are illustrative · 3D model: Mostafa 1001 (Fab, CC-BY)</div>
+<div id="mark">THE HALAL ALGORITHM</div>
+<div id="logoBg"></div>
+<div id="logoBox"><div class="frame" id="logoFrame"></div>
+  <div style="font-family:Marcellus;letter-spacing:8px;color:#e8c66a;font-size:44px;margin-top:40px">THE HALAL ALGORITHM</div>
+  <div style="font-family:Marcellus;letter-spacing:4px;color:#f6efdc;font-size:34px;margin-top:44px;border:2px solid #e8c66a;display:inline-block;padding:14px 38px;border-radius:40px">+ FOLLOW</div></div>
+<script>
+const D = __DATA__;
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+const ramp = (t, t0, d = .4) => ease((t - t0) / d);
+const win = (t, a, b, f = .4) => ramp(t, a, f) * (1 - ramp(t, b - f, f));
+const lerp = (a, b, k) => a + (b - a) * k;
+const rnd = (i, k = 0) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); };
+const cv = $("cv"), g = cv.getContext("2d");
+const L = Object.fromEntries(D.lines.map(l => [l.id, l]));   // narration lines with t0, t1
+const T = id => L[id].t0, E = id => L[id].t1;
+
+// ---------- the 3D plate (Blender) and points projected from the scene, per frame ----------
+const plate = $("plate");
+const NF = D.plate_frames;
+const PJ = f => D.proj[String(Math.min(f, D.proj_last))];
+function box(x, y, w, h, r) { g.beginPath(); g.roundRect(x, y, w, h, r); }
+function tag(x, y, title, sub, col, a, align = "left") {
+  if (a <= 0) return;
+  g.save(); g.globalAlpha = a; g.font = "700 38px Poppins"; const w1 = g.measureText(title).width; g.font = "500 32px Poppins"; const w2 = sub ? g.measureText(sub).width : 0;
+  const w = Math.max(w1, w2) + 48, h = sub ? 112 : 66; let x0 = align === "left" ? x : align === "right" ? x - w : x - w / 2;
+  x0 = clamp(x0, 40, 1040 - w); const y0 = clamp(y - h / 2, 120, 1800);
+  g.fillStyle = "rgba(8,24,20,.84)"; box(x0, y0, w, h, 20); g.fill(); g.strokeStyle = "rgba(232,198,106,.55)"; g.lineWidth = 2; g.stroke();
+  g.fillStyle = col; g.font = "700 38px Poppins"; g.textBaseline = "middle"; g.fillText(title, x0 + 24, y0 + (sub ? 36 : 34));
+  if (sub) { g.fillStyle = "#f4efe2"; g.font = "500 32px Poppins"; g.fillText(sub, x0 + 24, y0 + 80); }
+  g.restore();
+}
+function bracket(x, y0, y1, col, k) {
+  if (k <= 0) return; const yk = lerp(y0, y1, ease(k * 1.4));
+  g.save(); g.strokeStyle = col; g.globalAlpha = Math.min(1, k * 3); g.lineWidth = 5; g.shadowColor = "rgba(0,0,0,.6)"; g.shadowBlur = 8;
+  g.beginPath(); g.moveTo(x, y0); g.lineTo(x, yk); g.moveTo(x - 16, y0); g.lineTo(x + 16, y0); g.moveTo(x - 16, yk); g.lineTo(x + 16, yk); g.stroke(); g.restore();
+}
+function avoidCap(y) { return y > 985 && y < 1265 ? (y < 1125 ? 960 : 1290) : y; }
+function pill(x, y, text, a, align = "left", col = "#fff") {
+  y = avoidCap(y);
+  if (a <= 0) return; g.save(); g.globalAlpha = a; g.font = "600 32px Poppins"; const w = g.measureText(text).width + 40, h = 58;
+  let x0 = align === "left" ? x : align === "right" ? x - w : x - w / 2; x0 = clamp(x0, 30, 1050 - w);
+  g.fillStyle = "rgba(14,14,12,.78)"; box(x0, y - h / 2, w, h, 14); g.fill(); g.fillStyle = col; g.textBaseline = "middle"; g.fillText(text, x0 + 20, y + 1); g.restore();
+}
+function ruler(x, y0, y1, label, tagText, k, col = "#f2c862") {
+  if (k <= 0) return; const yk = lerp(y0, y1, ease(Math.min(1, k * 1.5)));
+  g.save(); g.globalAlpha = Math.min(1, k * 3); g.strokeStyle = col; g.lineWidth = 3; g.shadowColor = "rgba(0,0,0,.7)"; g.shadowBlur = 6;
+  g.beginPath(); g.moveTo(x, y0); g.lineTo(x, yk); g.moveTo(x - 13, y0); g.lineTo(x + 13, y0); g.moveTo(x - 13, yk); g.lineTo(x + 13, yk); g.stroke();
+  const a2 = ramp(k, .55, .4), ym = avoidCap((y0 + y1) / 2); g.globalAlpha = a2; g.fillStyle = col; g.font = "700 40px Poppins"; g.textBaseline = "middle"; g.textAlign = "left"; g.fillText(label, x + 22, ym);
+  const lw = g.measureText(label).width; g.restore();
+  if (tagText) pill(x + 22, ym + 62, tagText, a2);
+}
+function overlays(t, f) {
+  const P = PJ(f);
+  // 30 m beside the well, seen from above
+  const a30 = win(t, 4.6, 10.4, .4);
+  if (a30 > 0 && P.well_top[2] > 0) ruler(P.well_top[0] + 46, P.well_top[1], P.well_bot[1], "30 m", null, a30 * ramp(t, 4.6, 1.6));
+  // the diver's torch: bubbles rising
+  const ab = win(t, T("z06") - .2, E("z06") + .6, .4);
+  if (ab > 0) { const [x0, y0] = P.torch; g.save(); g.strokeStyle = "rgba(230,245,255,.85)"; g.lineWidth = 2;
+    for (let i = 0; i < 46; i++) { const ph = (rnd(i, 3) + t * (.35 + rnd(i, 4) * .3)) % 1, x = x0 + (rnd(i, 5) - .5) * 70 + Math.sin(t * 3 + i) * 8, y = y0 - ph * 700;
+      g.globalAlpha = ab * Math.min(1, (1 - ph) * 3); g.beginPath(); g.arc(x, y, 3 + 6 * rnd(i, 6), 0, 7); g.stroke(); } g.restore(); }
+  // where the water comes in
+  const ai = win(t, T("z07") + .6, E("z07") + .4, .4);
+  if (ai > 0) [["in0", "from the Kaaba", 0], ["in1", "from Safa", .9], ["in2", "from Marwah", 1.8]].forEach(([k, s, d], i) => {
+    const [x, y] = P[k]; const a = ai * ramp(t, T("z07") + .6 + d, .35); pill(i % 2 ? x + 60 : x - 60, y, s, a, i % 2 ? "left" : "right"); });
+  // the layers
+  const al = win(t, T("z08") - .2, E("z08") + .4, .4);
+  if (al > 0) { const x = P.well_top[0] + 105;
+    ruler(x, P.well_top[1], P.sr[1], "14 m", "Sand and gravel", al * ramp(t, T("z08"), 1.3));
+    ruler(x, P.sr[1], P.well_bot[1], "17 m", "Rock (diorite)", al * ramp(t, T("z08") + L.z08.half, 1.3)); }
+  // pump test
+  const ap = win(t, T("z09") + .2, E("z09") + .3, .4);
+  if (ap > 0) { const drop = -4 - P.lvl;
+    if (drop > .8) ruler(P.well_top[0] + 105, P.w0[1], P.wl[1], `−${Math.round(drop)} m`, null, ap, "#7fd6ff"); }
+  // rain
+  const ar = Math.max(win(t, 51.0, 55.6, .3), .55 * win(t, 55.6, E("z11") + .2, .5));
+  $("grade").style.opacity = .85 * win(t, 50.9, E("z11") + .3, .5);
+  if (ar > 0) { g.save(); g.globalAlpha = .5 * ar; g.strokeStyle = "rgba(225,235,250,1)"; g.lineWidth = 2;
+    for (let i = 0; i < 260; i++) { const x = rnd(i, 40) * 1300 - 100, y = (rnd(i, 41) * 2300 + t * 1900 * (0.8 + rnd(i, 42) * .4)) % 2300 - 200; g.beginPath(); g.moveTo(x, y); g.lineTo(x - 6, y + 70); g.stroke(); }
+    g.restore(); }
+  // dissolved salts: fewer as the counter falls
+  const am = win(t, T("z12") - .2, E("z13") + .4, .4);
+  if (am > 0) { const k = ramp(t, T("z13"), 1.4), n = Math.round(lerp(170, 18, k)); g.save(); g.fillStyle = "#fff";
+    const xl = Math.min(P.col_l[0], P.col_r[0]) + 6, xr = Math.max(P.col_l[0], P.col_r[0]) - 6, top = Math.max(P.w0[1], -50), bot = Math.min(P.col_bot[1], 1970);
+    for (let i = 0; i < n; i++) { const x = lerp(xl, xr, rnd(i, 21)), y = top + (((rnd(i, 22) * (bot - top) - t * 45 * (0.4 + rnd(i, 23))) % (bot - top)) + (bot - top)) % (bot - top);
+      g.globalAlpha = am * (.55 + .45 * rnd(i, 24)); g.beginPath(); g.arc(x, y, 3 + 4 * rnd(i, 25), 0, 7); g.fill(); } g.restore(); }
+}
+
+// captions: the line being spoken, word by word
+const cap = $("cap");
+let capLine = null, capSpans = [];
+const KEYS_ = { z01: ["dry"], z02: ["millions,", "millions"], z03: ["Salman"], z04: ["adding"], z06: ["1979,"], z07: ["cracks"], z08: ["fourteen", "seventeen"],
+  z09: ["ten", "eleven"], z10: ["rain"], z11: ["taste."], z12: ["salts."], z13: ["hundred."], z14: ["mountains"], z15: ["comments."] };
+function chunks(l) {
+  if (l._ch) return l._ch; const out = []; let cur = [];
+  l.words.forEach((w, i) => { cur.push(i); const end = /[,.?!:;]$/.test(w.w); if (cur.length >= 5 || (end && cur.length >= 2) || i === l.words.length - 1) { out.push(cur); cur = []; } });
+  return (l._ch = out);
+}
+let capKey = null;
+function captions(t) {
+  const l = D.lines.find(l => t >= l.t0 - .1 && t < l.t1 + .35);
+  if (!l) { cap.style.opacity = 0; return; }
+  const ch = chunks(l); let ci = 0; ch.forEach((c, i) => { if (t >= l.words[c[0]].s - .05) ci = i; });
+  const key = l.id + ":" + ci;
+  if (capKey !== key) { capKey = key; const ks = KEYS_[l.id] || []; cap.innerHTML = ch[ci].map(i => `<span class="${ks.includes(l.words[i].w) ? "k" : ""}">${l.words[i].w.replace("Sudays", "Sudais")}</span>`).join(" "); capSpans = [...cap.children]; }
+  cap.style.opacity = ramp(t, l.t0 - .1, .15) * (1 - ramp(t, l.t1 + .15, .2));
+  capSpans.forEach((s, j) => { const w = l.words[ch[ci][j]]; const on = t >= w.s - .03; s.className = (on ? "on" : "") + (s.className.includes("k") || (KEYS_[l.id] || []).includes(w.w) ? (on ? " key" : " k") : ""); });
+}
+
+const logoImgs = D.logo_frames.map(s => { const i = document.createElement("img"); i.src = "file://" + s; $("logoFrame").appendChild(i); return i; });
+const pc = $("pc").getContext("2d"), imgCache = new Map();
+const okImg = im => im && im.complete && im.naturalWidth > 0;
+function plateImg(i) { i = clamp(i, 0, NF - 1); if (!imgCache.has(i)) { const im = new Image(); im.src = `file://${D.plate_dir}/p_${String(i).padStart(5, "0")}.jpg`; imgCache.set(i, im.decode().then(() => im).catch(() => im)); if (imgCache.size > 40) imgCache.delete(imgCache.keys().next().value); } return imgCache.get(i); }
+async function render(t) {
+  const f = Math.round(t * 30), P = PJ(f);
+  if (P.whip) { const ims = await Promise.all([-3, -2, -1, 0, 1, 2, 3].map(d => plateImg(f + d))); pc.globalAlpha = 1; if (okImg(ims[0])) pc.drawImage(ims[0], 0, 0, 1080, 1920);
+    ims.slice(1).forEach((im, i) => { if (okImg(im)) { pc.globalAlpha = 1 / (i + 2); pc.drawImage(im, 0, 0, 1080, 1920); } }); pc.globalAlpha = 1; }
+  else { const im = await plateImg(f); pc.globalAlpha = 1; if (okImg(im)) pc.drawImage(im, 0, 0, 1080, 1920); }
+  g.clearRect(0, 0, 1080, 1920);
+  overlays(t, f);
+  captions(t);
+  const S = (id, s) => { $("src").textContent = s; };
+  const srcs = [["z03", "z04", "Source: Okaz (as told by Sheikh Sudais)"], ["z06", "z06", "Source: Saudipedia; Okaz/Saudi Gazette"], ["z07", "z07", "Sources: al-Azraqi via Saudipedia; Asharq Al-Awsat"],
+    ["z08", "z09", "Source: Al-Barakah et al., Applied Water Science, 2017"], ["z10", "z13", "Source: Al-Barakah et al., Applied Water Science, 2017"]];
+  let sa = 0; for (const [a, b, s] of srcs) { const v = win(t, T(a), E(b) + .3, .4); if (v > 0) { $("src").textContent = s; sa = v; } } $("src").style.opacity = sa;
+  $("call").style.opacity = win(t, T("z03") + .5, E("z04") + .5, .5); $("call").style.transform = `translateY(${(1 - ramp(t, T("z03") + .5, .5)) * 30}px)`;
+  $("yr").style.opacity = win(t, T("z06"), E("z06") + .4, .4); $("yr").querySelector(".n").textContent = String(Math.round(lerp(2026, 1979, ease(ramp(t, T("z06"), 1.0)))));
+  const so = win(t, T("z12"), E("z13") + .4, .4); $("salt").style.opacity = so;
+  const k = ramp(t, T("z13"), 1.4); $("saltN").textContent = (Math.round(lerp(4500, 500, k) / 10) * 10).toLocaleString("en-US"); $("saltS").textContent = k > .5 ? "2015" : "1950";
+  $("saltN").style.color = k > .5 ? "#6cc4ff" : "#f7a531";
+  $("ask").style.opacity = win(t, T("z15"), D.logo, .4);
+  const out = 1 - ramp(t, D.logo - .4, .4); $("note").style.opacity = .9 * out; $("mark").style.opacity = out; $("vig").style.opacity = out;
+  $("logoBg").style.opacity = ramp(t, D.logo - .4, .4); $("logoBox").style.opacity = ramp(t, D.logo, .4);
+  const fr = clamp(Math.floor((t - D.logo) * 30), 0, logoImgs.length - 1); logoImgs.forEach((im, i) => im.style.visibility = i === fr ? "visible" : "hidden");
+}
+window.render = render;
+window.ready = Promise.all([document.fonts.ready, ...logoImgs.map(i => i.decode().catch(() => 0))]).then(() => render(0)).then(() => true);
+</script></body></html>

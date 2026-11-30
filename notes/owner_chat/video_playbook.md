@@ -276,3 +276,9 @@ Render GitHub'da: `render-work` dalı (sahibinin onayı 29 Kas), `render/job.env
 her parça `render-out-<k>` dalına mp4. Koşucu ~13–25 sn/kare; ücretsiz hesapta aynı anda ~20 iş → parça sayısı 19 olmalı.
 `make3d.py <out> <plates.mp4>`: zamzam_well'in metni/sesi/kaynakları + plaka üstüne etiketler (kuyu, çatlak yönleri, katman
 parantezleri, pompa testi −m, yağmur, sızma, tuz parçacıkları), kapanış.
+v2 (30 Kas, sahibi: "örneğe daha çok benzesin"): `zz3d2.py` + `page3d2.html` + `make3d2.py`. Referans kare kare incelendi:
+köşeden kesit (kuyu iki duvarın birleştiği köşede, kamera çapraz), açık bej dalgalı kum, koyu çatlaklı kaya (çatlaklar mavi
+ışır), sürekli kamera + bulanık savrulma geçişleri, çukur ortadan büyüyerek açılır/kapanır, altyazı ortada kutusuz kısa
+parçalar + turuncu altı çizili anahtar kelime, ince altın ölçü çizgileri. Seslendirme "Sudays" der, altyazı "Sudais" yazar
+(v1'de altyazıda "Sudays" çıkmıştı — hata). Render: koşucularda ~55–80 sn/kare (%67, 12 sample); 3 saatlik iş sınırına
+takılan parçalar `ONLY=…` + `PRIOR_RUN=<run id>` ile kaldıkları yerden devam eder (kareler artifact olarak saklanır).
