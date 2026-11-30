@@ -17,7 +17,7 @@
   "review": "approve r2 (r1 reject: comma splice fixed): Arabic checked word by word on card and reel, English/reference match",
   "flags": [],
   "integrity": "passed",
-  "status": "publishing",
+  "status": "published",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -115,5 +115,9 @@
     ],
     "timing": "verse by verse",
     "added_at": "2026-11-28T05:49:35+00:00"
-  }
+  },
+  "story_media_id": "17867218992692199",
+  "story_kind": "video",
+  "media_id": "17922285114544072",
+  "posted_at": "2026-11-30T01:29:47+00:00"
 }
