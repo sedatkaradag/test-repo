@@ -4,11 +4,12 @@ import json
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 IDS = [f"k{i:02d}" for i in range(1, 16)]
-GAP = {"k01": .3, "k04": .5, "k07": .6, "k08": .25, "k09": .6, "k11": .6, "k14": .6, "k15": .35}
+GAP = {"k01": .3, "k04": .5, "k07": .6, "k08": .25, "k09": .6, "k11": 2.4, "k14": .6, "k15": .35}
+SLOT = {"k08": 4.6}          # fixed slot: another reading of k08 can be swapped in without moving anything else
 t = .5; lines = []
 for k in IDS:
     d = json.load(open(HERE / "tts" / f"{k}.json"))["duration"]
-    lines.append({"id": k, "t0": round(t, 3), "t1": round(t + d, 3)}); t += d + GAP.get(k, .35)
+    lines.append({"id": k, "t0": round(t, 3), "t1": round(t + d, 3)}); t += max(d, SLOT.get(k, 0)) + GAP.get(k, .35)
 t = lines[-1]["t1"] + GAP["k15"]
 verse = {"t0": round(t, 3), "t1": round(t + 15.237, 3)}
 logo = round(verse["t1"] + 1.2, 3)

@@ -63,7 +63,7 @@ const rnd = (i, k = 0) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.54
 const g = $("cv").getContext("2d"), pc = $("pc").getContext("2d");
 const L = Object.fromEntries(D.lines.map(l => [l.id, l])); const T = id => L[id].t0, E = id => L[id].t1;
 const PJ = f => D.proj[String(clamp(f, 0, D.nplates - 1))] || {};
-const CUTS = ["k02", "k03", "k04", "k05", "k06", "k07", "k08", "k10", "k11", "k12"].map(T);
+const CUTS = ["k02", "k03", "k04", "k05", "k06", "k07", "k08", "k10", "k11", "k12"].map(T).concat([T("k11") + 2.7]);
 
 // ---------- plates, with a short blur across each cut ----------
 const cache = new Map(), ok = im => im && im.complete && im.naturalWidth > 0;
@@ -140,7 +140,7 @@ function overlays(t, f) {
     g.restore(); big(840, 1060, "6", "PILLARS", a, 170);
   }
   if (at("tawbah")) { pill(P.tawbah[0], P.tawbah[1] - 120, "BAB AL-TAWBAH", win(t, T("k10") + 1.0, E("k10") + .3)); pill(P.tawbah[0], P.tawbah[1] + 470, "PURE GOLD", win(t, T("k10") + 4.2, E("k10") + .3), "center", "#f0c050"); }
-  pill(540, 420, "TO THE ROOF", win(t, T("k11") + .8, E("k11") + .5));
+  pill(540, 420, "TO THE ROOF", win(t, T("k11") + .8, T("k11") + 2.75, .3)); pill(540, 420, "THE ROOF OF THE KAABA", win(t, T("k11") + 2.9, T("k12") - .1));
   // outside: the door ~2.25 m above the mataf
   a = win(t, T("k12") + 1.6, E("k12") + .4);
   if (a > 0 && at("mataf") && at("sill")) { ruler(P.mataf[0], P.mataf[1], P.sill[0], P.sill[1], ramp(t, T("k12") + 1.6, 1.2));

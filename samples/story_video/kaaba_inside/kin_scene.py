@@ -82,6 +82,22 @@ def silk(nt, b):
     L(nt, mixc(nt, gold, green, (.78, .58, .22, 1)), b.inputs["Base Color"])
     L(nt, gold, b.inputs["Metallic"]); b.inputs["Roughness"].default_value = .45
     b.inputs["Sheen Weight"].default_value = .6; b.inputs["Sheen Tint"].default_value = (.6, 1, .7, 1)
+SILK_TEX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "tex", "silk.png")
+def silk_text(nt, b, TW=2.4, TH=1.2):
+    """the inner kiswah: green silk with gold bands carrying the Shahada and the name of Allah (tex/silk.png, from make_silk.py).
+    u runs to the right of a viewer standing in the room: u = P . (N x up)"""
+    g = N(nt, "ShaderNodeNewGeometry")
+    r = N(nt, "ShaderNodeVectorMath", operation="CROSS_PRODUCT"); L(nt, g.outputs["True Normal"], r.inputs[0]); r.inputs[1].default_value = (0, 0, 1)
+    u = N(nt, "ShaderNodeVectorMath", operation="DOT_PRODUCT"); L(nt, g.outputs["Position"], u.inputs[0]); L(nt, r.outputs[0], u.inputs[1])
+    sep = N(nt, "ShaderNodeSeparateXYZ"); L(nt, g.outputs["Position"], sep.inputs[0])
+    uv = N(nt, "ShaderNodeCombineXYZ"); L(nt, M_(nt, "DIVIDE", u.outputs["Value"], TW), uv.inputs[0]); L(nt, M_(nt, "DIVIDE", M_(nt, "SUBTRACT", sep.outputs["Z"], 4.4), TH), uv.inputs[1])
+    im = N(nt, "ShaderNodeTexImage"); im.image = bpy.data.images.load(SILK_TEX, check_existing=True); im.extension = "REPEAT"; im.interpolation = "Cubic"
+    L(nt, uv.outputs[0], im.inputs[0]); L(nt, im.outputs["Color"], b.inputs["Base Color"])
+    # gold lines and letters a little metallic and shinier than the silk
+    bw = N(nt, "ShaderNodeRGBToBW"); L(nt, im.outputs["Color"], bw.inputs[0]); k = M_(nt, "GREATER_THAN", bw.outputs[0], .45)
+    L(nt, M_(nt, "MULTIPLY", k, .6), b.inputs["Metallic"]); L(nt, M_(nt, "SUBTRACT", .5, M_(nt, "MULTIPLY", k, .25)), b.inputs["Roughness"])
+    b.inputs["Sheen Weight"].default_value = .5; b.inputs["Sheen Tint"].default_value = (.6, 1, .7, 1)
+    bm = N(nt, "ShaderNodeBump", Strength=.25, Distance=.004); L(nt, k, bm.inputs["Height"]); L(nt, bm.outputs[0], b.inputs["Normal"])
 def teak(nt, b):
     P = pos(nt); mp = N(nt, "ShaderNodeMapping"); mp.inputs["Scale"].default_value = (18, 18, .6); L(nt, P, mp.inputs[0])
     nz = N(nt, "ShaderNodeTexNoise", Scale=1.2, Detail=8.0, Distortion=1.5); L(nt, mp.outputs[0], nz.inputs[0])
@@ -132,13 +148,14 @@ def build_materials():
     G["wallm"] = mat("k_wallm", lambda nt, b: marble(nt, b, base=(.82, .80, .76, 1), rough=.15))
     G["trim"] = mat("k_trim", flat((.07, .07, .075, 1), .15))
     G["plaque"] = mat("k_plaque", lambda nt, b: marble(nt, b, base=(.90, .89, .86, 1), vein=(.7, .68, .62, 1), rough=.1))
-    G["silk"] = mat("k_silk", silk)
+    G["silk"] = mat("k_silk", silk_text); G["silk_ceil"] = mat("k_silk_ceil", silk)
     G["teak"] = mat("k_teak", teak); G["oldwood"] = mat("k_oldwood", old_wood)
     G["gold"] = mat("k_gold", gold); G["lattice"] = mat("k_lattice", gold_lattice)
     G["brass"] = mat("k_brass", lambda nt, b: gold(nt, b, .35))
     G["dia"] = mat("k_dia", flat((.55, .32, .08, 1), .45, 1.0))
     G["kiswa"] = mat("k_kiswa", kiswa); G["mataf"] = mat("k_mataf", lambda nt, b: marble(nt, b, base=(.9, .9, .88, 1), tile=1.0, rough=.2))
-    G["stone"] = mat("k_stone", flat((.55, .52, .47, 1), .8)); G["dark"] = mat("k_dark", flat((.012, .012, .014, 1), .6))
+    G["stone"] = mat("k_stone", flat((.55, .52, .47, 1), .8))
+    G["roofm"] = mat("k_roofm", lambda nt, b: marble(nt, b, base=(.80, .80, .79, 1), tile=1.0, rough=.25)); G["dark"] = mat("k_dark", flat((.012, .012, .014, 1), .6))
     G["glass"] = mat("k_glass", lambda nt, b: (setattr(b.inputs["Transmission Weight"], "default_value", 1.0), setattr(b.inputs["Roughness"], "default_value", .02),
                                               setattr(b.inputs["Base Color"], "default_value", (1, .9, .7, 1)), setattr(b.inputs["Alpha"], "default_value", .15)))
     G["edge"] = mat("k_edge", flat((1, .75, .35, 1), .3, 0, 25.0, (1, .7, .3, 1)))
@@ -190,9 +207,18 @@ def build(G):
         p = box(f"k_plaque{i}", (x, y, 2.6), (1.3, .05, .8), G["plaque"]); p.rotation_euler.z = rz
         f = box(f"k_plaquef{i}", (x, y, 2.6), (1.42, .03, .92), G["brass"]); f.rotation_euler.z = rz
     # ceiling: silk with wooden joists; it is hidden for the views from above
-    ceil = box("k_ceiling", (0, 0, IH + .1), (IX, IY, .2), G["silk"]); objs["ceiling"] = [ceil]
+    ceil = box("k_ceiling", (0, 0, IH + .1), (IX, IY, .2), G["silk_ceil"]); objs["ceiling"] = [ceil]
     for i in range(7):
         objs["ceiling"].append(box(f"k_joist{i}", (-IX / 2 + (i + .5) * IX / 7, 0, IH - .12), (.18, IY, .24), G["teak"]))
+    # the roof (marble) and the small room over the stair, with a door onto the roof
+    roof = [box("k_roof", (0, 0, TOP - .15), (IX + .02, IY + .02, .3), G["roofm"])]
+    rc = box("k_roofrim", (0, 0, TOP + .15), (2 * OX, 2 * OY, .3), G["roofm"]); cut(rc, box("rr", (0, 0, TOP + .15), (2 * OX - .5, 2 * OY - .5, 1))); roof.append(rc)
+    hx, hy = IX / 2 - .85, IY / 2 - .85
+    roof.append(box("k_hatch", (hx, hy, TOP + 1.1), (1.7, 1.7, 2.2), G["roofm"]))
+    roof.append(box("k_hatch_top", (hx, hy, TOP + 2.25), (1.85, 1.85, .12), G["roofm"]))
+    roof.append(box("k_hatch_door", (hx, hy - .86, TOP + .95), (.8, .04, 1.8), G["teak"]))
+    roof.append(box("k_hatch_frame", (hx, hy - .855, TOP + .95), (.92, .03, 1.92), G["gold"]))
+    objs["roof"] = roof
     # three pillars (north-south line), with base, three collars and a top block
     objs["pillars"] = []
     for j, y in enumerate((-3.4, 0.0, 3.4)):
@@ -231,14 +257,15 @@ def build(G):
     # the stair inside, drawn as a glowing spiral in a glass shaft (illustrative; shown only in its own shot)
     st = []
     cx, cy = ex0 + .85, ey0 + .85
-    for i in range(46):
-        a = i * 0.42; z = .2 + i * (IH + 1.2) / 46
+    NS = 56
+    for i in range(NS):
+        a = i * 0.42; z = .2 + i * (TOP - .1) / NS
         s = box(f"k_step{i}", (cx + .35 * math.cos(a), cy + .35 * math.sin(a), z), (.62, .2, .04), G["edge"]); s.rotation_euler.z = a
         st.append(s)
-    st.append(cyl("k_stair_post", .05, IH + 1.4, (cx, cy, (IH + 1.4) / 2), G["edge"]))
-    glass = box("k_stair_glass", (cx, cy, (IH + 1.4) / 2), (1.5, 1.5, IH + 1.4), G["glass"]); st.append(glass)
+    st.append(cyl("k_stair_post", .05, TOP, (cx, cy, TOP / 2), G["edge"]))
+    glass = box("k_stair_glass", (cx, cy, TOP / 2), (1.5, 1.5, TOP), G["glass"]); st.append(glass)
     for dx in (-.75, .75):
-        for dy in (-.75, .75): st.append(box("k_gedge", (cx + dx, cy + dy, (IH + 1.4) / 2), (.025, .025, IH + 1.4), G["gold"]))
+        for dy in (-.75, .75): st.append(box("k_gedge", (cx + dx, cy + dy, TOP / 2), (.025, .025, TOP), G["gold"]))
     objs["stair"] = st
     # six columns of light: the House on six pillars (two rows of three)
     objs["beams"] = [cyl(f"k_beam{i}", .2, IH, (x, y, IH / 2), G["beam"], 32) for i, (x, y) in enumerate([(x, y) for x in (-1.5, 1.5) for y in (-3.4, 0, 3.4)])]

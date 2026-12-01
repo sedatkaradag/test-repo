@@ -8,7 +8,7 @@ from mathutils import Vector
 U = 1 / 6.0
 Z0 = 0.282
 FACE_Y = -24.26
-DOOR_X = -0.95
+DOOR_X = -0.94
 DOOR_Z = Z0 + 2.25 * U
 KC = Vector((-0.52, -23.26, Z0))
 
@@ -69,8 +69,8 @@ def box(name, c, s, m):
 def staircase():
     """teak staircase in front of the door (model units). Steps rise to the door sill; a canopy over the top platform."""
     T = mat("st_teak", teak); G = mat("st_gold", goldf); Gr = mat("st_green", greenf); Lm = mat("st_lamp", lampf)
-    L, W, H, sill = 5.65 * U, 1.88 * U, 4.80 * U, 2.25 * U
-    x = DOOR_X; y1 = FACE_Y - .012; y0 = y1 - L
+    L, W, H, sill = 5.65 * U, 2.9 * U, max(4.80, SILL_M + 3.1) * U, SILL_M * U
+    x = DOOR_X; y1 = FACE_Y - .014; y0 = y1 - L
     parts = []
     plat = 1.1 * U
     n = 12; run = (L - plat) / n
@@ -95,3 +95,18 @@ def staircase():
     bpy.ops.object.light_add(type="AREA", location=(x, y1 - plat / 2, Z0 + H - .3 * U)); l = bpy.context.object; l.data.energy = 25; l.data.size = .2
     l.rotation_euler = (0, 0, 0); parts.append(l)
     return parts
+
+SILL_M = 2.25                 # set by door(): the model's own door sill, in metres above the mataf
+def door():
+    """Fit the staircase to the model's own door: its front face and the top of its bottom frame (the sill).
+    The model's door sits lower than the real one; the staircase is sized to it so the two meet (illustration)."""
+    global SILL_M
+    S = bpy.context.scene; dg = bpy.context.evaluated_depsgraph_get()
+    hit, loc, *_ = S.ray_cast(dg, Vector((DOOR_X, FACE_Y - 6, Z0 + .22)), Vector((0, 1, 0)))
+    fy = loc.y if hit else FACE_Y
+    sill = None
+    for i in range(60):                              # walk up the door's frame until the ray goes past it into the recess
+        z = .40 + i * .004; h, l, *_ = S.ray_cast(dg, Vector((DOOR_X, FACE_Y - 6, z)), Vector((0, 1, 0)))
+        if h and l.y > fy + .02 and z > .48: sill = z; break
+    SILL_M = ((sill or .52) - Z0) * 6
+    return [], fy

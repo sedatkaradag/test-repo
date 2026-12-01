@@ -18,6 +18,7 @@ LN = {l["id"]: l for l in TL["lines"]}
 def T(k): return LN[k]["t0"]
 def E(k): return LN[k]["t1"]
 IN0, IN1 = T("k02"), T("k12")                    # interior span
+ROOF = 2.7                                       # into k11: cut from the stair to the roof
 os.makedirs(OUT, exist_ok=True)
 def ease(x): x = max(0.0, min(1.0, x)); return x * x * (3 - 2 * x)
 def smooth(x): x = max(0.0, min(1.0, x)); return x * x * x * (x * (6 * x - 15) + 10)
@@ -52,14 +53,15 @@ def interior_shots():
     return [  # (t0, t1, keys relative: list of (fraction, pos, target, lens)), hide ceiling?, stage
         ("k02", IN0, T("k03"), [(0, V(5, -7, 24), V(0, 0, 0), 22), (1, V(3.2, -4.6, 15.5), V(0, 0, 0), 22)], True),
         ("k03", T("k03"), T("k04"), [(0, V(3.0, -2.2, 1.15), V(-2.6, 5.07, 1.3), 18), (1, V(2.8, -1.8, 1.7), V(-2.4, 5.07, 6.6), 18)], False),
-        ("k04", T("k04"), T("k05"), [(0, V(1.6, -2.4, 6.6), V(-4.05, -1.6, 7.0), 26), (1, V(1.6, -1.2, 6.8), V(-4.05, 1.4, 7.2), 26)], False),
-        ("k05", T("k05"), T("k06"), [(0, V(1.7, -5.2, .55), V(0, -.4, 5.0), 16), (1, V(1.25, -2.3, .9), V(0, .4, 6.2), 16)], False),
+        ("k04", T("k04"), T("k05"), [(0, V(-2.6, .8, 6.9), V(-1.2, -5.07, 7.0), 26), (1, V(-2.6, -.6, 7.1), V(-.6, -5.07, 7.2), 26)], False),
+        ("k05", T("k05"), T("k06"), [(0, V(1.7, -4.7, .55), V(0, -.4, 5.0), 16), (1, V(1.25, -2.3, .9), V(0, .4, 6.2), 16)], False),
         ("k06", T("k06"), T("k07"), [(0, V(2.3, -4.6, 4.9), V(0, -1.2, 6.2), 18), (1, V(2.1, .8, 5.1), V(0, 3.4, 6.0), 18)], False),
         ("k07", T("k07"), T("k08"), "old", False),
         ("k08", T("k08"), T("k10"), [(0, V(2.6, -4.5, 1.7), V(-1, 1.4, 3.0), 17), (FS, V(2.3, -4.1, 2.3), V(-.8, 1.0, 3.6), 17),
                                        (FS + .08, V(3.3, -4.7, 6.8), V(0, .3, 1.2), 17), (1, V(3.1, -4.5, 7.2), V(0, .3, 1.0), 17)], False),
         ("k10", T("k10"), T("k11"), [(0, V(.9, -1.2, 1.6), V(3.25, 3.4, 1.4), 24), (1, V(2.3, 1.5, 1.5), V(3.25, 3.47, 1.45), 24)], False),
-        ("k11", T("k11"), IN1, [(0, V(-.9, 1.4, 2.2), V(3.25, 4.2, 3.2), 20), (1, V(-.7, 1.6, 3.4), V(3.25, 4.2, 8.6), 20)], False),
+        ("k11", T("k11"), T("k11") + ROOF, [(0, V(-.9, 1.4, 2.2), V(3.25, 4.2, 3.2), 20), (1, V(-.7, 1.6, 3.4), V(3.25, 4.2, 8.6), 20)], False),
+        ("roof", T("k11") + ROOF, IN1, [(0, V(-.6, -3.6, KI.TOP + 4.2), V(2.6, 3.4, KI.TOP + 1.0), 22), (1, V(.4, -2.2, KI.TOP + 3.0), V(2.6, 3.4, KI.TOP + 1.0), 22)], False),
     ]
 
 def run_interior(frames):
@@ -78,9 +80,13 @@ def run_interior(frames):
     bpy.ops.object.light_add(type="AREA", location=(64, 1.0, 3.2)); kf = bpy.context.object; kf.data.energy = 900; kf.data.size = 3.0; kf.data.color = (1, .9, .75)
     kf.rotation_euler = (Vector((60, 0, 2.6)) - kf.location).to_track_quat("-Z", "Y").to_euler()
     bpy.ops.object.light_add(type="POINT", location=(3.25, 4.2, 5.0)); sl = bpy.context.object; sl.data.energy = 60; sl.data.color = (1, .75, .4)
+    RL = []                                              # on the roof at night: floodlight from the mataf side, a cool fill
+    bpy.ops.object.light_add(type="AREA", location=(-6, -14, KI.TOP + 9)); r1 = bpy.context.object; r1.data.energy = 6000; r1.data.size = 6; r1.data.color = (1, .85, .65)
+    r1.rotation_euler = (Vector((0, 0, KI.TOP)) - r1.location).to_track_quat("-Z", "Y").to_euler(); RL.append(r1)
+    bpy.ops.object.light_add(type="SUN", rotation=(math.radians(40), 0, math.radians(160))); r2 = bpy.context.object; r2.data.energy = .4; r2.data.color = (.6, .7, 1); RL.append(r2)
     BEAM = G["beam"].node_tree.nodes["beam"].outputs[0]
     STAGE = set(id(o) for o in O["old"])
-    ROOM = [o for o in S.objects if o.type in ("MESH", "LIGHT") and id(o) not in STAGE and o.name not in (sp.name, kf.name)]
+    ROOM = [o for o in S.objects if o.type in ("MESH", "LIGHT") and id(o) not in STAGE and o.name not in (sp.name, kf.name) and o not in RL]
     shots = interior_shots()
     def pose(t):
         for k, t0, t1, keys, hide in shots:
@@ -100,7 +106,9 @@ def run_interior(frames):
         stage = k == "k07"
         for o in ROOM: o.hide_render = stage
         sp.hide_render = kf.hide_render = not stage
-        for o in O["ceiling"]: o.hide_render = hideceil or stage
+        for o in O["ceiling"]: o.hide_render = hideceil or stage or k == "roof"
+        for o in O["roof"]: o.hide_render = hideceil or stage
+        for o in RL: o.hide_render = k != "roof"
         stair = k == "k11"
         for o in O["stair"]: o.hide_render = not stair or stage
         sl.hide_render = not stair
@@ -113,7 +121,7 @@ def run_interior(frames):
             bpy.context.view_layer.update()
             pts = dict(c_sw=V(-KI.IX / 2, -KI.IY / 2, 0), c_se=V(KI.IX / 2, -KI.IY / 2, 0), c_ne=V(KI.IX / 2, KI.IY / 2, 0), c_nw=V(-KI.IX / 2, KI.IY / 2, 0),
                        p_bot=V(0, -3.4, .6), p_top=V(0, -3.4, 6.0), p_mid=V(.22, -3.4, 3.6), silk=V(-KI.IX / 2, 0, 7.0), runner=V(0, -1.7, 6.6),
-                       old=V(60, 0, 4.7), tawbah=V(3.25, 3.47, 2.7), stair_top=V(3.25, 4.2, 9.3),
+                       old=V(60, 0, 4.7), tawbah=V(3.25, 3.47, 2.7), stair_top=V(3.25, 4.2, 9.3), hatch=V(3.2, 4.2, KI.TOP + 2.4),
                        **{f"b{i}{e}": V(x, y, z) for i, (x, y) in enumerate([(x, y) for x in (-1.5, 1.5) for y in (-3.4, 0, 3.4)]) for e, z in (("b", 0), ("t", 9))})
             proj[f] = {n: [round(c.x * 1080, 1), round((1 - c.y) * 1920, 1), round(c.z, 2)] for n, c in ((n, w2c(S, cam, v)) for n, v in pts.items())}
             proj[f]["shot"] = k; continue
@@ -122,7 +130,7 @@ def run_interior(frames):
 
 # ======================= exterior =======================
 def run_exterior(frames):
-    S = KO.open_model(os.environ.get("HARAM_BLEND", "kaaba.blend")); KO.night(S); ST = KO.staircase()
+    S = KO.open_model(os.environ.get("HARAM_BLEND", "kaaba.blend")); KO.night(S); DR, fy = KO.door(); KO.FACE_Y = fy; ST = KO.staircase(); print('door sill m', round(KO.SILL_M, 2), 'face', round(fy, 3))
     cam = setup_render(S); S.view_settings.exposure = 0.0
     fm = bpy.data.materials.get("fog")
     if fm:
@@ -156,7 +164,7 @@ def run_exterior(frames):
         if os.environ.get("ZZ_PROJ"):
             from bpy_extras.object_utils import world_to_camera_view as w2c
             bpy.context.view_layer.update()
-            pts = dict(mataf=M(-1.6, -.3, 0), sill=M(-1.6, -.3, 2.25), door=M(0, 0, 3.6), stair=M(1.2, -3.2, 1.6), lamp=M(0, -.6, 4.2), kaaba=KC + Vector((0, 0, 1.0)))
+            pts = dict(mataf=M(-1.9, -.3, 0), sill=M(-1.9, -.3, KO.SILL_M), door=M(0, 0, 3.6), stair=M(1.2, -3.2, 1.6), lamp=M(0, -.6, 4.2), kaaba=KC + Vector((0, 0, 1.0)))
             proj[f] = {n: [round(c.x * 1080, 1), round((1 - c.y) * 1920, 1), round(c.z, 2)] for n, c in ((n, w2c(S, cam, v)) for n, v in pts.items())}
             proj[f]["shot"] = "ext"; continue
         render_frame(S, f)
