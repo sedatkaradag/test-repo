@@ -1,0 +1,110 @@
+{
+  "entry_id": "quran:41:33",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Fussilat 41:33",
+  "slot": "2026-12-02_reel-eu",
+  "publish_at": "2026-12-02T17:55:13Z",
+  "local_slot": "2026-12-02 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-02_reel-eu.jpg",
+  "video": "queue/2026-12-02_reel-eu.mp4",
+  "cover": "queue/2026-12-02_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Whose speech is the best? Allah answers\n\nAllah asks who is better in speech than the one who calls to Allah, does righteous deeds, and declares that he is one of the Muslims. Good words and good deeds go together.\n\nSurah Fussilat 41:33\n\nWhich good word will you say to someone this afternoon?\n\n#goodspeech #dawah #surahfussilat #muslimhabits\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "Who is better in speech than one who calls to Allah, does righteous deeds, and says, “I am one of the Muslims [submitting to Allah]” (Surah Fussilat 41:33)",
+  "theme": "good speech / best words: calling to Allah with deeds",
+  "review": "approve r1: Arabic, English, reference, Reel frame and caption checked",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:41:33",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Whose speech is the best? Allah answers",
+    "hook_lines": [
+      "Whose speech is the best?",
+      "Allah answers"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "041033",
+        "lines": [
+          "وَمَنۡ أَحۡسَنُ قَوۡلٗا مِّمَّن دَعَآ إِلَى ٱللَّهِ",
+          "وَعَمِلَ صَٰلِحٗا وَقَالَ إِنَّنِي مِنَ",
+          "ٱلۡمُسۡلِمِينَ ٣٣"
+        ],
+        "y": 610.0,
+        "meal": [
+          "Who is better in speech than one who calls to",
+          "Allah, does righteous deeds, and says, “I am one",
+          "of the Muslims [submitting to Allah]”"
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1108.0,
+    "full": "Who is better in speech than one who calls to Allah, does righteous deeds, and says, “I am one of the Muslims [submitting to Allah]”",
+    "full_lines": [
+      "Who is better in speech than one who calls to",
+      "Allah, does righteous deeds, and says, “I am one",
+      "of the Muslims [submitting to Allah]”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Fussilat 41:33",
+    "ref_y": 1321.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Which good word will you say to someone this afternoon?",
+    "cta_lines": [
+      "Which good word will you say to someone this",
+      "afternoon?"
+    ],
+    "cta_size": 48,
+    "line_y": 1379.0,
+    "handle_y": 1525.0,
+    "handle_size": 27
+  },
+  "layout_hash": "d3eecb2c94385ea79ccf2415",
+  "created_at": "2026-12-01T05:51:49+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "041033"
+    ],
+    "done": false
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "entry_id": "quran:42:28",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Ash-Shura 42:28",
+  "slot": "2026-12-02_reel-us",
+  "publish_at": "2026-12-03T01:31:32Z",
+  "local_slot": "2026-12-02 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-02_reel-us.jpg",
+  "video": "queue/2026-12-02_reel-us.mp4",
+  "cover": "queue/2026-12-02_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "When you have lost hope, remember the rain\n\nAllah tells us it is He Who sends down rain after people have lost hope, and spreads His mercy. He is the Guardian, the Praiseworthy. If something in your life has felt dry for a long time, hold on to His mercy.\n\nSurah Ash-Shura 42:28\n\nSend this to someone who is still waiting for their rain.\n\n#hope #neverlosehope #surahshura #rainofmercy\n\nRecitation: Mishary Alafasy",
+  "alt_text": "It is He Who sends down rain after they have lost hope, and spreads His mercy. He is the Guardian, the Praiseworthy (Surah Ash-Shura 42:28)",
+  "theme": "hope / rain after people lost hope",
+  "review": "approve r1: Arabic, English, reference, Reel frame and caption checked",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:42:28",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "When you have lost hope, remember the rain",
+    "hook_lines": [
+      "When you have lost hope,",
+      "remember the rain"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "042028",
+        "lines": [
+          "وَهُوَ ٱلَّذِي يُنَزِّلُ ٱلۡغَيۡثَ مِنۢ بَعۡدِ مَا",
+          "قَنَطُواْ وَيَنشُرُ رَحۡمَتَهُۥۚ وَهُوَ ٱلۡوَلِيُّ",
+          "ٱلۡحَمِيدُ ٢٨"
+        ],
+        "y": 610.0,
+        "meal": [
+          "It is He Who sends down rain after they have lost",
+          "hope, and spreads His mercy. He is the",
+          "Guardian, the Praiseworthy."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1108.0,
+    "full": "It is He Who sends down rain after they have lost hope, and spreads His mercy. He is the Guardian, the Praiseworthy.",
+    "full_lines": [
+      "It is He Who sends down rain after they have lost",
+      "hope, and spreads His mercy. He is the",
+      "Guardian, the Praiseworthy."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Ash-Shura 42:28",
+    "ref_y": 1321.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who is still waiting for their rain.",
+    "cta_lines": [
+      "Send this to someone who is still waiting for",
+      "their rain."
+    ],
+    "cta_size": 48,
+    "line_y": 1379.0,
+    "handle_y": 1525.0,
+    "handle_size": 27
+  },
+  "layout_hash": "5fbcc0ac7aec9bc624a9bd60",
+  "created_at": "2026-12-01T05:52:15+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "042028"
+    ],
+    "done": false
+  }
+}

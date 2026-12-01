@@ -1,0 +1,120 @@
+{
+  "entry_id": "quran:13:10",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Ar-Ra'd 13:10",
+  "slot": "2026-12-02_reel-pk",
+  "publish_at": "2026-12-02T15:31:41Z",
+  "local_slot": "2026-12-02 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-02_reel-pk.jpg",
+  "video": "queue/2026-12-02_reel-pk.mp4",
+  "cover": "queue/2026-12-02_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "Seen in the dark, heard in a whisper\n\nAllah tells us it is the same to Him whether one of us speaks secretly or in public, and whether one is hidden in the darkness of the night or walks openly in the daylight. Nothing you carry quietly tonight is unseen by Him.\n\nSurah Ar-Ra'd 13:10\n\nSay to Him tonight what you have not been able to say to anyone.\n\n#allahknows #surahrad #secretdua #muslimreminder\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "It is the same [to Him] whether one of you speaks secretly or in public, and whether one is hidden in the darkness of the night or walks about openly in the daylight (Surah Ar-Ra'd 13:10)",
+  "theme": "Allah knows the hidden / secret and open, night and day",
+  "review": "approve r2 (r1 82:6-8 rejected: source question ends with full stop): Arabic, English, reference, Reel frame and caption checked",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:13:10",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Seen in the dark, heard in a whisper",
+    "hook_lines": [
+      "Seen in the dark, heard in a",
+      "whisper"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "013010",
+        "lines": [
+          "سَوَآءٞ مِّنكُم مَّنۡ أَسَرَّ ٱلۡقَوۡلَ وَمَن جَهَرَ",
+          "بِهِۦ وَمَنۡ هُوَ مُسۡتَخۡفِۭ بِٱلَّيۡلِ وَسَارِبُۢ",
+          "بِٱلنَّهَارِ ١٠"
+        ],
+        "y": 594.4,
+        "meal": [
+          "It is the same [to Him] whether one of you",
+          "speaks secretly or in public, and whether one is",
+          "hidden in the darkness of the night or walks",
+          "about openly in the daylight."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "It is the same [to Him] whether one of you speaks secretly or in public, and whether one is hidden in the darkness of the night or walks about openly in the daylight.",
+    "full_lines": [
+      "It is the same [to Him] whether one of you",
+      "speaks secretly or in public, and whether one is",
+      "hidden in the darkness of the night or walks",
+      "about openly in the daylight."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Ar-Ra'd 13:10",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Say to Him tonight what you have not been able to say to anyone.",
+    "cta_lines": [
+      "Say to Him tonight what you have not been",
+      "able to say to anyone."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "7587773a4de3fedf964b4dc4",
+  "created_at": "2026-12-01T05:53:28+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "013010"
+    ],
+    "done": false
+  }
+}
