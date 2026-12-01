@@ -1,5 +1,5 @@
 {
-"text": "One of its old pillars, from Abdullah ibn al-Zubayr's rebuilding in the year sixty-five of the Hijrah, is now shown in an exhibition in Makkah.",
+"text": "One of its old pillars, from Abdullah ibn al-Zubayr's rebuilding in the year sixty-five of the [Hijrah](/\u02c8h\u026ad\u0292\u0279\u0259/), is now shown in an exhibition in Makkah.",
 "tokens": [
 {
 "text": "One",
@@ -104,99 +104,99 @@
 "ws": " ",
 "ph": "s\u02c8\u026akstif\u02ccIv",
 "start": 4.912,
-"end": 5.612
+"end": 5.662
 },
 {
 "text": "of",
 "ws": " ",
 "ph": "\u028cv",
-"start": 5.612,
-"end": 5.688
+"start": 5.662,
+"end": 5.737
 },
 {
 "text": "the",
 "ws": " ",
 "ph": "\u00f0\u0259",
-"start": 5.688,
-"end": 5.787
+"start": 5.737,
+"end": 5.825
 },
 {
 "text": "Hijrah",
 "ws": "",
-"ph": "h\u02c8A\u0279\u0259",
-"start": 5.787,
-"end": 6.5
+"ph": "\u02c8h\u026ad\u0292\u0279\u0259",
+"start": 5.825,
+"end": 6.575
 },
 {
 "text": ",",
 "ws": " ",
 "ph": ",",
-"start": 6.5,
-"end": 6.662
+"start": 6.575,
+"end": 6.737
 },
 {
 "text": "is",
 "ws": " ",
 "ph": "\u026az",
-"start": 6.662,
-"end": 6.838
+"start": 6.737,
+"end": 6.912
 },
 {
 "text": "now",
 "ws": " ",
 "ph": "n\u02c8W",
-"start": 6.838,
-"end": 7.175
+"start": 6.912,
+"end": 7.25
 },
 {
 "text": "shown",
 "ws": " ",
 "ph": "\u0283\u02c8On",
-"start": 7.175,
-"end": 7.763
+"start": 7.25,
+"end": 7.862
 },
 {
 "text": "in",
 "ws": " ",
 "ph": "\u026an",
-"start": 7.763,
-"end": 7.862
+"start": 7.862,
+"end": 7.987
 },
 {
 "text": "an",
 "ws": " ",
 "ph": "\u0250n",
-"start": 7.862,
-"end": 7.95
+"start": 7.987,
+"end": 8.075
 },
 {
 "text": "exhibition",
 "ws": " ",
 "ph": "\u02cc\u025bks\u0259b\u02c8\u026a\u0283\u0259n",
-"start": 7.95,
-"end": 8.7
+"start": 8.075,
+"end": 8.825
 },
 {
 "text": "in",
 "ws": " ",
 "ph": "\u026an",
-"start": 8.7,
-"end": 8.85
+"start": 8.825,
+"end": 8.975
 },
 {
 "text": "Makkah",
 "ws": "",
 "ph": "m\u02c8\u00e6k\u0259",
-"start": 8.85,
-"end": 9.9
+"start": 8.975,
+"end": 10.025
 },
 {
 "text": ".",
 "ws": "",
 "ph": ".",
-"start": 9.9,
-"end": 10.15
+"start": 10.025,
+"end": 10.275
 }
 ],
-"duration": 10.25
+"duration": 10.375
 }
