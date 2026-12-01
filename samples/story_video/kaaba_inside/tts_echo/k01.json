@@ -1,0 +1,83 @@
+{
+"text": "What is inside the Kaaba? Let's take a look.",
+"tokens": [
+{
+"text": "What",
+"ws": " ",
+"ph": "w\u02cc\u028ct",
+"start": 0.4,
+"end": 0.662
+},
+{
+"text": "is",
+"ws": " ",
+"ph": "\u026az",
+"start": 0.662,
+"end": 0.912
+},
+{
+"text": "inside",
+"ws": " ",
+"ph": "\u026ans\u02c8Id",
+"start": 0.912,
+"end": 1.675
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 1.675,
+"end": 1.825
+},
+{
+"text": "Kaaba",
+"ws": "",
+"ph": "k\u02c8\u0251b\u0259",
+"start": 1.825,
+"end": 2.6
+},
+{
+"text": "?",
+"ws": " ",
+"ph": "?",
+"start": 2.6,
+"end": 2.763
+},
+{
+"text": "Let's",
+"ws": " ",
+"ph": "l\u02c8\u025bts",
+"start": 2.763,
+"end": 3.188
+},
+{
+"text": "take",
+"ws": " ",
+"ph": "t\u02c8Ak",
+"start": 3.188,
+"end": 3.55
+},
+{
+"text": "a",
+"ws": " ",
+"ph": "\u0250",
+"start": 3.55,
+"end": 3.688
+},
+{
+"text": "look",
+"ws": "",
+"ph": "l\u02c8\u028ak",
+"start": 3.688,
+"end": 4.7
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 4.7,
+"end": 4.975
+}
+],
+"duration": 5.1
+}

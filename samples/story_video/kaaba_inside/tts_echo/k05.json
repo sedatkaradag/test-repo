@@ -1,0 +1,160 @@
+{
+"text": "Three wooden pillars hold up the roof. Each is about forty-four centimetres thick, with three collars to strengthen it.",
+"tokens": [
+{
+"text": "Three",
+"ws": " ",
+"ph": "\u03b8\u0279\u02c8i",
+"start": 0.4,
+"end": 0.825
+},
+{
+"text": "wooden",
+"ws": " ",
+"ph": "w\u02c8\u028ad\u1d4an",
+"start": 0.825,
+"end": 1.262
+},
+{
+"text": "pillars",
+"ws": " ",
+"ph": "p\u02c8\u026al\u0259\u0279z",
+"start": 1.262,
+"end": 1.913
+},
+{
+"text": "hold",
+"ws": " ",
+"ph": "h\u02c8Old",
+"start": 1.913,
+"end": 2.263
+},
+{
+"text": "up",
+"ws": " ",
+"ph": "\u02cc\u028cp",
+"start": 2.263,
+"end": 2.475
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 2.475,
+"end": 2.625
+},
+{
+"text": "roof",
+"ws": "",
+"ph": "\u0279\u02c8uf",
+"start": 2.625,
+"end": 3.375
+},
+{
+"text": ".",
+"ws": " ",
+"ph": ".",
+"start": 3.375,
+"end": 3.55
+},
+{
+"text": "Each",
+"ws": " ",
+"ph": "\u02c8i\u02a7",
+"start": 3.55,
+"end": 3.987
+},
+{
+"text": "is",
+"ws": " ",
+"ph": "\u026az",
+"start": 3.987,
+"end": 4.175
+},
+{
+"text": "about",
+"ws": " ",
+"ph": "\u0259b\u02c8Wt",
+"start": 4.175,
+"end": 4.662
+},
+{
+"text": "forty-four",
+"ws": " ",
+"ph": "f\u02c8\u0254\u0279Tif\u02cc\u0254\u0279",
+"start": 4.662,
+"end": 5.525
+},
+{
+"text": "centimetres",
+"ws": " ",
+"ph": "s\u02c8\u025bnt\u0259m\u02cciT\u0259\u0279z",
+"start": 5.525,
+"end": 6.513
+},
+{
+"text": "thick",
+"ws": "",
+"ph": "\u03b8\u02c8\u026ak",
+"start": 6.513,
+"end": 7.1
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 7.1,
+"end": 7.237
+},
+{
+"text": "with",
+"ws": " ",
+"ph": "w\u026a\u00f0",
+"start": 7.237,
+"end": 7.537
+},
+{
+"text": "three",
+"ws": " ",
+"ph": "\u03b8\u0279\u02c8i",
+"start": 7.537,
+"end": 7.925
+},
+{
+"text": "collars",
+"ws": " ",
+"ph": "k\u02c8\u0251l\u0259\u0279z",
+"start": 7.925,
+"end": 8.588
+},
+{
+"text": "to",
+"ws": " ",
+"ph": "t\u0259",
+"start": 8.588,
+"end": 8.762
+},
+{
+"text": "strengthen",
+"ws": " ",
+"ph": "st\u0279\u02c8\u025b\u014b\u03b8\u1d4an",
+"start": 8.762,
+"end": 9.488
+},
+{
+"text": "it",
+"ws": "",
+"ph": "\u026at",
+"start": 9.488,
+"end": 10.375
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 10.375,
+"end": 10.65
+}
+],
+"duration": 10.775
+}

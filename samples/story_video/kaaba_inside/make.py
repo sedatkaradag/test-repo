@@ -20,7 +20,10 @@ HERE = Path(__file__).resolve().parent; REPO = HERE.parents[2]
 OUT = Path(sys.argv[1]); OUT.mkdir(parents=True, exist_ok=True); PLATES = Path(sys.argv[2])
 STILLS = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--stills=")), None)
 FPS, SR = 30, 48000
-TL = json.load(open(HERE / "timeline.json"))
+import os
+TTS = os.environ.get("VOICE_DIR", "tts")                      # narration voice folder; its own timeline when not "tts"
+PTL = json.load(open(HERE / "timeline.json"))                 # the timeline the plates were rendered with
+TL = json.load(open(HERE / ("timeline.json" if TTS == "tts" else f"timeline_{TTS}.json")))
 def find(i): return json.loads(subprocess.check_output([sys.executable, str(REPO / "scripts/find.py"), "get", i], cwd=REPO))
 
 def load(p):
@@ -30,7 +33,7 @@ def load(p):
 # ---- narration: each line at its timeline start (the render used the same times)
 lines, voice = [], []
 for L in TL["lines"]:
-    j = json.load(open(HERE / "tts" / f"{L['id']}.json")); x = load(HERE / "tts" / f"{L['id']}.flac")
+    j = json.load(open(HERE / TTS / f"{L['id']}.json")); x = load(HERE / TTS / f"{L['id']}.flac")
     words = []
     for tk in j["tokens"]:
         if not tk["text"].strip(): continue
@@ -80,9 +83,19 @@ if not PLATES.is_dir() and not (pdir.exists() and any(pdir.iterdir())):
     pdir.mkdir(exist_ok=True)
     subprocess.run(["ffmpeg", "-v", "error", "-i", str(PLATES), "-vf", "scale=1080:1920:flags=lanczos,unsharp=5:5:0.45", "-q:v", "2", "-start_number", "0", str(pdir / "p_%05d.jpg")], check=True)
 proj = json.load(open(HERE / "proj.json"))
+# plate frame for each output frame: piecewise-linear map from this timeline onto the plates' timeline (identity for "tts")
+A = [(0.0, 0.0)] + [(a["t0"], b["t0"]) for a, b in zip(TL["lines"], PTL["lines"])] + [(TL["verse"]["t0"], PTL["verse"]["t0"]), (TL["end"], PTL["end"])]
+def warp(t):
+    for (n0, o0), (n1, o1) in zip(A, A[1:]):
+        if n0 <= t <= n1: return o0 + (o1 - o0) * (t - n0) / max(n1 - n0, 1e-6)
+    return PTL["end"]
+def slots(tl):
+    ls = tl["lines"]; return {l["id"]: (ls[i + 1]["t0"] if i + 1 < len(ls) else tl["verse"]["t0"]) - l["t0"] for i, l in enumerate(ls)}
+sn, so = slots(TL), slots(PTL); ratio = {k: round(sn[k] / so[k], 4) for k in sn}
+pmap = [min(int(round(warp(i / FPS) * FPS)), int(PTL["end"] * FPS)) for i in range(int(round(TL["end"] * FPS)) + 2)]
 logo = [str(p) for p in sorted((REPO / "samples/logo_draw/frames_800").iterdir())]
 data = {"lines": lines, "verse": verse, "hadith": hadith, "logo": TL["logo"], "end": END, "logo_frames": logo, "proj": proj,
-        "plate_dir": str(pdir), "nplates": int(__import__("os").environ.get("ZZ_NPLATES", 0)) or len(list(pdir.glob("p_*.jpg")))}
+        "plate_dir": str(pdir), "pmap": pmap, "ratio": ratio, "nplates": int(__import__("os").environ.get("ZZ_NPLATES", 0)) or len(list(pdir.glob("p_*.jpg")))}
 page = (HERE / "page.html").read_text().replace("__DATA__", json.dumps(data, ensure_ascii=False)).replace("__REPO__", str(REPO))
 run = OUT / "page_run.html"; run.write_text(page)
 

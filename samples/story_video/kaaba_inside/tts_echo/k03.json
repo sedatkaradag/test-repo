@@ -1,0 +1,153 @@
+{
+"text": "Marble covers the floor and the lower walls. Above it, green silk covers the walls and the ceiling,",
+"tokens": [
+{
+"text": "Marble",
+"ws": " ",
+"ph": "m\u02c8\u0251\u0279b\u0259l",
+"start": 0.4,
+"end": 0.963
+},
+{
+"text": "covers",
+"ws": " ",
+"ph": "k\u02c8\u028cv\u0259\u0279z",
+"start": 0.963,
+"end": 1.525
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 1.525,
+"end": 1.725
+},
+{
+"text": "floor",
+"ws": " ",
+"ph": "fl\u02c8\u0254\u0279",
+"start": 1.725,
+"end": 2.413
+},
+{
+"text": "and",
+"ws": " ",
+"ph": "\u00e6nd",
+"start": 2.413,
+"end": 2.562
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 2.562,
+"end": 2.688
+},
+{
+"text": "lower",
+"ws": " ",
+"ph": "l\u02c8O\u0259\u0279",
+"start": 2.688,
+"end": 3.188
+},
+{
+"text": "walls",
+"ws": "",
+"ph": "w\u02c8\u0254lz",
+"start": 3.188,
+"end": 4.125
+},
+{
+"text": ".",
+"ws": " ",
+"ph": ".",
+"start": 4.125,
+"end": 4.3
+},
+{
+"text": "Above",
+"ws": " ",
+"ph": "\u0259b\u02c8\u028cv",
+"start": 4.3,
+"end": 4.838
+},
+{
+"text": "it",
+"ws": "",
+"ph": "\u026at",
+"start": 4.838,
+"end": 5.125
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 5.125,
+"end": 5.25
+},
+{
+"text": "green",
+"ws": " ",
+"ph": "\u0261\u0279\u02c8in",
+"start": 5.25,
+"end": 5.825
+},
+{
+"text": "silk",
+"ws": " ",
+"ph": "s\u02c8\u026alk",
+"start": 5.825,
+"end": 6.35
+},
+{
+"text": "covers",
+"ws": " ",
+"ph": "k\u02c8\u028cv\u0259\u0279z",
+"start": 6.35,
+"end": 6.85
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 6.85,
+"end": 7.025
+},
+{
+"text": "walls",
+"ws": " ",
+"ph": "w\u02c8\u0254lz",
+"start": 7.025,
+"end": 7.713
+},
+{
+"text": "and",
+"ws": " ",
+"ph": "\u00e6nd",
+"start": 7.713,
+"end": 7.862
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 7.862,
+"end": 8.012
+},
+{
+"text": "ceiling",
+"ws": "",
+"ph": "s\u02c8il\u026a\u014b",
+"start": 8.012,
+"end": 9.325
+},
+{
+"text": ",",
+"ws": "",
+"ph": ",",
+"start": 9.325,
+"end": 9.575
+}
+],
+"duration": 9.7
+}

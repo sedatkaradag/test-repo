@@ -1,0 +1,27 @@
+{
+"text": "[Allah](/\u028cl\u02c8\u0251\u02d0h/) says:",
+"tokens": [
+{
+"text": "Allah",
+"ws": " ",
+"ph": "\u028cl\u02c8\u0251\u02d0h",
+"start": 0.425,
+"end": 1.262
+},
+{
+"text": "says",
+"ws": "",
+"ph": "s\u02c8\u025bz",
+"start": 1.262,
+"end": 2.3
+},
+{
+"text": ":",
+"ws": "",
+"ph": ":",
+"start": 2.3,
+"end": 2.575
+}
+],
+"duration": 2.7
+}
