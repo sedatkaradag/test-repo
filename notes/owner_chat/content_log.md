@@ -49,6 +49,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 - 19 Kas, kâri yok (TTS anlatım): A to Z Islamic Quiz Part 1 (13 harf, 13 soru; peygamberler, sahabe, Kur'an; ayet yok) — paylaşıldı.
 - 20 Kas, kâri yok (TTS anlatım): A to Z Islamic Quiz Part 2 (diğer 12 harf, 12 soru; peygamberler, sahabe, Kur'an; ayet yok) — paylaşıldı.
 - 30 Kas, kâri yok (TTS anlatım, 3D kesit): Zemzem kuyusu neden kurumuyor (ayet/hadis yok) — paylaşıldı.
+- 1 Ara, Yasser Al-Dosari (tilavet) + TTS anlatım (3D tur): Aal-i-Imraan 3:96 · Sahih al-Bukhari 505 (Kâbe'nin içi) — paylaşıldı.
 
 **Ayet Reels · kelime kelime**
 - 16 Kas, Alafasy: Az-Zukhruf 43:68-70 (eşlerinizle birlikte cennete) — paylaşıldı.
@@ -93,6 +94,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 | 2026-11-23 14:31 | Guess the Surah (81,6 sn) | 17:24, 112:3-4, 29:69, 23:115 · Alafasy | Can you name all 4 Surahs? The last one is hard. | — | — | — | — | — | — | — | — |
 | 2026-11-25 12:47 | Animasyon · tilavet (quiz, 75,4 sn) | 21:87, 12:18, 37:102 · Alafasy, Minshawi, Husary | Who said it? 3 quotes from the Qur'an, 3 reciters. | — | — | — | — | — | — | — | — |
 | 2026-11-30 16:30 | 3D animasyon · İngilizce TTS anlatım (88,1 sn) | Zemzem kuyusu (3D kesit) · ayet yok | Why has Zamzam never run dry? | — | — | — | — | — | — | — | — |
+| 2026-12-01 18:53 | 3D animasyon · İngilizce TTS anlatım · tilavet (126,3 sn) | Kâbe'nin içi (3D tur) · 3:96, Buhârî 505 · Yasser Al-Dosari | What's inside the Kaaba? | — | — | — | — | — | — | — | — |
 
 İlk iki quiz için uygulama içi ek istatistikler (tutma eğrisi, kaynak, takip) `notes/strategy.md` →
 "Elle yapılan testler" bölümünde.
@@ -404,4 +406,21 @@ Have you noticed its taste change? Tell us in the comments.
 Sources: Okaz; Saudipedia; Al-Barakah et al., Applied Water Science (2017). 3D illustration; section and well position approximate. 3D model: Mostafa 1001 (Fab, CC-BY).
 
 #zamzam #makkah #kaaba #umrah #hajj #islamicfacts #muslim #islam
+```
+
+**Kâbe'nin içi, 1 Aralık** (sahibinin panelde onayladığı caption; 18:53 UTC'de paylaşıldı)
+```
+What's inside the Kaaba?
+
+Inside, it measures about 10 by 8 metres. Marble covers the floor and the lower walls, and green silk, embroidered with the Shahada and some of the names of Allah, covers the walls and the ceiling. Three wooden pillars hold up the roof, with a runner between them where gifts to the Kaaba hang. One of its old pillars, from Abdullah ibn al-Zubayr's rebuilding in 65 AH, is shown at an exhibition in Makkah.
+
+"He offered prayer with one pillar to his left and one to his right and three behind." In those days the Ka`ba was supported by six pillars. (Sahih al-Bukhari 505)
+
+In the north-east corner, Bab al-Tawbah, made of pure gold, opens onto a staircase to the roof. Outside, the door sits about 2.25 m above the Mataf, so a 6,500 kg teak staircase is brought up to it, with lights and air-conditioning vents at its top.
+
+Allah says: "The first House [of worship] established for mankind was the one at Bakkah [Makkah], full of blessings and guidance for the worlds" (Aal-i-Imraan 3:96). Recitation: Sheikh Yasser Al-Dosari.
+
+Sources: Saudipedia; Saudi Press Agency; Arab News; Al Jazeera; Makkah newspaper; Saudi Gazette; Sahih al-Bukhari 505. Illustration. 3D Haram model: Mostafa 1001 (Fab, CC-BY); lamps: cha (Sketchfab, CC-BY).
+
+#kaaba #makkah #insidethekaaba #umrah #hajj #islamicfacts #muslim #islam
 ```
