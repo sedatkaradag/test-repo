@@ -17,7 +17,7 @@
   "review": "Independent reviewer approved: Arabic checked word by word and mark by mark, English and reference match, caption OK",
   "flags": [],
   "integrity": "passed",
-  "status": "publishing",
+  "status": "published",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -126,5 +126,9 @@
     ],
     "timing": "verse by verse",
     "added_at": "2026-11-29T05:53:35+00:00"
-  }
+  },
+  "story_media_id": "18029355926939728",
+  "story_kind": "video",
+  "media_id": "18117833837120795",
+  "posted_at": "2026-12-01T01:28:38+00:00"
 }
