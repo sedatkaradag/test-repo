@@ -295,3 +295,7 @@ Sketchfab "Arabian Hanging Lamps" (cha, CC-BY; release model-lamps). `timeline.p
 Dikkat: `bpy.ops.object.transform_apply(scale=True)` konumu da uygular (location varsayılan True) → döndürülen kutular dünya
 merkezi etrafında döner; `location=False, rotation=False` ver. Render koşucuda ~12 sn/kare iç, ~20+ sn dış (%67, 12 sample).
 Panel 20 MiB sınırı: 124 sn video için 1130k iki geçiş.
+Ses (1 Ara): sahibi Kokoro `am_echo`yu seçti (Amerikan erkek). Varsayılan hızı çok hızlı (~190 kelime/dk); ~135'e
+yavaşlatmak "saçma" bulundu. Kâbe videosunda her cümle mevcut sahne süresine sığacak hızda okutuldu (0.82–0.94, cümle
+başına `speed`). am_echo okunuşları: Hijrah `/ˈhɪdʒɹə/`; cümle başında "Allah says" için `/ʌlˈɑː/` (sondaki h "Allahi" yaptı);
+Bukhari `/bʊˈxɑːɹi/`, Umar `/ˈʊmɑɹ/`.
