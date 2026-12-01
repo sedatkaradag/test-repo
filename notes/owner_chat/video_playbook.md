@@ -285,3 +285,13 @@ takılan parçalar `ONLY=…` + `PRIOR_RUN=<run id>` ile kaldıkları yerden dev
 Kokoro'da "Allah": varsayılan okuma (ˈalə) çok hızlı "ala" gibi geçiyor. `[Allah](/ˈɑlˌlɑː/)` (çift l) "alala" oldu — sahibi
 kızdı. Sahibinin dinleyip seçtiği: `[Allah](/ʌlˈɑːh/)` (zamzam z14). Okunuş denemesini tahminle değil, birkaç kısa ses
 dosyası gönderip sahibine seçtirerek yap.
+
+## Format: Kâbe'nin içi 3D (1 Ara) — `samples/story_video/kaaba_inside/`
+Referans: @haramain_info DgSmGOMo1n_ (sahibinin seçimi). Kendi metnimiz + kaynaklar (Saudipedia, SPA, Arab News, Al Jazeera,
+Makkah gazetesi); doğrulanamayan iki iddia çıkarıldı (çatı 145 m², 3:96'nın iç örtüde yazılı olması). Hadis Buhârî 505'ten
+`find.py` ile aynen alınmış iki parça (kartta kelime kelime yanar; seslendirme aynı metni okur, (ﷺ) → "peace be upon him").
+Sahne: iç mekân prosedürel (`kin_scene.py`, metre), dış mekân Harem modeli gece (`kout_scene.py`, + tik merdiven), lambalar
+Sketchfab "Arabian Hanging Lamps" (cha, CC-BY; release model-lamps). `timeline.py` → `timeline.json` hem render hem composer.
+Dikkat: `bpy.ops.object.transform_apply(scale=True)` konumu da uygular (location varsayılan True) → döndürülen kutular dünya
+merkezi etrafında döner; `location=False, rotation=False` ver. Render koşucuda ~12 sn/kare iç, ~20+ sn dış (%67, 12 sample).
+Panel 20 MiB sınırı: 124 sn video için 1130k iki geçiş.
