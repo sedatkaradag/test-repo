@@ -1,0 +1,83 @@
+{
+"text": "Behind it, a staircase climbs up to the roof.",
+"tokens": [
+{
+"text": "Behind",
+"ws": " ",
+"ph": "b\u0259h\u02c8Ind",
+"start": 0.25,
+"end": 0.725
+},
+{
+"text": "it",
+"ws": "",
+"ph": "\u026at",
+"start": 0.725,
+"end": 0.875
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 0.875,
+"end": 0.925
+},
+{
+"text": "a",
+"ws": " ",
+"ph": "\u0250",
+"start": 0.925,
+"end": 1.038
+},
+{
+"text": "staircase",
+"ws": " ",
+"ph": "st\u02c8\u025b\u0279k\u02ccAs",
+"start": 1.038,
+"end": 1.8
+},
+{
+"text": "climbs",
+"ws": " ",
+"ph": "kl\u02c8Imz",
+"start": 1.8,
+"end": 2.3
+},
+{
+"text": "up",
+"ws": " ",
+"ph": "\u02cc\u028cp",
+"start": 2.3,
+"end": 2.5
+},
+{
+"text": "to",
+"ws": " ",
+"ph": "t\u0259",
+"start": 2.5,
+"end": 2.625
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 2.625,
+"end": 2.763
+},
+{
+"text": "roof",
+"ws": "",
+"ph": "\u0279\u02c8uf",
+"start": 2.763,
+"end": 3.575
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 3.575,
+"end": 3.775
+}
+],
+"duration": 3.875
+}

@@ -1,0 +1,76 @@
+{
+"text": "Inside, it measures about ten metres by eight.",
+"tokens": [
+{
+"text": "Inside",
+"ws": "",
+"ph": "\u026ans\u02c8Id",
+"start": 0.275,
+"end": 0.95
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 0.95,
+"end": 1.025
+},
+{
+"text": "it",
+"ws": " ",
+"ph": "\u026at",
+"start": 1.025,
+"end": 1.175
+},
+{
+"text": "measures",
+"ws": " ",
+"ph": "m\u02c8\u025b\u0292\u0259\u0279z",
+"start": 1.175,
+"end": 1.65
+},
+{
+"text": "about",
+"ws": " ",
+"ph": "\u0259b\u02c8Wt",
+"start": 1.65,
+"end": 2.0
+},
+{
+"text": "ten",
+"ws": " ",
+"ph": "t\u02c8\u025bn",
+"start": 2.0,
+"end": 2.3
+},
+{
+"text": "metres",
+"ws": " ",
+"ph": "m\u02c8iT\u0259\u0279z",
+"start": 2.3,
+"end": 2.7
+},
+{
+"text": "by",
+"ws": " ",
+"ph": "bI",
+"start": 2.7,
+"end": 2.913
+},
+{
+"text": "eight",
+"ws": "",
+"ph": "\u02c8At",
+"start": 2.913,
+"end": 3.625
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 3.625,
+"end": 3.825
+}
+],
+"duration": 3.925
+}
