@@ -6,7 +6,7 @@ pipe = KPipeline(lang_code="b" if VOICE.startswith("b") else "a")
 os.makedirs("out", exist_ok=True)
 for L in json.load(open("tts/kahf_lines.json")):
     audio, toks, t0 = [], [], 0.0
-    for r in pipe(L["text"], voice=VOICE, speed=SPEED, split_pattern=None):
+    for r in pipe(L["text"], voice=VOICE, speed=L.get("speed", SPEED), split_pattern=None):
         a = np.asarray(r.audio)
         for tk in (r.tokens or []):
             toks.append({"text": tk.text, "ws": tk.whitespace, "ph": tk.phonemes,

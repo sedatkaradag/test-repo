@@ -15,7 +15,7 @@ jobs:
         with: {python-version: "3.11"}
       - run: sudo apt-get update -q && sudo apt-get install -y -q espeak-ng
       - run: pip install -q "kokoro>=0.9.4" soundfile
-      - run: python tts/kahf_tts.py bm_george 0.95
+      - run: if [ -f tts/voice.txt ]; then python tts/kahf_tts.py $(cat tts/voice.txt); else python tts/kahf_tts.py bm_george 0.95; fi
         if: hashFiles('tts/demo.txt') == ''
       - name: voice demo (tts/demo.txt) - Kokoro American male voices
         if: hashFiles('tts/demo.txt') != ''
