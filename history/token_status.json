@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-01T11:13:14Z",
+  "checked_at": "2026-12-02T08:13:52Z",
   "ok": true,
   "same_token": false,
-  "expires_in_days": 59.5,
-  "expires_at": "2027-01-29T23:39:35Z",
+  "expires_in_days": 60.0,
+  "expires_at": "2027-01-31T08:13:52Z",
   "stored": true
 }
