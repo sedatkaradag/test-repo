@@ -1,0 +1,27 @@
+{
+"text": "Mount [Uhud](/\u028a\u02c8h\u028ad/).",
+"tokens": [
+{
+"text": "Mount",
+"ws": " ",
+"ph": "m\u02c8Wnt",
+"start": 0.3,
+"end": 0.675
+},
+{
+"text": "Uhud",
+"ws": "",
+"ph": "\u028a\u02c8h\u028ad",
+"start": 0.675,
+"end": 1.575
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 1.575,
+"end": 1.8
+}
+],
+"duration": 1.9
+}

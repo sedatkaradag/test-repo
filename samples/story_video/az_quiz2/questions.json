@@ -1,0 +1,227 @@
+[
+{
+"p": 1,
+"l": "A",
+"d": "medium",
+"q": "Who was with the Prophet ﷺ in the cave during the Hijrah?",
+"a": "Abu Bakr",
+"say_a": "Abu Bakr, may Allah be pleased with him.",
+"src": "Quran 9:40; Sahih al-Bukhari 3653"
+},
+{
+"p": 2,
+"l": "B",
+"d": "hard",
+"q": "Whose footsteps did the Prophet ﷺ hear ahead of him in Paradise?",
+"a": "Bilal",
+"say_a": "Bilal, may Allah be pleased with him.",
+"src": "Sahih al-Bukhari 1149"
+},
+{
+"p": 1,
+"l": "C",
+"d": "medium",
+"q": "What did the people of Musa worship while he was away?",
+"a": "A calf",
+"say_a": "A calf.",
+"src": "Quran 2:51; 20:88"
+},
+{
+"p": 2,
+"l": "D",
+"d": "medium",
+"q": "Which prophet was given the Zabur, the Psalms?",
+"a": "Dawud",
+"say_a": "Dawud, peace be upon him.",
+"src": "Quran 4:163"
+},
+{
+"p": 2,
+"l": "E",
+"d": "medium",
+"q": "Which celebration comes right after Ramadan?",
+"a": "Eid al-Fitr",
+"say_a": "Eid al-Fitr.",
+"src": "Sahih al-Bukhari 1990"
+},
+{
+"p": 1,
+"l": "F",
+"d": "easy",
+"q": "What is the name of the first surah of the Quran?",
+"a": "Al-Fatihah",
+"say_a": "Al-Fatihah.",
+"src": "Quran 1; Sahih al-Bukhari 756"
+},
+{
+"p": 2,
+"l": "G",
+"d": "medium",
+"q": "Which angel brought the revelation to the Prophet ﷺ?",
+"a": "Gabriel (Jibril)",
+"say_a": "Gabriel, Jibreel, peace be upon him.",
+"src": "Quran 2:97"
+},
+{
+"p": 1,
+"l": "H",
+"d": "medium",
+"q": "Who ran between Safa and Marwah looking for water for her baby?",
+"a": "Hajar",
+"say_a": "Hajar, the mother of Ismail.",
+"src": "Sahih al-Bukhari 3364"
+},
+{
+"p": 2,
+"l": "I",
+"d": "medium",
+"q": "Which prophet was thrown into a fire that Allah made cool?",
+"a": "Ibrahim",
+"say_a": "Ibrahim, peace be upon him.",
+"src": "Quran 21:68-69"
+},
+{
+"p": 1,
+"l": "J",
+"d": "hard",
+"q": "On which mountain did the ark of Nuh come to rest?",
+"a": "Judi",
+"say_a": "Mount Judi.",
+"src": "Quran 11:44"
+},
+{
+"p": 1,
+"l": "K",
+"d": "medium",
+"q": "What is the river in Paradise given to the Prophet ﷺ called?",
+"a": "Al-Kawthar",
+"say_a": "Al-Kawthar.",
+"src": "Quran 108:1; Sahih al-Bukhari 4964"
+},
+{
+"p": 2,
+"l": "L",
+"d": "medium",
+"q": "Which wise man gives advice to his son in the Quran?",
+"a": "Luqman",
+"say_a": "Luqman.",
+"src": "Quran 31:13"
+},
+{
+"p": 1,
+"l": "M",
+"d": "medium",
+"q": "Who is the only woman named in the Quran?",
+"a": "Maryam",
+"say_a": "Maryam, the mother of Eesa.",
+"src": "Quran 19:16; 3:42"
+},
+{
+"p": 1,
+"l": "N",
+"d": "easy",
+"q": "Which prophet built the ark?",
+"a": "Nuh",
+"say_a": "Nuh, peace be upon him.",
+"src": "Quran 11:37"
+},
+{
+"p": 2,
+"l": "O",
+"d": "medium",
+"q": "What does Allah say the Prophet ﷺ was, when He found him and gave him shelter?",
+"a": "An orphan",
+"say_a": "An orphan.",
+"src": "Quran 93:6"
+},
+{
+"p": 1,
+"l": "P",
+"d": "medium",
+"q": "What did Maryam shake to make fresh dates fall?",
+"a": "A palm tree",
+"say_a": "The trunk of a palm tree.",
+"src": "Quran 19:25"
+},
+{
+"p": 2,
+"l": "Q",
+"d": "easy",
+"q": "What is the direction Muslims face in prayer called?",
+"a": "Qiblah",
+"say_a": "The Qiblah.",
+"src": "Quran 2:144"
+},
+{
+"p": 2,
+"l": "R",
+"d": "easy",
+"q": "In which month was the Quran revealed?",
+"a": "Ramadan",
+"say_a": "Ramadan.",
+"src": "Quran 2:185"
+},
+{
+"p": 1,
+"l": "S",
+"d": "medium",
+"q": "Which hill, with Marwah, is among the symbols of Allah?",
+"a": "Safa",
+"say_a": "Safa.",
+"src": "Quran 2:158"
+},
+{
+"p": 2,
+"l": "T",
+"d": "hard",
+"q": "Which surah is the only one that does not begin with Bismillah?",
+"a": "At-Tawbah",
+"say_a": "Surah At-Tawbah.",
+"src": "The Mushaf (surah 9)"
+},
+{
+"p": 2,
+"l": "U",
+"d": "medium",
+"q": "Which mountain did the Prophet ﷺ say loves us, and we love it?",
+"a": "Uhud",
+"say_a": "Mount Uhud.",
+"src": "Sahih al-Bukhari 4083"
+},
+{
+"p": 1,
+"l": "V",
+"d": "hard",
+"q": "What does the name of Surah Al-Fath mean?",
+"a": "Victory",
+"say_a": "The Victory.",
+"src": "Quran 48:1"
+},
+{
+"p": 1,
+"l": "W",
+"d": "easy",
+"q": "What is the washing before prayer called?",
+"a": "Wudu",
+"say_a": "Wudu.",
+"src": "Quran 5:6"
+},
+{
+"p": 2,
+"l": "Y",
+"d": "medium",
+"q": "Which prophet was swallowed by a big fish?",
+"a": "Yunus",
+"say_a": "Yunus, peace be upon him.",
+"src": "Quran 37:139-142"
+},
+{
+"p": 1,
+"l": "Z",
+"d": "hard",
+"q": "Which companion is the only one named in the Quran?",
+"a": "Zayd",
+"say_a": "Zayd ibn Harithah.",
+"src": "Quran 33:37"
+}
+]
