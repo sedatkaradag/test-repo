@@ -1,12 +1,397 @@
 [
  {
-  "id": "k07",
-  "text": "One of its old pillars, from Abdullah ibn al-Zubayr's rebuilding in the year sixty-five of the [Hijrah](/ˈhɪdʒɹə/), is now shown in an exhibition in Makkah.",
-  "speed": 0.818
+  "id": "intro_1",
+  "text": "A to Z Islamic quiz, part one! Let's see how many you can get. Ready? Let's begin.",
+  "speed": 0.88
  },
  {
-  "id": "k15",
-  "text": "[Allah](/ʌlˈɑː/) says:",
-  "speed": 1.061
+  "id": "outro_1",
+  "text": "How many did you get out of thirteen? Tell us in the comments, and send this to a friend.",
+  "speed": 0.88
+ },
+ {
+  "id": "intro_2",
+  "text": "A to Z Islamic quiz, part two! Let's see how many you can get. Ready? Let's begin.",
+  "speed": 0.88
+ },
+ {
+  "id": "outro_2",
+  "text": "How many did you get out of twelve? Tell us in the comments, and send this to a friend.",
+  "speed": 0.88
+ },
+ {
+  "id": "L_A",
+  "text": "Letter A.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_A",
+  "text": "Who was with the Prophet, peace be upon him, in the cave during the [Hijrah](/ˈhɪdʒɹə/)?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_A",
+  "text": "Abu Bakr, may [Allah](/ʌlˈɑː/) be pleased with him.",
+  "speed": 0.88
+ },
+ {
+  "id": "L_B",
+  "text": "Letter B.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_B",
+  "text": "Whose footsteps did the Prophet, peace be upon him, hear ahead of him in Paradise?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_B",
+  "text": "[Bilal](/bɪˈlɑːl/), may [Allah](/ʌlˈɑː/) be pleased with him.",
+  "speed": 0.88
+ },
+ {
+  "id": "L_C",
+  "text": "Letter C.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_C",
+  "text": "What did the people of [Musa](/ˈmuːsɑː/) worship while he was away?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_C",
+  "text": "A calf.",
+  "speed": 0.88
+ },
+ {
+  "id": "L_D",
+  "text": "Letter D.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_D",
+  "text": "Which prophet was given the [Zabur](/zɑˈbuːɹ/), the Psalms?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_D",
+  "text": "[Dawud](/dɑˈwuːd/), peace be upon him.",
+  "speed": 0.88
+ },
+ {
+  "id": "L_E",
+  "text": "Letter E.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_E",
+  "text": "Which celebration comes right after Ramadan?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_E",
+  "text": "Eid al-Fitr.",
+  "speed": 0.88
+ },
+ {
+  "id": "L_F",
+  "text": "Letter F.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_F",
+  "text": "What is the name of the first surah of the Quran?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_F",
+  "text": "[Al-Fatihah](/ʌl ˈfɑːtɪhɑː/).",
+  "speed": 0.88
+ },
+ {
+  "id": "L_G",
+  "text": "Letter G.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_G",
+  "text": "Which angel brought the revelation to the Prophet, peace be upon him, ?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_G",
+  "text": "Gabriel, [Jibreel](/dʒɪbˈɹiːl/), peace be upon him.",
+  "speed": 0.88
+ },
+ {
+  "id": "L_H",
+  "text": "Letter H.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_H",
+  "text": "Who ran between [Safa](/sɑˈfɑː/) and [Marwah](/ˈmɑɹwɑː/) looking for water for her baby?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_H",
+  "text": "[Hajar](/ˈhɑːdʒɑɹ/), the mother of [Ismail](/ɪsmɑˈiːl/).",
+  "speed": 0.88
+ },
+ {
+  "id": "L_I",
+  "text": "Letter I.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_I",
+  "text": "Which prophet was thrown into a fire that [Allah](/ʌlˈɑː/) made cool?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_I",
+  "text": "[Ibrahim](/ɪbɹɑˈhiːm/), peace be upon him.",
+  "speed": 0.88
+ },
+ {
+  "id": "L_J",
+  "text": "Letter J.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_J",
+  "text": "On which mountain did the ark of [Nuh](/nuːh/) come to rest?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_J",
+  "text": "Mount [Judi](/ˈdʒuːdi/).",
+  "speed": 0.88
+ },
+ {
+  "id": "L_K",
+  "text": "Letter K.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_K",
+  "text": "What is the river in Paradise given to the Prophet, peace be upon him, called?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_K",
+  "text": "[Al-Kawthar](/ʌl ˈkaʊθɑɹ/).",
+  "speed": 0.88
+ },
+ {
+  "id": "L_L",
+  "text": "Letter L.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_L",
+  "text": "Which wise man gives advice to his son in the Quran?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_L",
+  "text": "[Luqman](/lʊkˈmɑːn/).",
+  "speed": 0.88
+ },
+ {
+  "id": "L_M",
+  "text": "Letter M.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_M",
+  "text": "Who is the only woman named in the Quran?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_M",
+  "text": "[Maryam](/ˈmɑɹjæm/), the mother of [Eesa](/ˈiːsɑː/).",
+  "speed": 0.88
+ },
+ {
+  "id": "L_N",
+  "text": "Letter N.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_N",
+  "text": "Which prophet built the ark?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_N",
+  "text": "[Nuh](/nuːh/), peace be upon him.",
+  "speed": 0.88
+ },
+ {
+  "id": "L_O",
+  "text": "Letter O.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_O",
+  "text": "What does [Allah](/ʌlˈɑː/) say the Prophet, peace be upon him, was, when He found him and gave him shelter?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_O",
+  "text": "An orphan.",
+  "speed": 0.88
+ },
+ {
+  "id": "L_P",
+  "text": "Letter P.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_P",
+  "text": "What did [Maryam](/ˈmɑɹjæm/) shake to make fresh dates fall?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_P",
+  "text": "The trunk of a palm tree.",
+  "speed": 0.88
+ },
+ {
+  "id": "L_Q",
+  "text": "Letter Q.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_Q",
+  "text": "What is the direction Muslims face in prayer called?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_Q",
+  "text": "The [Qiblah](/ˈkɪblɑː/).",
+  "speed": 0.88
+ },
+ {
+  "id": "L_R",
+  "text": "Letter R.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_R",
+  "text": "In which month was the Quran revealed?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_R",
+  "text": "Ramadan.",
+  "speed": 0.88
+ },
+ {
+  "id": "L_S",
+  "text": "Letter S.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_S",
+  "text": "Which hill, with [Marwah](/ˈmɑɹwɑː/), is among the symbols of [Allah](/ʌlˈɑː/)?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_S",
+  "text": "[Safa](/sɑˈfɑː/).",
+  "speed": 0.88
+ },
+ {
+  "id": "L_T",
+  "text": "Letter T.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_T",
+  "text": "Which surah is the only one that does not begin with [Bismillah](/bɪsmɪˈlɑː/)?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_T",
+  "text": "Surah [At-Tawbah](/ʌt ˈtaʊbɑː/).",
+  "speed": 0.88
+ },
+ {
+  "id": "L_U",
+  "text": "Letter U.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_U",
+  "text": "Which mountain did the Prophet, peace be upon him, say loves us, and we love it?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_U",
+  "text": "Mount [Uhud](/ʊˈhʊd/).",
+  "speed": 0.88
+ },
+ {
+  "id": "L_V",
+  "text": "Letter V.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_V",
+  "text": "What does the name of Surah [Al-Fath](/ʌl ˈfɑth/) mean?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_V",
+  "text": "The Victory.",
+  "speed": 0.88
+ },
+ {
+  "id": "L_W",
+  "text": "Letter W.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_W",
+  "text": "What is the washing before prayer called?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_W",
+  "text": "[Wudu](/wʊˈduː/).",
+  "speed": 0.88
+ },
+ {
+  "id": "L_Y",
+  "text": "Letter Y.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_Y",
+  "text": "Which prophet was swallowed by a big fish?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_Y",
+  "text": "[Yunus](/ˈjuːnʊs/), peace be upon him.",
+  "speed": 0.88
+ },
+ {
+  "id": "L_Z",
+  "text": "Letter Z.",
+  "speed": 0.88
+ },
+ {
+  "id": "q_Z",
+  "text": "Which companion is the only one named in the Quran?",
+  "speed": 0.88
+ },
+ {
+  "id": "a_Z",
+  "text": "[Zayd](/zeɪd/) ibn [Harithah](/ˈhɑːɹiθɑː/).",
+  "speed": 0.88
  }
 ]
