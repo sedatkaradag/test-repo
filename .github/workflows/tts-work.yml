@@ -16,7 +16,7 @@ jobs:
       - run: sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg
       - run: pip install -q "kokoro>=0.9.4" soundfile
       - run: if [ -f tts/voice.txt ]; then python tts/kahf_tts.py $(cat tts/voice.txt); else python tts/kahf_tts.py bm_george 0.95; fi
-        if: hashFiles('tts/demo.txt') == '' && hashFiles('tts/demo_bi.txt') == ''
+        if: hashFiles('tts/demo.txt') == '' && hashFiles('tts/demo_bi.txt') == '' && hashFiles('tts/silma.txt') == ''
       - name: voice demo (tts/demo.txt) - Kokoro American male voices
         if: hashFiles('tts/demo.txt') != ''
         continue-on-error: true
@@ -44,6 +44,10 @@ jobs:
         continue-on-error: true
         timeout-minutes: 20
         run: python -m venv /tmp/sv && /tmp/sv/bin/pip install -q silma-tts soundfile && (/tmp/sv/bin/pip uninstall -y -q kernels || true) && /tmp/sv/bin/python tts/demo_bilingual.py silma
+      - name: SILMA narration (tts/silma.txt) - tts/silma_lines.json
+        if: hashFiles('tts/silma.txt') != ''
+        timeout-minutes: 40
+        run: python tts/silma_lines.py ref && python -m venv /tmp/sv && /tmp/sv/bin/pip install -q silma-tts soundfile && (/tmp/sv/bin/pip uninstall -y -q kernels || true) && /tmp/sv/bin/python tts/silma_lines.py run
       - name: fetch listed free (CC0) sound files into the output, if tts/fetch.txt exists (owner, 19 Nov)
         run: |
           mkdir -p out
