@@ -8,6 +8,7 @@ names in the set files are ours.
 | Format | Script | Length |
 |---|---|---|
 | **Qur'an Quiz (trivia)**: logo intro (drawn) -> 3 questions, 3 options, 5 s timer -> answer -> the verse that answers it, recited and lit word by word, answer word in light green in the Arabic and the meaning -> closing screen with the logo drawn again and the answers | `trivia/make_trivia.py` | ~55-65 s |
+| **Finish the Ayah**: 4 rounds (MEDIUM, EASY, MEDIUM, HARD): the first part of the verse is recited, Arabic and meaning lit word by word, the rest hidden -> 4 options (the rest of this verse + endings of other verses, as find.py word ranges), 5 s timer -> right option marked, the rest recited and lit with the rest of the meaning -> score screen. No music. Audio cut by CTC word times (asr-work `words_<k>.json`), never by align.json | `finish_ayah/make_finish_ayah.py <repo> <audio> <ctc_dir> <out> <set>` | ~110 s |
 | **Guess the Surah**: 4 rounds (MEDIUM, EASY, MEDIUM, HARD): the verse is recited and lit -> 4 s think bar -> answer + meaning -> score screen. Top line: "Can you name all 4 Surahs?", "Wait for the hard one" from the first answer, the challenge again at the last round | `guess_surah/make_guess_surah.py` | ~75-95 s |
 | **Voice note** (Al-Isra 17:32): HIM / HER night panels → he types, each bubble turns into a red heart and flies to her phone → chat → the verse recorded as a voice note (Alafasy, words and meaning lit as recited) → sent → end card | `voice_note/make_voice_note.py` | ~29 s |
 | **Story video, illustrated** (Bukhari 1968): flat faceless side-view characters in scenes, English TTS narration of the hadith word for word, word-by-word captions, name tags on first appearance | `story_video/salman_bukhari1968/make_story.py` | ~108 s |
@@ -89,6 +90,7 @@ Full list with dates, captions and results: `notes/owner_chat/content_log.md` (a
 
 - Guess the Surah, Sudais: 113:1-2, 2:201, 21:88 (Nov 3, 3 questions) | 36:82, 112:1-2, 94:5-6, 29:2 | 3:8, 108:1-3, 93:6-8, 25:63
 - Guess the Surah, Alafasy: 95:4-6, 1:5, 2:152, 33:56 | 67:2, 55:13, 87:16-17, 13:28 (Nov 8) | 54:17, 103:2-3, 89:27-28, 31:18 (Nov 10) | 20:25-28, 99:7-8, 105:3-4, 40:60 (Nov 12) | 12:86, 109:6, 91:9-10, 14:7 (Nov 14) | 76:9, 110:3, 56:77-79, 57:3 (Nov 16) | 49:10, 106:3-4, 19:30, 61:2 (Nov 17) | 18:46, 107:4-5, 20:14, 62:10 (Nov 22) | 17:24, 112:3-4, 29:69, 23:115 (Nov 23) | 2:153, 113:4-5, 40:44, 65:3 (Dec 2)
+- Finish the Ayah, Alafasy (not posted yet): 59:18, 2:156, 3:200, 2:32 (options from 2:110, 2:173, 5:2, 2:245, 5:18, 23:79, 2:21, 2:52, 2:73, 2:127-129)
 - Trivia, Alafasy: 37:142, 21:69, 97:3 (Nov 7) | 20:20, 19:25, 50:38 (Nov 8)
 - Voice note: 17:32 (Alafasy, posted Nov 10); 49:6 (first draft, not posted)
 - A to Z Islamic Quiz, TTS: Part 1, 13 letters, no verses (posted Nov 19) | Part 2, 12 letters, no verses (posted Nov 20)
