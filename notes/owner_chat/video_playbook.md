@@ -299,3 +299,20 @@ Ses (1 Ara): sahibi Kokoro `am_echo`yu seçti (Amerikan erkek). Varsayılan hız
 yavaşlatmak "saçma" bulundu. Kâbe videosunda her cümle mevcut sahne süresine sığacak hızda okutuldu (0.82–0.94, cümle
 başına `speed`). am_echo okunuşları: Hijrah `/ˈhɪdʒɹə/`; cümle başında "Allah says" için `/ʌlˈɑː/` (sondaki h "Allahi" yaptı);
 Bukhari `/bʊˈxɑːɹi/`, Umar `/ˈʊmɑɹ/`.
+
+## Format: kaş / Buhârî 4886 hikâye videosu, deneme Reels (3 Ara) — `samples/story_video/eyebrows_bukhari4886/`
+
+Referans: @birkandil "Kaş aldırmak haram mı?" (128 sn, Türkçe, düz çizim, kelime kelime altyazı). Sahibi: "ayetli kısımları
+tilavet yapabiliriz"; Arapçayı da okuyan ücretsiz TTS istedi. 5 ses denendi (Edge Brian/Andrew/Hamed, SILMA, Chatterbox
+Multilingual); sahibi **SILMA TTS v1**'i seçti (MIT kod / Apache-2.0 ağırlık, Arapça MSA + İngilizce, am_echo referansıyla ses klonu).
+- Akış: kanca (bizim) → Buhârî 4886 birebir (Arapça lanet cümlesi SILMA ile Arapça okunur, kartta kelime kelime parlar) →
+  "Didn't you read:" → Haşr 59:7 (Alafasy, kelime 23'ten ayet sonuna; فانتهوا'da durmuyor, o yüzden ayet sonuna kadar) →
+  hadisin sonu + künye → "Already done it? Allah says:" → Zümer 39:53 tam (Alafasy) → "Send this to someone you love." → logo.
+  Referanstaki Diyanet fetvası kısımları (istisnalar, "âlimler arasında farklı görüş") sahih/hasan kaynak olmadığı için yok.
+- Sahneler altın kemer çerçevesinde (göz + cımbız, oda, 4 karo, sokak, konuşma, mushaf, gece göğü); Peygamber gösterilmez,
+  kadınlar yüzsüz ve kapalı.
+- SILMA notları: CPU'da satır başına ~1 dk → tts-work'te 4 paralel parça (`tts/silma.txt` varsa, dallar `tts-out-silma-<k>`).
+  Bazen kelime tekrarlıyor ("beautiful, full", "watch watch"): faster-whisper ile her satırı dinle, tohum değiştir (h03/h16
+  seed 2) ya da kes (`CUT_END`). "Abdullah"ı "abdalla" okudu → "Abdool-lah"; "Mas'ud" → "Masood".
+- Kelime zamanları: anlatım satırları tek dosyada faster-whisper (asr-work, `asr/lang_<k>.txt` = en), Arapça satır CTC.
+- Render: `python3 make.py <out>` (~6 dk), `--stills=...`. 139 sn.

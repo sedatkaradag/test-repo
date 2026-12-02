@@ -1,0 +1,387 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Garamond'; src: url('file:///home/claude/test-repo/assets/fonts/EBGaramond[wght].ttf'); font-weight: 400 800; }
+@font-face { font-family: 'Amiri'; src: url('file:///home/claude/test-repo/assets/fonts/Amiri-Regular.ttf'); }
+@font-face { font-family: 'Hafs'; src: url('file:///home/claude/test-repo/assets/fonts/KFGQPC-UthmanicHafs-v18.ttf'); }
+@font-face { font-family: 'Marcellus'; src: url('file:///home/claude/test-repo/assets/fonts/Marcellus-Regular.ttf'); }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0b1a17; }
+#bg { position: absolute; inset: 0; background: url('file:///home/claude/test-repo/assets/reel_background.png') center/cover; }
+#stage { position: absolute; inset: 0; }
+#top { position: absolute; top: 150px; left: 0; right: 0; text-align: center; font-family: Marcellus; letter-spacing: 6px;
+       color: #e8c66a; font-size: 28px; }
+#top .rule { display: inline-block; width: 60px; height: 1px; background: #e8c66a; vertical-align: middle; margin: 0 18px; opacity: .7; }
+#hook { position: absolute; top: 236px; left: 70px; right: 70px; text-align: center; font-family: Garamond; font-weight: 600;
+        font-size: 70px; line-height: 1.12; color: #f6efdc; text-shadow: 0 4px 24px rgba(0,0,0,.55); }
+#hook span, #cap span { padding: 0 6px; border-radius: 10px; }
+#hook span.on, #cap span.on { background: #e8c66a; color: #10241f; text-shadow: none; }
+#cap { position: absolute; left: 60px; right: 60px; top: 1432px; text-align: center; font-family: Garamond; font-weight: 600;
+       font-size: 56px; line-height: 1.32; color: #f6efdc; text-shadow: 0 3px 14px rgba(0,0,0,.75); }
+.saw { font-family: Amiri; font-size: 1.5em; line-height: 0; vertical-align: -0.12em; color: #f2dc9c; }
+#cap span.on .saw { color: #10241f; }
+#handle { position: absolute; bottom: 120px; left: 0; right: 0; text-align: center; font-family: Garamond; font-size: 28px; color: #e8c66a; opacity: .75; }
+.nm { font-family: Marcellus; font-size: 30px; letter-spacing: 2px; }
+/* text cards inside the arch */
+.card { position: absolute; left: 150px; right: 150px; text-align: center; opacity: 0; }
+.card .lbl { font-family: Marcellus; letter-spacing: 5px; color: #e8c66a; font-size: 26px; margin-bottom: 26px; }
+.card .ar { direction: rtl; color: rgba(243,192,79,.32); }
+.card .ar span { padding: 0 4px; }
+#arcard { top: 640px; }
+#arcard .ar { font: 400 64px/1.85 Amiri; }
+#vcard { top: 600px; }
+#vcard .ar { font: 400 66px/1.95 Hafs; }
+.card .en { font-family: Garamond; font-weight: 500; font-size: 44px; line-height: 1.3; color: #f6efdc; margin-top: 30px; }
+.card .ref { font-family: Marcellus; letter-spacing: 3px; color: #e8c66a; font-size: 26px; margin-top: 20px; opacity: .85; }
+#refcard { position: absolute; left: 0; right: 0; top: 1270px; text-align: center; opacity: 0; }
+#refcard div { display: inline-block; font-family: Marcellus; letter-spacing: 4px; color: #10241f; background: #e8c66a; font-size: 28px; padding: 12px 30px; border-radius: 30px; }
+#logo { position: absolute; top: 560px; left: 0; right: 0; text-align: center; opacity: 0; }
+#logo .box { width: 520px; height: 372px; margin: 0 auto; overflow: hidden; }
+#logo .box img { width: 520px; margin-top: -96px; }
+#outq { position: absolute; top: 1240px; left: 80px; right: 80px; text-align: center; font-family: Garamond; font-weight: 600; font-size: 60px; color: #f6efdc; opacity: 0; }
+#black { position: absolute; inset: 0; background: #0b1a17; opacity: 0; }
+</style></head>
+<body>
+<div id="bg"></div>
+<svg id="stage" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="arch" clipPathUnits="userSpaceOnUse">
+      <path d="M110 1380 L110 760 C110 600 330 480 540 470 C750 480 970 600 970 760 L970 1380 Z"/>
+    </clipPath>
+    <clipPath id="face" clipPathUnits="userSpaceOnUse"><ellipse cx="6" cy="-446" rx="34" ry="40"/></clipPath>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff1c9" stop-opacity=".95"/><stop offset=".35" stop-color="#f4cf82" stop-opacity=".5"/><stop offset="1" stop-color="#f4cf82" stop-opacity="0"/></radialGradient>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10241f"/><stop offset=".5" stop-color="#2c5a49"/><stop offset=".85" stop-color="#c79a55"/><stop offset="1" stop-color="#e7c27c"/></linearGradient>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06110f"/><stop offset=".7" stop-color="#10241f"/><stop offset="1" stop-color="#1d3a30"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a7834f"/><stop offset="1" stop-color="#6e5434"/></linearGradient>
+    <linearGradient id="inside" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a2c1e"/><stop offset="1" stop-color="#1f1710"/></linearGradient>
+    <linearGradient id="skinG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9a77c"/><stop offset="1" stop-color="#b98157"/></linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f8a80"/><stop offset=".5" stop-color="#eae5da"/><stop offset="1" stop-color="#9d978b"/></linearGradient>
+    <linearGradient id="archShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1a17" stop-opacity=".0"/><stop offset=".75" stop-color="#0b1a17" stop-opacity="0"/><stop offset="1" stop-color="#0b1a17" stop-opacity=".55"/></linearGradient>
+  </defs>
+  <g id="archG" clip-path="url(#arch)"><g id="scene"></g><rect x="100" y="460" width="880" height="930" fill="url(#archShade)"/><rect id="dim" x="100" y="460" width="880" height="930" fill="#0b1a17" opacity="0"/></g>
+  <path id="archRim" d="M110 1380 L110 760 C110 600 330 480 540 470 C750 480 970 600 970 760 L970 1380 Z" fill="none" stroke="#e8c66a" stroke-width="5"/>
+  <path id="archRim2" d="M126 1366 L126 762 C126 612 340 498 540 488 C740 498 954 612 954 762 L954 1366 Z" fill="none" stroke="#e8c66a" stroke-width="1.5" opacity=".55"/>
+</svg>
+<div id="top"><span class="rule"></span><span id="toptxt"></span><span class="rule"></span></div>
+<div id="hook"></div>
+<div id="arcard" class="card"><div class="lbl">IN THE HADITH'S OWN WORDS</div><div class="ar"></div></div>
+<div id="vcard" class="card"><div class="ar"></div><div class="en"></div><div class="ref"></div></div>
+<div id="refcard"><div>SAHIH AL-BUKHARI 4886</div></div>
+<div id="cap"></div>
+<div id="logo"><div class="box"><img src="file:///home/claude/test-repo/samples/logo_draw/frames_800/059.png"></div><div style="font-family:Marcellus;letter-spacing:8px;color:#e8c66a;font-size:40px;margin-top:30px">THE HALAL ALGORITHM</div><div style="font-family:Marcellus;letter-spacing:4px;color:#f6efdc;font-size:32px;margin-top:40px;border:2px solid #e8c66a;display:inline-block;padding:14px 36px;border-radius:40px">+ FOLLOW</div></div>
+<div id="outq"></div>
+<div id="handle">@thehalalalgorithm</div>
+<div id="black"></div>
+<script>
+const D = __DATA__;
+const $ = (id) => document.getElementById(id);
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); };
+const ramp = (t, t0, d) => ease((t - t0) / d);
+const lerp = (a, b, k) => a + (b - a) * k;
+const C = D.cue;
+
+// ---------- figures (faceless, flat, profile facing right; feet at 0,0) ----------
+function BEARD(c) {
+  return `<path clip-path="url(#face)" d="M-20 -444 C-22 -418 -10 -398 10 -392 C26 -388 40 -396 43 -414 L41 -421 C34 -417 26 -419 20 -425 C12 -421 4 -424 -3 -434 C-9 -440 -14 -444 -20 -444 Z" fill="${c.beard}"/>`;
+}
+function HEAD(c) {
+  return `<ellipse cx="6" cy="-446" rx="33" ry="39" fill="${c.skin}" stroke="#2a1d12" stroke-opacity=".35" stroke-width="2.5"/>
+  ${BEARD(c)}
+  <path d="M-36 -458 C-38 -492 -8 -506 14 -502 C38 -498 46 -480 42 -458 C24 -466 -14 -468 -36 -458 Z" fill="${c.turban}"/>
+  <path d="M-34 -462 C-14 -470 22 -470 42 -460" stroke="${c.turbanShade}" stroke-width="6" fill="none" opacity=".7"/>
+  <path d="M-36 -474 C-44 -450 -46 -422 -42 -398 L-27 -400 C-30 -420 -29 -444 -22 -466 Z" fill="${c.turban}"/>`;
+}
+function man(c, arm, step = 0) {
+  const sh = [18, -372]; const [ex, ey, hx, hy] = arm; const lift = Math.sin(step * Math.PI) * 10;
+  return `<ellipse cx="0" cy="4" rx="78" ry="12" fill="#000" opacity=".18"/>
+  <ellipse cx="${-26 - lift}" cy="-6" rx="24" ry="9" fill="#3b2a1b"/><ellipse cx="${30 + lift}" cy="-6" rx="24" ry="9" fill="#3b2a1b"/>
+  <path d="M-44 -396 C-70 -300 -80 -120 -84 -8 L78 -8 C72 -130 66 -300 46 -396 C20 -414 -20 -414 -44 -396 Z" fill="${c.cloak}"/>
+  <path d="M-44 -396 C-70 -300 -80 -120 -84 -8 L-60 -8 C-58 -140 -50 -300 -30 -398 Z" fill="#000" opacity=".12"/>
+  <path d="M-8 -404 C-4 -420 22 -422 28 -404 Z" fill="${c.skin}"/>
+  ${HEAD(c)}
+  <path d="M${sh[0]} ${sh[1]} L${sh[0] + ex} ${sh[1] + ey} L${sh[0] + hx} ${sh[1] + hy}" stroke="${c.cloak}" stroke-width="36" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="${sh[0] + hx}" cy="${sh[1] + hy}" r="14" fill="${c.skin}"/>`;
+}
+function manSit(c, arm) {
+  const sh = [18, -262]; const [ex, ey, hx, hy] = arm;
+  return `<ellipse cx="10" cy="4" rx="120" ry="12" fill="#000" opacity=".2"/>
+  <path d="M-60 -286 C-80 -200 -96 -80 -100 -10 L120 -10 C126 -40 110 -66 70 -76 C60 -150 54 -220 44 -286 C20 -304 -36 -304 -60 -286 Z" fill="${c.cloak}"/>
+  <path d="M-100 -10 L120 -10 C122 -30 112 -50 86 -58 C40 -56 -40 -40 -100 -10 Z" fill="#000" opacity=".12"/>
+  <g transform="translate(0 110)">${HEAD(c)}</g>
+  <path d="M${sh[0]} ${sh[1]} L${sh[0] + ex} ${sh[1] + ey} L${sh[0] + hx} ${sh[1] + hy}" stroke="${c.cloak}" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="${sh[0] + hx}" cy="${sh[1] + hy}" r="13" fill="${c.skin}"/>`;
+}
+// a woman standing in profile facing right: long abaya and khimar, face not drawn (only a small skin oval in the khimar)
+function womanStand(c, step = 0) {
+  const sw = Math.sin(step * Math.PI * 2) * 8;
+  return `<ellipse cx="0" cy="4" rx="80" ry="12" fill="#000" opacity=".18"/>
+  <path d="M-46 -330 C-70 -240 -86 -120 ${-92 - sw} -6 L${84 + sw} -6 C78 -120 66 -240 46 -330 Z" fill="${c.dress}"/>
+  <path d="M-46 -330 C-70 -240 -86 -120 ${-92 - sw} -6 L${-66 - sw} -6 C-62 -130 -52 -250 -30 -332 Z" fill="#000" opacity=".14"/>
+  <path d="M-64 -340 C-70 -420 -34 -474 8 -476 C50 -476 74 -440 70 -392 C68 -350 56 -320 40 -300 C10 -290 -40 -296 -64 -340 Z" fill="${c.khimar}"/>
+  <path d="M16 -448 C34 -448 46 -432 46 -414 C46 -396 34 -382 18 -382 C6 -382 2 -396 2 -414 C2 -432 6 -448 16 -448 Z" fill="${c.skin}"/>
+  <path d="M-10 -466 C20 -478 60 -460 62 -418 C64 -392 54 -372 34 -362" stroke="${c.khimar}" stroke-width="16" fill="none"/>
+  <path d="M30 -260 C46 -220 54 -190 58 -170" stroke="${c.dress}" stroke-width="30" stroke-linecap="round" fill="none"/>
+  <circle cx="60" cy="-164" r="12" fill="${c.skin}"/>`;
+}
+function womanSit(c, talk = 0) {
+  return `<ellipse cx="10" cy="6" rx="130" ry="14" fill="#000" opacity=".22"/>
+  <path d="M-96 -6 C-104 -120 -78 -230 -30 -262 C10 -290 52 -270 66 -222 C80 -170 74 -110 120 -70 C140 -50 136 -8 120 -6 Z" fill="${c.dress}"/>
+  <path d="M-58 -232 C-64 -300 -40 -352 6 -356 C48 -358 72 -322 70 -278 C66 -244 40 -222 6 -222 C-26 -222 -50 -220 -58 -232 Z" fill="${c.khimar}"/>
+  <path d="M14 -330 C34 -330 48 -312 48 -292 C48 -272 34 -256 16 -256 C4 -256 -2 -270 -2 -292 C-2 -314 2 -330 14 -330 Z" fill="${c.skin}"/>
+  <path d="M-20 -350 C10 -364 56 -346 62 -300 C64 -270 52 -248 30 -238" stroke="${c.khimar}" stroke-width="16" fill="none"/>
+  <path d="M30 -170 C60 -150 84 ${-130 - talk * 30} 96 ${-116 - talk * 40}" stroke="${c.dress}" stroke-width="30" stroke-linecap="round" fill="none"/>
+  <circle cx="100" cy="${-112 - talk * 40}" r="12" fill="${c.skin}"/>`;
+}
+const IBN = { cloak: "#2f5546", skin: "#97683f", beard: "#2a1f15", turban: "#f1ead8", turbanShade: "#cfc3a6" };
+const UMMY = { dress: "#4b3a55", khimar: "#2e2436", skin: "#a87a52" };
+
+function nameTag(x, y, text, t, t0) {
+  const o = Math.min(ramp(t, t0 + 0.3, 0.35), 1 - ramp(t, t0 + 3.6, 0.4));
+  if (o <= 0) return "";
+  const w = text.length * 17 + 36;
+  return `<g opacity="${o}" transform="translate(${x} ${y - 10 * (1 - ramp(t, t0 + 0.3, 0.35))})">
+    <rect x="${-w / 2}" y="-26" width="${w}" height="44" rx="22" fill="#0b1a17" opacity=".78"/>
+    <text x="0" y="6" text-anchor="middle" class="nm" fill="#f2dc9c">${text}</text>
+    <path d="M-8 18 L0 28 L8 18 Z" fill="#0b1a17" opacity=".78"/></g>`;
+}
+// small gold arcs beside the head of whoever is speaking
+function talkMarks(x, y, dir, t, on) {
+  if (on <= 0) return "";
+  let s = "";
+  for (let i = 0; i < 3; i++) {
+    const p = ((t * 1.6 + i / 3) % 1);
+    s += `<path d="M${x + dir * (14 + i * 14)} ${y - 16 - i * 6} q${dir * 10} ${16 + i * 6} 0 ${32 + i * 12}" stroke="#e8c66a" stroke-width="4" fill="none" stroke-linecap="round" opacity="${on * (0.25 + 0.75 * (1 - p))}"/>`;
+  }
+  return s;
+}
+function lamp(x, y, t) {
+  const f = 1 + 0.05 * Math.sin(t * 9) + 0.03 * Math.sin(t * 23);
+  return `<circle cx="${x}" cy="${y - 40}" r="${170 * f}" fill="url(#glow)" opacity=".5"/>
+    <path d="M${x - 40} ${y} C${x - 40} ${y - 26} ${x + 40} ${y - 26} ${x + 50} ${y - 6} L${x + 70} ${y - 16} L${x + 50} ${y} Z" fill="#8a5a2c"/>
+    <path d="M${x + 62} ${y - 18} C${x + 52} ${y - 40} ${x + 66} ${y - 58} ${x + 70} ${y - 70} C${x + 76} ${y - 54} ${x + 84} ${y - 40} ${x + 72} ${y - 18} Z" fill="#ffd27a"/>`;
+}
+function room(t) {
+  return `<rect x="100" y="460" width="880" height="930" fill="#c4a274"/>
+    <path d="M100 460 L980 460 L980 640 C760 690 320 680 100 620 Z" fill="#9c7b4f" opacity=".35"/>
+    <rect x="640" y="640" width="190" height="250" rx="95" fill="#f2d79c"/>
+    <rect x="640" y="640" width="190" height="250" rx="95" fill="none" stroke="#7a5a36" stroke-width="16"/>
+    <rect x="100" y="1180" width="880" height="220" fill="#8c6a42"/>
+    <path d="M160 1220 L920 1220 L960 1330 L120 1330 Z" fill="#9a3f2c" opacity=".85"/>
+    <path d="M160 1220 L920 1220 L960 1330 L120 1330 Z" fill="none" stroke="#e8c66a" stroke-opacity=".35" stroke-width="4" stroke-dasharray="14 10"/>`;
+}
+function mushaf(x, y, s, open) {
+  return `<g transform="translate(${x} ${y}) scale(${s})">
+    <path d="M-70 0 L0 -40 L70 0 L60 8 L0 -28 L-60 8 Z" fill="#6e4f30"/>
+    <path d="M0 -40 C-30 -70 -80 -66 -110 -50 L-110 -10 C-80 -26 -30 -28 0 0 Z" fill="#f6efdc" opacity="${open}"/>
+    <path d="M0 -40 C30 -70 80 -66 110 -50 L110 -10 C80 -26 30 -28 0 0 Z" fill="#efe4c6" opacity="${open}"/>
+    ${[0, 1, 2, 3].map((i) => `<path d="M-96 ${-46 + i * 9} C-70 ${-58 + i * 9} -36 ${-58 + i * 9} -12 ${-44 + i * 9}" stroke="#b8935f" stroke-width="2" fill="none" opacity="${open}"/><path d="M12 ${-44 + i * 9} C36 ${-58 + i * 9} 70 ${-58 + i * 9} 96 ${-46 + i * 9}" stroke="#b8935f" stroke-width="2" fill="none" opacity="${open}"/>`).join("")}
+    <path d="M-30 -40 L30 -40 L22 -6 L-22 -6 Z" fill="#2f5546" opacity="${1 - open}"/></g>`;
+}
+
+// ---------- scenes (drawn in page coordinates, clipped to the arch) ----------
+// 1. hook: an eye and eyebrow close-up, tweezers come and pluck
+function sHook(t, k) {
+  const z = lerp(1.0, 1.08, ease(k));
+  const cyc = ((t - 0.8) % 2.2 + 2.2) % 2.2;
+  const inT = ramp(cyc, 0, 0.6), pull = ramp(cyc, 0.9, 0.35), out = ramp(cyc, 1.5, 0.6);
+  const tx = lerp(860, 600, inT) + lerp(0, 70, out), ty = lerp(720, 838, inT) - lerp(0, 70, pull) - lerp(0, 60, out);
+  const pinch = ramp(cyc, 0.65, 0.2) * (1 - ramp(cyc, 1.6, 0.2));
+  const hairs = []; for (let i = 0; i < 46; i++) { const x = 330 + i * 9.5, a = Math.sin(i * 1.7) * 6; const y = 880 - 70 * Math.sin((i / 45) * Math.PI) + (i / 45) * 18; hairs.push(`<path d="M${x} ${y + 16} l${14 + a} ${-26}" stroke="#3a2516" stroke-width="6" stroke-linecap="round"/>`); }
+  return `<g transform="translate(540 960) scale(${z}) translate(-540 -960)">
+    <rect x="100" y="460" width="880" height="930" fill="url(#skinG)"/>
+    <ellipse cx="540" cy="900" rx="520" ry="300" fill="#f0c69d" opacity=".25"/>
+    <path d="M300 900 C380 770 560 740 780 820 C700 800 560 790 420 850 C370 870 330 890 300 900 Z" fill="#4a2f1c"/>
+    ${hairs.join("")}
+    <path d="M290 1100 C380 1010 520 990 640 1010 C720 1024 780 1060 820 1100 C760 1170 640 1200 540 1196 C430 1192 340 1160 290 1100 Z" fill="#fbf6ee"/>
+    <circle cx="555" cy="1100" r="82" fill="#7a4a24"/><circle cx="555" cy="1100" r="70" fill="#9a5f2f"/><circle cx="555" cy="1100" r="36" fill="#1a110b"/>
+    <circle cx="580" cy="1076" r="14" fill="#fff" opacity=".85"/>
+    <path d="M290 1100 C380 1010 520 990 640 1010 C720 1024 780 1060 820 1100" stroke="#2a1a10" stroke-width="10" fill="none"/>
+    ${Array.from({ length: 22 }, (_, i) => { const u = i / 21; const x = 300 + u * 510, y = 1100 - 92 * Math.sin(u * Math.PI); const dx = (u - 0.35) * 46, L = 30 + 22 * Math.sin(u * Math.PI); return `<path d="M${x} ${y} q${dx * 0.3} ${-L * 0.7} ${dx} ${-L}" stroke="#2a1a10" stroke-width="4.5" fill="none" stroke-linecap="round"/>`; }).join("")}
+    <path d="M300 1110 C400 1190 680 1196 810 1108" stroke="#c98d63" stroke-width="5" fill="none" opacity=".6"/>
+    <g transform="translate(${tx} ${ty}) rotate(-38)">
+      <path d="M0 0 L${-8 + pinch * 6} 240 L14 240 L${8 - pinch * 2} 0 Z" fill="url(#steel)"/>
+      <path d="M${10 - pinch * 4} 0 L${26 - pinch * 6} 240 L40 236 L${20} 0 Z" fill="url(#steel)" opacity=".92"/>
+      <rect x="-2" y="230" width="44" height="40" rx="6" fill="#c9c3b6"/>
+      ${pull > 0 && out < 1 ? `<path d="M10 -2 l-6 -30" stroke="#3a2516" stroke-width="5" stroke-linecap="round" opacity="${1 - out}"/>` : ""}
+    </g></g>`;
+}
+// 2. Ibn Mas'ud teaching in a room
+function sTeach(t, k) {
+  const z = lerp(1.0, 1.06, ease(k));
+  const talk = 0.5 + 0.5 * Math.sin(t * 2.6);
+  return `<g transform="translate(540 1100) scale(${z}) translate(-540 -1100)">${room(t)}
+    <g transform="translate(360 1300) scale(.92)">${manSit(IBN, [40, lerp(70, 60, talk), 110, lerp(20, 6, talk)])}</g>
+    <g transform="translate(760 1310) scale(-.82 .82)">${manSit({ cloak: "#6b4a2e", skin: "#a87a52", beard: "#3a2a1c", turban: "#d9c497", turbanShade: "#b09b6c" }, [30, 90, 70, 150])}</g>
+    ${lamp(560, 1250, t)}
+    ${nameTag(372, 870, "Abdullah ibn Mas'ud", t, C.teach - 0.9)}</g>`;
+}
+// 3. the four things, one tile each
+function tile(i, t, on, hot) {
+  const pos = [[150, 520], [550, 520], [150, 930], [550, 930]][i];
+  const o = ramp(t, on, 0.4);
+  if (o <= 0) return "";
+  const s = 0.85 + 0.15 * o;
+  const body = [
+    // tattooing: a forearm with a pattern and a needle
+    `<rect x="0" y="0" width="380" height="380" rx="28" fill="#10241f"/>
+     <path d="M30 250 C110 214 250 200 350 214 L350 300 C250 296 120 310 30 330 Z" fill="#c48b5e"/>
+     <g stroke="#1d2b3a" stroke-width="5" fill="none" opacity="${ramp(t, on + 0.3, 0.8)}"><path d="M120 262 c20 -20 40 20 60 0 s40 20 60 0"/><circle cx="150" cy="286" r="12"/><circle cx="210" cy="280" r="9"/><path d="M110 296 l150 -14"/></g>
+     <g transform="translate(250 120) rotate(35)"><rect x="-14" y="-90" width="28" height="110" rx="10" fill="#3a3a44"/><path d="M-4 20 L4 20 L0 70 Z" fill="#cfcfd6"/></g>`,
+    // hair removed from the face: eyebrow and tweezers
+    `<rect x="0" y="0" width="380" height="380" rx="28" fill="#10241f"/>
+     <ellipse cx="190" cy="200" rx="170" ry="140" fill="#c48b5e"/>
+     <path d="M70 180 C130 120 230 110 320 150 C250 140 170 140 110 172 Z" fill="#3a2516"/>
+     <path d="M90 250 C150 214 240 214 300 250 C240 286 150 286 90 250 Z" fill="#fbf6ee"/><circle cx="195" cy="250" r="28" fill="#7a4a24"/><circle cx="195" cy="250" r="12" fill="#1a110b"/>
+     <g transform="translate(270 40) rotate(30)"><path d="M0 0 L-4 130 L6 130 L4 0 Z" fill="url(#steel)"/><path d="M8 0 L16 130 L24 128 L12 0 Z" fill="url(#steel)"/></g>`,
+    // spaces made between the teeth
+    `<rect x="0" y="0" width="380" height="380" rx="28" fill="#10241f"/>
+     <path d="M60 150 C120 110 260 110 320 150 L320 190 L60 190 Z" fill="#b5566a"/>
+     <path d="M98 160 L178 160 L174 290 C160 312 120 312 106 290 Z" fill="#fbf6ee"/>
+     <path d="M${202 + 18 * ramp(t, on + 0.4, 0.8)} 160 L${282 + 18 * ramp(t, on + 0.4, 0.8)} 160 L${278 + 18 * ramp(t, on + 0.4, 0.8)} 290 C${264 + 18 * ramp(t, on + 0.4, 0.8)} 312 ${224 + 18 * ramp(t, on + 0.4, 0.8)} 312 ${210 + 18 * ramp(t, on + 0.4, 0.8)} 290 Z" fill="#fbf6ee"/>
+     <rect x="186" y="60" width="16" height="150" rx="6" fill="#9a958a"/>`,
+    // to look more beautiful: a hand mirror
+    `<rect x="0" y="0" width="380" height="380" rx="28" fill="#10241f"/>
+     <rect x="176" y="230" width="28" height="120" rx="12" fill="#b8935f"/>
+     <ellipse cx="190" cy="160" rx="110" ry="130" fill="#b8935f"/><ellipse cx="190" cy="160" rx="92" ry="112" fill="#cfe3e0"/>
+     <path d="M130 110 L170 80 M130 150 L200 96" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".7"/>`,
+  ][i];
+  return `<g opacity="${o}" transform="translate(${pos[0] + 190} ${pos[1] + 190}) scale(${s}) translate(-190 -190)">${body}
+    <rect x="0" y="0" width="380" height="380" rx="28" fill="none" stroke="#e8c66a" stroke-width="${3 + 3 * hot}" opacity="${0.6 + 0.4 * hot}"/></g>`;
+}
+function sFour(t, k) {
+  const hot = ramp(t, C.change, 0.4) * (0.6 + 0.4 * Math.sin(t * 4));
+  return `<rect x="100" y="460" width="880" height="930" fill="#0e1f1b"/>
+    ${tile(0, t, C.tile0, hot)}${tile(1, t, C.tile1, hot)}${tile(2, t, C.tile2, hot)}${tile(3, t, C.tile3, hot)}`;
+}
+// 4. Umm Ya'qub walks to Ibn Mas'ud's house
+function street(t) {
+  return `<rect x="100" y="460" width="880" height="930" fill="url(#dusk)"/>
+    <circle cx="700" cy="1080" r="360" fill="url(#glow)" opacity=".7"/>
+    <g fill="#b9925f"><rect x="80" y="820" width="260" height="400"/><rect x="760" y="760" width="260" height="460"/></g>
+    <rect x="430" y="880" width="300" height="340" fill="#c7a271"/><rect x="420" y="866" width="320" height="18" fill="#a98656"/>
+    <path d="M540 1220 L540 1080 Q580 1040 620 1080 L620 1220 Z" fill="#3a2a1c"/>
+    <rect x="100" y="1210" width="880" height="190" fill="url(#ground)"/>`;
+}
+function sWalk(t, k) {
+  const w = ramp(t, C.walk0, C.walk1 - C.walk0);
+  const x = lerp(140, 470, w);
+  const step = w > 0 && w < 1 ? ((t - C.walk0) * 1.6) % 1 : 0;
+  return `${street(t)}<g transform="translate(${x} 1300) scale(.95)">${womanStand(UMMY, step)}</g>
+    ${nameTag(Math.max(250, x + 10), 790, "Umm Ya'qub", t, C.walk0)}`;
+}
+// 5. the conversation (Ibn Mas'ud left, Umm Ya'qub right)
+function sTalk(t, k) {
+  const sp = D.speak.find((s) => t >= s.t0 - 0.1 && t < s.t1 + 0.1);
+  const ibn = sp && sp.who === "ibn" ? 1 : 0, umm = sp && sp.who === "umm" ? 1 : 0;
+  const g = 0.5 + 0.5 * Math.sin(t * 2.4);
+  const book = ramp(t, C.book, 0.5) * (1 - ramp(t, C.bookOff, 0.5));
+  return `${room(t)}
+    <g transform="translate(300 1300) scale(.88)">${manSit(IBN, [40, lerp(70, 60, g * ibn), 110, lerp(20, 6, g * ibn)])}</g>
+    <g transform="translate(800 1300) scale(-.88 .88)">${womanSit(UMMY, umm * g)}</g>
+    ${talkMarks(340, 1300 - .88 * 340, 1, t, ibn)}${talkMarks(762, 1300 - .88 * 300, -1, t, umm)}
+    <g opacity="${book}">${mushaf(640, 1250, 1.1, 1)}<circle cx="640" cy="1220" r="90" fill="url(#glow)" opacity=".35"/></g>`;
+}
+// 6. the verse: an open mushaf glowing behind the card
+function sVerse(t, k) {
+  return `<rect x="100" y="460" width="880" height="930" fill="#0e1f1b"/>
+    <circle cx="540" cy="1250" r="${300 + 20 * Math.sin(t * 1.5)}" fill="url(#glow)" opacity=".22"/>
+    <g opacity=".35">${mushaf(540, 1400, 2.2, 1)}</g>`;
+}
+// 7. she goes to look; the door
+function sLook(t, k) {
+  const go = ramp(t, C.look0, 2.2), back = ramp(t, C.look1, 2.0);
+  const x = lerp(lerp(140, 500, go), 160, back);
+  const flip = back > 0.02 ? -1 : 1;
+  const step = (go > 0 && go < 1) || (back > 0 && back < 1) ? (t * 1.6) % 1 : 0;
+  return `${street(t)}<g transform="translate(${x} 1300) scale(${0.95 * flip} .95)">${womanStand(UMMY, step)}</g>`;
+}
+// 8. the last words: Ibn Mas'ud alone, lamp
+function sLast(t, k) {
+  const g = 0.5 + 0.5 * Math.sin(t * 2.4);
+  return `<g transform="translate(540 1100) scale(${lerp(1.0, 1.08, ease(k))}) translate(-540 -1100)">${room(t)}
+    <g transform="translate(420 1300) scale(.95)">${manSit(IBN, [40, lerp(70, 60, g), 110, lerp(20, 6, g)])}</g>${lamp(700, 1250, t)}</g>`;
+}
+// 9. hope: night sky
+function sHope(t, k) {
+  let st = ""; for (let i = 0; i < 70; i++) { const x = 110 + ((i * 137.5) % 860), y = 480 + ((i * 89.3) % 880); st += `<circle cx="${x}" cy="${y}" r="${1.5 + (i % 3)}" fill="#f6efdc" opacity="${0.3 + 0.5 * (0.5 + 0.5 * Math.sin(t * 2 + i))}"/>`; }
+  return `<rect x="100" y="460" width="880" height="930" fill="url(#night)"/>${st}
+    <circle cx="330" cy="620" r="34" fill="#f1e8c8"/><circle cx="344" cy="612" r="31" fill="#0a1714"/>
+    <circle cx="540" cy="1380" r="420" fill="url(#glow)" opacity=".18"/>`;
+}
+function sEmpty() { return `<rect x="100" y="460" width="880" height="930" fill="#0e1f1b"/>`; }
+const SC = { hook: sHook, teach: sTeach, ar: sTeach, four: sFour, walk: sWalk, talk: sTalk, verse: sVerse, look: sLook, last: sLast, hope: sHope, close: sEmpty };
+
+// ---------- text ----------
+function glowWord(el, t, w) {   // our word glow: soft gold -> gold, the word being read bright with a glow
+  const k1 = ramp(t, w.t0 - 0.15, 0.35), k2 = ramp(t, w.t0 - 0.15, 0.35) * (1 - ramp(t, w.t1 - 0.1, 0.7));
+  el.style.color = `rgba(${243 + 12 * k2},${192 + 51 * k2},${79 + 128 * k2},${0.32 + 0.68 * k1})`;
+  el.style.textShadow = k2 > 0.01 ? `0 0 ${28 * k2}px rgba(255,214,120,${0.8 * k2})` : "none";
+}
+function fillWords(box, words) {
+  if (box.dataset.n == words.length) return;
+  box.innerHTML = ""; box.dataset.n = words.length;
+  words.forEach((w, i) => { const s = document.createElement("span"); s.textContent = w.d; box.appendChild(s); if (i < words.length - 1) box.appendChild(document.createTextNode(" ")); });
+}
+function setWords(box, words, t) {
+  box.querySelectorAll("span").forEach((s, i) => { if (words[i]) glowWord(s, t, words[i]); });
+}
+function karaoke(el, words, t) {
+  const key = words.map((w) => w.d).join(" ");
+  if (el.dataset.key !== key) {
+    el.dataset.key = key; el.innerHTML = "";
+    words.forEach((w, i) => { const s = document.createElement("span");
+      if (w.d.includes("ﷺ")) { const [a, b] = w.d.split("ﷺ"); s.append(a); const g = document.createElement("b"); g.className = "saw"; g.textContent = "ﷺ"; s.append(g, b); } else s.textContent = w.d;
+      el.appendChild(s); if (i < words.length - 1) el.appendChild(document.createTextNode(" ")); });
+  }
+  el.querySelectorAll("span").forEach((s, i) => s.classList.toggle("on", t >= words[i].t0 && t < words[i].t1));
+}
+
+window.render = (t) => {
+  // scene
+  const sc = D.scenes.find((s) => t >= s.t0 && t < s.t1) || D.scenes[D.scenes.length - 1];
+  const nx = D.scenes[D.scenes.indexOf(sc) + 1];
+  const k = clamp((t - sc.t0) / (sc.t1 - sc.t0), 0, 1);
+  $("scene").innerHTML = SC[sc.id](t, k);
+  // a short dip to dark between scenes
+  let d = 0;
+  if (nx) d = Math.max(d, ramp(t, sc.t1 - 0.25, 0.25));
+  if (D.scenes.indexOf(sc) > 0) d = Math.max(d, 1 - ramp(t, sc.t0, 0.3));
+  // the cards dim the picture behind them
+  const arOn = Math.min(ramp(t, D.ar.t0 - 0.4, 0.4), 1 - ramp(t, D.ar.t1 + 0.4, 0.4));
+  const vOn = D.verses.map((v) => Math.min(ramp(t, v.show0, 0.45), 1 - ramp(t, v.show1, 0.45)));
+  $("dim").setAttribute("opacity", Math.max(d, 0.72 * arOn, 0.55 * Math.max(...vOn)));
+  // top label
+  const tl = D.labels.find((l) => t >= l.t0 && t < l.t1);
+  $("toptxt").textContent = tl ? tl.text : "";
+  // hook / our lines at the top
+  const ours = D.ours.find((o) => t >= o.show0 && t < o.show1);
+  const h = $("hook");
+  if (ours) { karaoke(h, ours.words, t); h.style.opacity = Math.min(ramp(t, ours.show0, 0.3), 1 - ramp(t, ours.show1 - 0.3, 0.3)); } else h.style.opacity = 0;
+  // Arabic of the hadith
+  const ac = $("arcard"); ac.style.opacity = arOn;
+  if (arOn > 0) { const box = ac.querySelector(".ar"); fillWords(box, D.ar.words); setWords(box, D.ar.words, t); }
+  // verse cards
+  const vc = $("vcard"); let vi = vOn.findIndex((x) => x > 0);
+  vc.style.opacity = vi >= 0 ? vOn[vi] : 0;
+  if (vi >= 0) {
+    const v = D.verses[vi], box = vc.querySelector(".ar");
+    if (vc.dataset.v != vi) { vc.dataset.v = vi; box.dataset.n = ""; vc.querySelector(".en").textContent = v.en; vc.querySelector(".ref").textContent = v.ref;
+      box.style.fontSize = v.small ? "54px" : "64px"; vc.querySelector(".en").style.fontSize = v.small ? "38px" : "40px"; vc.style.top = v.small ? "640px" : "670px"; }
+    fillWords(box, v.words); setWords(box, v.words, t);
+    vc.querySelector(".en").style.opacity = ramp(t, v.en0, 0.6);
+  }
+  // hadith captions
+  const ch = D.chunks.find((c) => t >= c.start && t < c.end);
+  const cap = $("cap");
+  if (ch) { karaoke(cap, ch.words, t); cap.style.opacity = Math.min(ramp(t, ch.start, 0.12), 1 - ramp(t, ch.end - 0.1, 0.1)); } else cap.style.opacity = 0;
+  // reference at the end of the hadith
+  $("refcard").style.opacity = Math.min(ramp(t, C.ref0, 0.5), 1 - ramp(t, C.ref1, 0.5));
+  // closing
+  const cl = ramp(t, C.close, 0.6);
+  $("logo").style.opacity = cl; $("outq").style.opacity = 0;
+  ["archG", "archRim", "archRim2"].forEach((id) => $(id).setAttribute("opacity", 1 - cl));
+  $("black").style.opacity = 1 - ramp(t, 0, 0.35);
+};
+window.ready = document.fonts.ready.then(() => true);
+</script>
+</body></html>

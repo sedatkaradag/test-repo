@@ -1,0 +1,162 @@
+{
+ "source": "hadith:bukhari:4886",
+ "lines": [
+  {
+   "id": "hook1",
+   "kind": "ours",
+   "d": "Is plucking your eyebrows haram?",
+   "s": "Is plucking your eyebrows haram?"
+  },
+  {
+   "id": "hook2",
+   "kind": "ours",
+   "d": "Before you answer, listen to this hadith.",
+   "s": "Before you answer, listen to this hadith."
+  },
+  {
+   "id": "h00",
+   "kind": "hadith",
+   "d": "Narrated Alqama:`Abdullah (bin Masud) said,",
+   "s": "Narrated Alkama: Abdool-lah ibn Masood said:"
+  },
+  {
+   "id": "ar",
+   "kind": "hadith_ar",
+   "d": "لَعَنَ اللَّهُ الْوَاشِمَاتِ وَالْمُوتَشِمَاتِ وَالْمُتَنَمِّصَاتِ وَالْمُتَفَلِّجَاتِ لِلْحُسْنِ الْمُغَيِّرَاتِ خَلْقَ اللَّهِ",
+   "s": "لَعَنَ اللَّهُ الْوَاشِمَاتِ وَالْمُوتَشِمَاتِ وَالْمُتَنَمِّصَاتِ وَالْمُتَفَلِّجَاتِ لِلْحُسْنِ الْمُغَيِّرَاتِ خَلْقَ اللَّهِ"
+  },
+  {
+   "id": "h01",
+   "kind": "hadith",
+   "d": "\"Allah curses those ladies who practice tattooing and those who get themselves tattooed,",
+   "s": "Allah curses those ladies who practice tattooing and those who get themselves tattooed,"
+  },
+  {
+   "id": "h02",
+   "kind": "hadith",
+   "d": "and those ladies who remove the hair from their faces",
+   "s": "and those ladies who remove the hair from their faces"
+  },
+  {
+   "id": "h03",
+   "kind": "hadith",
+   "d": "and those who make artificial spaces between their teeth in order to look more beautiful",
+   "s": "and those who make artificial spaces between their teeth in order to look more beautiful"
+  },
+  {
+   "id": "h04",
+   "kind": "hadith",
+   "d": "whereby they change Allah's creation.\"",
+   "s": "whereby they change Allah's creation."
+  },
+  {
+   "id": "h05",
+   "kind": "hadith",
+   "d": "His saying reached a lady from Bani Asad called Um Yaqub",
+   "s": "His saying reached a lady from Banee Asad called Umm Yaa-qoob"
+  },
+  {
+   "id": "h06",
+   "kind": "hadith",
+   "d": "who came (to `Abdullah) and said, \"I have come to know that you have cursed such-and-such (ladies)?\"",
+   "s": "who came to Abdool-lah and said, I have come to know that you have cursed such and such ladies?"
+  },
+  {
+   "id": "h07",
+   "kind": "hadith",
+   "d": "He replied, \"Why should I not curse these whom Allah's Messenger (ﷺ) has cursed",
+   "s": "He replied, Why should I not curse these whom Allah's Messenger, peace be upon him, has cursed"
+  },
+  {
+   "id": "h08",
+   "kind": "hadith",
+   "d": "and who are (cursed) in Allah's Book!\"",
+   "s": "and who are cursed in Allah's Book!"
+  },
+  {
+   "id": "h09",
+   "kind": "hadith",
+   "d": "Um Yaqub said, \"I have read the whole Qur'an, but I did not find in it what you say.\"",
+   "s": "Umm Yaa-qoob said, I have read the whole Quran, but I did not find in it what you say."
+  },
+  {
+   "id": "h10",
+   "kind": "hadith",
+   "d": "He said, \"Verily, if you have read it (i.e. the Qur'an), you have found it.",
+   "s": "He said, Verily, if you have read it, that is, the Quran, you have found it."
+  },
+  {
+   "id": "h11",
+   "kind": "hadith",
+   "d": "Didn't you read:",
+   "s": "Didn't you read:"
+  },
+  {
+   "id": "verse_59_7",
+   "kind": "recite",
+   "entry": "quran:59:7",
+   "words": [
+    23,
+    31
+   ],
+   "d": "'And whatsoever the Apostle gives you take it and whatsoever he forbids you, you abstain (from it). (59.7)"
+  },
+  {
+   "id": "h13",
+   "kind": "hadith",
+   "d": "She replied, \"Yes, I did,\"",
+   "s": "She replied, Yes, I did,"
+  },
+  {
+   "id": "h14",
+   "kind": "hadith",
+   "d": "He said, \"Verily, Allah's Messenger (ﷺ) forbade such things.\"",
+   "s": "He said, Verily, Allah's Messenger, peace be upon him, forbade such things."
+  },
+  {
+   "id": "h15",
+   "kind": "hadith",
+   "d": "\"She said, \"But I see your wife doing these things?\"",
+   "s": "She said, But I see your wife doing these things?"
+  },
+  {
+   "id": "h16",
+   "kind": "hadith",
+   "d": "He said, \"Go and watch her.\"",
+   "s": "He said, Go and watch her."
+  },
+  {
+   "id": "h17",
+   "kind": "hadith",
+   "d": "She went and watched her but could not see anything in support of her statement.",
+   "s": "She went and watched her but could not see anything in support of her statement."
+  },
+  {
+   "id": "h18",
+   "kind": "hadith",
+   "d": "On that he said, \"If my wife was as you thought, I would not keep her in my company.\"",
+   "s": "On that he said, If my wife was as you thought, I would not keep her in my company."
+  },
+  {
+   "id": "out1",
+   "kind": "ours",
+   "d": "Already done it? Allah says:",
+   "s": "Already done it? Allah says:"
+  },
+  {
+   "id": "verse_39_53",
+   "kind": "recite",
+   "entry": "quran:39:53",
+   "words": [
+    0,
+    20
+   ]
+  },
+  {
+   "id": "out2",
+   "kind": "ours",
+   "d": "Send this to someone you love.",
+   "s": "Send this to someone you love."
+  }
+ ]
+}
