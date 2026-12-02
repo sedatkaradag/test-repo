@@ -1,0 +1,6 @@
+[
+ {"level": "MEDIUM", "entry": "quran:2:153", "verses": ["002153"], "options": [["Al-Baqarah", "البقرة"], ["Aal-i-Imraan", "آل عمران"], ["An-Nisa", "النساء"], ["Al-Ma'idah", "المائدة"]], "answer": 0},
+ {"level": "EASY", "entry": "quran:113:4-5", "verses": ["113004", "113005"], "options": [["An-Nas", "الناس"], ["Al-Ikhlas", "الإخلاص"], ["Al-Falaq", "الفلق"], ["Al-Masad", "المسد"]], "answer": 2},
+ {"level": "MEDIUM", "entry": "quran:40:44", "verses": ["040044"], "options": [["Az-Zumar", "الزمر"], ["Ghafir", "غافر"], ["Fussilat", "فصلت"], ["Ash-Shura", "الشورى"]], "answer": 1},
+ {"level": "HARD", "entry": "quran:65:3", "verses": ["065003"], "options": [["At-Tahrim", "التحريم"], ["Al-Mulk", "الملك"], ["Al-Jumu'ah", "الجمعة"], ["At-Talaq", "الطلاق"]], "answer": 3}
+]

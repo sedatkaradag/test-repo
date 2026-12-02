@@ -1,0 +1,6 @@
+[
+ {"level": "MEDIUM", "entry": "quran:3:139", "verses": ["003139"], "options": [["Al-Anfal", "الأنفال"], ["At-Tawbah", "التوبة"], ["Aal-i-Imraan", "آل عمران"], ["Al-Ahzab", "الأحزاب"]], "answer": 2},
+ {"level": "EASY", "entry": "quran:94:7-8", "verses": ["094007", "094008"], "options": [["Ash-Sharh", "الشرح"], ["Ad-Duha", "الضحى"], ["Al-'Asr", "العصر"], ["At-Tin", "التين"]], "answer": 0},
+ {"level": "MEDIUM", "entry": "quran:16:128", "verses": ["016128"], "options": [["Al-Isra", "الإسراء"], ["Ibrahim", "إبراهيم"], ["Al-Kahf", "الكهف"], ["An-Nahl", "النحل"]], "answer": 3},
+ {"level": "HARD", "entry": "quran:64:11", "verses": ["064011"], "options": [["Al-Hadid", "الحديد"], ["At-Taghabun", "التغابن"], ["Al-Hashr", "الحشر"], ["As-Saff", "الصف"]], "answer": 1}
+]

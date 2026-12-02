@@ -1,0 +1,6 @@
+[
+ {"level": "MEDIUM", "entry": "quran:7:56", "verses": ["007056"], "options": [["Al-An'am", "الأنعام"], ["Al-A'raf", "الأعراف"], ["Yunus", "يونس"], ["Hud", "هود"]], "answer": 1},
+ {"level": "EASY", "entry": "quran:100:6", "verses": ["100006"], "options": [["Al-Qari'ah", "القارعة"], ["Az-Zalzalah", "الزلزلة"], ["Al-'Adiyat", "العاديات"], ["Al-Humazah", "الهمزة"]], "answer": 2},
+ {"level": "MEDIUM", "entry": "quran:50:16", "verses": ["050016"], "options": [["Qaf", "ق"], ["Adh-Dhariyat", "الذاريات"], ["At-Tur", "الطور"], ["Al-Hujurat", "الحجرات"]], "answer": 0},
+ {"level": "HARD", "entry": "quran:59:22", "verses": ["059022"], "options": [["Al-Hadid", "الحديد"], ["Al-Mujadila", "المجادلة"], ["Al-Mumtahanah", "الممتحنة"], ["Al-Hashr", "الحشر"]], "answer": 3}
+]

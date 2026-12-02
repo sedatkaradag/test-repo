@@ -1,0 +1,6 @@
+[
+ {"level": "MEDIUM", "entry": "quran:4:28", "verses": ["004028"], "options": [["Al-Ma'idah", "المائدة"], ["Al-Baqarah", "البقرة"], ["An-Nisa", "النساء"], ["Al-An'am", "الأنعام"]], "answer": 2},
+ {"level": "EASY", "entry": "quran:101:4-5", "verses": ["101004", "101005"], "options": [["Al-Qari'ah", "القارعة"], ["At-Takathur", "التكاثر"], ["Al-'Adiyat", "العاديات"], ["Az-Zalzalah", "الزلزلة"]], "answer": 0},
+ {"level": "MEDIUM", "entry": "quran:30:60", "verses": ["030060"], "options": [["Luqman", "لقمان"], ["Ar-Rum", "الروم"], ["Al-Ankabut", "العنكبوت"], ["As-Sajdah", "السجدة"]], "answer": 1},
+ {"level": "HARD", "entry": "quran:47:7", "verses": ["047007"], "options": [["Al-Fath", "الفتح"], ["Al-Ahqaf", "الأحقاف"], ["Al-Hujurat", "الحجرات"], ["Muhammad", "محمد"]], "answer": 3}
+]
