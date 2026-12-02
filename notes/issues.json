@@ -247,5 +247,15 @@
     "source": "owner",
     "status": "open",
     "opened_at": "2026-11-19T22:47:10Z"
+  },
+  {
+    "id": "S-022",
+    "kind": "code",
+    "title": "Kart ve Reels, soru cümlesi olan ayet aralığını nokta ile bitiriyor",
+    "detail": "94:1-4 (Have We not reassured your heart...) kaynakta son işaretsiz bir soru; render.py ve reels.py sonuna '?' yerine '.' koyuyor. Denetçi reddetti, slot 4:32 ile dolduruldu. Öneri: bitiş noktalaması için soru algılaması (Have We not / Did ... başlangıçları) eklensin.",
+    "ref": "quran:94:1-4",
+    "source": "Günlük içerik, 2026-12-02",
+    "status": "open",
+    "opened_at": "2026-12-02T05:48:03Z"
   }
 ]

@@ -1,0 +1,107 @@
+{
+  "entry_id": "quran:21:35",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Anbiyaa 21:35",
+  "slot": "2026-12-03_reel-eu",
+  "publish_at": "2026-12-03T17:57:02Z",
+  "local_slot": "2026-12-03 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-03_reel-eu.jpg",
+  "video": "queue/2026-12-03_reel-eu.mp4",
+  "cover": "queue/2026-12-03_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Not only the hard days are a test\n\nAllah tells us that every soul will taste death, and that He tests us with both the bad and the good. Then we all return to Him.\n\nSurah Al-Anbiyaa 21:35\n\nWhich blessing in your life could also be your test?\n\n#lifeisatest #surahanbiya #trials #muslimreminder\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "Every soul will taste death; We test you with bad and good as a trial, then to Us you will all be returned (Surah Al-Anbiyaa 21:35)",
+  "theme": "life is a test / tested with bad and good",
+  "review": "Independent reviewer approved: Arabic and marks checked on card and Reel, English and reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:21:35",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Not only the hard days are a test",
+    "hook_lines": [
+      "Not only the hard days are a",
+      "test"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "021035",
+        "lines": [
+          "كُلُّ نَفۡسٖ ذَآئِقَةُ ٱلۡمَوۡتِۗ وَنَبۡلُوكُم بِٱلشَّرِّ",
+          "وَٱلۡخَيۡرِ فِتۡنَةٗۖ وَإِلَيۡنَا تُرۡجَعُونَ ٣٥"
+        ],
+        "y": 672.4,
+        "meal": [
+          "Every soul will taste death; We test you with bad",
+          "and good as a trial, then to Us you will all be",
+          "returned."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1014.4,
+    "full": "Every soul will taste death; We test you with bad and good as a trial, then to Us you will all be returned.",
+    "full_lines": [
+      "Every soul will taste death; We test you with bad",
+      "and good as a trial, then to Us you will all be",
+      "returned."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Anbiyaa 21:35",
+    "ref_y": 1227.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Which blessing in your life could also be your test?",
+    "cta_lines": [
+      "Which blessing in your life could also be your",
+      "test?"
+    ],
+    "cta_size": 48,
+    "line_y": 1285.4,
+    "handle_y": 1431.4,
+    "handle_size": 27
+  },
+  "layout_hash": "947e57f3235b0de5dbfa8a7e",
+  "created_at": "2026-12-02T05:45:28+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "021035"
+    ],
+    "done": false
+  }
+}

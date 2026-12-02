@@ -1,0 +1,131 @@
+{
+  "entry_id": "quran:4:32",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah An-Nisaa 4:32",
+  "slot": "2026-12-03_reel-eu-am",
+  "publish_at": "2026-12-03T07:19:32Z",
+  "local_slot": "2026-12-03 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-03_reel-eu-am.jpg",
+  "video": "queue/2026-12-03_reel-eu-am.mp4",
+  "cover": "queue/2026-12-03_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Scrolling through other people's blessings this morning?\n\nAllah tells us not to long for what He has given some people over others. Men and women each have the reward of their own deeds, and He tells us to ask Him for His bounty.\n\nSurah An-Nisaa 4:32\n\nAsk Allah for His bounty before you check anyone else's feed today.\n\n#comparison #envy #surahnisa #muslimmindset\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "Do not wish for what Allah has bestowed upon some of you over others. Men will have the reward of their deeds and women will have the reward of their deeds. And ask Allah for His bounty. Indeed, Allah is All-Knowing of everything (Surah An-Nisaa 4:32)",
+  "theme": "comparison and envy / ask Allah for His bounty (Thursday)",
+  "review": "Independent reviewer approved (round 2): Arabic and marks checked on card and Reel, English and reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:4:32",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Scrolling through other people's blessings this morning?",
+    "hook_lines": [
+      "Scrolling through other",
+      "people's blessings this",
+      "morning?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 54,
+    "verses": [
+      {
+        "ayah": "004032",
+        "lines": [
+          "وَلَا تَتَمَنَّوۡاْ مَا فَضَّلَ ٱللَّهُ بِهِۦ بَعۡضَكُمۡ عَلَىٰ بَعۡضٖۚ لِّلرِّجَالِ",
+          "نَصِيبٞ مِّمَّا ٱكۡتَسَبُواْۖ وَلِلنِّسَآءِ نَصِيبٞ مِّمَّا ٱكۡتَسَبۡنَۚ",
+          "وَسۡـَٔلُواْ ٱللَّهَ مِن فَضۡلِهِۦٓۚ إِنَّ ٱللَّهَ كَانَ بِكُلِّ شَيۡءٍ عَلِيمٗا ٣٢"
+        ],
+        "y": 754.6,
+        "meal": [
+          "Do not wish for what Allah has bestowed upon some of you over",
+          "others. Men will have the reward of their deeds and women will",
+          "have the reward of their deeds. And ask Allah for His bounty.",
+          "Indeed, Allah is All-Knowing of everything."
+        ]
+      }
+    ],
+    "meal_size": 34,
+    "meal_y": 1099.6,
+    "full": "Do not wish for what Allah has bestowed upon some of you over others. Men will have the reward of their deeds and women will have the reward of their deeds. And ask Allah for His bounty. Indeed, Allah is All-Knowing of everything.",
+    "full_lines": [
+      "Do not wish for what Allah has bestowed upon some of you over",
+      "others. Men will have the reward of their deeds and women will",
+      "have the reward of their deeds. And ask Allah for His bounty.",
+      "Indeed, Allah is All-Knowing of everything."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah An-Nisaa 4:32",
+    "ref_y": 1307.6,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Ask Allah for His bounty before you check anyone else's feed today.",
+    "cta_lines": [
+      "Ask Allah for His bounty before you check anyone else's feed",
+      "today."
+    ],
+    "cta_size": 36,
+    "line_y": 1365.6,
+    "handle_y": 1477.6,
+    "handle_size": 27
+  },
+  "layout_hash": "ad888385587ca86a73dbdd17",
+  "created_at": "2026-12-02T05:48:03+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "004032"
+    ],
+    "done": false
+  }
+}

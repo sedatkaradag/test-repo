@@ -1,0 +1,128 @@
+{
+  "entry_id": "quran:48:4",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Fath 48:4",
+  "slot": "2026-12-03_reel-pk",
+  "publish_at": "2026-12-03T15:30:46Z",
+  "local_slot": "2026-12-03 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-03_reel-pk.jpg",
+  "video": "queue/2026-12-03_reel-pk.mp4",
+  "cover": "queue/2026-12-03_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "For the nights your heart won't settle\n\nTranquility is something Allah sends down into the hearts of the believers, and with it their faith grows. When your mind is restless, ask Him for it.\n\nSurah Al-Fath 48:4\n\nSave this for the night your thoughts won't stop racing.\n\n#tranquility #anxiety #surahfath #sakinah\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "It is He Who sent down tranquility into the hearts of the believers so that they may increase in faith along with their faith. To Allah belong the soldiers of the heavens and earth. And Allah is All-Knowing, All-Wise (Surah Al-Fath 48:4)",
+  "theme": "anxiety / tranquility sent down into hearts",
+  "review": "Independent reviewer approved: Arabic and marks checked on card and Reel, English and reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:48:4",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "For the nights your heart won't settle",
+    "hook_lines": [
+      "For the nights your heart",
+      "won't settle"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "048004",
+        "lines": [
+          "هُوَ ٱلَّذِيٓ أَنزَلَ ٱلسَّكِينَةَ فِي قُلُوبِ ٱلۡمُؤۡمِنِينَ",
+          "لِيَزۡدَادُوٓاْ إِيمَٰنٗا مَّعَ إِيمَٰنِهِمۡۗ وَلِلَّهِ جُنُودُ ٱلسَّمَٰوَٰتِ",
+          "وَٱلۡأَرۡضِۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمٗا ٤"
+        ],
+        "y": 598.0,
+        "meal": [
+          "It is He Who sent down tranquility into the",
+          "hearts of the believers so that they may increase",
+          "in faith along with their faith. To Allah belong",
+          "the soldiers of the heavens and earth. And Allah",
+          "is All-Knowing, All-Wise."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1000.0,
+    "full": "It is He Who sent down tranquility into the hearts of the believers so that they may increase in faith along with their faith. To Allah belong the soldiers of the heavens and earth. And Allah is All-Knowing, All-Wise.",
+    "full_lines": [
+      "It is He Who sent down tranquility into the",
+      "hearts of the believers so that they may increase",
+      "in faith along with their faith. To Allah belong",
+      "the soldiers of the heavens and earth. And Allah",
+      "is All-Knowing, All-Wise."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Fath 48:4",
+    "ref_y": 1339.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Save this for the night your thoughts won't stop racing.",
+    "cta_lines": [
+      "Save this for the night your thoughts won't",
+      "stop racing."
+    ],
+    "cta_size": 48,
+    "line_y": 1397.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "d67e00d9bb5919ac2e534933",
+  "created_at": "2026-12-02T05:45:05+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "048004"
+    ],
+    "done": false
+  }
+}
