@@ -1,0 +1,6 @@
+[
+ {"level": "MEDIUM", "entry": "quran:51:56", "verses": ["051056"], "options": [["Qaf", "ق"], ["At-Tur", "الطور"], ["Adh-Dhariyat", "الذاريات"], ["Al-Hujurat", "الحجرات"]], "answer": 2},
+ {"level": "EASY", "entry": "quran:99:4-5", "verses": ["099004", "099005"], "options": [["Az-Zalzalah", "الزلزلة"], ["Al-'Adiyat", "العاديات"], ["Al-Bayyinah", "البينة"], ["Al-Qari'ah", "القارعة"]], "answer": 0},
+ {"level": "MEDIUM", "entry": "quran:9:51", "verses": ["009051"], "options": [["Al-Anfal", "الأنفال"], ["At-Tawbah", "التوبة"], ["Yunus", "يونس"], ["Al-A'raf", "الأعراف"]], "answer": 1},
+ {"level": "HARD", "entry": "quran:63:9", "verses": ["063009"], "options": [["Al-Jumu'ah", "الجمعة"], ["As-Saff", "الصف"], ["At-Taghabun", "التغابن"], ["Al-Munafiqun", "المنافقون"]], "answer": 3}
+]

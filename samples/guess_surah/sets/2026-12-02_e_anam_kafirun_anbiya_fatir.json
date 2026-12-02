@@ -1,0 +1,6 @@
+[
+ {"level": "MEDIUM", "entry": "quran:6:162", "verses": ["006162"], "options": [["Al-A'raf", "الأعراف"], ["Al-Ma'idah", "المائدة"], ["Al-An'am", "الأنعام"], ["Yunus", "يونس"]], "answer": 2},
+ {"level": "EASY", "entry": "quran:109:2-3", "verses": ["109002", "109003"], "options": [["Al-Kafirun", "الكافرون"], ["Al-Ikhlas", "الإخلاص"], ["Al-Kawthar", "الكوثر"], ["Al-Ma'un", "الماعون"]], "answer": 0},
+ {"level": "MEDIUM", "entry": "quran:21:35", "verses": ["021035"], "options": [["Taha", "طه"], ["Al-Anbiya", "الأنبياء"], ["Al-Hajj", "الحج"], ["Maryam", "مريم"]], "answer": 1},
+ {"level": "HARD", "entry": "quran:35:15", "verses": ["035015"], "options": [["Saba", "سبأ"], ["Ya-Sin", "يس"], ["As-Saffat", "الصافات"], ["Fatir", "فاطر"]], "answer": 3}
+]

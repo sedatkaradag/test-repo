@@ -1,0 +1,6 @@
+[
+ {"level": "MEDIUM", "entry": "quran:55:26-27", "verses": ["055026", "055027"], "options": [["Al-Qamar", "القمر"], ["Ar-Rahman", "الرحمن"], ["Al-Waqi'ah", "الواقعة"], ["Al-Hadid", "الحديد"]], "answer": 1},
+ {"level": "EASY", "entry": "quran:93:4-5", "verses": ["093004", "093005"], "options": [["Ash-Sharh", "الشرح"], ["Al-Layl", "الليل"], ["Ad-Duha", "الضحى"], ["Al-'Alaq", "العلق"]], "answer": 2},
+ {"level": "MEDIUM", "entry": "quran:15:9", "verses": ["015009"], "options": [["Al-Hijr", "الحجر"], ["Ibrahim", "إبراهيم"], ["An-Nahl", "النحل"], ["Ar-Ra'd", "الرعد"]], "answer": 0},
+ {"level": "HARD", "entry": "quran:33:41-42", "verses": ["033041", "033042"], "options": [["Saba", "سبأ"], ["As-Sajdah", "السجدة"], ["Luqman", "لقمان"], ["Al-Ahzab", "الأحزاب"]], "answer": 3}
+]

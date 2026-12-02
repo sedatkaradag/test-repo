@@ -1,0 +1,6 @@
+[
+ {"level": "MEDIUM", "entry": "quran:10:62", "verses": ["010062"], "options": [["Hud", "هود"], ["Yunus", "يونس"], ["Yusuf", "يوسف"], ["Ar-Ra'd", "الرعد"]], "answer": 1},
+ {"level": "EASY", "entry": "quran:110:2", "verses": ["110002"], "options": [["An-Nas", "الناس"], ["Al-Fil", "الفيل"], ["An-Nasr", "النصر"], ["Quraysh", "قريش"]], "answer": 2},
+ {"level": "MEDIUM", "entry": "quran:31:17", "verses": ["031017"], "options": [["Luqman", "لقمان"], ["Ar-Rum", "الروم"], ["As-Sajdah", "السجدة"], ["Al-Ahzab", "الأحزاب"]], "answer": 0},
+ {"level": "HARD", "entry": "quran:53:39", "verses": ["053039"], "options": [["Al-Qamar", "القمر"], ["At-Tur", "الطور"], ["Al-Waqi'ah", "الواقعة"], ["An-Najm", "النجم"]], "answer": 3}
+]
