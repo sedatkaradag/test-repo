@@ -17,7 +17,7 @@
   "review": "approve r2 (r1 82:6-8 rejected: source question ends with full stop): Arabic, English, reference, Reel frame and caption checked",
   "flags": [],
   "integrity": "passed",
-  "status": "ready",
+  "status": "publishing",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
