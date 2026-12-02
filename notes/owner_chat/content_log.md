@@ -25,6 +25,9 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 - 2 Ara, Alafasy: Al-Baqarah 2:153 · Al-Falaq 113:4-5 · Ghafir 40:44 · At-Talaq 65:3
 - Denenip kullanılmayan: Az-Zumar 39:53 (okuma uzun, video 111 sn oldu; yerine 54:17). Kullanılabilir.
 
+**Finish the Ayah**
+- 2 Ara, Alafasy: Al-Hashr 59:18 · Al-Baqarah 2:156 · Aal-i-Imraan 3:200 · Al-Baqarah 2:32 — paylaşıldı.
+
 **Trivia (Qur'an Quiz)**
 - 7 Kas, Alafasy: 37:142 (balina / Yunus) · 21:69 (ateş / İbrahim) · 97:3 (Kadir gecesi)
 - 8 Kas, Alafasy: 20:20 (asa / Musa) · 19:25 (hurma / Meryem) · 50:38 (altı gün)
@@ -97,6 +100,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 | 2026-11-30 16:30 | 3D animasyon · İngilizce TTS anlatım (88,1 sn) | Zemzem kuyusu (3D kesit) · ayet yok | Why has Zamzam never run dry? | — | — | — | — | — | — | — | — |
 | 2026-12-01 18:53 | 3D animasyon · İngilizce TTS anlatım · tilavet (126,3 sn) | Kâbe'nin içi (3D tur) · 3:96, Buhârî 505 · Yasser Al-Dosari | What's inside the Kaaba? | — | — | — | — | — | — | — | — |
 | 2026-12-02 12:25 | Guess the Surah (98,1 sn) | 2:153, 113:4-5, 40:44, 65:3 · Alafasy | Can you name all 4 Surahs? The last one is hard. | — | — | — | — | — | — | — | — |
+| 2026-12-02 16:59 | Finish the Ayah (109,7 sn) | 59:18, 2:156, 3:200, 2:32 · Alafasy | Can you finish all 4 ayahs? The last one is hard. | — | — | — | — | — | — | — | — |
 
 İlk iki quiz için uygulama içi ek istatistikler (tutma eğrisi, kaynak, takip) `notes/strategy.md` →
 "Elle yapılan testler" bölümünde.
@@ -172,6 +176,22 @@ Half asleep at Fajr. Buried in work at Dhuhr. Worn out at Isha. Pray anyway.
 Salah is not kept for the days you feel ready; it is for every mood and every day, all five times. Narrated ‘Imran bin Husain: I had piles, so I asked the Prophet (ﷺ) about the prayer. He said, “Pray while standing and if you can’t, pray while sitting and if you cannot do even that, then pray Lying on your side.” (Sahih al-Bukhari 1117)
 
 #salah #prayanyway #fiveprayers #islamicreminder #sunnah
+```
+
+**Finish the Ayah, 2 Aralık** (sahibinin panelde onayladığı caption)
+```
+Can you finish all 4 ayahs? The last one is hard.
+
+Listen to the start of the verse, pick how it ends before the timer runs out, then hear the rest.
+
+Comment your score below (?/4) and send this to a friend to compare.
+
+Verses: Al-Hashr 59:18 · Al-Baqarah 2:156 · Aal-i-Imraan 3:200 · Al-Baqarah 2:32
+Recitation: Mishary Rashid Alafasy
+
+Follow @thehalalalgorithm for more.
+
+#quran #finishtheayah #quranquiz #islamicquiz #quranverses #islam #muslim #alafasy
 ```
 
 ## Örnek alınan videolar (başka hesaplar)
