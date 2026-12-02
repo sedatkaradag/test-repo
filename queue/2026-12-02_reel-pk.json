@@ -17,7 +17,7 @@
   "review": "approve r2 (r1 82:6-8 rejected: source question ends with full stop): Arabic, English, reference, Reel frame and caption checked",
   "flags": [],
   "integrity": "passed",
-  "status": "publishing",
+  "status": "published",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -125,5 +125,9 @@
     ],
     "timing": "verse by verse",
     "added_at": "2026-12-01T05:56:12+00:00"
-  }
+  },
+  "story_media_id": "18417938698094775",
+  "story_kind": "video",
+  "media_id": "18173520832481571",
+  "posted_at": "2026-12-02T15:32:49+00:00"
 }
