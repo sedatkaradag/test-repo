@@ -15,7 +15,10 @@ if sys.argv[1] == "ref":
 else:
     from silma_tts.api import SilmaTTS
     t = SilmaTTS()
-    for l in json.load(open("tts/silma_lines.json")):
+    k, n = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (0, 1)
+    for i, l in enumerate(json.load(open("tts/silma_lines.json"))):
+        if i % n != k:
+            continue
         wav, sr, _ = t.infer(ref_file=REF, ref_text=REF_TEXT, gen_text=l["text"], file_wave=f"out/{l['id']}.wav",
                              seed=l.get("seed", 1), speed=l.get("speed", 0.9))
         sf.write(f"out/{l['id']}.wav", np.asarray(wav, np.float32).reshape(-1), sr)

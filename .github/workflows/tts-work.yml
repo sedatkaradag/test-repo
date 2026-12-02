@@ -45,7 +45,7 @@ jobs:
         timeout-minutes: 20
         run: python -m venv /tmp/sv && /tmp/sv/bin/pip install -q silma-tts soundfile && (/tmp/sv/bin/pip uninstall -y -q kernels || true) && /tmp/sv/bin/python tts/demo_bilingual.py silma
       - name: SILMA narration (tts/silma.txt) - tts/silma_lines.json
-        if: hashFiles('tts/silma.txt') != ''
+        if: false
         timeout-minutes: 40
         run: python tts/silma_lines.py ref && python -m venv /tmp/sv && /tmp/sv/bin/pip install -q silma-tts soundfile && (/tmp/sv/bin/pip uninstall -y -q kernels || true) && /tmp/sv/bin/python tts/silma_lines.py run
       - name: fetch listed free (CC0) sound files into the output, if tts/fetch.txt exists (owner, 19 Nov)
@@ -62,3 +62,23 @@ jobs:
           git init -q -b tts-out && git config user.name tts && git config user.email tts@users.noreply.github.com
           git add -A && git commit -qm "tts output"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" tts-out
+
+  silma:
+    # SILMA narration in 4 parallel parts (CPU is slow: about a minute a line); each part -> branch tts-out-silma-<k>
+    if: hashFiles('tts/silma.txt') != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      matrix: {k: [0, 1, 2, 3]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg
+      - run: pip install -q "kokoro>=0.9.4" soundfile && python tts/silma_lines.py ref
+      - run: python -m venv /tmp/sv && /tmp/sv/bin/pip install -q silma-tts soundfile && (/tmp/sv/bin/pip uninstall -y -q kernels || true) && /tmp/sv/bin/python tts/silma_lines.py run ${{ matrix.k }} 4
+      - run: |
+          cd out
+          git init -q -b o && git config user.name tts && git config user.email tts@users.noreply.github.com
+          git add -A && git commit -qm "silma part ${{ matrix.k }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:tts-out-silma-${{ matrix.k }}
