@@ -22,6 +22,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 - 17 Kas, Alafasy: Al-Hujurat 49:10 · Quraysh 106:3-4 · Maryam 19:30 · As-Saff 61:2
 - 22 Kas, Alafasy: Al-Kahf 18:46 · Al-Ma'un 107:4-5 · Ta-Ha 20:14 · Al-Jumu'ah 62:10
 - 23 Kas, Alafasy: Al-Isra 17:24 · Al-Ikhlas 112:3-4 · Al-Ankabut 29:69 · Al-Mu'minun 23:115
+- 2 Ara, Alafasy: Al-Baqarah 2:153 · Al-Falaq 113:4-5 · Ghafir 40:44 · At-Talaq 65:3
 - Denenip kullanılmayan: Az-Zumar 39:53 (okuma uzun, video 111 sn oldu; yerine 54:17). Kullanılabilir.
 
 **Trivia (Qur'an Quiz)**
@@ -95,6 +96,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 | 2026-11-25 12:47 | Animasyon · tilavet (quiz, 75,4 sn) | 21:87, 12:18, 37:102 · Alafasy, Minshawi, Husary | Who said it? 3 quotes from the Qur'an, 3 reciters. | — | — | — | — | — | — | — | — |
 | 2026-11-30 16:30 | 3D animasyon · İngilizce TTS anlatım (88,1 sn) | Zemzem kuyusu (3D kesit) · ayet yok | Why has Zamzam never run dry? | — | — | — | — | — | — | — | — |
 | 2026-12-01 18:53 | 3D animasyon · İngilizce TTS anlatım · tilavet (126,3 sn) | Kâbe'nin içi (3D tur) · 3:96, Buhârî 505 · Yasser Al-Dosari | What's inside the Kaaba? | — | — | — | — | — | — | — | — |
+| 2026-12-02 12:25 | Guess the Surah (98,1 sn) | 2:153, 113:4-5, 40:44, 65:3 · Alafasy | Can you name all 4 Surahs? The last one is hard. | — | — | — | — | — | — | — | — |
 
 İlk iki quiz için uygulama içi ek istatistikler (tutma eğrisi, kaynak, takip) `notes/strategy.md` →
 "Elle yapılan testler" bölümünde.
@@ -423,4 +425,20 @@ Allah says: "The first House [of worship] established for mankind was the one at
 Sources: Saudipedia; Saudi Press Agency; Arab News; Al Jazeera; Makkah newspaper; Saudi Gazette; Sahih al-Bukhari 505. Illustration. 3D Haram model: Mostafa 1001 (Fab, CC-BY); lamps: cha (Sketchfab, CC-BY).
 
 #kaaba #makkah #insidethekaaba #umrah #hajj #islamicfacts #muslim #islam
+```
+
+**Guess the Surah, 2 Aralık** (sahibinin panelde onayladığı caption; 12:25 UTC'de paylaşıldı)
+```
+Can you name all 4 Surahs? The last one is hard.
+
+Listen to the verse, pick your answer before the timer ends, then see if you got it right.
+
+Comment your score below (?/4) and send this to a friend to compare.
+
+Verses: Al-Baqarah 2:153 · Al-Falaq 113:4-5 · Ghafir 40:44 · At-Talaq 65:3
+Recitation: Mishary Rashid Alafasy
+
+Follow @thehalalalgorithm for more.
+
+#quran #guessthesurah #quranquiz #islamicquiz #quranverses #islam #muslim #alafasy
 ```
