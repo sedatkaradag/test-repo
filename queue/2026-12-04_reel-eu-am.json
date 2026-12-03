@@ -1,0 +1,132 @@
+{
+  "entry_id": "quran:40:64",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Ghafir 40:64",
+  "slot": "2026-12-04_reel-eu-am",
+  "publish_at": "2026-12-04T07:18:15Z",
+  "local_slot": "2026-12-04 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-04_reel-eu-am.jpg",
+  "video": "queue/2026-12-04_reel-eu-am.mp4",
+  "cover": "queue/2026-12-04_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Before you criticize yourself in the mirror today\n\nAllah made the earth a home for you and the sky a canopy. He shaped you, perfected your form, and provided you with good things. Begin this Friday by recognizing whose work you are.\n\nSurah Ghafir 40:64\n\nName one good thing Allah has provided you with this morning.\n\n#selfworth #gratitude #surahghafir #jummahmubarak\n\nRecitation: Abdul Rahman Al-Sudais",
+  "alt_text": "It is Allah Who has made the earth a dwelling place for you and the sky a canopy. He shaped you and perfected your form, and provided you with good things. Such is Allah, your Lord; Blessed is Allah, Lord of the worlds (Surah Ghafir 40:64)",
+  "theme": "self-worth / He shaped you and perfected your form (Friday)",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked word by word and mark by mark on card and reel frame, English/reference match, caption correct",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:40:64",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Before you criticize yourself in the mirror today",
+    "hook_lines": [
+      "Before you criticize yourself",
+      "in the mirror today"
+    ],
+    "hook_size": 82,
+    "arabic_size": 60,
+    "verses": [
+      {
+        "ayah": "040064",
+        "lines": [
+          "ٱللَّهُ ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ قَرَارٗا وَٱلسَّمَآءَ بِنَآءٗ",
+          "وَصَوَّرَكُمۡ فَأَحۡسَنَ صُوَرَكُمۡ وَرَزَقَكُم مِّنَ ٱلطَّيِّبَٰتِۚ",
+          "ذَٰلِكُمُ ٱللَّهُ رَبُّكُمۡۖ فَتَبَارَكَ ٱللَّهُ رَبُّ ٱلۡعَٰلَمِينَ ٦٤"
+        ],
+        "y": 606.4,
+        "meal": [
+          "It is Allah Who has made the earth a dwelling",
+          "place for you and the sky a canopy. He shaped",
+          "you and perfected your form, and provided you",
+          "with good things. Such is Allah, your Lord;",
+          "Blessed is Allah, Lord of the worlds."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 987.4,
+    "full": "It is Allah Who has made the earth a dwelling place for you and the sky a canopy. He shaped you and perfected your form, and provided you with good things. Such is Allah, your Lord; Blessed is Allah, Lord of the worlds.",
+    "full_lines": [
+      "It is Allah Who has made the earth a dwelling",
+      "place for you and the sky a canopy. He shaped",
+      "you and perfected your form, and provided you",
+      "with good things. Such is Allah, your Lord;",
+      "Blessed is Allah, Lord of the worlds."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Ghafir 40:64",
+    "ref_y": 1326.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Name one good thing Allah has provided you with this morning.",
+    "cta_lines": [
+      "Name one good thing Allah has provided you",
+      "with this morning."
+    ],
+    "cta_size": 48,
+    "line_y": 1384.4,
+    "handle_y": 1530.4,
+    "handle_size": 27
+  },
+  "layout_hash": "b535d793fe30cd8e7b5e63d9",
+  "created_at": "2026-12-03T05:44:40+00:00",
+  "audio": {
+    "reciter": "Abdurrahmaan_As-Sudais_192kbps",
+    "reciter_name": "Abdul Rahman Al-Sudais",
+    "ayahs": [
+      "040064"
+    ],
+    "done": false
+  }
+}

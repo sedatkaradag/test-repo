@@ -1,0 +1,113 @@
+{
+  "entry_id": "quran:2:268",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Baqara 2:268",
+  "slot": "2026-12-04_reel-eu",
+  "publish_at": "2026-12-04T17:58:22Z",
+  "local_slot": "2026-12-04 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-04_reel-eu.jpg",
+  "video": "queue/2026-12-04_reel-eu.mp4",
+  "cover": "queue/2026-12-04_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Afraid that giving will leave you with less?\n\nAllah tells us that Satan threatens us with poverty and calls to shameful deeds, while Allah promises forgiveness and bounty from Himself. When fear of losing money speaks, remember which promise is true.\n\nSurah Al-Baqara 2:268\n\nGive one small charity today, even if fear tells you to wait.\n\n#sadaqah #moneyworries #surahbaqarah #fridaycharity\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "Satan threatens you with poverty and orders you to commit shameful acts, but Allah promises you forgiveness and bounty from Him. And Allah is All-Encompassing, All-Knowing (Surah Al-Baqara 2:268)",
+  "theme": "money worries and charity / Satan threatens poverty, Allah promises bounty (Friday)",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked word by word and mark by mark on card and reel frame, English/reference match, caption correct",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:2:268",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Afraid that giving will leave you with less?",
+    "hook_lines": [
+      "Afraid that giving will leave",
+      "you with less?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "002268",
+        "lines": [
+          "ٱلشَّيۡطَٰنُ يَعِدُكُمُ ٱلۡفَقۡرَ وَيَأۡمُرُكُم",
+          "بِٱلۡفَحۡشَآءِۖ وَٱللَّهُ يَعِدُكُم مَّغۡفِرَةٗ مِّنۡهُ",
+          "وَفَضۡلٗاۗ وَٱللَّهُ وَٰسِعٌ عَلِيمٞ ٢٦٨"
+        ],
+        "y": 594.4,
+        "meal": [
+          "Satan threatens you with poverty and orders you",
+          "to commit shameful acts, but Allah promises you",
+          "forgiveness and bounty from Him. And Allah is",
+          "All-Encompassing, All-Knowing."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "Satan threatens you with poverty and orders you to commit shameful acts, but Allah promises you forgiveness and bounty from Him. And Allah is All-Encompassing, All-Knowing.",
+    "full_lines": [
+      "Satan threatens you with poverty and orders you",
+      "to commit shameful acts, but Allah promises you",
+      "forgiveness and bounty from Him. And Allah is",
+      "All-Encompassing, All-Knowing."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Baqara 2:268",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Give one small charity today, even if fear tells you to wait.",
+    "cta_lines": [
+      "Give one small charity today, even if fear tells",
+      "you to wait."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "fac908fbb5608373efc46809",
+  "created_at": "2026-12-03T05:45:36+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "002268"
+    ],
+    "done": false
+  }
+}

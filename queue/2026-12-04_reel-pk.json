@@ -1,0 +1,128 @@
+{
+  "entry_id": "quran:7:128",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-A'raaf 7:128",
+  "slot": "2026-12-04_reel-pk",
+  "publish_at": "2026-12-04T15:29:10Z",
+  "local_slot": "2026-12-04 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-04_reel-pk.jpg",
+  "video": "queue/2026-12-04_reel-pk.mp4",
+  "cover": "queue/2026-12-04_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "Musa's advice for when you feel powerless\n\nMusa told his people to seek help from Allah and be patient. The earth belongs to Allah, and the outcome is for those who fear Him.\n\nSurah Al-A'raaf 7:128\n\nWhich situation will you take to Allah in dua tonight?\n\n#patience #seekhelpfromallah #prophetmusa #sabr\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Moses said to his people, “Seek help from Allah and be patient. The earth belongs to Allah; He gives it as an inheritance to whom He wills of His slaves, but the outcome is for those who fear Allah.” (Surah Al-A'raaf 7:128)",
+  "theme": "patience / seek help from Allah (Musa)",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked word by word and mark by mark on card and reel frame, English/reference match, caption correct",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:7:128",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Musa's advice for when you feel powerless",
+    "hook_lines": [
+      "Musa's advice for when you",
+      "feel powerless"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "007128",
+        "lines": [
+          "قَالَ مُوسَىٰ لِقَوۡمِهِ ٱسۡتَعِينُواْ بِٱللَّهِ وَٱصۡبِرُوٓاْۖ إِنَّ",
+          "ٱلۡأَرۡضَ لِلَّهِ يُورِثُهَا مَن يَشَآءُ مِنۡ عِبَادِهِۦۖ وَٱلۡعَٰقِبَةُ",
+          "لِلۡمُتَّقِينَ ١٢٨"
+        ],
+        "y": 598.0,
+        "meal": [
+          "Moses said to his people, “Seek help from Allah",
+          "and be patient. The earth belongs to Allah; He",
+          "gives it as an inheritance to whom He wills of His",
+          "slaves, but the outcome is for those who fear",
+          "Allah.”"
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1000.0,
+    "full": "Moses said to his people, “Seek help from Allah and be patient. The earth belongs to Allah; He gives it as an inheritance to whom He wills of His slaves, but the outcome is for those who fear Allah.”",
+    "full_lines": [
+      "Moses said to his people, “Seek help from Allah",
+      "and be patient. The earth belongs to Allah; He",
+      "gives it as an inheritance to whom He wills of His",
+      "slaves, but the outcome is for those who fear",
+      "Allah.”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-A'raaf 7:128",
+    "ref_y": 1339.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Which situation will you take to Allah in dua tonight?",
+    "cta_lines": [
+      "Which situation will you take to Allah in dua",
+      "tonight?"
+    ],
+    "cta_size": 48,
+    "line_y": 1397.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "3ab9cfd397fac0f4a2d4e777",
+  "created_at": "2026-12-03T05:45:09+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "007128"
+    ],
+    "done": false
+  }
+}
