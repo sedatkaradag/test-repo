@@ -1,0 +1,236 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Garamond'; src: url('file:///home/claude/test-repo/assets/fonts/EBGaramond[wght].ttf'); font-weight: 400 800; }
+@font-face { font-family: 'Amiri'; src: url('file:///home/claude/test-repo/assets/fonts/Amiri-Regular.ttf'); }
+@font-face { font-family: 'Marcellus'; src: url('file:///home/claude/test-repo/assets/fonts/Marcellus-Regular.ttf'); }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #071310; }
+#stage { position: absolute; inset: 0; }
+#shade { position: absolute; left: 0; right: 0; top: 0; height: 760px; background: linear-gradient(#071310ee, #07131000); }
+#top { position: absolute; top: 150px; left: 0; right: 0; text-align: center; font-family: Marcellus; letter-spacing: 6px; color: #e8c66a; font-size: 28px; }
+#top .rule { display: inline-block; width: 60px; height: 1px; background: #e8c66a; vertical-align: middle; margin: 0 18px; opacity: .7; }
+#cap { position: absolute; top: 236px; left: 70px; right: 70px; text-align: center; font-family: Garamond; font-weight: 600;
+       font-size: 62px; line-height: 1.2; color: #f6efdc; text-shadow: 0 4px 20px rgba(0,0,0,.6); }
+#cap span { padding: 0 6px; border-radius: 10px; }
+#cap span.on { background: #e8c66a; color: #10241f; text-shadow: none; }
+.saw { font-family: Amiri; font-size: 1.4em; line-height: 0; vertical-align: -0.1em; color: #f2dc9c; }
+#cap span.on .saw { color: #10241f; }
+#dcard { position: absolute; top: 250px; left: 70px; right: 70px; text-align: center; opacity: 0; }
+#dcard .ar { direction: rtl; font: 400 70px/1.9 Amiri; color: rgba(243,192,79,.32); }
+#dcard .ar span { padding: 0 3px; }
+#dcard .en { font-family: Garamond; font-weight: 500; font-size: 40px; line-height: 1.3; color: #f6efdc; margin-top: 18px; text-shadow: 0 3px 12px rgba(0,0,0,.6); }
+#dcard .pill { display: inline-block; margin-top: 30px; font-family: Marcellus; letter-spacing: 4px; font-size: 30px; color: #10241f; background: #e8c66a; padding: 12px 30px; border-radius: 30px; }
+#src { position: absolute; top: 640px; left: 0; right: 0; text-align: center; opacity: 0; }
+#src div { display: inline-block; font-family: Marcellus; letter-spacing: 4px; font-size: 30px; color: #10241f; background: #e8c66a; padding: 12px 30px; border-radius: 30px; }
+#logo { position: absolute; top: 700px; left: 0; right: 0; text-align: center; opacity: 0; }
+#logo .box { width: 520px; height: 372px; margin: 0 auto; overflow: hidden; }
+#logo .box img { width: 520px; margin-top: -96px; }
+#handle { position: absolute; bottom: 120px; left: 0; right: 0; text-align: center; font-family: Garamond; font-size: 28px; color: #e8c66a; opacity: .75; }
+.nm { font-family: Marcellus; font-size: 30px; letter-spacing: 2px; }
+#black { position: absolute; inset: 0; background: #071310; opacity: 0; }
+</style></head>
+<body>
+<svg id="stage" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050e0c"/><stop offset=".55" stop-color="#10241f"/><stop offset="1" stop-color="#24493c"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff1c9" stop-opacity=".95"/><stop offset=".35" stop-color="#f4cf82" stop-opacity=".5"/><stop offset="1" stop-color="#f4cf82" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d27a"/><stop offset="1" stop-color="#b98a35"/></linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7b85c"/><stop offset="1" stop-color="#9c7233"/></linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16302a"/><stop offset="1" stop-color="#0b1a17"/></linearGradient>
+    <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#28435e"/><stop offset="1" stop-color="#c99a6a"/></linearGradient>
+    <linearGradient id="noon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fc3e6"/><stop offset="1" stop-color="#f4e3b6"/></linearGradient>
+  </defs>
+  <g id="scene"></g>
+  <rect id="dim" x="0" y="0" width="1080" height="1920" fill="#071310" opacity="0"/>
+</svg>
+<div id="shade"></div>
+<div id="top"><span class="rule"></span><span id="toptxt"></span><span class="rule"></span></div>
+<div id="cap"></div>
+<div id="dcard"><div class="ar"></div><div class="en"></div><div class="pill"></div></div>
+<div id="src"><div></div></div>
+<div id="logo"><div class="box"><img src="file:///home/claude/test-repo/samples/logo_draw/frames_800/059.png"></div><div style="font-family:Marcellus;letter-spacing:8px;color:#e8c66a;font-size:40px;margin-top:30px">THE HALAL ALGORITHM</div><div style="font-family:Marcellus;letter-spacing:4px;color:#f6efdc;font-size:32px;margin-top:40px;border:2px solid #e8c66a;display:inline-block;padding:14px 36px;border-radius:40px">+ FOLLOW</div></div>
+<div id="handle">@thehalalalgorithm</div>
+<div id="black"></div>
+<script>
+const D = __DATA__;
+const $ = (id) => document.getElementById(id);
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); };
+const ramp = (t, t0, d) => ease((t - t0) / d);
+const lerp = (a, b, k) => a + (b - a) * k;
+const C = D.cue;
+const rnd = (i) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+
+// ---------- backdrop pieces ----------
+function sky(t) {
+  let st = "";
+  for (let i = 0; i < 90; i++) { const x = rnd(i) * 1080, y = rnd(i + 99) * 1300; st += `<circle cx="${x}" cy="${y}" r="${1.2 + rnd(i + 7) * 2.2}" fill="#f6efdc" opacity="${0.25 + 0.5 * (0.5 + 0.5 * Math.sin(t * 1.7 + i))}"/>`; }
+  return `<rect width="1080" height="1920" fill="url(#sky)"/>${st}`;
+}
+function moon(x, y, r) { return `<circle cx="${x}" cy="${y}" r="${r * 2.4}" fill="url(#glow)" opacity=".35"/><circle cx="${x}" cy="${y}" r="${r}" fill="#f4e9c6"/><circle cx="${x + r * .42}" cy="${y - r * .22}" r="${r * .9}" fill="#0b1c18"/>`; }
+function hills(y) { return `<path d="M0 ${y} C200 ${y - 90} 380 ${y - 40} 540 ${y - 70} C720 ${y - 110} 900 ${y - 30} 1080 ${y - 80} L1080 1920 L0 1920 Z" fill="#0d211c"/>`; }
+function coin(x, y, s, o, rot = 0) { return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})" opacity="${o}"><ellipse rx="16" ry="9" fill="url(#gold)" stroke="#8a6326" stroke-width="2"/><ellipse rx="9" ry="4.5" fill="none" stroke="#fff3c4" stroke-opacity=".6" stroke-width="2"/></g>`; }
+function mound(h, t) {   // a heap of coins whose height grows with h (0..1)
+  const top = 1560 - h * 330, w = 380 + h * 240;
+  let c = `<path d="M${540 - w} 1620 C${540 - w * .6} ${top + 120} ${540 - w * .25} ${top} 540 ${top} C${540 + w * .25} ${top} ${540 + w * .6} ${top + 120} ${540 + w} 1620 Z" fill="url(#hill)"/>`;
+  for (let i = 0; i < 160 * (0.3 + h); i++) { const u = rnd(i) * 2 - 1, v = rnd(i + 50); const x = 540 + u * w * 0.95 * (0.35 + 0.65 * v); const yTop = top + (1 - Math.cos(u * Math.PI / 2)) * (1620 - top) * 0.95; const y = yTop + v * (1620 - yTop) * 0.9 + 8; c += coin(x, y, 0.8 + rnd(i + 3) * 0.5, 0.95, rnd(i + 9) * 40 - 20); }
+  for (let i = 0; i < 6; i++) { const p = ((t * 0.7 + i / 6) % 1); c += `<path d="M${540 + (rnd(i + 70) - .5) * w} ${top + 60 + rnd(i) * 200} l0 -18 m-9 9 l18 0" stroke="#fff6d6" stroke-width="3" opacity="${Math.sin(p * Math.PI)}"/>`; }
+  return c + `<rect x="0" y="1610" width="1080" height="310" fill="#0b1a17"/><ellipse cx="540" cy="1640" rx="600" ry="40" fill="#e7b85c" opacity=".12"/>`;
+}
+function rain(t, t0, t1, n = 40) {   // coins falling during a recitation
+  if (t < t0 || t > t1 + 1.2) return "";
+  let c = "";
+  for (let i = 0; i < n; i++) { const start = t0 + (t1 - t0) * rnd(i + 200); const p = (t - start) / 1.3; if (p < 0 || p > 1) continue; c += coin(120 + rnd(i + 300) * 840, lerp(800, 1400, p * p), 1, Math.min(1, (1 - p) * 4), p * 300); }
+  return c;
+}
+
+// ---------- the balance: a whole morning of dhikr against four words ----------
+function scale(t, a) {   // a: beam angle in degrees (+ = right side down)
+  const cx = 540, cy = 1000, L = 330, r = a * Math.PI / 180;
+  const lx = cx - L * Math.cos(r), ly = cy - L * Math.sin(r), rx = cx + L * Math.cos(r), ry = cy + L * Math.sin(r);
+  const pan = (x, y, inner) => `<path d="M${x} ${y} L${x - 120} ${y + 230} M${x} ${y} L${x + 120} ${y + 230}" stroke="#c9a45a" stroke-width="3"/>
+     <path d="M${x - 150} ${y + 230} Q${x} ${y + 300} ${x + 150} ${y + 230} Z" fill="url(#gold)" stroke="#8a6326" stroke-width="3"/>${inner(x, y + 230)}`;
+  const beads = (x, y) => { let s = ""; for (let i = 0; i < 70; i++) { const u = rnd(i + 400) * 2 - 1, v = rnd(i + 500); s += `<circle cx="${x + u * 120 * (1 - v * .6)}" cy="${y - v * 70 - 4}" r="7" fill="#d9b56a" stroke="#8a6326" stroke-width="1.5"/>`; } return s; };
+  const words = (x, y) => [0, 1, 2, 3].map((i) => `<circle cx="${x - 72 + i * 48}" cy="${y - 24}" r="22" fill="#fff1c9"/><circle cx="${x - 72 + i * 48}" cy="${y - 24}" r="40" fill="url(#glow)" opacity=".6"/>`).join("");
+  return `<rect x="${cx - 14}" y="${cy}" width="28" height="560" fill="url(#gold)"/><path d="M${cx - 130} 1580 L${cx + 130} 1580 L${cx + 90} 1540 L${cx - 90} 1540 Z" fill="url(#gold)"/>
+    <path d="M${lx} ${ly} L${rx} ${ry}" stroke="url(#gold)" stroke-width="20" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="24" fill="#f7d27a" stroke="#8a6326" stroke-width="3"/>
+    <path d="M${cx} ${cy - 70} L${cx - 16} ${cy - 20} L${cx + 16} ${cy - 20} Z" fill="#f7d27a"/>
+    ${pan(lx, ly, beads)}${pan(rx, ry, words)}
+    <text x="${lx}" y="${ly + 350}" text-anchor="middle" class="nm" fill="#f2dc9c">A WHOLE MORNING</text>
+    <text x="${rx}" y="${ry + 350}" text-anchor="middle" class="nm" fill="#f2dc9c">4 WORDS × 3</text>`;
+}
+function sScale(t, k, tip) { const a = lerp(-12, 14, ramp(t, tip, 1.2)); return `${sky(t)}${moon(860, 640, 46)}${hills(1640)}${scale(t, a)}`; }
+function sHook(t, k) { return sScale(t, k, C.tip); }
+function sScale2(t, k) { return sScale(t, k, C.tip2); }
+
+// ---------- mosque at night ----------
+function sMosque(t, k) {
+  const z = lerp(1, 1.06, ease(k));
+  return `${sky(t)}<g transform="translate(540 1300) scale(${z}) translate(-540 -1300)">${moon(700, 700, 60)}${hills(1500)}
+    <g fill="#0a1916"><rect x="300" y="1150" width="480" height="380"/><path d="M330 1150 C330 960 750 960 750 1150 Z"/><rect x="536" y="900" width="8" height="70"/>
+    <rect x="820" y="880" width="56" height="650"/><path d="M812 880 L884 880 L848 800 Z"/><rect x="826" y="1000" width="44" height="14"/></g>
+    ${[360, 440, 640, 720].map((x) => `<path d="M${x} 1330 L${x} 1270 Q${x + 20} 1240 ${x + 40} 1270 L${x + 40} 1330 Z" fill="#f2d48c" opacity="${0.7 + 0.3 * Math.sin(t * 2 + x)}"/>`).join("")}
+    <path d="M500 1530 L500 1370 Q540 1320 580 1370 L580 1530 Z" fill="#ffe3a0"/><ellipse cx="540" cy="1560" rx="160" ry="30" fill="#ffe3a0" opacity=".25"/></g>`;
+}
+// ---------- a road with lamps; lamps light one by one from `lit0` ----------
+function sRoad(t, k, lit0 = -1, rate = 0) {
+  let s = `${sky(t)}${moon(870, 880, 40)}`;
+  s += `<path d="M0 1180 C220 1040 400 1100 560 1060 C740 1010 900 1110 1080 1060 L1080 1300 L0 1300 Z" fill="url(#hill)" opacity=".85"/>`;
+  s += `<rect x="0" y="1240" width="1080" height="680" fill="#0d211c"/><path d="M500 1240 L580 1240 L900 1920 L180 1920 Z" fill="url(#road)"/>`;
+  for (let i = 0; i < 10; i++) { const p = i / 9; const y = lerp(1920, 1250, Math.pow(p, 0.55)); s += `<rect x="${538 - 2 * (1 - p)}" y="${y - 30 * (1 - p)}" width="${4 + 4 * (1 - p)}" height="${20 + 40 * (1 - p)}" fill="#e7c27c" opacity=".5"/>`; }
+  for (let side of [-1, 1]) for (let i = 0; i < 9; i++) {
+    const p = i / 8, sc = lerp(1.0, 0.18, Math.pow(p, 0.6)); const y = lerp(1900, 1250, Math.pow(p, 0.55)); const x = 540 + side * lerp(420, 50, Math.pow(p, 0.55));
+    const on = lit0 < 0 ? 1 : ramp(t, lit0 + i * rate, 0.4);
+    s += `<g transform="translate(${x} ${y}) scale(${sc})"><rect x="-6" y="-300" width="12" height="300" fill="#1c2b28"/><rect x="-22" y="-350" width="44" height="56" rx="8" fill="${on > 0.5 ? "#ffe3a0" : "#3a4a44"}"/>
+      <circle cx="0" cy="-322" r="${120}" fill="url(#glow)" opacity="${0.55 * on}"/></g>`;
+  }
+  return s;
+}
+function sStay(t, k) { return sRoad(t, k); }
+function sGuide(t, k) { return sRoad(t, k, C.lamps, 0.45); }
+
+// ---------- Juwairiya in her place of prayer: dawn to forenoon ----------
+function womanSit(c) {
+  return `<ellipse cx="10" cy="6" rx="130" ry="14" fill="#000" opacity=".22"/>
+  <path d="M-96 -6 C-104 -120 -78 -230 -30 -262 C10 -290 52 -270 66 -222 C80 -170 74 -110 120 -70 C140 -50 136 -8 120 -6 Z" fill="${c.dress}"/>
+  <path d="M-58 -232 C-64 -300 -40 -352 6 -356 C48 -358 72 -322 70 -278 C66 -244 40 -222 6 -222 C-26 -222 -50 -220 -58 -232 Z" fill="${c.khimar}"/>
+  <path d="M14 -330 C34 -330 48 -312 48 -292 C48 -272 34 -256 16 -256 C4 -256 -2 -270 -2 -292 C-2 -314 2 -330 14 -330 Z" fill="${c.skin}"/>
+  <path d="M-20 -350 C10 -364 56 -346 62 -300 C64 -270 52 -248 30 -238" stroke="${c.khimar}" stroke-width="16" fill="none"/>
+  <path d="M30 -170 C60 -150 84 -130 96 -116" stroke="${c.dress}" stroke-width="30" stroke-linecap="round" fill="none"/>
+  <circle cx="100" cy="-112" r="12" fill="${c.skin}"/>`;
+}
+const JUW = { dress: "#3d4a63", khimar: "#e9e2d0", skin: "#a87a52" };
+function nameTag(x, y, text, t, t0) {
+  const o = Math.min(ramp(t, t0 + 0.3, 0.35), 1 - ramp(t, t0 + 4.2, 0.4));
+  if (o <= 0) return "";
+  const w = text.length * 17 + 36;
+  return `<g opacity="${o}" transform="translate(${x} ${y})"><rect x="${-w / 2}" y="-26" width="${w}" height="44" rx="22" fill="#0b1a17" opacity=".8"/>
+    <text x="0" y="6" text-anchor="middle" class="nm" fill="#f2dc9c">${text}</text><path d="M-8 18 L0 28 L8 18 Z" fill="#0b1a17" opacity=".8"/></g>`;
+}
+function sRoom(t, k) {
+  const day = ramp(t, C.noon0, C.noon1 - C.noon0);
+  const door = ramp(t, C.door, 0.8);
+  const sunX = lerp(260, 420, day);
+  return `<rect width="1080" height="1920" fill="#2a2017"/>
+    <rect x="0" y="0" width="1080" height="1920" fill="#c4a274" opacity="${0.35 + 0.45 * day}"/>
+    <g><path d="M170 1000 L170 780 Q290 640 410 780 L410 1000 Z" fill="url(#dawn)"/><path d="M170 1000 L170 780 Q290 640 410 780 L410 1000 Z" fill="url(#noon)" opacity="${day}"/>
+      <circle cx="${sunX}" cy="${lerp(960, 760, day)}" r="34" fill="#ffe9b0" opacity="${0.4 + 0.6 * day}"/>
+      <path d="M170 1000 L170 780 Q290 640 410 780 L410 1000 Z" fill="none" stroke="#6e4f30" stroke-width="18"/><path d="M290 700 L290 1000 M170 880 L410 880" stroke="#6e4f30" stroke-width="10"/></g>
+    <path d="M410 1000 L170 1000 L${380 + 260 * day} 1500 L${700 + 200 * day} 1500 Z" fill="#fff1c9" opacity="${0.08 + 0.12 * day}"/>
+    <rect x="760" y="720" width="230" height="660" fill="#4a3522"/>
+    <path d="M760 720 L${760 + 230 * (1 - door * 0.55)} ${720 + 40 * door} L${760 + 230 * (1 - door * 0.55)} ${1380 + 20 * door} L760 1380 Z" fill="#7a5a36"/>
+    <path d="M${760 + 230 * (1 - door * 0.55)} 720 L990 720 L990 1380 L${760 + 230 * (1 - door * 0.55)} 1380 Z" fill="#fff1c9" opacity="${door}"/>
+    <path d="M${760 + 230 * (1 - door * 0.55)} 1380 L990 1380 L${880 - 220 * door} 1620 L${700 - 160 * door} 1620 Z" fill="#fff1c9" opacity="${0.35 * door}"/>
+    <rect x="0" y="1380" width="1080" height="540" fill="#8c6a42"/>
+    <path d="M150 1440 L640 1440 L700 1600 L90 1600 Z" fill="#1f5f57"/><path d="M150 1440 L640 1440 L700 1600 L90 1600 Z" fill="none" stroke="#e8c66a" stroke-opacity=".5" stroke-width="5" stroke-dasharray="14 10"/>
+    <path d="M360 1450 Q395 1415 430 1450" fill="none" stroke="#e8c66a" stroke-opacity=".6" stroke-width="5"/>
+    <g transform="translate(400 1560) scale(1.05)">${womanSit(JUW)}</g>
+    ${nameTag(410, 1110, "Juwairiya", t, C.room)}`;
+}
+// ---------- the dhikr ----------
+function sDhikr(t, k) {
+  const n = D.dhikr.filter((d) => t >= d.t1 - 0.2).length;   // recitations finished
+  const cur = D.dhikr.findIndex((d) => t >= d.t0 && t < d.t1);
+  const grow = D.dhikr.reduce((a, d) => a + ramp(t, d.t0, d.t1 - d.t0 + 0.6), 0) / 3;
+  let s = `${sky(t)}${moon(930, 1010, 34)}${mound(0.15 + 0.85 * grow, t)}`;
+  D.dhikr.forEach((d) => { s += rain(t, d.t0, d.t1); });
+  for (let i = 0; i < 3; i++) {
+    const x = 540 + (i - 1) * 90, y = 1120;
+    const on = D.dhikr[i] ? ramp(t, D.dhikr[i].t1 - 0.3, 0.4) : 0;
+    s += `<circle cx="${x}" cy="${y}" r="26" fill="none" stroke="#f6efdc" stroke-width="4" opacity=".8"/><circle cx="${x}" cy="${y}" r="26" fill="#e8c66a" opacity="${on}"/>`;
+    if (cur === i) s += `<circle cx="${x}" cy="${y}" r="${30 + 6 * Math.sin(t * 6)}" fill="none" stroke="#e8c66a" stroke-width="3" opacity=".8"/>`;
+  }
+  return s;
+}
+function sClose(t, k) { return `${sky(t)}${moon(540, 520, 0)}`; }
+const SC = { hook: sHook, mosque: sMosque, stay: sStay, room: sRoom, scale2: sScale2, dhikr: sDhikr, guide: sGuide, close: sClose };
+
+// ---------- text ----------
+function glowWord(el, t, w) {
+  const k1 = ramp(t, w.t0 - 0.15, 0.35), k2 = ramp(t, w.t0 - 0.15, 0.35) * (1 - ramp(t, w.t1 - 0.1, 0.7));
+  el.style.color = `rgba(${243 + 12 * k2},${192 + 51 * k2},${79 + 128 * k2},${0.32 + 0.68 * k1})`;
+  el.style.textShadow = k2 > 0.01 ? `0 0 ${28 * k2}px rgba(255,214,120,${0.8 * k2})` : "none";
+}
+function karaoke(el, words, t) {
+  const key = words.map((w) => w.d).join(" ");
+  if (el.dataset.key !== key) {
+    el.dataset.key = key; el.innerHTML = "";
+    words.forEach((w, i) => { const s = document.createElement("span");
+      if (w.d.includes("ﷺ")) { const [a, b] = w.d.split("ﷺ"); s.append(a); const g = document.createElement("b"); g.className = "saw"; g.textContent = "ﷺ"; s.append(g, b); } else s.textContent = w.d;
+      el.appendChild(s); if (i < words.length - 1) el.appendChild(document.createTextNode(" ")); });
+  }
+  el.querySelectorAll("span").forEach((s, i) => s.classList.toggle("on", t >= words[i].t0 && t < words[i].t1));
+}
+window.render = (t) => {
+  const sc = D.scenes.find((s) => t >= s.t0 && t < s.t1) || D.scenes[D.scenes.length - 1];
+  const i = D.scenes.indexOf(sc), nx = D.scenes[i + 1];
+  const k = clamp((t - sc.t0) / (sc.t1 - sc.t0), 0, 1);
+  $("scene").innerHTML = SC[sc.id](t, k);
+  let d = 0;
+  if (nx) d = Math.max(d, ramp(t, sc.t1 - 0.3, 0.3));
+  if (i > 0) d = Math.max(d, 1 - ramp(t, sc.t0, 0.35));
+  $("dim").setAttribute("opacity", d);
+  const tl = D.labels.find((l) => t >= l.t0 && t < l.t1);
+  $("toptxt").textContent = tl ? tl.text : ""; $("top").style.opacity = tl ? 1 : 0;
+  const ch = D.chunks.find((c) => t >= c.start && t < c.end), cap = $("cap");
+  if (ch) { karaoke(cap, ch.words, t); cap.style.opacity = Math.min(ramp(t, ch.start, 0.15), 1 - ramp(t, ch.end - 0.12, 0.12)); } else cap.style.opacity = 0;
+  // dhikr card
+  const dc = $("dcard"), dk = D.dhikr.findIndex((x) => t >= x.show0 && t < x.show1);
+  const card = Math.min(ramp(t, D.dhikr[0].show0, 0.5), 1 - ramp(t, D.dhikr[2].show1 - 0.5, 0.5));
+  dc.style.opacity = card;
+  if (card > 0) {
+    const di = dk >= 0 ? dk : (t < D.dhikr[0].show0 ? 0 : 2), dd = D.dhikr[di], box = dc.querySelector(".ar");
+    if (box.dataset.n != di) { box.dataset.n = di; box.innerHTML = ""; dd.words.forEach((w, j) => { const s = document.createElement("span"); s.textContent = w.d; box.appendChild(s); if (j < dd.words.length - 1) box.appendChild(document.createTextNode(" ")); });
+      dc.querySelector(".en").textContent = D.dhikrEn; dc.querySelector(".pill").textContent = `${di + 1} OF 3 · SAHIH MUSLIM 2726`; }
+    box.querySelectorAll("span").forEach((s, j) => glowWord(s, t, dd.words[j]));
+  }
+  // source under the "guides to good" hadith
+  $("src").querySelector("div").textContent = "SAHIH MUSLIM 1893";
+  $("src").style.opacity = Math.min(ramp(t, C.guide0, 0.5), 1 - ramp(t, C.guide1, 0.5));
+  const cl = ramp(t, C.close, 0.6);
+  $("logo").style.opacity = cl;
+  $("black").style.opacity = 1 - ramp(t, 0, 0.3);
+};
+window.ready = document.fonts.ready.then(() => true);
+</script>
+</body></html>

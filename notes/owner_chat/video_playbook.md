@@ -316,3 +316,16 @@ Multilingual); sahibi **SILMA TTS v1**'i seçti (MIT kod / Apache-2.0 ağırlık
   seed 2) ya da kes (`CUT_END`). "Abdullah"ı "abdalla" okudu → "Abdool-lah"; "Mas'ud" → "Masood".
 - Kelime zamanları: anlatım satırları tek dosyada faster-whisper (asr-work, `asr/lang_<k>.txt` = en), Arapça satır CTC.
 - Render: `python3 make.py <out>` (~6 dk), `--stills=...`. 139 sn.
+
+## Format: zikir videosu, Müslim 2726 (Cüveyriye) — `samples/story_video/juwairiya_muslim2726/`
+
+Referans: @omar.iconic_1 "A billion good deeds in just 30 seconds" (57 sn): gece göğü, altın para yığını, cami, fenerli yol,
+zikir 3 kez (sayaç 1/3, daireler dolar, yığın büyür). Sahibi: "aynısından, hadis kaynağını ekleyerek ve zikri biraz daha yavaşlatarak".
+- Kaynaksız cümleler çıkarıldı: "bir milyar sevap", "öldükten sonra dağlar kadar sevap", "vallahi kıyamete kadar". Yerine:
+  kanca "Four phrases that outweigh a whole morning of dhikr" (terazi: bir kefede bütün sabah, diğerinde 4 kelime) ve
+  Müslim 1893 "One who guides to something good..." (fenerler sırayla yanar).
+- Hadis birebir (veride `hadith:muslim:6913` = sunnah.com Müslim 2726; `muslim:4899` = Müslim 1893); anlatım "these words are:"da
+  biter, zikir 3 kez Arapça (SILMA hız 0.72 + ffmpeg atempo 0.85 → ~8 sn/okuyuş), kartta kelime kelime parlar,
+  altında İngilizcesi ve "1 OF 3 · SAHIH MUSLIM 2726".
+- Arapça metni elle yazma/kopyalama: şedde+fetha sırası farklı çıkıyor (görünüşü aynı, kodu farklı). Açıklama metnini dosyadan
+  ya da \u kaçışlarıyla (json.dumps) panele yaz.
