@@ -23,6 +23,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 - 22 Kas, Alafasy: Al-Kahf 18:46 · Al-Ma'un 107:4-5 · Ta-Ha 20:14 · Al-Jumu'ah 62:10
 - 23 Kas, Alafasy: Al-Isra 17:24 · Al-Ikhlas 112:3-4 · Al-Ankabut 29:69 · Al-Mu'minun 23:115
 - 2 Ara, Alafasy: Al-Baqarah 2:153 · Al-Falaq 113:4-5 · Ghafir 40:44 · At-Talaq 65:3
+- 3 Ara, Alafasy: Al-An'am 6:162 · Al-Kafirun 109:2-3 · Al-Anbiya 21:35 · Fatir 35:15
 - Denenip kullanılmayan: Az-Zumar 39:53 (okuma uzun, video 111 sn oldu; yerine 54:17). Kullanılabilir.
 
 **Finish the Ayah**
@@ -104,6 +105,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 | 2026-12-02 16:59 | Finish the Ayah (109,7 sn) | 59:18, 2:156, 3:200, 2:32 · Alafasy | Can you finish all 4 ayahs? The last one is hard. | — | — | — | — | — | — | — | — |
 | 2026-12-03 (elle, deneme Reels) | Hikâye videosu · SILMA TTS + tilavet (159,8 sn) | Buhârî 4886, 54:49, 59:7, 39:53 · Alafasy | Is plucking your eyebrows haram? Before the answer, get to know your eyebrows. | — | — | — | — | — | — | — | — |
 | 2026-12-03 13:16 | Hikâye/zikir videosu · SILMA TTS (91,7 sn) | Müslim 2726 (Cüveyriye zikri), Müslim 1893 | Four phrases that outweigh a whole morning of dhikr. | — | — | — | — | — | — | — | — |
+| 2026-12-03 16:58 | Guess the Surah (93,3 sn) | 6:162, 109:2-3, 21:35, 35:15 · Alafasy | Can you name all 4 Surahs? The last one is hard. | — | — | — | — | — | — | — | — |
 
 İlk iki quiz için uygulama içi ek istatistikler (tutma eğrisi, kaynak, takip) `notes/strategy.md` →
 "Elle yapılan testler" bölümünde.
@@ -484,4 +486,20 @@ Send this to someone you love.
 Follow @thehalalalgorithm for more.
 
 #dhikr #subhanallah #sunnah #hadith #islam #muslim #deen #islamicreminder
+```
+
+**Guess the Surah, 3 Aralık** (sahibinin panelde onayladığı caption; 16:58 UTC'de paylaşıldı)
+```
+Can you name all 4 Surahs? The last one is hard.
+
+Listen to the verse, pick your answer before the timer ends, then see if you got it right.
+
+Comment your score below (?/4) and send this to a friend to compare.
+
+Verses: Al-An'am 6:162 · Al-Kafirun 109:2-3 · Al-Anbiya 21:35 · Fatir 35:15
+Recitation: Mishary Rashid Alafasy
+
+Follow @thehalalalgorithm for more.
+
+#quran #guessthesurah #quranquiz #islamicquiz #quranverses #islam #muslim #alafasy
 ```
