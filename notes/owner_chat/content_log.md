@@ -39,6 +39,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 **Hikâye videoları (İngilizce TTS)**
 - Sahih al-Bukhari 1968 (Selmân ile Ebü'd-Derdâ, ailenin hakkı) — paylaşıldı.
 - Sahih Muslim 537 (bizim veride `hadith:muslim:1199`; Muâviye b. el-Hakem, namazda konuşma) — revizyonda.
+- 3 Ara, kâri yok (SILMA TTS anlatım, zikir SILMA Arapça): Sahih Muslim 2726 (Cüveyriye, dört zikir cümlesi) · Sahih Muslim 1893 (caption) — paylaşıldı.
 
 **99 Names (tesbih)**
 - Tirmizî 3507 listesi (sunnah.com, Darussalam çevirisi) — paylaşıldı.
@@ -101,6 +102,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 | 2026-12-01 18:53 | 3D animasyon · İngilizce TTS anlatım · tilavet (126,3 sn) | Kâbe'nin içi (3D tur) · 3:96, Buhârî 505 · Yasser Al-Dosari | What's inside the Kaaba? | — | — | — | — | — | — | — | — |
 | 2026-12-02 12:25 | Guess the Surah (98,1 sn) | 2:153, 113:4-5, 40:44, 65:3 · Alafasy | Can you name all 4 Surahs? The last one is hard. | — | — | — | — | — | — | — | — |
 | 2026-12-02 16:59 | Finish the Ayah (109,7 sn) | 59:18, 2:156, 3:200, 2:32 · Alafasy | Can you finish all 4 ayahs? The last one is hard. | — | — | — | — | — | — | — | — |
+| 2026-12-03 13:16 | Hikâye/zikir videosu · SILMA TTS (91,7 sn) | Müslim 2726 (Cüveyriye zikri), Müslim 1893 | Four phrases that outweigh a whole morning of dhikr. | — | — | — | — | — | — | — | — |
 
 İlk iki quiz için uygulama içi ek istatistikler (tutma eğrisi, kaynak, takip) `notes/strategy.md` →
 "Elle yapılan testler" bölümünde.
@@ -461,4 +463,24 @@ Recitation: Mishary Rashid Alafasy
 Follow @thehalalalgorithm for more.
 
 #quran #guessthesurah #quranquiz #islamicquiz #quranverses #islam #muslim #alafasy
+```
+
+**Zikir videosu, 3 Aralık** (sahibinin panelde onayladığı caption; 13:16 UTC'de paylaşıldı)
+```
+Four phrases that outweigh a whole morning of dhikr.
+
+Say it with me, 3 times:
+
+سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ
+
+"Hallowed be Allah and praise is due to Him according to the number of His creation and according to the pleasure of His Self and according to the weight of His Throne and according to the ink (used in recording) words (for His Praise)"
+(Sahih Muslim 2726)
+
+"One who guides to something good has a reward similar to that of its doer." (Sahih Muslim 1893)
+
+Send this to someone you love.
+
+Follow @thehalalalgorithm for more.
+
+#dhikr #subhanallah #sunnah #hadith #islam #muslim #deen #islamicreminder
 ```
