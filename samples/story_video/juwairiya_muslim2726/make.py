@@ -53,7 +53,10 @@ def level(a, target_db=-20.0):
 
 CUT_END = {}
 # SILMA joins its text chunks with exact digital silence; these were too long (j5: "outweigh ... them" 0.42 s)
-SHRINK = {"j5": 0.05, "j0": 0.18, "guide": 0.3}
+SHRINK = {"j0": 0.18, "guide": 0.3}
+# j5 read in one go put a chunk break between "outweigh" and "them"; it is read in two parts that break elsewhere
+PARTS = {"j5": ["j5a", os.environ.get("J5B", "j5b2")]}
+PART_GAP = 0.12
 
 
 def shrink_silence(a, keep):
@@ -92,8 +95,12 @@ def tts_lines():
     for l in S:
         if "s" in l or l["kind"] == "dhikr":
             name = DHIKR_TAKE if l["kind"] == "dhikr" else (HOOK_TAKE if l["id"] == "hook" else l["id"])
-            a, off = trim(load(TTS / f"{name}.wav" if (TTS / f"{name}.wav").exists() else HERE / "tts" / f"{name}.flac",
-                               tempo=TEMPO if l["kind"] == "dhikr" else 1.0))
+            src = lambda n: TTS / f"{n}.wav" if (TTS / f"{n}.wav").exists() else HERE / "tts" / f"{n}.flac"
+            if l["id"] in PARTS:
+                ps = [trim(load(src(n)))[0] for n in PARTS[l["id"]]]
+                a, off = np.concatenate([ps[0], np.zeros(int(PART_GAP * SR), np.float32), *ps[1:]]), 0.0
+            else:
+                a, off = trim(load(src(name), tempo=TEMPO if l["kind"] == "dhikr" else 1.0))
             if l["id"] in CUT_END:
                 a = a[:int(CUT_END[l["id"]] * SR)].copy(); n = int(0.03 * SR); a[-n:] *= np.linspace(1, 0, n)
             cuts = []

@@ -333,3 +333,7 @@ zikir 3 kez (sayaç 1/3, daireler dolar, yığın büyür). Sahibi: "aynısında
   gibi okuyor (faster-whisper "dhikr" duydu; "thikr" → "thyker", kötü). Hilaller koyu daire bindirmesiyle bozuk görünüyordu →
   maske ile gerçek hilal. Güneş pencerenin dışına, duvara çıkıyordu → pencereye kırpıldı. SILMA parça birleşimlerinde tam
   sessizlik bırakıyor (j5'te "outweigh ... them" 0.42 sn) → `SHRINK` ile kısaltılıyor, kelime zamanları kaydırılıyor.
+- "outweigh them" arası hâlâ kopuk duyuldu: sessizliği kısaltmak yetmedi, çünkü SILMA cümleyi tam orada parçaya bölüp
+  "outweigh"i cümle sonu tonuyla bitiriyordu. Çözüm: satırı başka yerden bölerek iki parça okutmak (`PARTS`: "…since morning" +
+  "these would outweigh them and these words are:", araya 0.12 sn). Bir boşluk şikâyetinde önce SILMA'nın parça sınırına bak.
+- Kefedeki yığın: boncuklar sıra sıra (her sıra daha dar), en alt sıra kefenin içinde, kefe boncukların önüne çizilir.

@@ -96,10 +96,20 @@ function rain(t, t0, t1, n = 40) {   // coins falling during a recitation
 function scale(t, a) {   // a: beam angle in degrees (+ = right side down)
   const cx = 540, cy = 1000, L = 330, r = a * Math.PI / 180;
   const lx = cx - L * Math.cos(r), ly = cy - L * Math.sin(r), rx = cx + L * Math.cos(r), ry = cy + L * Math.sin(r);
+  // chains, then what lies in the pan, then the bowl in front of it, so the load sits inside the pan
   const pan = (x, y, inner) => `<path d="M${x} ${y} L${x - 120} ${y + 230} M${x} ${y} L${x + 120} ${y + 230}" stroke="#c9a45a" stroke-width="3"/>
-     <path d="M${x - 150} ${y + 230} Q${x} ${y + 300} ${x + 150} ${y + 230} Z" fill="url(#gold)" stroke="#8a6326" stroke-width="3"/>${inner(x, y + 230)}`;
-  const beads = (x, y) => { let s = ""; for (let i = 0; i < 190; i++) { const u = rnd(i + 400) * 2 - 1, v = Math.sqrt(rnd(i + 500)); s += `<circle cx="${x + u * 132 * (1 - v * .7)}" cy="${y - v * 95 - 4}" r="6" fill="#d9b56a" stroke="#8a6326" stroke-width="1.4"/>`; } return s; };
-  const words = (x, y) => [0, 1, 2, 3].map((i) => `<circle cx="${x - 72 + i * 48}" cy="${y - 24}" r="22" fill="#fff1c9"/><circle cx="${x - 72 + i * 48}" cy="${y - 24}" r="40" fill="url(#glow)" opacity=".6"/>`).join("");
+     ${inner(x, y + 230)}
+     <path d="M${x - 150} ${y + 230} Q${x} ${y + 300} ${x + 150} ${y + 230} Z" fill="url(#gold)" stroke="#8a6326" stroke-width="3"/>`;
+  const beads = (x, y) => {   // a heap: rows of touching beads, each row narrower, the bottom row sunk into the bowl
+    let s = ""; const R = 6.5, rows = 9;
+    for (let r = 0; r < rows; r++) {
+      const half = 124 * Math.pow(1 - r / (rows + 0.6), 0.85), yy = y + 6 - r * 10.5, n = Math.floor((2 * half) / (2 * R)) + 1;
+      for (let i = 0; i < n; i++) { const xx = x - half + (i + 0.5) * (2 * half / n) + (rnd(r * 31 + i) - 0.5) * 3;
+        s += `<circle cx="${xx}" cy="${yy + (rnd(r * 17 + i + 5) - 0.5) * 3}" r="${R}" fill="#d9b56a" stroke="#8a6326" stroke-width="1.4"/>`; }
+    }
+    return s;
+  };
+  const words = (x, y) => [0, 1, 2, 3].map((i) => `<circle cx="${x - 72 + i * 48}" cy="${y - 12}" r="22" fill="#fff1c9"/><circle cx="${x - 72 + i * 48}" cy="${y - 12}" r="40" fill="url(#glow)" opacity=".6"/>`).join("");
   return `<rect x="${cx - 14}" y="${cy}" width="28" height="560" fill="url(#gold)"/><path d="M${cx - 130} 1580 L${cx + 130} 1580 L${cx + 90} 1540 L${cx - 90} 1540 Z" fill="url(#gold)"/>
     <path d="M${lx} ${ly} L${rx} ${ry}" stroke="url(#gold)" stroke-width="20" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="24" fill="#f7d27a" stroke="#8a6326" stroke-width="3"/>
     <path d="M${cx} ${cy - 70} L${cx - 16} ${cy - 20} L${cx + 16} ${cy - 20} Z" fill="#f7d27a"/>
