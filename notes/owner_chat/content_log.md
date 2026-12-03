@@ -102,6 +102,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 | 2026-12-01 18:53 | 3D animasyon · İngilizce TTS anlatım · tilavet (126,3 sn) | Kâbe'nin içi (3D tur) · 3:96, Buhârî 505 · Yasser Al-Dosari | What's inside the Kaaba? | — | — | — | — | — | — | — | — |
 | 2026-12-02 12:25 | Guess the Surah (98,1 sn) | 2:153, 113:4-5, 40:44, 65:3 · Alafasy | Can you name all 4 Surahs? The last one is hard. | — | — | — | — | — | — | — | — |
 | 2026-12-02 16:59 | Finish the Ayah (109,7 sn) | 59:18, 2:156, 3:200, 2:32 · Alafasy | Can you finish all 4 ayahs? The last one is hard. | — | — | — | — | — | — | — | — |
+| 2026-12-03 (elle, deneme Reels) | Hikâye videosu · SILMA TTS + tilavet (159,8 sn) | Buhârî 4886, 54:49, 59:7, 39:53 · Alafasy | Is plucking your eyebrows haram? Before the answer, get to know your eyebrows. | — | — | — | — | — | — | — | — |
 | 2026-12-03 13:16 | Hikâye/zikir videosu · SILMA TTS (91,7 sn) | Müslim 2726 (Cüveyriye zikri), Müslim 1893 | Four phrases that outweigh a whole morning of dhikr. | — | — | — | — | — | — | — | — |
 
 İlk iki quiz için uygulama içi ek istatistikler (tutma eğrisi, kaynak, takip) `notes/strategy.md` →

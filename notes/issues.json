@@ -245,8 +245,10 @@
     "detail": "everyayah MaherAlMuaiqly128kbps/007199.mp3 contains 7:199 + 7:200 (ASR). Posted 19 Nov 18:01 UTC. No other wrong verse in the queue audit (notes/audits/2026-11-20_recitation_audit.md). Pipeline has no check of what is recited. Waiting for the owner: what to do with the post, and whether to add an automatic recitation check / change reciters.",
     "ref": "quran:7:199 / 2026-11-19_reel-eu",
     "source": "owner",
-    "status": "open",
-    "opened_at": "2026-11-19T22:47:10Z"
+    "status": "closed",
+    "opened_at": "2026-11-19T22:47:10Z",
+    "closed_at": "2026-12-03T13:32:00Z",
+    "resolution": "Sahibinin kararı (3 Ara): şimdilik bir şey yapılmıyor. 7:199 Reels'i olduğu gibi kalıyor; otomatik tilavet kontrolü ya da kâri değişikliği eklenmedi. Elle yapılan videolarda tilavet zaten ASR ile kontrol ediliyor. Gerekirse yeniden açılır."
   },
   {
     "id": "S-022",
