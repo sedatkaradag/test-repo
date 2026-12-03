@@ -1,66 +1,19 @@
 [
  {
-  "id": "hook",
-  "text": "Four phrases that outweigh a whole morning of dhikr."
+  "id": "hook_ar",
+  "text": "Four phrases that outweigh a whole morning of ذِكْر."
  },
  {
-  "id": "words",
-  "text": "These are not my words. These are the words of the Prophet, peace be upon him."
+  "id": "hook_th",
+  "text": "Four phrases that outweigh a whole morning of thikr."
  },
  {
-  "id": "stay",
-  "text": "Stay till the end. You'll see why you should share this."
+  "id": "hook_z",
+  "text": "Four phrases that outweigh a whole morning of zikr."
  },
  {
-  "id": "j0",
-  "text": "Juwayriyah reported that Allah's Messenger, peace be upon him, came out from her apartment in the morning as she was busy in observing her dawn prayer in her place of worship."
- },
- {
-  "id": "j1",
-  "text": "He came back in the forenoon and she was still sitting there."
- },
- {
-  "id": "j2",
-  "text": "He, the Holy Prophet, said to her: You have been in the same seat since I left you."
- },
- {
-  "id": "j3",
-  "text": "She said: Yes."
- },
- {
-  "id": "j4",
-  "text": "Thereupon Allah's Apostle, peace be upon him, said: I recited four words three times after I left you"
- },
- {
-  "id": "j5",
-  "text": "and if these are to be weighed against what you have recited since morning these would outweigh them and these words are:"
- },
- {
-  "id": "imagine",
-  "text": "Now imagine someone learned these words because of you."
- },
- {
-  "id": "guide",
-  "text": "The Messenger of Allah, peace be upon him, said: One who guides to something good has a reward similar to that of its doer."
- },
- {
-  "id": "send",
-  "text": "Send this to someone you love."
- },
- {
-  "id": "dhikr_a",
-  "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ",
-  "speed": 0.72
- },
- {
-  "id": "dhikr_b",
-  "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ",
-  "speed": 0.72,
+  "id": "hook_ar2",
+  "text": "Four phrases that outweigh a whole morning of ذِكْر.",
   "seed": 2
- },
- {
-  "id": "dhikr_c",
-  "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ",
-  "speed": 0.8
  }
 ]
