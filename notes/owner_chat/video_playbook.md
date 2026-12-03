@@ -329,3 +329,7 @@ zikir 3 kez (sayaç 1/3, daireler dolar, yığın büyür). Sahibi: "aynısında
   altında İngilizcesi ve "1 OF 3 · SAHIH MUSLIM 2726".
 - Arapça metni elle yazma/kopyalama: şedde+fetha sırası farklı çıkıyor (görünüşü aynı, kodu farklı). Açıklama metnini dosyadan
   ya da \u kaçışlarıyla (json.dumps) panele yaz.
+- Düzeltmeler (sahibi, 3 Ara): SILMA "dhikr"i "dikr" okudu → İngilizce cümle içinde kelimeyi Arapça yazınca (ذِكْر) Arapçadaki
+  gibi okuyor (faster-whisper "dhikr" duydu; "thikr" → "thyker", kötü). Hilaller koyu daire bindirmesiyle bozuk görünüyordu →
+  maske ile gerçek hilal. Güneş pencerenin dışına, duvara çıkıyordu → pencereye kırpıldı. SILMA parça birleşimlerinde tam
+  sessizlik bırakıyor (j5'te "outweigh ... them" 0.42 sn) → `SHRINK` ile kısaltılıyor, kelime zamanları kaydırılıyor.

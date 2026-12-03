@@ -67,7 +67,15 @@ function sky(t) {
   for (let i = 0; i < 90; i++) { const x = rnd(i) * 1080, y = rnd(i + 99) * 1300; st += `<circle cx="${x}" cy="${y}" r="${1.2 + rnd(i + 7) * 2.2}" fill="#f6efdc" opacity="${0.25 + 0.5 * (0.5 + 0.5 * Math.sin(t * 1.7 + i))}"/>`; }
   return `<rect width="1080" height="1920" fill="url(#sky)"/>${st}`;
 }
-function moon(x, y, r) { return `<circle cx="${x}" cy="${y}" r="${r * 2.4}" fill="url(#glow)" opacity=".35"/><circle cx="${x}" cy="${y}" r="${r}" fill="#f4e9c6"/><circle cx="${x + r * .42}" cy="${y - r * .22}" r="${r * .9}" fill="#0b1c18"/>`; }
+let MOONS = 0;
+function moon(x, y, r) {
+  if (r <= 0) return "";
+  const id = `cres${MOONS++}`;
+  return `<defs><mask id="${id}" maskUnits="userSpaceOnUse" x="${x - r * 2}" y="${y - r * 2}" width="${r * 4}" height="${r * 4}">
+      <circle cx="${x}" cy="${y}" r="${r}" fill="#fff"/><circle cx="${x + r * 0.45}" cy="${y - r * 0.28}" r="${r * 0.86}" fill="#000"/></mask></defs>
+    <circle cx="${x - r * 0.35}" cy="${y + r * 0.2}" r="${r * 2.2}" fill="url(#glow)" opacity=".22"/>
+    <circle cx="${x}" cy="${y}" r="${r}" fill="#f4e9c6" mask="url(#${id})"/>`;
+}
 function hills(y) { return `<path d="M0 ${y} C200 ${y - 90} 380 ${y - 40} 540 ${y - 70} C720 ${y - 110} 900 ${y - 30} 1080 ${y - 80} L1080 1920 L0 1920 Z" fill="#0d211c"/>`; }
 function coin(x, y, s, o, rot = 0) { return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})" opacity="${o}"><ellipse rx="16" ry="9" fill="url(#gold)" stroke="#8a6326" stroke-width="2"/><ellipse rx="9" ry="4.5" fill="none" stroke="#fff3c4" stroke-opacity=".6" stroke-width="2"/></g>`; }
 function mound(h, t) {   // a heap of coins whose height grows with h (0..1)
@@ -90,7 +98,7 @@ function scale(t, a) {   // a: beam angle in degrees (+ = right side down)
   const lx = cx - L * Math.cos(r), ly = cy - L * Math.sin(r), rx = cx + L * Math.cos(r), ry = cy + L * Math.sin(r);
   const pan = (x, y, inner) => `<path d="M${x} ${y} L${x - 120} ${y + 230} M${x} ${y} L${x + 120} ${y + 230}" stroke="#c9a45a" stroke-width="3"/>
      <path d="M${x - 150} ${y + 230} Q${x} ${y + 300} ${x + 150} ${y + 230} Z" fill="url(#gold)" stroke="#8a6326" stroke-width="3"/>${inner(x, y + 230)}`;
-  const beads = (x, y) => { let s = ""; for (let i = 0; i < 70; i++) { const u = rnd(i + 400) * 2 - 1, v = rnd(i + 500); s += `<circle cx="${x + u * 120 * (1 - v * .6)}" cy="${y - v * 70 - 4}" r="7" fill="#d9b56a" stroke="#8a6326" stroke-width="1.5"/>`; } return s; };
+  const beads = (x, y) => { let s = ""; for (let i = 0; i < 190; i++) { const u = rnd(i + 400) * 2 - 1, v = Math.sqrt(rnd(i + 500)); s += `<circle cx="${x + u * 132 * (1 - v * .7)}" cy="${y - v * 95 - 4}" r="6" fill="#d9b56a" stroke="#8a6326" stroke-width="1.4"/>`; } return s; };
   const words = (x, y) => [0, 1, 2, 3].map((i) => `<circle cx="${x - 72 + i * 48}" cy="${y - 24}" r="22" fill="#fff1c9"/><circle cx="${x - 72 + i * 48}" cy="${y - 24}" r="40" fill="url(#glow)" opacity=".6"/>`).join("");
   return `<rect x="${cx - 14}" y="${cy}" width="28" height="560" fill="url(#gold)"/><path d="M${cx - 130} 1580 L${cx + 130} 1580 L${cx + 90} 1540 L${cx - 90} 1540 Z" fill="url(#gold)"/>
     <path d="M${lx} ${ly} L${rx} ${ry}" stroke="url(#gold)" stroke-width="20" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="24" fill="#f7d27a" stroke="#8a6326" stroke-width="3"/>
@@ -150,11 +158,12 @@ function nameTag(x, y, text, t, t0) {
 function sRoom(t, k) {
   const day = ramp(t, C.noon0, C.noon1 - C.noon0);
   const door = ramp(t, C.door, 0.8);
-  const sunX = lerp(260, 420, day);
+  const sunX = lerp(220, 350, day);
   return `<rect width="1080" height="1920" fill="#2a2017"/>
     <rect x="0" y="0" width="1080" height="1920" fill="#c4a274" opacity="${0.35 + 0.45 * day}"/>
     <g><path d="M170 1000 L170 780 Q290 640 410 780 L410 1000 Z" fill="url(#dawn)"/><path d="M170 1000 L170 780 Q290 640 410 780 L410 1000 Z" fill="url(#noon)" opacity="${day}"/>
-      <circle cx="${sunX}" cy="${lerp(960, 760, day)}" r="34" fill="#ffe9b0" opacity="${0.4 + 0.6 * day}"/>
+      <clipPath id="win"><path d="M170 1000 L170 780 Q290 640 410 780 L410 1000 Z"/></clipPath>
+      <g clip-path="url(#win)"><circle cx="${sunX}" cy="${lerp(990, 820, day)}" r="30" fill="#ffe9b0" opacity="${0.4 + 0.6 * day}"/></g>
       <path d="M170 1000 L170 780 Q290 640 410 780 L410 1000 Z" fill="none" stroke="#6e4f30" stroke-width="18"/><path d="M290 700 L290 1000 M170 880 L410 880" stroke="#6e4f30" stroke-width="10"/></g>
     <path d="M410 1000 L170 1000 L${380 + 260 * day} 1500 L${700 + 200 * day} 1500 Z" fill="#fff1c9" opacity="${0.08 + 0.12 * day}"/>
     <rect x="760" y="720" width="230" height="660" fill="#4a3522"/>
@@ -202,6 +211,7 @@ function karaoke(el, words, t) {
   el.querySelectorAll("span").forEach((s, i) => s.classList.toggle("on", t >= words[i].t0 && t < words[i].t1));
 }
 window.render = (t) => {
+  MOONS = 0;
   const sc = D.scenes.find((s) => t >= s.t0 && t < s.t1) || D.scenes[D.scenes.length - 1];
   const i = D.scenes.indexOf(sc), nx = D.scenes[i + 1];
   const k = clamp((t - sc.t0) / (sc.t1 - sc.t0), 0, 1);

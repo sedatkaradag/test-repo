@@ -25,6 +25,7 @@ SR, FPS = 44100, 30
 S = json.load(open(HERE / "script.json"))["lines"]
 L = {l["id"]: l for l in S}
 DHIKR_TAKE = os.environ.get("DHIKR", "dhikr_a")
+HOOK_TAKE = os.environ.get("HOOK", "hook_ar")   # "dhikr" written in Arabic inside the English line: SILMA then says it as in Arabic (the first take said "dikr")
 TEMPO = float(os.environ.get("TEMPO", "0.85"))   # the dhikr, slowed a little more than SILMA speed 0.72 (pitch kept)
 
 
@@ -51,6 +52,38 @@ def level(a, target_db=-20.0):
 
 
 CUT_END = {}
+# SILMA joins its text chunks with exact digital silence; these were too long (j5: "outweigh ... them" 0.42 s)
+SHRINK = {"j5": 0.05, "j0": 0.18, "guide": 0.3}
+
+
+def shrink_silence(a, keep):
+    """shorten every run of exact silence longer than `keep` (s); returns the audio and the cuts [(t, removed)]"""
+    z = np.abs(a) < 1e-4
+    out, cuts, i, n = [], [], 0, len(a)
+    while i < n:
+        if z[i]:
+            j = i
+            while j < n and z[j]:
+                j += 1
+            if (j - i) / SR > max(keep, 0.15):
+                out.append(a[i:i + int(keep * SR)]); cuts.append((i / SR + keep, (j - i) / SR - keep))
+            else:
+                out.append(a[i:j])
+            i = j
+        else:
+            j = i
+            while j < n and not z[j]:
+                j += 1
+            out.append(a[i:j]); i = j
+    return np.concatenate(out), cuts
+
+
+CUTS, WT_PREP = {}, False
+
+
+def shifted(x, cuts):
+    """a time measured before the silences were shortened -> the time after"""
+    return x - sum(r for c, r in cuts if x > c)
 
 
 def tts_lines():
@@ -58,11 +91,15 @@ def tts_lines():
     out = {}
     for l in S:
         if "s" in l or l["kind"] == "dhikr":
-            name = DHIKR_TAKE if l["kind"] == "dhikr" else l["id"]
+            name = DHIKR_TAKE if l["kind"] == "dhikr" else (HOOK_TAKE if l["id"] == "hook" else l["id"])
             a, off = trim(load(TTS / f"{name}.wav" if (TTS / f"{name}.wav").exists() else HERE / "tts" / f"{name}.flac",
                                tempo=TEMPO if l["kind"] == "dhikr" else 1.0))
             if l["id"] in CUT_END:
                 a = a[:int(CUT_END[l["id"]] * SR)].copy(); n = int(0.03 * SR); a[-n:] *= np.linspace(1, 0, n)
+            cuts = []
+            if l["id"] in SHRINK and not WT_PREP:
+                a, cuts = shrink_silence(a, SHRINK[l["id"]])
+            CUTS[l["id"]] = cuts
             out[l["id"]] = (level(a), off)
     return out
 
@@ -149,7 +186,8 @@ def build():
             assert len(ws) == len(dctc), (len(ws), len(dctc))
             wl = [{"d": w, "t0": t + s, "t1": t + e} for w, (s, e) in zip(ws, dctc)]
         else:
-            wl = [{**w, "t0": t + w["t0"], "t1": t + w["t1"]} for w in line_words(l, heard, offs[l["id"]])]
+            cu = CUTS.get(l["id"], [])
+            wl = [{**w, "t0": t + shifted(w["t0"], cu), "t1": t + shifted(w["t1"], cu)} for w in line_words(l, heard, offs[l["id"]])]
         lines[l["id"]] = {"t0": t, "t1": t + len(a) / SR, "words": wl}
         end_sent = re.search(r'[.?!:]["”\']?$', l["d"]) is not None
         t += len(a) / SR + GAP.get(l["id"], 0.32 if end_sent else 0.16)
@@ -232,6 +270,7 @@ def main():
 
 if __name__ == "__main__":
     if sys.argv[1] == "--wt-prepare":
+        WT_PREP = True
         wt_prepare(sys.argv[2])
     else:
         main()
