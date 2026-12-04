@@ -398,3 +398,14 @@ kilitleniyor (çıktı yok, sonsuza kadar bekliyor); her loudnorm'dan sonra `are
 sessizlik `SHRINK` 0.3 ile kısaltılır. Render ~2 dk.
 
 **Daha da yakın ses istenirse:** ElevenLabs referansa en yakın sonucu verir ama ücretli; sahibi onaylamadan kullanma.
+
+### Aynı formatla ikinci video: Seyyidü'l-İstiğfar (Buhârî 6306), 5 Ara — `samples/story_video/sayyid_istighfar_bukhari6306/`
+Örnek: Instagram DfaDeZGsYPz (safideenn). Normal kurallarla (sahih kaynak, metin yalnızca find.py; `build_script.py` duayı
+kaynaktan programla 8 parçaya böler ve parçaların birleşiminin kaynağı birebir verdiğini assert eder).
+- Örnekte Peygamber ﷺ figürle çizilmiş; biz çizmiyoruz (isim dönen yıldız + taç ile).
+- Kaynakta duanın cümle cümle İngilizce anlamı yok; ekranda Arapça + kaynağın İngilizcesindeki okunuş (transliterasyon). Anlam
+  yazmak hadis metni yazmak olur.
+- Arapça dua: SILMA (hız 0.72, + make.py'de 0.88 tempo) kelimesi kelimesine doğru; Chatterbox Multilingual Arapça (`cb_lines.json`
+  config'inde `"lang": "ar"`, `"lines": "lines_ar"`) uydurma kelimeler üretti, kullanılmadı. İngilizce: echo seed 2 (seed 1'de
+  n8 sonuna "King K" eklenmiş).
+- Başlıklar örnekteki gibi kalın dar yazı (Oswald, OFL, klasörde), anlatılan kelime kelime belirir; anahtar kelimeler altın.

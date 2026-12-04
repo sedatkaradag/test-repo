@@ -1,0 +1,298 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Oswald'; src: url('fonts/oswald-latin-700-normal.woff2'); font-weight: 700; }
+@font-face { font-family: 'Oswald'; src: url('fonts/oswald-latin-600-normal.woff2'); font-weight: 600; }
+@font-face { font-family: 'Garamond'; src: url('file:///home/claude/test-repo/assets/fonts/EBGaramond[wght].ttf'); font-weight: 400 800; }
+@font-face { font-family: 'Amiri'; src: url('file:///home/claude/test-repo/assets/fonts/Amiri-Regular.ttf'); }
+@font-face { font-family: 'AmiriB'; src: url('file:///home/claude/test-repo/assets/fonts/Amiri-Bold.ttf'); }
+@font-face { font-family: 'Marcellus'; src: url('file:///home/claude/test-repo/assets/fonts/Marcellus-Regular.ttf'); }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #070d12; }
+#stage { position: absolute; inset: 0; }
+#head { position: absolute; top: 250px; left: 70px; right: 70px; text-align: center; font-family: Oswald, Amiri; font-weight: 700;
+        font-size: 92px; line-height: 1.12; color: #fbf6ea; text-transform: uppercase; text-shadow: 0 4px 22px rgba(0,0,0,.65); }
+#head span { display: inline-block; }
+#head span.g { color: #f2c14e; }
+.lab { position: absolute; left: 0; right: 0; text-align: center; font-family: Marcellus, Amiri; letter-spacing: 6px; color: #f2c14e; opacity: 0; }
+#lab1 { top: 210px; font-size: 38px; }
+#ref1 { top: 268px; font-size: 26px; letter-spacing: 5px; color: #d9c9a0; }
+#title { position: absolute; top: 300px; left: 60px; right: 60px; text-align: center; opacity: 0; }
+#title .ar { direction: rtl; font: 400 150px/1.5 AmiriB; color: #f2c14e; }
+#title .en { font: 700 84px/1.1 Oswald; color: #fbf6ea; letter-spacing: 2px; margin-top: -10px; }
+#title .sub { font: 400 30px/1.4 Marcellus; letter-spacing: 4px; color: #d9c9a0; margin-top: 22px; text-transform: uppercase; }
+#dua { position: absolute; top: 340px; left: 50px; right: 50px; text-align: center; opacity: 0; }
+#dua .ar { direction: rtl; font: 400 104px/1.75 AmiriB; min-height: 360px; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; }
+#dua .ar span { padding: 0 8px; }
+#dua .tr { font: italic 600 48px/1.3 Garamond; color: #fbf6ea; margin-top: 6px; min-height: 130px; }
+#dots { position: absolute; top: 900px; left: 0; right: 0; text-align: center; opacity: 0; }
+#dots i { display: inline-block; width: 16px; height: 16px; border-radius: 50%; margin: 0 9px; background: #f2c14e; }
+#card { position: absolute; top: 330px; left: 80px; right: 80px; text-align: center; opacity: 0; font: 600 52px/1.28 Garamond; color: rgba(251,246,234,.5); }
+#card span.on { color: #f2c14e; }
+#card span.done { color: #fbf6ea; }
+#card .q { color: #f2c14e; }
+#chips { position: absolute; top: 1330px; left: 0; right: 0; text-align: center; opacity: 0; }
+#chips span { display: inline-block; margin: 0 16px; font: 600 40px Oswald; letter-spacing: 2px; color: #fbf6ea; border: 3px solid rgba(242,193,78,.55);
+              padding: 16px 40px; border-radius: 50px; background: rgba(8,14,20,.7); }
+#chips span b { color: #f2c14e; font-weight: 600; }
+#slider { position: absolute; top: 760px; left: 70px; right: 70px; height: 70px; opacity: 0; }
+#slider .bar { position: absolute; top: 32px; left: 170px; right: 170px; height: 4px; background: rgba(251,246,234,.35); border-radius: 2px; }
+#slider .fill { position: absolute; top: 32px; left: 170px; height: 4px; background: #f2c14e; border-radius: 2px; }
+#slider .l, #slider .r { position: absolute; top: 12px; font: 600 32px Oswald; letter-spacing: 3px; color: #fbf6ea; }
+#slider .l { left: 10px; } #slider .r { right: 10px; }
+#slider .knob { position: absolute; top: 8px; width: 52px; height: 52px; margin-left: -26px; border-radius: 50%; }
+#logo { position: absolute; top: 640px; left: 0; right: 0; text-align: center; opacity: 0; }
+#logo .box { width: 520px; height: 372px; margin: 0 auto; overflow: hidden; }
+#logo .box img { width: 520px; margin-top: -96px; }
+#handle { position: absolute; bottom: 120px; left: 0; right: 0; text-align: center; font-family: Garamond; font-size: 28px; color: #e8c66a; opacity: .75; }
+#black { position: absolute; inset: 0; background: #070d12; opacity: 0; }
+</style></head>
+<body>
+<svg id="stage" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05090e"/><stop offset=".55" stop-color="#0d1a24"/><stop offset=".8" stop-color="#162634"/><stop offset="1" stop-color="#0a1118"/></linearGradient>
+    <linearGradient id="dayS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2a38"/><stop offset=".5" stop-color="#6a5a4a"/><stop offset=".8" stop-color="#e0a45a"/><stop offset="1" stop-color="#3a2a1c"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff2cc" stop-opacity=".05"/><stop offset=".35" stop-color="#fff2cc" stop-opacity=".32"/><stop offset="1" stop-color="#fff2cc" stop-opacity=".55"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff1c9" stop-opacity=".95"/><stop offset=".35" stop-color="#f4cf82" stop-opacity=".45"/><stop offset="1" stop-color="#f4cf82" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pool" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9b0" stop-opacity=".55"/><stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="moonG" cx=".42" cy=".4" r=".6"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#e9ddbd"/></radialGradient>
+    <linearGradient id="doorG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f5a57"/><stop offset="1" stop-color="#0f3836"/></linearGradient>
+    <linearGradient id="lightG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffbe8"/><stop offset="1" stop-color="#f6d58a"/></linearGradient>
+  </defs>
+  <g id="scene"></g>
+  <rect id="dim" x="0" y="0" width="1080" height="1920" fill="#070d12" opacity="0"/>
+</svg>
+<div id="lab1" class="lab"></div>
+<div id="ref1" class="lab"></div>
+<div id="head"></div>
+<div id="title"><div class="ar"></div><div class="en">SAYYID AL-ISTIGHFAR</div><div class="sub"></div></div>
+<div id="dua"><div class="ar"></div><div class="tr"></div></div>
+<div id="dots"></div>
+<div id="card"></div>
+<div id="slider"><div class="l"></div><div class="bar"></div><div class="fill"></div><div class="r"></div><div class="knob"></div></div>
+<div id="chips"><span><b>☀</b> MORNING</span><span><b>☾</b> NIGHT</span></div>
+<div id="logo"><div class="box"><img src="file:///home/claude/test-repo/samples/logo_draw/frames_800/059.png"></div><div style="font-family:Marcellus;letter-spacing:8px;color:#e8c66a;font-size:40px;margin-top:30px">THE HALAL ALGORITHM</div><div style="font-family:Marcellus;letter-spacing:4px;color:#f6efdc;font-size:32px;margin-top:40px;border:2px solid #e8c66a;display:inline-block;padding:14px 36px;border-radius:40px">+ FOLLOW</div></div>
+<div id="handle">@thehalalalgorithm</div>
+<div id="black"></div>
+<script>
+const D = __DATA__;
+const $ = (id) => document.getElementById(id);
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); };
+const ramp = (t, t0, d) => ease((t - t0) / d);
+const lerp = (a, b, k) => a + (b - a) * k;
+const rnd = (i) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const C = D.cue;
+const GY = 1640;   // the ground line
+const GOLD = "#f2c14e", CREAM = "#f1e8d4";
+
+function stars(t, n, seed, o = 1) { let s = ""; for (let i = 0; i < n; i++) { const x = rnd(i + seed) * 1080, y = 60 + rnd(i + seed + 90) * 1450; s += `<circle cx="${x}" cy="${y}" r="${1 + rnd(i + seed + 7) * 2.2}" fill="#fbf6ea" opacity="${o * (0.15 + 0.5 * (0.5 + 0.5 * Math.sin(t * 1.4 + i)))}"/>`; } return s; }
+function ground(col = "#060b10", haze = "#2a3c4c") { return `<ellipse cx="540" cy="${GY + 6}" rx="760" ry="26" fill="${haze}" opacity=".35"/><path d="M0 ${GY} C260 ${GY - 22} 820 ${GY - 22} 1080 ${GY} L1080 1920 L0 1920 Z" fill="${col}"/>`; }
+function motes(t, cx, cy, w, h, n, o, seed = 3) { let s = ""; for (let i = 0; i < n; i++) { const p = (t * 0.12 + rnd(i + seed)) % 1; const x = cx + (rnd(i + seed + 40) - 0.5) * w + 14 * Math.sin(t + i); const y = cy - p * h; s += `<circle cx="${x}" cy="${y}" r="${1.5 + 2.5 * rnd(i + 9)}" fill="#ffe7a8" opacity="${o * Math.sin(Math.PI * p) * 0.8}"/>`; } return s; }
+
+// ---------- the figure: a faceless stick figure with a round head, facing right; joints blend between poses ----------
+const POSE = {
+  stand: { head: [0, -372], neck: [0, -318], hip: [0, -172], knee1: [-6, -88], foot1: [-12, 0], knee2: [8, -88], foot2: [14, 0], elb1: [4, -246], hand1: [10, -176], elb2: [10, -246], hand2: [16, -176] },
+  kneel: { head: [-34, -272], neck: [-36, -220], hip: [-56, -74], knee1: [62, -16], foot1: [-82, -8], knee2: [56, -14], foot2: [-88, -6], elb1: [8, -150], hand1: [62, -178], elb2: [2, -148], hand2: [54, -182] },
+};
+function pose(a, b, k) { const o = {}; for (const j in POSE[a]) o[j] = [lerp(POSE[a][j][0], POSE[b][j][0], k), lerp(POSE[a][j][1], POSE[b][j][1], k)]; return o; }
+function figure(x, y, s, P, glow = 0) {
+  const L = (p, q, w, c) => `<path d="M${p[0]} ${p[1]} L${q[0]} ${q[1]}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
+  const sh = [P.neck[0] + (P.hip[0] - P.neck[0]) * 0.12, P.neck[1] + (P.hip[1] - P.neck[1]) * 0.12];
+  return `<g transform="translate(${x} ${y}) scale(${s})">
+    <ellipse cx="${(P.foot1[0] + P.knee1[0]) / 2}" cy="6" rx="110" ry="12" fill="#000" opacity=".35"/>
+    ${glow > 0 ? `<circle cx="${P.hip[0]}" cy="${(P.head[1] + 0) / 2}" r="${230}" fill="url(#glow)" opacity="${0.45 * glow}"/>` : ""}
+    <g fill="none">${L(P.hip, P.knee2, 42, "#d8cdb6")}${L(P.knee2, P.foot2, 40, "#d8cdb6")}${L(sh, P.elb2, 32, "#d8cdb6")}${L(P.elb2, P.hand2, 30, "#d8cdb6")}
+    ${L(P.hip, P.neck, 58, CREAM)}${L(P.hip, P.knee1, 44, CREAM)}${L(P.knee1, P.foot1, 42, CREAM)}${L(sh, P.elb1, 34, CREAM)}${L(P.elb1, P.hand1, 32, CREAM)}</g>
+    <circle cx="${P.head[0]}" cy="${P.head[1]}" r="46" fill="${CREAM}"/>
+  </g>`;
+}
+// the gate of Paradise: an arch between two towers with small domes; `open` parts the doors and lets the light out
+function gate(cx, by, s, open = 0, lit = 1, t = 0) {
+  const w = 190, h = 330;
+  let lanterns = "";
+  for (const x of [-w / 2 - 70, w / 2 + 70]) lanterns += `<circle cx="${x}" cy="${-h + 40}" r="${48 + 4 * Math.sin(t * 3 + x)}" fill="url(#glow)" opacity="${0.55 * lit}"/><rect x="${x - 10}" y="${-h + 26}" width="20" height="30" rx="6" fill="#ffe3a0" opacity="${0.5 + 0.5 * lit}"/>`;
+  const pat = (x0) => `<path d="M${x0} ${-h * 0.62} l18 18 l-18 18 l-18 -18 Z M${x0} ${-h * 0.3} l14 14 l-14 14 l-14 -14 Z" fill="none" stroke="${GOLD}" stroke-width="3" opacity=".8"/>`;
+  const dw = (w / 2 - 12) * (1 - 0.85 * open);
+  return `<g transform="translate(${cx} ${by}) scale(${s})">
+    <circle cx="0" cy="${-h * 0.55}" r="${330}" fill="url(#glow)" opacity="${(0.25 + 0.5 * open) * lit}"/>
+    <rect x="${-w / 2 - 110}" y="-14" width="${w + 220}" height="26" rx="6" fill="#2b2216" stroke="${GOLD}" stroke-width="3"/>
+    ${[-1, 1].map((sg) => `<rect x="${sg > 0 ? w / 2 + 40 : -w / 2 - 100}" y="${-h - 10}" width="60" height="${h - 4}" fill="#1a2128" stroke="${GOLD}" stroke-width="3"/>
+      <path d="M${sg > 0 ? w / 2 + 40 : -w / 2 - 100} ${-h - 10} Q${sg * (w / 2 + 70)} ${-h - 80} ${sg > 0 ? w / 2 + 100 : -w / 2 - 40} ${-h - 10} Z" fill="#2b3a40" stroke="${GOLD}" stroke-width="3"/>
+      <path d="M${sg * (w / 2 + 70)} ${-h - 62} l0 -26" stroke="${GOLD}" stroke-width="3"/><circle cx="${sg * (w / 2 + 70)}" cy="${-h - 92}" r="6" fill="${GOLD}"/>`).join("")}
+    ${lanterns}
+    <path d="M${-w / 2 - 22} 0 L${-w / 2 - 22} ${-h + 70} Q0 ${-h - 110} ${w / 2 + 22} ${-h + 70} L${w / 2 + 22} 0 Z" fill="#141b20" stroke="${GOLD}" stroke-width="7"/>
+    <path d="M${-w / 2} 0 L${-w / 2} ${-h + 76} Q0 ${-h - 80} ${w / 2} ${-h + 76} L${w / 2} 0 Z" fill="url(#lightG)" opacity="${(0.35 + 0.65 * open) * lit}"/>
+    <g opacity="${1 - 0.6 * open}"><rect x="${-w / 2}" y="${-h + 80}" width="${dw}" height="${h - 80}" fill="url(#doorG)" stroke="${GOLD}" stroke-width="3"/>${dw > 40 ? pat(-w / 2 + dw / 2) : ""}
+      <rect x="${w / 2 - dw}" y="${-h + 80}" width="${dw}" height="${h - 80}" fill="url(#doorG)" stroke="${GOLD}" stroke-width="3"/>${dw > 40 ? pat(w / 2 - dw / 2) : ""}</g>
+    <circle cx="0" cy="${-h - 46}" r="10" fill="${GOLD}"/>
+    ${open > 0 ? `<path d="M${-w / 2} 0 L${-w * 1.6} 160 L${w * 1.6} 160 L${w / 2} 0 Z" fill="#ffe9b0" opacity="${0.22 * open}"/>` : ""}
+  </g>`;
+}
+let MID = 0;
+function moon(x, y, r, o = 1) {   // a crescent cut with a mask (no dark disc painted over the sky)
+  const id = "cm" + (MID++);
+  return `<g opacity="${o}"><circle cx="${x}" cy="${y}" r="${r * 2.8}" fill="url(#glow)" opacity=".3"/>
+    <mask id="${id}"><circle cx="${x}" cy="${y}" r="${r}" fill="#fff"/><circle cx="${x + r * 0.42}" cy="${y - r * 0.2}" r="${r * 0.9}" fill="#000"/></mask>
+    <circle cx="${x}" cy="${y}" r="${r}" fill="url(#moonG)" mask="url(#${id})"/></g>`; }
+function sun(x, y, r, o = 1) { return `<g opacity="${o}"><circle cx="${x}" cy="${y}" r="${r * 3.4}" fill="url(#glow)" opacity=".55"/><circle cx="${x}" cy="${y}" r="${r}" fill="#ffd985"/></g>`; }
+
+// ---------- scenes ----------
+function sHook(t) {   // kneeling in the night; the gate of Paradise; a sun travels along a ring: "that day"
+  const g = ramp(t, C.gate, 1.0), ring = ramp(t, C.ring, 0.8), sk = ramp(t, C.day0, C.day1 - C.day0);
+  const a = Math.PI * (1 - sk), cx = 700, cy = 1270, R = 250;
+  const sx = cx + R * Math.cos(a), sy = cy - R * Math.sin(a) * 0.98;
+  return `<rect width="1080" height="1920" fill="url(#night)"/>${stars(t, 90, 1)}${ground()}
+    <g opacity="${g}">${gate(cx, GY - 40, 0.72, 0, 0.6 + 0.4 * ramp(t, C.para, 0.8), t)}</g>
+    <g opacity="${ring}"><circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="${GOLD}" stroke-opacity=".35" stroke-width="3"/>
+      <path d="M${cx - R} ${cy} A${R} ${R} 0 0 1 ${sx} ${sy}" fill="none" stroke="${GOLD}" stroke-width="5"/>
+      ${sun(sx, sy, 15, 1)}
+      <g transform="translate(${cx} ${cy - R - 54})"><rect x="-82" y="-26" width="164" height="50" rx="25" fill="#0c141b" stroke="${GOLD}" stroke-width="2"/><text x="0" y="9" text-anchor="middle" font-family="Oswald" font-weight="600" font-size="26" letter-spacing="3" fill="${CREAM}">THAT DAY</text></g></g>
+    ${figure(250, GY - 4, 1.15, POSE.kneel)}`;
+}
+function sClock(t) {   // less than a minute
+  const k = ramp(t, C.clock, 0.6), sweep = clamp((t - C.clock) / 2.2, 0, 1);
+  const a = -Math.PI / 2 + sweep * Math.PI * 2 * 0.95;
+  let ticks = ""; for (let i = 0; i < 60; i++) { const b = i / 60 * Math.PI * 2; const r0 = i % 5 ? 196 : 184; ticks += `<path d="M${540 + Math.cos(b) * r0} ${1020 + Math.sin(b) * r0} L${540 + Math.cos(b) * 210} ${1020 + Math.sin(b) * 210}" stroke="${GOLD}" stroke-width="${i % 5 ? 2 : 4}" opacity=".7"/>`; }
+  const secs = Math.round(sweep * 57);
+  return `<rect width="1080" height="1920" fill="url(#night)"/>${stars(t, 80, 11)}${ground()}
+    <g opacity="${k}" transform="translate(540 1020) scale(${0.9 + 0.1 * k}) translate(-540 -1020)">
+      <circle cx="540" cy="1020" r="300" fill="url(#glow)" opacity=".18"/>
+      <rect x="520" y="768" width="40" height="30" rx="6" fill="${GOLD}"/><circle cx="540" cy="1020" r="232" fill="#0c141b" stroke="${GOLD}" stroke-width="8"/>${ticks}
+      <path d="M540 1020 L${540 + Math.cos(a) * 170} ${1020 + Math.sin(a) * 170}" stroke="${CREAM}" stroke-width="8" stroke-linecap="round"/><circle cx="540" cy="1020" r="14" fill="${GOLD}"/>
+      <text x="540" y="1370" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="96" fill="${CREAM}">0:${String(secs).padStart(2, "0")}</text></g>
+    ${figure(170, GY - 4, 0.7, POSE.kneel)}`;
+}
+function sCrowd(t) {   // do you know it by heart?
+  const m = ramp(t, C.crowd, 1.0);
+  let s = "", q = "";
+  const xs = [150, 270, 390, 520, 650, 780, 900];
+  xs.forEach((x, i) => { const sc = 0.62 + 0.08 * rnd(i + 3), y = GY + 10 - i % 2 * 14; s += figure(x, y, sc, POSE.stand);
+    const qo = ramp(t, C.crowd + 0.35 + i * 0.16, 0.4); q += `<text x="${x + 4}" y="${y - 372 * sc - 70 - 10 * Math.sin(t * 2 + i)}" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="64" fill="${CREAM}" opacity="${qo}">?</text>`; });
+  let city = ""; for (let i = 0; i < 14; i++) { const x = i * 80, h = 90 + rnd(i + 70) * 160; city += `<rect x="${x}" y="${GY - h}" width="72" height="${h}" fill="#0b141c"/>`; }
+  const dome = `<path d="M430 ${GY - 250} Q540 ${GY - 430} 650 ${GY - 250} Z" fill="#0d1821"/><rect x="420" y="${GY - 252}" width="240" height="252" fill="#0d1821"/>
+    <rect x="330" y="${GY - 420}" width="34" height="420" fill="#0d1821"/><path d="M326 ${GY - 420} L347 ${GY - 480} L368 ${GY - 420} Z" fill="#0d1821"/>
+    <rect x="716" y="${GY - 420}" width="34" height="420" fill="#0d1821"/><path d="M712 ${GY - 420} L733 ${GY - 480} L754 ${GY - 420} Z" fill="#0d1821"/>`;
+  return `<rect width="1080" height="1920" fill="url(#night)"/>${stars(t, 80, 21)}${moon(790, 820, 46, m)}<g opacity="${0.4 + 0.6 * m}">${city}${dome}</g>${ground()}${s}${q}`;
+}
+function sTitle(t) {   // the name, inside a slowly turning star
+  const k = ramp(t, C.title, 1.0), r = t * 6;
+  const sq = (sz, rot, o) => `<rect x="${540 - sz}" y="${1180 - sz}" width="${sz * 2}" height="${sz * 2}" fill="none" stroke="${GOLD}" stroke-width="2.5" opacity="${o}" transform="rotate(${rot} 540 1180)"/>`;
+  const crown = `<path d="M470 1215 L455 1130 L500 1165 L540 1110 L580 1165 L625 1130 L610 1215 Z" fill="${GOLD}" opacity="${ramp(t, C.crown, 0.8)}"/><rect x="468" y="1222" width="144" height="14" rx="5" fill="${GOLD}" opacity="${ramp(t, C.crown, 0.8)}"/>`;
+  return `<rect width="1080" height="1920" fill="url(#night)"/>${stars(t, 80, 31)}
+    <g opacity="${k}"><circle cx="540" cy="1180" r="330" fill="url(#glow)" opacity=".14"/>${sq(200, r, .55)}${sq(200, r + 45, .55)}${sq(150, -r, .35)}${sq(150, -r + 45, .35)}
+    <circle cx="540" cy="1180" r="285" fill="none" stroke="${GOLD}" stroke-width="2" opacity=".35"/><circle cx="540" cy="1180" r="300" fill="none" stroke="${GOLD}" stroke-width="1" opacity=".25" stroke-dasharray="6 10"/>${crown}</g>
+    ${ground()}`;
+}
+function sHere(t) {   // here it is: stand, then kneel into the light
+  const kn = ramp(t, C.kneel, 1.1), b = ramp(t, C.kneel + 0.5, 1.0);
+  return `<rect width="1080" height="1920" fill="url(#night)"/>${stars(t, 90, 41)}
+    <path d="M490 0 L590 0 L${700} ${GY} L${380} ${GY} Z" fill="url(#beam)" opacity="${0.8 * b}"/><ellipse cx="540" cy="${GY}" rx="250" ry="40" fill="url(#pool)" opacity="${b}"/>
+    ${ground()}${figure(lerp(540, 520, kn), GY - 4, 1.1, pose("stand", "kneel", kn))}`;
+}
+function sDua(t) {   // the du'a, phrase by phrase; the light grows with every phrase
+  const n = D.dua.filter((p) => t >= p.t0 - 0.3).length, lit = clamp(n / 8, 0, 1);
+  const ring = ramp(t, C.ring2, 1.2);
+  return `<rect width="1080" height="1920" fill="url(#night)"/>${stars(t, 90, 51, 1 - 0.4 * lit)}
+    <path d="M500 0 L580 0 L${720 + 40 * lit} ${GY} L${340 - 40 * lit} ${GY} Z" fill="url(#beam)" opacity="${0.55 + 0.45 * lit}"/>
+    <ellipse cx="530" cy="${GY}" rx="${260 + 60 * lit}" ry="44" fill="url(#pool)" opacity="${0.7 + 0.3 * lit}"/>
+    ${motes(t, 530, GY - 40, 420, 900, 36, 0.3 + 0.7 * lit)}
+    ${ground()}
+    <ellipse cx="530" cy="${GY - 190}" rx="${250 * (0.9 + 0.1 * ring)}" ry="${270 * (0.9 + 0.1 * ring)}" fill="none" stroke="${GOLD}" stroke-width="4" opacity="${0.75 * ring}"/>
+    ${figure(520, GY - 4, 1.2, POSE.kneel, 0.3 + 0.7 * lit)}`;
+}
+function sVirtue(t) {   // the Prophet's words: day (sun sets) then night (moon); the gate opens at "people of Paradise"
+  const nt = ramp(t, C.night, 1.4), sset = clamp((t - C.v10) / (C.v11 - C.v10), 0, 1);
+  const op = Math.max(ramp(t, C.para1, 0.8) * (1 - ramp(t, C.night, 0.8)), ramp(t, C.para2, 0.8));
+  return `<rect width="1080" height="1920" fill="url(#dayS)"/><rect width="1080" height="1920" fill="url(#night)" opacity="${nt}"/>${stars(t, 90, 61, nt)}
+    ${sun(560, lerp(1330, 1600, sset), 52, 1 - nt)}${moon(860, lerp(1380, 1080, ramp(t, C.night, 2.5)), 44, nt)}
+    ${ground(nt > 0.5 ? "#060b10" : "#14100c", "#6a4a2a")}
+    <path d="M230 0 L310 0 L420 ${GY} L120 ${GY} Z" fill="url(#beam)" opacity="${0.15 + 0.4 * nt}"/>
+    ${gate(780, GY - 30, 0.85, op, 1, t)}
+    <g opacity="${op}"><rect x="610" y="${GY + 20}" width="340" height="58" rx="29" fill="#0c141b" stroke="${GOLD}" stroke-width="2"/><text x="780" y="${GY + 60}" text-anchor="middle" font-family="Oswald" font-weight="600" font-size="28" letter-spacing="3" fill="${GOLD}">PEOPLE OF PARADISE</text></g>
+    ${figure(270, GY - 4, 1.1, POSE.stand)}`;
+}
+function sSave(t) {   // save this: a bookmark drops in
+  const k = ramp(t, C.save, 0.7);
+  return `<rect width="1080" height="1920" fill="url(#night)"/>${stars(t, 80, 71)}${ground()}
+    <g transform="translate(540 ${lerp(820, 1000, k)})" opacity="${k}"><circle cx="0" cy="40" r="210" fill="url(#glow)" opacity=".2"/>
+      <path d="M-90 -110 L90 -110 L90 170 L0 100 L-90 170 Z" fill="${GOLD}"/></g>`;
+}
+function sLast(t) {   // which day: a calendar page with a question mark
+  const k = ramp(t, C.cal, 0.7), q = ramp(t, C.cal + 0.6, 0.6);
+  return `<rect width="1080" height="1920" fill="url(#night)"/>${stars(t, 80, 81)}${ground()}
+    <g transform="translate(540 1060) scale(${0.85 + 0.15 * k})" opacity="${k}"><circle cx="0" cy="0" r="300" fill="url(#glow)" opacity=".12"/>
+      <rect x="-190" y="-190" width="380" height="380" rx="26" fill="#e9dfc8"/><rect x="-190" y="-190" width="380" height="96" rx="26" fill="#b5462f"/><rect x="-190" y="-120" width="380" height="26" fill="#b5462f"/>
+      <rect x="-110" y="-222" width="20" height="62" rx="10" fill="#8a8a8a"/><rect x="90" y="-222" width="20" height="62" rx="10" fill="#8a8a8a"/>
+      <text x="0" y="150" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="230" fill="#6c7a86" opacity="${q}">?</text></g>`;
+}
+function sClose(t) { return `<rect width="1080" height="1920" fill="url(#night)"/>${stars(t, 80, 91)}`; }
+const SC = { hook: sHook, clock: sClock, crowd: sCrowd, title: sTitle, here: sHere, dua: sDua, virtue: sVirtue, save: sSave, last: sLast, close: sClose };
+
+function glowWord(el, t, w) {   // our word-glow standard (k1: shown, k2: being said)
+  const k1 = ramp(t, w.t0 - 0.15, 0.35), k2 = ramp(t, w.t0 - 0.15, 0.35) * (1 - ramp(t, w.t1 - 0.1, 0.7));
+  el.style.color = `rgba(${243 + 12 * k2},${192 + 51 * k2},${79 + 128 * k2},${0.32 + 0.68 * k1})`;
+  el.style.textShadow = k2 > 0.01 ? `0 0 ${28 * k2}px rgba(255,214,120,${0.8 * k2})` : "none";
+}
+function karaoke(el, words, t) {
+  const key = words.map((w) => w.d).join(" ");
+  if (el.dataset.key !== key) { el.dataset.key = key; el.innerHTML = "";
+    words.forEach((w, i) => { const s = document.createElement("span"); s.textContent = w.d; el.appendChild(s); if (i < words.length - 1) el.appendChild(document.createTextNode(" ")); }); }
+  el.querySelectorAll("span").forEach((s, i) => { s.classList.toggle("on", t >= words[i].t0 && t < words[i].t1); s.classList.toggle("done", t >= words[i].t1); });
+}
+function words(el, list, key) { if (el.dataset.key === key) return; el.dataset.key = key; el.innerHTML = "";
+  list.forEach((w, i) => { const s = document.createElement("span"); s.textContent = w.d; if (w.g) s.className = "g"; el.appendChild(s); if (i < list.length - 1) el.appendChild(document.createTextNode(" ")); }); }
+const fadeIO = (t, a, b, d = 0.35) => Math.min(ramp(t, a, d), 1 - ramp(t, b - d, d));
+
+window.render = (t) => {
+  const sc = D.scenes.find((s) => t >= s.t0 && t < s.t1) || D.scenes[D.scenes.length - 1];
+  const i = D.scenes.indexOf(sc), nx = D.scenes[i + 1];
+  $("scene").innerHTML = SC[sc.id](t);
+  let d = 0;
+  if (nx && sc.fade) d = Math.max(d, ramp(t, sc.t1 - 0.3, 0.3));
+  if (i > 0 && D.scenes[i - 1].fade) d = Math.max(d, 1 - ramp(t, sc.t0, 0.35));
+  $("dim").setAttribute("opacity", d);
+  // headlines: the narration, word by word as it is said
+  const hd = D.heads.find((h) => t >= h.t0 && t < h.t1), head = $("head");
+  if (hd) { words(head, hd.words, hd.id); head.style.top = (hd.top || 250) + "px";
+    head.querySelectorAll("span").forEach((s, j) => { const w = hd.words[j], k = ramp(t, w.t0 - 0.12, 0.22); s.style.opacity = k; s.style.transform = `translateY(${14 * (1 - k)}px)`; });
+    head.style.opacity = fadeIO(t, hd.t0, hd.t1); } else head.style.opacity = 0;
+  // small gold labels
+  const lb = D.labels.find((l) => t >= l.t0 && t < l.t1);
+  $("lab1").style.opacity = lb ? fadeIO(t, lb.t0, lb.t1, 0.4) : 0; if (lb) { $("lab1").textContent = lb.text; $("ref1").textContent = lb.ref || ""; }
+  $("ref1").style.opacity = lb && lb.ref ? fadeIO(t, lb.t0, lb.t1, 0.4) : 0;
+  // the name
+  const T = D.title, tt = $("title"), to = fadeIO(t, T.t0, T.t1, 0.5);
+  tt.style.opacity = to;
+  if (to > 0) { const ar = tt.querySelector(".ar");
+    if (!ar.dataset.n) { ar.dataset.n = 1; T.ar.forEach((w, j) => { const s = document.createElement("span"); s.textContent = w.d; ar.appendChild(s); if (j < T.ar.length - 1) ar.appendChild(document.createTextNode(" ")); }); tt.querySelector(".sub").textContent = T.sub; }
+    ar.querySelectorAll("span").forEach((s, j) => glowWord(s, t, T.ar[j]));
+    tt.querySelector(".en").style.opacity = ramp(t, T.en0, 0.5); tt.querySelector(".sub").style.opacity = ramp(t, T.sub0, 0.6); }
+  // the du'a
+  const p = D.dua.find((x, j) => t >= x.t0 - 0.35 && (j + 1 >= D.dua.length || t < D.dua[j + 1].t0 - 0.35)), du = $("dua");
+  const dOn = fadeIO(t, D.dua[0].t0 - 0.6, C.duaEnd, 0.5);
+  du.style.opacity = dOn; $("dots").style.opacity = dOn;
+  if (p && dOn > 0) { const ar = du.querySelector(".ar");
+    if (ar.dataset.k !== p.id) { ar.dataset.k = p.id; ar.innerHTML = ""; p.ar.forEach((w, j) => { const s = document.createElement("span"); s.textContent = w.d; ar.appendChild(s); });
+      du.querySelector(".tr").textContent = p.tr; }
+    const kin = ramp(t, p.t0 - 0.35, 0.3); ar.style.opacity = kin; du.querySelector(".tr").style.opacity = kin;
+    ar.querySelectorAll("span").forEach((s, j) => glowWord(s, t, p.ar[j]));
+    const idx = D.dua.indexOf(p);
+    if ($("dots").dataset.n != idx) { $("dots").dataset.n = idx; $("dots").innerHTML = D.dua.map((_, j) => `<i style="opacity:${j <= idx ? 1 : .28};${j === idx ? "box-shadow:0 0 14px #f2c14e" : ""}"></i>`).join(""); } }
+  // the virtue
+  const V = D.virtue, card = $("card"), vo = fadeIO(t, V.t0, V.t1, 0.5);
+  card.style.opacity = vo; if (vo > 0) karaoke(card, (t < V.split ? V.w1 : V.w2), t);
+  const sl = $("slider"), so = Math.max(fadeIO(t, V.s1a, V.s1b, 0.4), fadeIO(t, V.s2a, V.s2b, 0.4));
+  sl.style.opacity = so;
+  if (so > 0) { const day = t < V.split; const k = day ? clamp((t - V.s1a) / (V.s1b - V.s1a - 0.6), 0, 1) : clamp((t - V.s2a) / (V.s2b - V.s2a - 0.6), 0, 1);
+    sl.querySelector(".l").textContent = day ? "MORNING" : "EVENING"; sl.querySelector(".r").textContent = day ? "EVENING" : "MORNING";
+    const W = 1080 - 140 - 340; sl.querySelector(".fill").style.width = (W * k) + "px"; const kn = sl.querySelector(".knob"); kn.style.left = (170 + W * k) + "px";
+    kn.style.background = day ? "radial-gradient(circle,#ffe7a0 0 40%,rgba(255,217,133,.0) 72%)" : "radial-gradient(circle,#fffaf0 0 38%,rgba(255,250,240,0) 72%)"; }
+  // chips
+  $("chips").style.opacity = fadeIO(t, C.chips, C.chipsEnd, 0.4);
+  $("chips").querySelectorAll("span").forEach((s, j) => { const on = t >= [C.morning, C.nightW][j]; s.style.borderColor = on ? "#f2c14e" : "rgba(242,193,78,.4)"; s.style.boxShadow = on ? "0 0 26px rgba(242,193,78,.45)" : "none"; });
+  $("logo").style.opacity = ramp(t, C.close, 0.6);
+  $("black").style.opacity = 1 - ramp(t, 0, 0.3);
+};
+window.ready = document.fonts.ready.then(() => true);
+</script>
+</body></html>
