@@ -13,6 +13,7 @@ names in the set files are ours.
 | **Voice note** (Al-Isra 17:32): HIM / HER night panels → he types, each bubble turns into a red heart and flies to her phone → chat → the verse recorded as a voice note (Alafasy, words and meaning lit as recited) → sent → end card | `voice_note/make_voice_note.py` | ~29 s |
 | **Story video, illustrated** (Bukhari 1968): flat faceless side-view characters in scenes, English TTS narration of the hadith word for word, word-by-word captions, name tags on first appearance | `story_video/salman_bukhari1968/make_story.py` | ~108 s |
 | **Story video, congregation + cards** (Muslim 537): rows seen from behind fading into haze, shots of one world, Arabic phrase cards with the English, our hook / note / closing question | `story_video/muawiya_muslim537/make.py` | ~84 s |
+| **Story + music (cinematic)** (An-Naba 78:8, "two stories written apart"): our narration in Chatterbox TTS (am_onyx clone, emotion 0.7), processed like a voice-over, our own A minor ambient bed with riser + boom at the key moments, verse recited and lit, then its meaning read by the TTS and lit word by word, closing question with chips | `story_video/two_stories_78_8/make.py` | ~55 s |
 | **99 Names (tasbih)**: a ring of 99 beads, one name every 1.5 s (Arabic, transliteration, meaning, count, bar), Bismillah written into the ring at the start, Alhamdulillah at the end; bead click per name, bell at 33 and 66 | `tasbih/make_tasbih.py` | ~156 s |
 
 ## Making one
@@ -95,6 +96,7 @@ Full list with dates, captions and results: `notes/owner_chat/content_log.md` (a
 - Voice note: 17:32 (Alafasy, posted Nov 10); 49:6 (first draft, not posted)
 - A to Z Islamic Quiz, TTS: Part 1, 13 letters, no verses (posted Nov 19) | Part 2, 12 letters, no verses (posted Nov 20)
 - Who said it?, Alafasy · Minshawi · Husary: 21:87, 12:18, 37:102 (Nov 25)
+- Story + music, two stories (trial Reel, pending): 78:8 (Alafasy), Chatterbox onyx (Dec 4)
 - Story video, eyebrows (trial Reel, pending): Bukhari 4886, 59:7, 39:53 (Alafasy), SILMA TTS (Dec 3)
 - Story videos (hadith): Bukhari 1968 (posted Nov 11), Muslim 537 (in revision)
 

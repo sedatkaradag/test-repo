@@ -337,3 +337,61 @@ zikir 3 kez (sayaç 1/3, daireler dolar, yığın büyür). Sahibi: "aynısında
   "outweigh"i cümle sonu tonuyla bitiriyordu. Çözüm: satırı başka yerden bölerek iki parça okutmak (`PARTS`: "…since morning" +
   "these would outweigh them and these words are:", araya 0.12 sn). Bir boşluk şikâyetinde önce SILMA'nın parça sınırına bak.
 - Kefedeki yığın: boncuklar sıra sıra (her sıra daha dar), en alt sıra kefenin içinde, kefe boncukların önüne çizilir.
+
+## Format: hikâye + müzik (sinematik ses), An-Naba 78:8 "two stories" (4 Ara) — `samples/story_video/two_stories_78_8/`
+
+Sahibi v2'den sonra: "Videodaki her şey gerçekten iyi. Bu şekilde belki başka şeyler üretebiliriz ... sisteme ayrı olarak kaydet".
+Bu bölüm o videonun yapılışı. Referans: Instagram DfNs4xXM60O (Türkçe, ~45 sn, "Allah iki kişiyi birleştirmeden önce...").
+Bu deneme Reels'te sahibi kaynak kontrolünü istisna olarak kaldırmıştı ("sahih/hasen vs bakmana gerek yok, istisna");
+**bu istisna kaydedilmedi**: bu tarzda yeni videoda ayet/hadis kuralları aynen geçerli (metin yalnızca find.py, sahih/hasen).
+Kaydedilen şey yöntem: görsel akış, ses, müzik, miks.
+
+**Akış (54,9 sn):** iki figür yan yana (kadın koyu abaya, erkek beyaz; yüzsüz) → ekran ikiye bölünür: PATIENCE | TAWAKKUL,
+sonra SILENT PAIN (şehir ışıkları) | TRIALS (yağmur, filiz) → tekrar birlikte: ay, aralarında altın iplik → "Why is it taking
+so long?" üstte büyük yazı → kapı belirir ve ışır ("preparing"), kalpler yanar ("two"), ışınlar ("hearts") → "Allah says in the
+Quran:" → 78:8 Alafasy (Arapça kartta kelime kelime) → **meal TTS ile okunur, kartta kelime kelime yanar** (sahibi istedi) →
+"Which one is being written in your story right now?" + Patience / Tawakkul çipleri → logo. Alt altyazı karaoke (4-7 kelime).
+
+**Referans sesin analizi** (sahibi mp4'ü gönderdi; ffmpeg ebur128 + perde analizi; ses/müzik ayrımı tts-work'te Demucs,
+`tts/separate.txt` + `tts/sep_in.flac` → tts-out `out/sep`; yerelde ağırlıklar inmiyor):
+- Ses: -14,3 LUFS, LRA 3, F0 medyan 120 Hz, perde aralığı geniş (~18 yarım ton; SILMA ~12), ~122 kelime/dk (Türkçe),
+  1,5-2 kHz'de belirgin "presence", hafif oda yankısı, sıkıştırılmış.
+- Müzik: La minör ambient pad (A C E D G), spektral merkez ~850 Hz, -23 LUFS (sesin ~9 dB altında); 0:29-0:31 arası
+  yükselen (riser), ~30,5 ve 32,5 sn'de iki alçak "boom" (kapı/kalpler anı).
+- Bizim v1: -19,5 LUFS, kuru ses, neredeyse boş arka plan, SILMA tonlaması düz → sahibi "ses doğal değil bi garip" dedi.
+
+**Ses (TTS): Chatterbox English** (MIT, `ChatterboxTTS`, `exaggeration` = duygu, `cfg_weight` = tempo/kararlılık; Kokoro
+referansıyla ses klonu). tts-work dalında `tts/cb_lines.py` (kopya: `samples/tts/cb_lines.py`) + `tts/cb_lines.json`
+(`lines` [{id, text}], `configs` [{name, ref_voice, ref_speed, exaggeration, cfg, seed}]); `tts/cb.txt` varken `chatterbox`
+işi 4 paralel çalışır (config k = 0..3), çıktı `tts-out-cb-<k>` dalına `<config>/<id>.wav`. ~10 dk. İş bitince `tts/cb.txt`'yi sil.
+- Denenen: am_onyx, am_echo (ref_speed 0.88), referanssız, am_fenrir; hepsi exaggeration 0.7, cfg 0.35. Sahibi **echo** ve
+  **onyx**'i beğendi; son video **onyx**.
+- **Hız referans sesin hızından gelir:** onyx ref_speed 0.9 ile ~193 kelime/dk (sahibi "biraz hızlı"); **ref_speed 0.72** ile
+  ~179 (echo ~187, sahibi echo hızını istedi). Son config: `cb_onyx_r72_s1` (am_onyx, ref_speed 0.72, exag 0.7, cfg 0.35, seed 1).
+- Her take'i dinle (faster-whisper, asr-work, `asr/lang_<k>.txt` = en; `make.py --wt-prepare <dir>` tüm satırları 1 sn arayla
+  tek dosyaya koyar) ve **bütün metni kelime dizisi olarak karşılaştır** (difflib). Satır sınırına bakma: whisper sessizlikteki
+  bir sonraki satırın ilk kelimesini önceki satırın sonuna yazıyor (hata değil). Görülen hatalar: onyx seed 1 p8 sonunda
+  uydurma kelime ("Rustin!"), cümle sonlarına ekstra kelime ("wide?", "don't"), "marriage" → "merit", fenrir "They cannot"u
+  yanlış okudu. Seed/ref_speed değiştirip 4 take birden üret, temiz olanı seç.
+- Meal satırı (`m78_8`) TTS'e `reels.verse_meanings` metniyle gider (cb_lines.json da programla yazıldı; elle yazma).
+
+**Vokal zinciri (ffmpeg):** `highpass=f=70, equalizer 140 Hz +2.5, 350 Hz -2, 2400 Hz +3.5, high shelf 9 kHz +2,
+acompressor threshold -22 dB ratio 3.5 attack 8 release 120 makeup 4, aecho=0.85:0.5:38|61:0.18|0.12` (kısa oda).
+Tilavet bu zincire girmez (ayrı iz, işlenmeden), sonra anlatımla toplanır.
+
+**Müzik: `music.py`, kendimiz sentezliyoruz** (örnek/lisans derdi yok): detune edilmiş testere dalgaları (≤3 kHz, ≤30 harmonik),
+zamanla açılan alçak geçiren filtre, sub bas, pentatonik çan "glint"leri (2,3 sn'de bir), sentetik IR ile uzun reverb,
+bant süpürmeli riser, 52 Hz chirp "boom". `bed(total, sections, bright, glint_times, hits)`:
+- Akorlar hikâyeye göre: Am → C (p2, iki yol ayrılıyor) → Dsus (p4, acı/sınav) → Am (p6) → Am9 ("preparing"dan itibaren).
+- Parlaklık: 650 Hz + kapı anında +1300, ay çıkınca +250 (sahne aydınlandıkça müzik açılıyor).
+- Vurgular: "Why is it taking so long?" öncesi 1,4 sn riser; "preparing" öncesi 2,4 sn riser + boom; "two"da boom.
+  Kazançlar riser 0.3, hit 1.6.
+
+**Miks:** anlatım+tilavet loudnorm I=-14.5 LRA 4 TP -1.5; müzik loudnorm I=-23.5 (≈9 dB altta); alimiter 0.95; stereo.
+Sonuç -14,4/-14,7 LUFS (referans -14,3). **ffmpeg tuzağı:** iki `loudnorm` çıkışını doğrudan `amix`'e verince filtre grafiği
+kilitleniyor (çıktı yok, sonsuza kadar bekliyor); her loudnorm'dan sonra `aresample=44100` koy.
+
+**Zamanlama:** satır arası boşluklar `GAP` (p7 sonrası 1,4 sn, ayetten sonra 0,6, mealden sonra 1,1), p9 içindeki uzun
+sessizlik `SHRINK` 0.3 ile kısaltılır. Render ~2 dk.
+
+**Daha da yakın ses istenirse:** ElevenLabs referansa en yakın sonucu verir ama ücretli; sahibi onaylamadan kullanma.

@@ -1,0 +1,84 @@
+{
+ "lines": [
+  {
+   "id": "p1",
+   "kind": "ours",
+   "d": "When Allah decides to bring two people together, He first writes their stories apart.",
+   "s": "When Allah decides to bring two people together, He first writes their stories apart."
+  },
+  {
+   "id": "p2",
+   "kind": "ours",
+   "d": "To one, He teaches patience.",
+   "s": "To one, He teaches patience."
+  },
+  {
+   "id": "p3",
+   "kind": "ours",
+   "d": "To the other, trust in Him.",
+   "s": "To the other, trust in Him."
+  },
+  {
+   "id": "p4",
+   "kind": "ours",
+   "d": "One quietly gets through a pain no one else knows about.",
+   "s": "One quietly gets through a pain no one else knows about."
+  },
+  {
+   "id": "p5",
+   "kind": "ours",
+   "d": "The other grows stronger through trials they never saw coming.",
+   "s": "The other grows stronger through trials they never saw coming."
+  },
+  {
+   "id": "p6",
+   "kind": "ours",
+   "d": "Sometimes they both ask the same question:",
+   "s": "Sometimes they both ask the same question:"
+  },
+  {
+   "id": "p7",
+   "kind": "ours",
+   "d": "Why is it taking so long?",
+   "s": "Why is it taking so long?"
+  },
+  {
+   "id": "p8",
+   "kind": "ours",
+   "d": "They cannot see what their Lord sees.",
+   "s": "They cannot see what their Lord sees."
+  },
+  {
+   "id": "p9",
+   "kind": "ours",
+   "d": "He is not only preparing a marriage. He is preparing two hearts that will make room for each other.",
+   "s": "He is not only preparing a marriage. He is preparing two hearts that will make room for each other."
+  },
+  {
+   "id": "p10",
+   "kind": "ours",
+   "d": "Allah says in the Quran:",
+   "s": "Allah says in the Quran:"
+  },
+  {
+   "id": "verse_78_8",
+   "kind": "recite",
+   "entry": "quran:78:8",
+   "words": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "m78_8",
+   "kind": "meaning",
+   "entry": "quran:78:8"
+  },
+  {
+   "id": "p11",
+   "kind": "ours",
+   "d": "Which one is being written in your story right now?",
+   "s": "Which one is being written in your story right now?"
+  }
+ ]
+}

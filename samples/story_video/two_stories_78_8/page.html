@@ -1,0 +1,204 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Garamond'; src: url('file:///home/claude/test-repo/assets/fonts/EBGaramond[wght].ttf'); font-weight: 400 800; }
+@font-face { font-family: 'Hafs'; src: url('file:///home/claude/test-repo/assets/fonts/KFGQPC-UthmanicHafs-v18.ttf'); }
+@font-face { font-family: 'Marcellus'; src: url('file:///home/claude/test-repo/assets/fonts/Marcellus-Regular.ttf'); }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #071310; }
+#stage { position: absolute; inset: 0; }
+#cap { position: absolute; top: 1300px; left: 80px; right: 80px; text-align: center; font-family: Garamond; font-weight: 600;
+       font-size: 58px; line-height: 1.22; color: rgba(246,239,220,.55); text-shadow: 0 3px 16px rgba(0,0,0,.7); }
+#cap span { transition: none; }
+#cap span.on, #cap span.done { color: #f6efdc; }
+#cap span.on { color: #f2cf73; }
+#big { position: absolute; top: 300px; left: 80px; right: 80px; text-align: center; font-family: Garamond; font-weight: 700;
+       font-size: 78px; line-height: 1.12; color: #f6efdc; text-shadow: 0 4px 24px rgba(0,0,0,.6); opacity: 0; }
+#big .q { color: #f2cf73; }
+.lbl { position: absolute; top: 330px; width: 540px; text-align: center; font-family: Marcellus; letter-spacing: 7px; font-size: 40px; color: #f2cf73; opacity: 0; }
+.lbl::after { content: ""; display: block; width: 70px; height: 2px; background: #f2cf73; margin: 16px auto 0; opacity: .7; }
+#vcard { position: absolute; top: 250px; left: 90px; right: 90px; text-align: center; opacity: 0; padding: 36px 30px; border-radius: 28px;
+         background: rgba(7,19,16,.72); border: 2px solid rgba(232,198,106,.45); }
+#vcard .ar { direction: rtl; font: 400 92px/1.6 Hafs; }
+#vcard .ar span { padding: 0 6px; }
+#vcard .en { font-family: Garamond; font-weight: 600; font-size: 52px; color: #f6efdc; margin-top: 8px; }
+#vcard .en span { color: rgba(246,239,220,0.45); }
+#vcard .en span.on { color: #f2cf73; text-shadow: 0 0 18px rgba(255,214,120,0.6); }
+#vcard .en span.done { color: #f6efdc; }
+#vcard .ref { font-family: Marcellus; letter-spacing: 5px; color: #e8c66a; font-size: 26px; margin-top: 18px; }
+#chips { position: absolute; top: 1330px; left: 0; right: 0; text-align: center; opacity: 0; }
+#chips span { display: inline-block; margin: 0 14px; font-family: Marcellus; letter-spacing: 2px; font-size: 36px; color: #f6efdc;
+              border: 2px solid #e8c66a; padding: 14px 38px; border-radius: 40px; background: rgba(7,19,16,.6); }
+#logo { position: absolute; top: 640px; left: 0; right: 0; text-align: center; opacity: 0; }
+#logo .box { width: 520px; height: 372px; margin: 0 auto; overflow: hidden; }
+#logo .box img { width: 520px; margin-top: -96px; }
+#handle { position: absolute; bottom: 120px; left: 0; right: 0; text-align: center; font-family: Garamond; font-size: 28px; color: #e8c66a; opacity: .75; }
+#black { position: absolute; inset: 0; background: #071310; opacity: 0; }
+</style></head>
+<body>
+<svg id="stage" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#061512"/><stop offset=".45" stop-color="#0f3329"/><stop offset=".62" stop-color="#1f5a47"/><stop offset=".66" stop-color="#0d2a22"/><stop offset="1" stop-color="#06120f"/></linearGradient>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a17"/><stop offset=".5" stop-color="#9a6a2e"/><stop offset=".64" stop-color="#e3a64f"/><stop offset=".66" stop-color="#2a1e12"/><stop offset="1" stop-color="#120c07"/></linearGradient>
+    <linearGradient id="cool" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#081c18"/><stop offset=".62" stop-color="#1a4c3e"/><stop offset=".66" stop-color="#0b241d"/><stop offset="1" stop-color="#06120f"/></linearGradient>
+    <linearGradient id="city" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04100d"/><stop offset=".62" stop-color="#0d2a22"/><stop offset=".66" stop-color="#081a15"/><stop offset="1" stop-color="#040c0a"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6dc" stop-opacity=".75"/><stop offset="1" stop-color="#fff6dc" stop-opacity="0"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff1c9" stop-opacity=".95"/><stop offset=".35" stop-color="#f4cf82" stop-opacity=".45"/><stop offset="1" stop-color="#f4cf82" stop-opacity="0"/></radialGradient>
+    <radialGradient id="moonG" cx=".42" cy=".4" r=".6"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#e9ddbd"/></radialGradient>
+    <linearGradient id="thobe" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4ecd8"/><stop offset=".7" stop-color="#e6dcc4"/><stop offset="1" stop-color="#c9bea3"/></linearGradient>
+    <linearGradient id="abaya" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0c1715"/><stop offset=".75" stop-color="#14211e"/><stop offset="1" stop-color="#22322d"/></linearGradient>
+    <linearGradient id="door" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3cf"/><stop offset="1" stop-color="#e9c77a"/></linearGradient>
+    <clipPath id="left"><rect x="0" y="0" width="540" height="1920"/></clipPath>
+    <clipPath id="right"><rect x="540" y="0" width="540" height="1920"/></clipPath>
+  </defs>
+  <g id="scene"></g>
+  <rect id="dim" x="0" y="0" width="1080" height="1920" fill="#071310" opacity="0"/>
+</svg>
+<div id="lblL" class="lbl" style="left:0"></div>
+<div id="lblR" class="lbl" style="left:540px"></div>
+<div id="big"></div>
+<div id="vcard"><div class="ar"></div><div class="en"></div><div class="ref"></div></div>
+<div id="chips"><span>Patience</span><span>Tawakkul</span></div>
+<div id="cap"></div>
+<div id="logo"><div class="box"><img src="file:///home/claude/test-repo/samples/logo_draw/frames_800/059.png"></div><div style="font-family:Marcellus;letter-spacing:8px;color:#e8c66a;font-size:40px;margin-top:30px">THE HALAL ALGORITHM</div><div style="font-family:Marcellus;letter-spacing:4px;color:#f6efdc;font-size:32px;margin-top:40px;border:2px solid #e8c66a;display:inline-block;padding:14px 36px;border-radius:40px">+ FOLLOW</div></div>
+<div id="handle">@thehalalalgorithm</div>
+<div id="black"></div>
+<script>
+const D = __DATA__;
+const $ = (id) => document.getElementById(id);
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); };
+const ramp = (t, t0, d) => ease((t - t0) / d);
+const lerp = (a, b, k) => a + (b - a) * k;
+const rnd = (i) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const C = D.cue;
+const HZ = 1230;   // the horizon / ground line
+
+function stars(t, x0, x1, n, seed) { let s = ""; for (let i = 0; i < n; i++) { const x = x0 + rnd(i + seed) * (x1 - x0), y = 120 + rnd(i + seed + 90) * 900; s += `<circle cx="${x}" cy="${y}" r="${1.2 + rnd(i + seed + 7) * 2}" fill="#f6efdc" opacity="${0.2 + 0.45 * (0.5 + 0.5 * Math.sin(t * 1.6 + i))}"/>`; } return s; }
+function hills(x0, x1, col = "#0b2720") { return `<path d="M${x0} ${HZ} C${x0 + 200} ${HZ - 60} ${x0 + 380} ${HZ - 20} ${(x0 + x1) / 2} ${HZ - 40} C${x1 - 300} ${HZ - 70} ${x1 - 120} ${HZ - 20} ${x1} ${HZ - 40} L${x1} 1920 L${x0} 1920 Z" fill="${col}"/>
+  <rect x="${x0}" y="${HZ}" width="${x1 - x0}" height="${1920 - HZ}" fill="#061411"/><ellipse cx="${(x0 + x1) / 2}" cy="${HZ}" rx="${(x1 - x0) * .55}" ry="16" fill="#2f7a60" opacity=".25"/>`; }
+
+// figures, front view, faceless; feet at (x, y)
+function woman(x, y, s = 1, heart = 0, crack = 0, t = 0) {
+  return `<g transform="translate(${x} ${y}) scale(${s})">
+    <ellipse cx="0" cy="4" rx="70" ry="10" fill="#000" opacity=".35"/>
+    <path d="M-30 -330 C-52 -260 -66 -120 -74 0 L74 0 C66 -120 52 -260 30 -330 Z" fill="url(#abaya)"/>
+    <path d="M-38 -350 C-44 -390 -28 -420 0 -421 C28 -420 44 -390 38 -350 C44 -330 40 -312 30 -300 L-30 -300 C-40 -312 -44 -330 -38 -350 Z" fill="#0f1c19"/>
+    <circle cx="0" cy="-372" r="25" fill="#1a2925"/>
+    <path d="M-38 -350 C-44 -390 -28 -420 0 -421 C28 -420 44 -390 38 -350" fill="none" stroke="#2f5a4c" stroke-width="2" opacity=".7"/>
+    ${heart > 0 ? `<g opacity="${heart}"><circle cx="0" cy="-230" r="${60 + 6 * Math.sin(t * 3)}" fill="url(#glow)" opacity=".7"/><path d="M0 -214 C-26 -232 -22 -258 -8 -258 C-2 -258 0 -252 0 -248 C0 -252 2 -258 8 -258 C22 -258 26 -232 0 -214 Z" fill="#f2cf73"/></g>` : ""}
+    ${crack > 0 ? `<path d="M-6 -290 L8 -262 L-8 -236 L10 -206 L-4 -180" fill="none" stroke="#f2cf73" stroke-width="5" stroke-linejoin="round" opacity="${crack * (0.75 + 0.25 * Math.sin(t * 9))}" stroke-dasharray="200" stroke-dashoffset="${200 * (1 - crack)}"/>` : ""}
+  </g>`;
+}
+function man(x, y, s = 1, heart = 0, t = 0) {
+  return `<g transform="translate(${x} ${y}) scale(${s})">
+    <ellipse cx="0" cy="4" rx="70" ry="10" fill="#000" opacity=".35"/>
+    <path d="M-34 -320 C-50 -250 -60 -120 -64 0 L64 0 C60 -120 50 -250 34 -320 C20 -332 -20 -332 -34 -320 Z" fill="url(#thobe)"/>
+    <path d="M-34 -320 C-50 -250 -60 -120 -64 0 L-40 0 C-38 -120 -30 -250 -18 -326 Z" fill="#000" opacity=".06"/>
+    <circle cx="0" cy="-362" r="34" fill="#f7efdc"/>
+    ${heart > 0 ? `<g opacity="${heart}"><circle cx="0" cy="-230" r="${60 + 6 * Math.sin(t * 3 + 1)}" fill="url(#glow)" opacity=".7"/><path d="M0 -214 C-26 -232 -22 -258 -8 -258 C-2 -258 0 -252 0 -248 C0 -252 2 -258 8 -258 C22 -258 26 -232 0 -214 Z" fill="#e0a93a"/></g>` : ""}
+  </g>`;
+}
+function moon(x, y, r, o = 1) { return `<g opacity="${o}"><circle cx="${x}" cy="${y}" r="${r * 2.6}" fill="url(#glow)" opacity=".35"/><circle cx="${x}" cy="${y}" r="${r}" fill="url(#moonG)"/></g>`; }
+
+// ---------- scenes ----------
+function sTogether(t, k) {
+  const st = ramp(t, C.star, 1.2);
+  return `<rect width="1080" height="1920" fill="url(#sky)"/>${stars(t, 0, 1080, 60, 1)}
+    <g opacity="${st}"><circle cx="540" cy="520" r="${50 + 6 * Math.sin(t * 2)}" fill="url(#glow)" opacity=".7"/><circle cx="540" cy="520" r="6" fill="#fff6d6"/></g>
+    ${hills(0, 1080)}${woman(470, HZ + 10, 1, 0, 0, t)}${man(610, HZ + 10, 1, 0, t)}`;
+}
+function sSplit1(t, k) {   // patience (left, warm dusk) | trust in Him (right, light from above)
+  const sp = ramp(t, C.split0, 0.8), L = ramp(t, C.pat, 0.8), R = ramp(t, C.taw, 0.8);
+  const xl = lerp(470, 270, sp), xr = lerp(610, 810, sp);
+  return `<rect width="1080" height="1920" fill="url(#sky)"/>
+    <g clip-path="url(#left)"><rect width="540" height="1920" fill="url(#dusk)" opacity="${L}"/><circle cx="120" cy="${lerp(1240, 1170, L)}" r="70" fill="#ffd27a" opacity="${L}"/><circle cx="120" cy="1170" r="200" fill="url(#glow)" opacity="${0.5 * L}"/>${stars(t, 0, 540, 25, 3)}</g>
+    <g clip-path="url(#right)"><rect x="540" width="540" height="1920" fill="url(#cool)"/>${stars(t, 540, 1080, 25, 5)}
+      <path d="M${xr - 60} 0 L${xr + 60} 0 L${xr + 170} ${HZ} L${xr - 170} ${HZ} Z" fill="url(#beam)" opacity="${0.8 * R}"/></g>
+    ${hills(0, 1080)}
+    <rect x="537" y="0" width="6" height="${HZ}" fill="#e8c66a" opacity="${0.75 * sp}"/>
+    ${woman(xl, HZ + 10, 1, 0, 0, t)}${man(xr, HZ + 10, 1, 0, t)}`;
+}
+function city() {
+  let s = ""; for (let i = 0; i < 9; i++) { const x = 20 + i * 58, h = 160 + rnd(i + 40) * 300, w = 50; s += `<rect x="${x}" y="${HZ - h}" width="${w}" height="${h}" fill="#0a221c"/>`;
+    for (let j = 0; j < 14; j++) { const wx = x + 8 + (j % 3) * 14, wy = HZ - h + 16 + Math.floor(j / 3) * 26; if (wy < HZ - 10 && rnd(i * 20 + j) > 0.45) s += `<rect x="${wx}" y="${wy}" width="8" height="12" fill="#e8c66a" opacity="${0.35 + rnd(j + i) * 0.4}"/>`; } }
+  return s;
+}
+function sSplit2(t, k) {   // silent pain (left, city at night) | trials (right, rain, a sprout)
+  const L = ramp(t, C.pain, 0.6), R = ramp(t, C.trial, 0.6), grow = ramp(t, C.grow, 1.6);
+  let rain = ""; for (let i = 0; i < 60; i++) { const x = 560 + rnd(i) * 520, y = ((t * 900 + rnd(i + 9) * 1300) % 1300) - 60; rain += `<path d="M${x} ${y} l-8 34" stroke="#bfe3d9" stroke-width="2" opacity="${0.45 * R}"/>`; }
+  return `<g clip-path="url(#left)"><rect width="540" height="1920" fill="url(#city)"/>${stars(t, 0, 540, 18, 11)}<g opacity="${L}">${city()}</g></g>
+    <g clip-path="url(#right)"><rect x="540" width="540" height="1920" fill="url(#cool)"/>
+      <g opacity="${R}"><ellipse cx="760" cy="300" rx="260" ry="90" fill="#1b2f2a"/><ellipse cx="930" cy="340" rx="200" ry="80" fill="#162925"/><ellipse cx="660" cy="350" rx="160" ry="60" fill="#203631"/>${rain}</g></g>
+    ${hills(0, 1080)}
+    <rect x="537" y="0" width="6" height="${HZ}" fill="#e8c66a" opacity=".75"/>
+    ${woman(270, HZ + 10, 1, 0, ramp(t, C.pain + 0.8, 1.0), t)}${man(810, HZ + 10, 1, 0, t)}
+    <g transform="translate(905 ${HZ + 8}) scale(${0.2 + 0.8 * grow})" opacity="${grow > 0 ? 1 : 0}"><path d="M0 0 C0 -30 2 -60 0 -90" stroke="#6fcf8a" stroke-width="7" fill="none"/>
+      <path d="M0 -60 C-30 -70 -46 -96 -40 -110 C-14 -106 -2 -84 0 -64 Z" fill="#6fcf8a"/><path d="M0 -76 C26 -92 44 -112 42 -126 C16 -124 2 -102 0 -80 Z" fill="#8fe0a3"/></g>`;
+}
+function sTogether2(t, k) {   // back together; the moon rises
+  const m = ramp(t, C.moon, 2.0), th = ramp(t, C.thread, 1.4), dr = ramp(t, C.door, 1.4), hr = ramp(t, C.hearts, 0.8), rays = ramp(t, C.rays, 1.2);
+  let ray = ""; for (let i = 0; i < 18; i++) { const a = -Math.PI + (i + 0.5) * Math.PI / 18; ray += `<path d="M540 ${HZ - 260} L${540 + Math.cos(a - 0.04) * 1400} ${HZ - 260 + Math.sin(a - 0.04) * 1400} L${540 + Math.cos(a + 0.04) * 1400} ${HZ - 260 + Math.sin(a + 0.04) * 1400} Z" fill="#e8c66a" opacity="${0.07 * rays}"/>`; }
+  const xl = 360, xr = 720;
+  const thread = th > 0 ? `<path d="M${xl} ${HZ - 220} Q540 ${HZ - 140} ${xr} ${HZ - 220}" fill="none" stroke="#f2cf73" stroke-width="4" stroke-dasharray="420" stroke-dashoffset="${420 * (1 - th)}" opacity=".9"/>` : "";
+  const door = dr > 0 ? `<g opacity="${dr}" transform="translate(540 ${HZ + 10}) scale(${0.85 + 0.15 * dr}) translate(-540 ${-(HZ + 10)})">
+      <circle cx="540" cy="${HZ - 220}" r="260" fill="url(#glow)" opacity="${0.35 + 0.3 * hr}"/>
+      <path d="M440 ${HZ + 10} L440 ${HZ - 290} Q540 ${HZ - 420} 640 ${HZ - 290} L640 ${HZ + 10} Z" fill="#0a221c" stroke="#e8c66a" stroke-width="8"/>
+      <path d="M460 ${HZ + 10} L460 ${HZ - 284} Q540 ${HZ - 390} 620 ${HZ - 284} L620 ${HZ + 10} Z" fill="url(#door)" opacity="${0.25 + 0.75 * hr}"/>
+      <path d="M540 ${HZ - 370} L540 ${HZ + 10}" stroke="#0a221c" stroke-width="6" opacity="${1 - hr}"/>
+      ${[400, 680].map((x) => `<path d="M${x} ${HZ - 330} l0 40" stroke="#c9a45a" stroke-width="3"/><rect x="${x - 16}" y="${HZ - 290}" width="32" height="50" rx="8" fill="#ffe3a0"/><circle cx="${x}" cy="${HZ - 265}" r="50" fill="url(#glow)" opacity=".6"/>`).join("")}</g>` : "";
+  return `<rect width="1080" height="1920" fill="url(#sky)"/>${stars(t, 0, 1080, 60, 21)}${ray}
+    ${moon(540, lerp(1150, 640, m), 62, m)}${hills(0, 1080)}${door}${thread}
+    ${woman(xl, HZ + 10, 1, hr, 0, t)}${man(xr, HZ + 10, 1, hr, t)}`;
+}
+function sClose(t, k) { return `<rect width="1080" height="1920" fill="url(#sky)"/>${stars(t, 0, 1080, 60, 31)}`; }
+const SC = { together: sTogether, split1: sSplit1, split2: sSplit2, together2: sTogether2, close: sClose };
+
+function glowWord(el, t, w) {
+  const k1 = ramp(t, w.t0 - 0.15, 0.35), k2 = ramp(t, w.t0 - 0.15, 0.35) * (1 - ramp(t, w.t1 - 0.1, 0.7));
+  el.style.color = `rgba(${243 + 12 * k2},${192 + 51 * k2},${79 + 128 * k2},${0.32 + 0.68 * k1})`;
+  el.style.textShadow = k2 > 0.01 ? `0 0 ${28 * k2}px rgba(255,214,120,${0.8 * k2})` : "none";
+}
+function karaoke(el, words, t) {
+  const key = words.map((w) => w.d).join(" ");
+  if (el.dataset.key !== key) { el.dataset.key = key; el.innerHTML = "";
+    words.forEach((w, i) => { const s = document.createElement("span"); s.textContent = w.d; el.appendChild(s); if (i < words.length - 1) el.appendChild(document.createTextNode(" ")); }); }
+  el.querySelectorAll("span").forEach((s, i) => { s.classList.toggle("on", t >= words[i].t0 && t < words[i].t1); s.classList.toggle("done", t >= words[i].t1); });
+}
+window.render = (t) => {
+  const sc = D.scenes.find((s) => t >= s.t0 && t < s.t1) || D.scenes[D.scenes.length - 1];
+  const i = D.scenes.indexOf(sc), nx = D.scenes[i + 1];
+  const k = clamp((t - sc.t0) / (sc.t1 - sc.t0), 0, 1);
+  $("scene").innerHTML = SC[sc.id](t, k);
+  let d = 0;
+  if (nx && sc.fade) d = Math.max(d, ramp(t, sc.t1 - 0.3, 0.3));
+  if (i > 0 && D.scenes[i - 1].fade) d = Math.max(d, 1 - ramp(t, sc.t0, 0.35));
+  $("dim").setAttribute("opacity", d);
+  // labels on the split screens
+  const lb = D.labels.filter((l) => t >= l.t0 - 0.4 && t < l.t1 + 0.4);
+  for (const side of ["L", "R"]) {
+    const l = lb.filter((x) => x.side === side).pop(), el = $("lbl" + side);
+    if (l) { el.textContent = l.text; el.style.opacity = Math.min(ramp(t, l.t0, 0.5), 1 - ramp(t, l.t1, 0.4)); } else el.style.opacity = 0;
+  }
+  // captions
+  const ch = D.chunks.find((c) => t >= c.start && t < c.end), cap = $("cap");
+  if (ch) { karaoke(cap, ch.words, t); cap.style.opacity = Math.min(ramp(t, ch.start, 0.2), 1 - ramp(t, ch.end - 0.2, 0.2)); } else cap.style.opacity = 0;
+  // the big lines at the top
+  const bg = D.big.find((b) => t >= b.t0 && t < b.t1), big = $("big");
+  if (bg) { if (big.dataset.k !== bg.html) { big.dataset.k = bg.html; big.innerHTML = bg.html; } big.style.opacity = Math.min(ramp(t, bg.t0, 0.5), 1 - ramp(t, bg.t1 - 0.4, 0.4)); } else big.style.opacity = 0;
+  $("chips").style.opacity = Math.min(ramp(t, C.chips, 0.5), 1 - ramp(t, C.close - 0.4, 0.4));
+  // verse card
+  const v = D.verse, vc = $("vcard"), vo = Math.min(ramp(t, v.show0, 0.5), 1 - ramp(t, v.show1, 0.5));
+  vc.style.opacity = vo;
+  if (vo > 0) { const box = vc.querySelector(".ar");
+    if (!box.dataset.n) { box.dataset.n = 1; v.words.forEach((w, j) => { const s = document.createElement("span"); s.textContent = w.d; box.appendChild(s); if (j < v.words.length - 1) box.appendChild(document.createTextNode(" ")); });
+      vc.querySelector(".en").textContent = v.en; vc.querySelector(".ref").textContent = v.ref; }
+    box.querySelectorAll("span").forEach((s, j) => glowWord(s, t, v.words[j]));
+    if (v.enw) karaoke(vc.querySelector(".en"), v.enw, t);
+    vc.querySelector(".en").style.opacity = ramp(t, v.en0, 0.6); }
+  const cl = ramp(t, C.close, 0.6);
+  $("logo").style.opacity = cl;
+  $("black").style.opacity = 1 - ramp(t, 0, 0.3);
+};
+window.ready = document.fonts.ready.then(() => true);
+</script>
+</body></html>
