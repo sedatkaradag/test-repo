@@ -1,13 +1,91 @@
 {
  "lines": [
   {
-   "id": "m78_8",
-   "text": "and created you in pairs."
+   "id": "n1",
+   "text": "There is a dua: say it with certainty, die that day, and you are from the people of Paradise."
+  },
+  {
+   "id": "n2",
+   "text": "It takes less than a minute."
+  },
+  {
+   "id": "n3",
+   "text": "Do you know it by heart?"
+  },
+  {
+   "id": "n4",
+   "text": "The Prophet, peace be upon him, called it"
+  },
+  {
+   "id": "n5",
+   "text": "Sayyid al-Istighfaar: the most superior way of asking for forgiveness from Allah."
+  },
+  {
+   "id": "n6",
+   "text": "Here it is."
+  },
+  {
+   "id": "n7",
+   "text": "The Prophet, peace be upon him, added:"
+  },
+  {
+   "id": "v1",
+   "text": "If somebody recites it during the day with firm faith in it, and dies on the same day before the evening, he will be from the people of Paradise;"
+  },
+  {
+   "id": "v2",
+   "text": "and if somebody recites it at night with firm faith in it, and dies before the morning, he will be from the people of Paradise."
+  },
+  {
+   "id": "n8",
+   "text": "So save this, and say it every morning and every night."
+  },
+  {
+   "id": "n9",
+   "text": "Because none of us knows which day will be our last."
+  }
+ ],
+ "lines_ar": [
+  {
+   "id": "d1",
+   "text": "اللَّهُمَّ أَنْتَ رَبِّي"
+  },
+  {
+   "id": "d2",
+   "text": "لاَ إِلَهَ إِلاَّ أَنْتَ"
+  },
+  {
+   "id": "d3",
+   "text": "خَلَقْتَنِي وَأَنَا عَبْدُكَ"
+  },
+  {
+   "id": "d4",
+   "text": "وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ"
+  },
+  {
+   "id": "d5",
+   "text": "أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ"
+  },
+  {
+   "id": "d6",
+   "text": "أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ"
+  },
+  {
+   "id": "d7",
+   "text": "وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي"
+  },
+  {
+   "id": "d8",
+   "text": "فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ"
+  },
+  {
+   "id": "sayyid",
+   "text": "سَيِّدُ الاِسْتِغْفَارِ"
   }
  ],
  "configs": [
   {
-   "name": "cb_echo_e7_s1",
+   "name": "cb_echo_e7",
    "ref_voice": "am_echo",
    "ref_speed": 0.88,
    "exaggeration": 0.7,
@@ -23,20 +101,24 @@
    "seed": 2
   },
   {
-   "name": "cb_echo_e7_s3",
+   "name": "mtl_ar_echo",
+   "lang": "ar",
+   "lines": "lines_ar",
    "ref_voice": "am_echo",
    "ref_speed": 0.88,
-   "exaggeration": 0.7,
-   "cfg": 0.35,
-   "seed": 3
+   "exaggeration": 0.5,
+   "cfg": 0.5,
+   "seed": 1
   },
   {
-   "name": "cb_echo_e7_s4",
+   "name": "mtl_ar_echo_s2",
+   "lang": "ar",
+   "lines": "lines_ar",
    "ref_voice": "am_echo",
    "ref_speed": 0.88,
-   "exaggeration": 0.7,
-   "cfg": 0.35,
-   "seed": 4
+   "exaggeration": 0.5,
+   "cfg": 0.3,
+   "seed": 2
   }
  ]
 }

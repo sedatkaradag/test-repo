@@ -1,133 +1,110 @@
 [
  {
-  "id": "hook1",
-  "text": "Is plucking your eyebrows haram?",
+  "id": "d1",
+  "text": "اللَّهُمَّ أَنْتَ رَبِّي",
+  "speed": 0.72,
   "seed": 1
  },
  {
-  "id": "hook2",
-  "text": "Before you answer, listen to this hadith.",
+  "id": "d2",
+  "text": "لاَ إِلَهَ إِلاَّ أَنْتَ",
+  "speed": 0.72,
   "seed": 1
  },
  {
-  "id": "h00",
-  "text": "Narrated Alkama: Abdool-lah ibn Masood said:",
+  "id": "d3",
+  "text": "خَلَقْتَنِي وَأَنَا عَبْدُكَ",
+  "speed": 0.72,
   "seed": 1
  },
  {
-  "id": "ar",
-  "text": "لَعَنَ اللَّهُ الْوَاشِمَاتِ وَالْمُوتَشِمَاتِ وَالْمُتَنَمِّصَاتِ وَالْمُتَفَلِّجَاتِ لِلْحُسْنِ الْمُغَيِّرَاتِ خَلْقَ اللَّهِ",
+  "id": "d4",
+  "text": "وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ",
+  "speed": 0.72,
   "seed": 1
  },
  {
-  "id": "h01",
-  "text": "Allah curses those ladies who practice tattooing and those who get themselves tattooed,",
+  "id": "d5",
+  "text": "أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ",
+  "speed": 0.72,
   "seed": 1
  },
  {
-  "id": "h02",
-  "text": "and those ladies who remove the hair from their faces",
+  "id": "d6",
+  "text": "أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ",
+  "speed": 0.72,
   "seed": 1
  },
  {
-  "id": "h03",
-  "text": "and those who make artificial spaces between their teeth in order to look more beautiful",
+  "id": "d7",
+  "text": "وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي",
+  "speed": 0.72,
+  "seed": 1
+ },
+ {
+  "id": "d8",
+  "text": "فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ",
+  "speed": 0.72,
+  "seed": 1
+ },
+ {
+  "id": "sayyid",
+  "text": "سَيِّدُ الاِسْتِغْفَارِ",
+  "speed": 0.72,
+  "seed": 1
+ },
+ {
+  "id": "d1_s2",
+  "text": "اللَّهُمَّ أَنْتَ رَبِّي",
+  "speed": 0.72,
   "seed": 2
  },
  {
-  "id": "h04",
-  "text": "whereby they change Allah's creation.",
-  "seed": 1
- },
- {
-  "id": "h05",
-  "text": "His saying reached a lady from Banee Asad called Umm Yaa-qoob",
-  "seed": 1
- },
- {
-  "id": "h06",
-  "text": "who came to Abdool-lah and said, I have come to know that you have cursed such and such ladies?",
-  "seed": 1
- },
- {
-  "id": "h07",
-  "text": "He replied, Why should I not curse these whom Allah's Messenger, peace be upon him, has cursed",
-  "seed": 1
- },
- {
-  "id": "h08",
-  "text": "and who are cursed in Allah's Book!",
-  "seed": 1
- },
- {
-  "id": "h09",
-  "text": "Umm Yaa-qoob said, I have read the whole Quran, but I did not find in it what you say.",
-  "seed": 1
- },
- {
-  "id": "h10",
-  "text": "He said, Verily, if you have read it, that is, the Quran, you have found it.",
-  "seed": 1
- },
- {
-  "id": "h11",
-  "text": "Didn't you read:",
-  "seed": 1
- },
- {
-  "id": "h13",
-  "text": "She replied, Yes, I did,",
-  "seed": 1
- },
- {
-  "id": "h14",
-  "text": "He said, Verily, Allah's Messenger, peace be upon him, forbade such things.",
-  "seed": 1
- },
- {
-  "id": "h15",
-  "text": "She said, But I see your wife doing these things?",
-  "seed": 1
- },
- {
-  "id": "h16",
-  "text": "He said, Go and watch her.",
+  "id": "d2_s2",
+  "text": "لاَ إِلَهَ إِلاَّ أَنْتَ",
+  "speed": 0.72,
   "seed": 2
  },
  {
-  "id": "h17",
-  "text": "She went and watched her but could not see anything in support of her statement.",
-  "seed": 1
+  "id": "d3_s2",
+  "text": "خَلَقْتَنِي وَأَنَا عَبْدُكَ",
+  "speed": 0.72,
+  "seed": 2
  },
  {
-  "id": "h18",
-  "text": "On that he said, If my wife was as you thought, I would not keep her in my company.",
-  "seed": 1
+  "id": "d4_s2",
+  "text": "وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ",
+  "speed": 0.72,
+  "seed": 2
  },
  {
-  "id": "out1",
-  "text": "Already done it? Allah says:",
-  "seed": 1
+  "id": "d5_s2",
+  "text": "أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ",
+  "speed": 0.72,
+  "seed": 2
  },
  {
-  "id": "out2",
-  "text": "Send this to someone you love.",
-  "seed": 1
+  "id": "d6_s2",
+  "text": "أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ",
+  "speed": 0.72,
+  "seed": 2
  },
  {
-  "id": "opt_abdullah_0",
-  "text": "Abdullah ibn Mas-ood said."
+  "id": "d7_s2",
+  "text": "وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي",
+  "speed": 0.72,
+  "seed": 2
  },
  {
-  "id": "opt_abdullah_1",
-  "text": "Abdool-lah ibn Mas-ood said."
+  "id": "d8_s2",
+  "text": "فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ",
+  "speed": 0.72,
+  "seed": 2
  },
  {
-  "id": "opt_abdullah_2",
-  "text": "Ab-dulla ibn Mas-ood said."
- },
- {
-  "id": "opt_abdullah_3",
-  "text": "Abdoolah ibn Mas-ood said."
+  "id": "sayyid_s2",
+  "text": "سَيِّدُ الاِسْتِغْفَارِ",
+  "speed": 0.72,
+  "seed": 2
  }
 ]
