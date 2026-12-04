@@ -43,32 +43,44 @@
   {
    "id": "p11",
    "text": "Which one is being written in your story right now?"
+  },
+  {
+   "id": "m78_8",
+   "text": "and created you in pairs."
   }
  ],
  "configs": [
   {
-   "name": "cb_onyx_e7",
+   "name": "cb_onyx_r78_s1",
    "ref_voice": "am_onyx",
+   "ref_speed": 0.78,
    "exaggeration": 0.7,
-   "cfg": 0.35
+   "cfg": 0.35,
+   "seed": 1
   },
   {
-   "name": "cb_echo_e7",
-   "ref_voice": "am_echo",
-   "ref_speed": 0.88,
+   "name": "cb_onyx_r78_s2",
+   "ref_voice": "am_onyx",
+   "ref_speed": 0.78,
    "exaggeration": 0.7,
-   "cfg": 0.35
+   "cfg": 0.35,
+   "seed": 2
   },
   {
-   "name": "cb_default_e6",
-   "exaggeration": 0.6,
-   "cfg": 0.4
+   "name": "cb_onyx_r72_s1",
+   "ref_voice": "am_onyx",
+   "ref_speed": 0.72,
+   "exaggeration": 0.7,
+   "cfg": 0.35,
+   "seed": 1
   },
   {
-   "name": "cb_fenrir_e7",
-   "ref_voice": "am_fenrir",
+   "name": "cb_onyx_r72_s2",
+   "ref_voice": "am_onyx",
+   "ref_speed": 0.72,
    "exaggeration": 0.7,
-   "cfg": 0.35
+   "cfg": 0.35,
+   "seed": 2
   }
  ]
 }
