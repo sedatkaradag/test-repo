@@ -1,86 +1,42 @@
 {
  "lines": [
   {
-   "id": "p1",
-   "text": "When Allah decides to bring two people together, He first writes their stories apart."
-  },
-  {
-   "id": "p2",
-   "text": "To one, He teaches patience."
-  },
-  {
-   "id": "p3",
-   "text": "To the other, trust in Him."
-  },
-  {
-   "id": "p4",
-   "text": "One quietly gets through a pain no one else knows about."
-  },
-  {
-   "id": "p5",
-   "text": "The other grows stronger through trials they never saw coming."
-  },
-  {
-   "id": "p6",
-   "text": "Sometimes they both ask the same question:"
-  },
-  {
-   "id": "p7",
-   "text": "Why is it taking so long?"
-  },
-  {
-   "id": "p8",
-   "text": "They cannot see what their Lord sees."
-  },
-  {
-   "id": "p9",
-   "text": "He is not only preparing a marriage. He is preparing two hearts that will make room for each other."
-  },
-  {
-   "id": "p10",
-   "text": "Allah says in the Quran:"
-  },
-  {
-   "id": "p11",
-   "text": "Which one is being written in your story right now?"
-  },
-  {
    "id": "m78_8",
    "text": "and created you in pairs."
   }
  ],
  "configs": [
   {
-   "name": "cb_onyx_r78_s1",
-   "ref_voice": "am_onyx",
-   "ref_speed": 0.78,
+   "name": "cb_echo_e7_s1",
+   "ref_voice": "am_echo",
+   "ref_speed": 0.88,
    "exaggeration": 0.7,
    "cfg": 0.35,
    "seed": 1
   },
   {
-   "name": "cb_onyx_r78_s2",
-   "ref_voice": "am_onyx",
-   "ref_speed": 0.78,
+   "name": "cb_echo_e7_s2",
+   "ref_voice": "am_echo",
+   "ref_speed": 0.88,
    "exaggeration": 0.7,
    "cfg": 0.35,
    "seed": 2
   },
   {
-   "name": "cb_onyx_r72_s1",
-   "ref_voice": "am_onyx",
-   "ref_speed": 0.72,
+   "name": "cb_echo_e7_s3",
+   "ref_voice": "am_echo",
+   "ref_speed": 0.88,
    "exaggeration": 0.7,
    "cfg": 0.35,
-   "seed": 1
+   "seed": 3
   },
   {
-   "name": "cb_onyx_r72_s2",
-   "ref_voice": "am_onyx",
-   "ref_speed": 0.72,
+   "name": "cb_echo_e7_s4",
+   "ref_voice": "am_echo",
+   "ref_speed": 0.88,
    "exaggeration": 0.7,
    "cfg": 0.35,
-   "seed": 2
+   "seed": 4
   }
  ]
 }
