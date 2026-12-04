@@ -51,36 +51,12 @@
  ],
  "configs": [
   {
-   "name": "cb_onyx_r78_s1",
-   "ref_voice": "am_onyx",
-   "ref_speed": 0.78,
+   "name": "cb_echo_e7",
+   "ref_voice": "am_echo",
+   "ref_speed": 0.88,
    "exaggeration": 0.7,
    "cfg": 0.35,
    "seed": 1
-  },
-  {
-   "name": "cb_onyx_r78_s2",
-   "ref_voice": "am_onyx",
-   "ref_speed": 0.78,
-   "exaggeration": 0.7,
-   "cfg": 0.35,
-   "seed": 2
-  },
-  {
-   "name": "cb_onyx_r72_s1",
-   "ref_voice": "am_onyx",
-   "ref_speed": 0.72,
-   "exaggeration": 0.7,
-   "cfg": 0.35,
-   "seed": 1
-  },
-  {
-   "name": "cb_onyx_r72_s2",
-   "ref_voice": "am_onyx",
-   "ref_speed": 0.72,
-   "exaggeration": 0.7,
-   "cfg": 0.35,
-   "seed": 2
   }
  ]
 }

@@ -1,7 +1,7 @@
 """Story + music trial reel "two stories written apart" (An-Naba 78:8), 4 Dec 2026. Owner: "Videodaki her şey gerçekten iyi ...
 bunu da sisteme ayrı olarak kaydet". Notes: README.md here and notes/owner_chat/video_playbook.md.
 
-Our narration (Chatterbox English TTS, am_onyx voice clone, emotion 0.7) -> 78:8 recited by Alafasy (Arabic lit word by word)
+Our narration (Chatterbox English TTS, am_echo voice clone, emotion 0.7) -> 78:8 recited by Alafasy (Arabic lit word by word)
 -> the meaning read by the TTS (text from scripts/ via reels.verse_meanings, lit word by word in the card) -> closing question.
 Sound like the reference Reel: processed voice (EQ, compression, short room) at -14.5 LUFS, our own synthesized A minor
 ambient bed (music.py) about 9 dB under it, with a riser + low boom at "Why is it taking so long?" and at the door/hearts.
@@ -218,7 +218,7 @@ def build():
     global REC
     REC = np.zeros(int(120 * SR), np.float32)   # the recitation, kept apart from the narration (not processed)
     lines = {}
-    GAP = {"p1": 0.7, "p2": 0.3, "p3": 0.7, "p4": 0.4, "p5": 0.9, "p6": 0.4, "p7": 1.4, "p8": 0.5, "p9": 0.8, "p10": 0.4, "verse_78_8": 0.6, "m78_8": 1.1}
+    GAP = {"p1": 0.7, "p2": 0.3, "p3": 0.7, "p4": 0.4, "p5": 0.9, "p6": 0.4, "p7": 1.4, "p8": 0.5, "p9": 0.8, "p10": 0.4, "verse_78_8": 0.6, "m78_8": 1.0}
     for l in S:
         if l["kind"] == "recite":
             ctc = json.load(open(CTC / "078008.json"))["times"]
@@ -300,7 +300,7 @@ def main():
            {"t0": T("p11") - 0.2, "t1": close, "html": 'Which one is being<br>written in your story<br>right now?'}]
     verse = {"words": lines["verse_78_8"]["words"], "en": RL.verse_meanings("quran:78:8")[1], "ref": "AN-NABA 78:8",
              "show0": T("verse_78_8") - 0.5, "show1": T("p11") - 0.5,
-             "en0": (T("m78_8") - 0.5) if "m78_8" in lines else T("verse_78_8") + 1.2,
+             "en0": T("verse_78_8") + 1.2,   # the meaning shows during the recitation as before; the TTS reading lights each word
              "enw": [{"d": w["d"], "t0": round(w["t0"], 3), "t1": round(max(w["t1"], w["t0"] + 0.15), 3)} for w in lines["m78_8"]["words"]] if "m78_8" in lines else None}
     data = {"scenes": scenes, "cue": cue, "chunks": chunks_of(lines), "labels": labels, "big": big, "verse": verse}
     (HERE / "page_run.html").write_text((HERE / "page.html").read_text().replace("__DATA__", json.dumps(data, ensure_ascii=False)))

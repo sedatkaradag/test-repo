@@ -346,10 +346,11 @@ Bu deneme Reels'te sahibi kaynak kontrolünü istisna olarak kaldırmıştı ("s
 **bu istisna kaydedilmedi**: bu tarzda yeni videoda ayet/hadis kuralları aynen geçerli (metin yalnızca find.py, sahih/hasen).
 Kaydedilen şey yöntem: görsel akış, ses, müzik, miks.
 
-**Akış (54,9 sn):** iki figür yan yana (kadın koyu abaya, erkek beyaz; yüzsüz) → ekran ikiye bölünür: PATIENCE | TAWAKKUL,
+**Akış (53,9 sn):** iki figür yan yana (kadın koyu abaya, erkek beyaz; yüzsüz) → ekran ikiye bölünür: PATIENCE | TAWAKKUL,
 sonra SILENT PAIN (şehir ışıkları) | TRIALS (yağmur, filiz) → tekrar birlikte: ay, aralarında altın iplik → "Why is it taking
 so long?" üstte büyük yazı → kapı belirir ve ışır ("preparing"), kalpler yanar ("two"), ışınlar ("hearts") → "Allah says in the
-Quran:" → 78:8 Alafasy (Arapça kartta kelime kelime) → **meal TTS ile okunur, kartta kelime kelime yanar** (sahibi istedi) →
+Quran:" → 78:8 Alafasy (Arapça kartta kelime kelime, İngilizce meal kartta görünür) → **meal aynı sesle TTS ile okunur, okunan
+kelime altın yanar** (sahibi istedi; tilavetle p11 arasına eklendi, başka hiçbir yer değişmedi) →
 "Which one is being written in your story right now?" + Patience / Tawakkul çipleri → logo. Alt altyazı karaoke (4-7 kelime).
 
 **Referans sesin analizi** (sahibi mp4'ü gönderdi; ffmpeg ebur128 + perde analizi; ses/müzik ayrımı tts-work'te Demucs,
@@ -364,10 +365,12 @@ Quran:" → 78:8 Alafasy (Arapça kartta kelime kelime) → **meal TTS ile okunu
 referansıyla ses klonu). tts-work dalında `tts/cb_lines.py` (kopya: `samples/tts/cb_lines.py`) + `tts/cb_lines.json`
 (`lines` [{id, text}], `configs` [{name, ref_voice, ref_speed, exaggeration, cfg, seed}]); `tts/cb.txt` varken `chatterbox`
 işi 4 paralel çalışır (config k = 0..3), çıktı `tts-out-cb-<k>` dalına `<config>/<id>.wav`. ~10 dk. İş bitince `tts/cb.txt`'yi sil.
+  Tek satır eklemek için aynı config + aynı seed ile yalnız o satırı üret (seed her satırdan önce sıfırlanır; ses aynı kalır).
 - Denenen: am_onyx, am_echo (ref_speed 0.88), referanssız, am_fenrir; hepsi exaggeration 0.7, cfg 0.35. Sahibi **echo** ve
-  **onyx**'i beğendi; son video **onyx**.
+  **onyx**'i beğendi, ama onyx ile yapılan v3'ü "daha kötü" buldu → **son video echo** (`cb_echo_e7`: am_echo, ref_speed 0.88,
+  exag 0.7, cfg 0.35, seed 1). Sahibi bir versiyonu beğendiyse, istenen ekleme dışında hiçbir şeyi değiştirme.
 - **Hız referans sesin hızından gelir:** onyx ref_speed 0.9 ile ~193 kelime/dk (sahibi "biraz hızlı"); **ref_speed 0.72** ile
-  ~179 (echo ~187, sahibi echo hızını istedi). Son config: `cb_onyx_r72_s1` (am_onyx, ref_speed 0.72, exag 0.7, cfg 0.35, seed 1).
+  ~179 (echo ~187, sahibi echo hızını istedi).
 - Her take'i dinle (faster-whisper, asr-work, `asr/lang_<k>.txt` = en; `make.py --wt-prepare <dir>` tüm satırları 1 sn arayla
   tek dosyaya koyar) ve **bütün metni kelime dizisi olarak karşılaştır** (difflib). Satır sınırına bakma: whisper sessizlikteki
   bir sonraki satırın ilk kelimesini önceki satırın sonuna yazıyor (hata değil). Görülen hatalar: onyx seed 1 p8 sonunda
@@ -388,10 +391,10 @@ bant süpürmeli riser, 52 Hz chirp "boom". `bed(total, sections, bright, glint_
   Kazançlar riser 0.3, hit 1.6.
 
 **Miks:** anlatım+tilavet loudnorm I=-14.5 LRA 4 TP -1.5; müzik loudnorm I=-23.5 (≈9 dB altta); alimiter 0.95; stereo.
-Sonuç -14,4/-14,7 LUFS (referans -14,3). **ffmpeg tuzağı:** iki `loudnorm` çıkışını doğrudan `amix`'e verince filtre grafiği
+Sonuç -14,4 LUFS (referans -14,3). **ffmpeg tuzağı:** iki `loudnorm` çıkışını doğrudan `amix`'e verince filtre grafiği
 kilitleniyor (çıktı yok, sonsuza kadar bekliyor); her loudnorm'dan sonra `aresample=44100` koy.
 
-**Zamanlama:** satır arası boşluklar `GAP` (p7 sonrası 1,4 sn, ayetten sonra 0,6, mealden sonra 1,1), p9 içindeki uzun
+**Zamanlama:** satır arası boşluklar `GAP` (p7 sonrası 1,4 sn, ayetten sonra 0,6, mealden sonra 1,0), p9 içindeki uzun
 sessizlik `SHRINK` 0.3 ile kısaltılır. Render ~2 dk.
 
 **Daha da yakın ses istenirse:** ElevenLabs referansa en yakın sonucu verir ama ücretli; sahibi onaylamadan kullanma.
