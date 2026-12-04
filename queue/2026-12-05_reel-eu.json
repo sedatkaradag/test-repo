@@ -17,7 +17,7 @@
   "review": "approve r1: Arabic checked at zoom, English/reference match, caption accurate",
   "flags": [],
   "integrity": "passed",
-  "status": "audio_pending",
+  "status": "ready",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -98,6 +98,15 @@
     "ayahs": [
       "010058"
     ],
-    "done": false
+    "done": true,
+    "failed": false,
+    "tried": [],
+    "seconds": 10.3,
+    "video_seconds": 13.5,
+    "verse_seconds": [
+      10.29
+    ],
+    "timing": "verse by verse",
+    "added_at": "2026-12-04T05:47:37+00:00"
   }
 }
