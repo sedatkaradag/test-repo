@@ -96,7 +96,7 @@ Full list with dates, captions and results: `notes/owner_chat/content_log.md` (a
 - Voice note: 17:32 (Alafasy, posted Nov 10); 49:6 (first draft, not posted)
 - A to Z Islamic Quiz, TTS: Part 1, 13 letters, no verses (posted Nov 19) | Part 2, 12 letters, no verses (posted Nov 20)
 - Who said it?, Alafasy · Minshawi · Husary: 21:87, 12:18, 37:102 (Nov 25)
-- Story + music, two stories (trial Reel, pending): 78:8 (Alafasy), Chatterbox echo (Dec 4)
+- Story + music, two stories (trial Reel, posted by hand Dec 4): 78:8 (Alafasy), Chatterbox echo (Dec 4)
 - Story video, eyebrows (trial Reel, pending): Bukhari 4886, 59:7, 39:53 (Alafasy), SILMA TTS (Dec 3)
 - Story videos (hadith): Bukhari 1968 (posted Nov 11), Muslim 537 (in revision)
 

@@ -106,6 +106,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 | 2026-12-03 (elle, deneme Reels) | Hikâye videosu · SILMA TTS + tilavet (159,8 sn) | Buhârî 4886, 54:49, 59:7, 39:53 · Alafasy | Is plucking your eyebrows haram? Before the answer, get to know your eyebrows. | — | — | — | — | — | — | — | — |
 | 2026-12-03 13:16 | Hikâye/zikir videosu · SILMA TTS (91,7 sn) | Müslim 2726 (Cüveyriye zikri), Müslim 1893 | Four phrases that outweigh a whole morning of dhikr. | — | — | — | — | — | — | — | — |
 | 2026-12-03 16:58 | Guess the Surah (93,3 sn) | 6:162, 109:2-3, 21:35, 35:15 · Alafasy | Can you name all 4 Surahs? The last one is hard. | — | — | — | — | — | — | — | — |
+| 2026-12-04 (elle, deneme Reels) | Hikâye + müzik · Chatterbox TTS + tilavet + meal (53,9 sn) | 78:8 (+ altyazıda 9:51) · Alafasy | Sometimes they both ask the same question: "Why is it taking so long?" | — | — | — | — | — | — | — | — |
 
 İlk iki quiz için uygulama içi ek istatistikler (tutma eğrisi, kaynak, takip) `notes/strategy.md` →
 "Elle yapılan testler" bölümünde.
@@ -206,6 +207,7 @@ Follow @thehalalalgorithm for more.
 | taj_ul_furqan hesabının bir Reels'i (link sohbette kaldı) | Sesli mesaj fikri: gece iki panel (HIM/HER), mesaj, ayetin sesli mesaj olarak gönderilmesi | `samples/voice_note/` (17:32) |
 | https://www.instagram.com/reel/Dfc4CQ6ITSx/ (birmesal) | Buhârî 1968 hikâyesi, düz çizim sahneler, Türkçe anlatım, kelime vurgulu altyazı | `samples/story_video/salman_bukhari1968/` |
 | https://www.instagram.com/p/Dfhwh84ofRa (birmesal) | Müslim 537, arkadan-yukarıdan görünen saflar, ileri bulanık, yazı kartları (ما كهرني ولا ضربني ولا شتمني) | `samples/story_video/muawiya_muslim537/` |
+| https://www.instagram.com/p/DfNs4xXM60O | "Allah iki kişiyi birleştirmeden önce hikâyelerini ayrı yazar", sinematik ses, ambient müzik, 78:8 | `samples/story_video/two_stories_78_8/` |
 
 **Kişk "Ölüm" denemesi, 13 Kasım (sonuç):** Trial ve normal Reels ikisi de ~10 izlenme; aynı günlerde diğer Reels'ler 1,3-2,4 bin.
 Muhtemel neden: 2:51'lik sesin tamamı zaten viral iki gönderiyle (tab.takhayal, TheTazkiyyahGuide) birebir aynı ve akış
