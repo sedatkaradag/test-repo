@@ -1,0 +1,103 @@
+{
+  "entry_id": "quran:10:58",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Yunus 10:58",
+  "slot": "2026-12-05_reel-eu",
+  "publish_at": "2026-12-05T18:01:24Z",
+  "local_slot": "2026-12-05 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-05_reel-eu.jpg",
+  "video": "queue/2026-12-05_reel-eu.mp4",
+  "cover": "queue/2026-12-05_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Looking for real happiness? Allah tells you where\n\nAllah tells the Prophet to say that people should rejoice in His grace and His mercy, for that is much better than anything they accumulate. Count His mercies in your day today.\n\nSurah Yunus 10:58\n\nSend this to someone who needs a reason to smile today.\n\n#happiness #mercyofallah #surahyunus #rejoice\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "Say, “By Allah’s grace and His mercy let them therefore rejoice. It is much better than what they accumulate.” (Surah Yunus 10:58)",
+  "theme": "true happiness / rejoice in Allah's grace and mercy",
+  "review": "approve r1: Arabic checked at zoom, English/reference match, caption accurate",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:10:58",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Looking for real happiness? Allah tells you where",
+    "hook_lines": [
+      "Looking for real happiness?",
+      "Allah tells you where"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "010058",
+        "lines": [
+          "قُلۡ بِفَضۡلِ ٱللَّهِ وَبِرَحۡمَتِهِۦ فَبِذَٰلِكَ",
+          "فَلۡيَفۡرَحُواْ هُوَ خَيۡرٞ مِّمَّا يَجۡمَعُونَ ٥٨"
+        ],
+        "y": 672.4,
+        "meal": [
+          "Say, “By Allah’s grace and His mercy let them",
+          "therefore rejoice. It is much better than what",
+          "they accumulate.”"
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1014.4,
+    "full": "Say, “By Allah’s grace and His mercy let them therefore rejoice. It is much better than what they accumulate.”",
+    "full_lines": [
+      "Say, “By Allah’s grace and His mercy let them",
+      "therefore rejoice. It is much better than what",
+      "they accumulate.”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Yunus 10:58",
+    "ref_y": 1227.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who needs a reason to smile today.",
+    "cta_lines": [
+      "Send this to someone who needs a reason to",
+      "smile today."
+    ],
+    "cta_size": 48,
+    "line_y": 1285.4,
+    "handle_y": 1431.4,
+    "handle_size": 27
+  },
+  "layout_hash": "fbd114b910be88c84d69f496",
+  "created_at": "2026-12-04T05:45:33+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "010058"
+    ],
+    "done": false
+  }
+}

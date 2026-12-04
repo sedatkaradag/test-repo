@@ -1,0 +1,126 @@
+{
+  "entry_id": "quran:26:61-62",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Ash-Shu'araa 26:61-62",
+  "slot": "2026-12-05_reel-eu-am",
+  "publish_at": "2026-12-05T07:10:58Z",
+  "local_slot": "2026-12-05 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-05_reel-eu-am.jpg",
+  "video": "queue/2026-12-05_reel-eu-am.mp4",
+  "cover": "queue/2026-12-05_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "When you feel trapped, remember Musa's trust in Allah\n\nMusa's companions were sure they would be overtaken. Musa told them his Lord was with him and would guide him. Begin your Saturday with that same trust.\n\nSurah Ash-Shu'araa 26:61-62\n\nSend this to someone who feels like there is no way out.\n\n#tawakkul #trustinallah #prophetmusa #surahshuara\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "When the two groups saw each other, the companions of Moses said, “We are surely overtaken!” Moses said, “Certainly not! My Lord is with me; He will guide me.” (Surah Ash-Shu'araa 26:61-62)",
+  "theme": "trust in Allah / Musa: my Lord is with me, He will guide me (Saturday)",
+  "review": "approve r1: Arabic checked at zoom, English/reference match, caption accurate",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:26:61-62",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "When you feel trapped, remember Musa's trust in Allah",
+    "hook_lines": [
+      "When you feel trapped,",
+      "remember Musa's trust in",
+      "Allah"
+    ],
+    "hook_size": 82,
+    "arabic_size": 62,
+    "verses": [
+      {
+        "ayah": "026061",
+        "lines": [
+          "فَلَمَّا تَرَٰٓءَا ٱلۡجَمۡعَانِ قَالَ أَصۡحَٰبُ مُوسَىٰٓ إِنَّا",
+          "لَمُدۡرَكُونَ ٦١"
+        ],
+        "y": 710.2,
+        "meal": [
+          "When the two groups saw each other, the",
+          "companions of Moses said, “We are surely overtaken!”"
+        ]
+      },
+      {
+        "ayah": "026062",
+        "lines": [
+          "قَالَ كـَلَّآۖ إِنَّ مَعِيَ رَبِّي سَيَهۡدِينِ ٦٢"
+        ],
+        "y": 950.2,
+        "meal": [
+          "Moses said, “Certainly not! My Lord is with me; He",
+          "will guide me.”"
+        ]
+      }
+    ],
+    "meal_size": 42,
+    "meal_y": 1100.2,
+    "full": "When the two groups saw each other, the companions of Moses said, “We are surely overtaken!” Moses said, “Certainly not! My Lord is with me; He will guide me.”",
+    "full_lines": [
+      "When the two groups saw each other, the",
+      "companions of Moses said, “We are surely overtaken!”",
+      "Moses said, “Certainly not! My Lord is with me; He",
+      "will guide me.”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "ref": "Surah Ash-Shu'araa 26:61-62",
+    "ref_y": 1352.2,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who feels like there is no way out.",
+    "cta_lines": [
+      "Send this to someone who feels like there is no way",
+      "out."
+    ],
+    "cta_size": 44,
+    "line_y": 1410.2,
+    "handle_y": 1544.2,
+    "handle_size": 27
+  },
+  "layout_hash": "7aa2b051da1587deeba7bef9",
+  "created_at": "2026-12-04T05:44:42+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "026061",
+      "026062"
+    ],
+    "done": false
+  }
+}

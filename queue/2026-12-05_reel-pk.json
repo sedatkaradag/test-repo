@@ -1,0 +1,115 @@
+{
+  "entry_id": "quran:63:9",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Munaafiqoon 63:9",
+  "slot": "2026-12-05_reel-pk",
+  "publish_at": "2026-12-05T15:29:34Z",
+  "local_slot": "2026-12-05 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-05_reel-pk.jpg",
+  "video": "queue/2026-12-05_reel-pk.mp4",
+  "cover": "queue/2026-12-05_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "Two things that can distract you from remembrance\n\nAllah tells the believers not to let their wealth and their children distract them from His remembrance. Before this evening ends, give a few quiet minutes to remembering Him.\n\nSurah Al-Munaafiqoon 63:9\n\nName one dhikr you will say before you sleep tonight.\n\n#dhikr #remembranceofallah #muslimfamily #surahmunafiqun\n\nRecitation: Abdul Rahman Al-Sudais",
+  "alt_text": "O you who believe, do not let your wealth and your children distract you from Allah’s remembrance. For whoever does that, it is they who are the losers (Surah Al-Munaafiqoon 63:9)",
+  "theme": "remembrance / wealth and children must not distract you",
+  "review": "approve r1: Arabic checked at zoom, English/reference match, caption accurate",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:63:9",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Two things that can distract you from remembrance",
+    "hook_lines": [
+      "Two things that can distract",
+      "you from remembrance"
+    ],
+    "hook_size": 82,
+    "arabic_size": 74,
+    "verses": [
+      {
+        "ayah": "063009",
+        "lines": [
+          "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُلۡهِكُمۡ أَمۡوَٰلُكُمۡ",
+          "وَلَآ أَوۡلَٰدُكُمۡ عَن ذِكۡرِ ٱللَّهِۚ وَمَن يَفۡعَلۡ",
+          "ذَٰلِكَ فَأُوْلَٰٓئِكَ هُمُ ٱلۡخَٰسِرُونَ ٩"
+        ],
+        "y": 599.2,
+        "meal": [
+          "O you who believe, do not let your wealth and",
+          "your children distract you from Allah’s",
+          "remembrance. For whoever does that, it is they",
+          "who are the losers."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1061.2,
+    "full": "O you who believe, do not let your wealth and your children distract you from Allah’s remembrance. For whoever does that, it is they who are the losers.",
+    "full_lines": [
+      "O you who believe, do not let your wealth and",
+      "your children distract you from Allah’s",
+      "remembrance. For whoever does that, it is they",
+      "who are the losers."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Munaafiqoon 63:9",
+    "ref_y": 1337.2,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Name one dhikr you will say before you sleep tonight.",
+    "cta_lines": [
+      "Name one dhikr you will say before you sleep",
+      "tonight."
+    ],
+    "cta_size": 48,
+    "line_y": 1395.2,
+    "handle_y": 1541.2,
+    "handle_size": 27
+  },
+  "layout_hash": "c27080a25aa619ac964e583c",
+  "created_at": "2026-12-04T05:45:13+00:00",
+  "audio": {
+    "reciter": "Abdurrahmaan_As-Sudais_192kbps",
+    "reciter_name": "Abdul Rahman Al-Sudais",
+    "ayahs": [
+      "063009"
+    ],
+    "done": false
+  }
+}

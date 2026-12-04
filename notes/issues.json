@@ -259,5 +259,15 @@
     "source": "Günlük içerik, 2026-12-02",
     "status": "open",
     "opened_at": "2026-12-02T05:48:03Z"
+  },
+  {
+    "id": "S-023",
+    "kind": "code",
+    "title": "Kart ve Reels soru biçimindeki 94:1-4 mealini nokta ile bitiriyor",
+    "detail": "94:1-4 ('Have We not reassured your heart ...') kaynakta son işaretsiz; render.py ve reels.py sonuna soru işareti yerine nokta koyuyor. Denetçi reddetti, 2026-12-05_reel-us için 43:68-70 kullanıldı. Öneri: soru algılamasını 'Have We not' gibi kalıplara genişletmek.",
+    "ref": "quran:94:1-4",
+    "source": "Günlük içerik, 2026-12-04",
+    "status": "open",
+    "opened_at": "2026-12-04T05:46:11Z"
   }
 ]
