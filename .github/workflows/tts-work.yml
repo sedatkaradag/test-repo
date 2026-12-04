@@ -16,7 +16,7 @@ jobs:
       - run: sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg
       - run: pip install -q "kokoro>=0.9.4" soundfile
       - run: if [ -f tts/voice.txt ]; then python tts/kahf_tts.py $(cat tts/voice.txt); else python tts/kahf_tts.py bm_george 0.95; fi
-        if: hashFiles('tts/demo.txt') == '' && hashFiles('tts/demo_bi.txt') == '' && hashFiles('tts/silma.txt') == '' && hashFiles('tts/separate.txt') == ''
+        if: hashFiles('tts/demo.txt') == '' && hashFiles('tts/demo_bi.txt') == '' && hashFiles('tts/silma.txt') == '' && hashFiles('tts/separate.txt') == '' && hashFiles('tts/cb.txt') == ''
       - name: voice demo (tts/demo.txt) - Kokoro American male voices
         if: hashFiles('tts/demo.txt') != ''
         continue-on-error: true
@@ -92,3 +92,29 @@ jobs:
           git init -q -b o && git config user.name tts && git config user.email tts@users.noreply.github.com
           git add -A && git commit -qm "silma part ${{ matrix.k }}"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:tts-out-silma-${{ matrix.k }}
+
+  chatterbox:
+    # Chatterbox narration, one job per voice config in tts/cb_lines.json; each -> branch tts-out-cb-<k>
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      matrix: {k: [0, 1, 2, 3]}
+    steps:
+      - uses: actions/checkout@v4
+      - name: stop unless tts/cb.txt exists
+        run: test -f tts/cb.txt || echo "SKIP=1" >> $GITHUB_ENV
+      - uses: actions/setup-python@v5
+        if: env.SKIP != '1'
+        with: {python-version: "3.11"}
+      - if: env.SKIP != '1'
+        run: sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg
+      - if: env.SKIP != '1'
+        run: pip install -q "kokoro>=0.9.4" soundfile && python tts/cb_lines.py ref
+      - if: env.SKIP != '1'
+        run: python -m venv /tmp/cb && /tmp/cb/bin/pip install -q chatterbox-tts soundfile && (/tmp/cb/bin/pip uninstall -y -q kernels || true) && /tmp/cb/bin/python tts/cb_lines.py run ${{ matrix.k }}
+      - if: env.SKIP != '1'
+        run: |
+          cd out
+          git init -q -b o && git config user.name tts && git config user.email tts@users.noreply.github.com
+          git add -A && git commit -qm "chatterbox part ${{ matrix.k }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:tts-out-cb-${{ matrix.k }}
