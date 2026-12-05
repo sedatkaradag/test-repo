@@ -41,6 +41,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 - Sahih al-Bukhari 1968 (Selmân ile Ebü'd-Derdâ, ailenin hakkı) — paylaşıldı.
 - Sahih Muslim 537 (bizim veride `hadith:muslim:1199`; Muâviye b. el-Hakem, namazda konuşma) — revizyonda.
 - 3 Ara, kâri yok (SILMA TTS anlatım, zikir SILMA Arapça): Sahih Muslim 2726 (Cüveyriye, dört zikir cümlesi) · Sahih Muslim 1893 (caption) — paylaşıldı.
+- 5 Ara, kâri yok (Chatterbox TTS anlatım, dua SILMA Arapça, müzik): Sahih al-Bukhari 6306 (Seyyidü'l-İstiğfâr) — paylaşıldı.
 
 **99 Names (tesbih)**
 - Tirmizî 3507 listesi (sunnah.com, Darussalam çevirisi) — paylaşıldı.
@@ -107,6 +108,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 | 2026-12-03 13:16 | Hikâye/zikir videosu · SILMA TTS (91,7 sn) | Müslim 2726 (Cüveyriye zikri), Müslim 1893 | Four phrases that outweigh a whole morning of dhikr. | — | — | — | — | — | — | — | — |
 | 2026-12-03 16:58 | Guess the Surah (93,3 sn) | 6:162, 109:2-3, 21:35, 35:15 · Alafasy | Can you name all 4 Surahs? The last one is hard. | — | — | — | — | — | — | — | — |
 | 2026-12-04 (elle, deneme Reels) | Hikâye + müzik · Chatterbox TTS + tilavet + meal (53,9 sn) | 78:8 (+ altyazıda 9:51) · Alafasy | Sometimes they both ask the same question: "Why is it taking so long?" | — | — | — | — | — | — | — | — |
+| 2026-12-05 13:07 | Hikâye + müzik · Chatterbox TTS anlatım + SILMA Arapça dua (83,2 sn) | Buhârî 6306 (Seyyidü'l-İstiğfâr) | There is a du'a: say it with certainty, die that day, and you are from the people of Paradise. | — | — | — | — | — | — | — | — |
 
 İlk iki quiz için uygulama içi ek istatistikler (tutma eğrisi, kaynak, takip) `notes/strategy.md` →
 "Elle yapılan testler" bölümünde.
@@ -504,4 +506,19 @@ Recitation: Mishary Rashid Alafasy
 Follow @thehalalalgorithm for more.
 
 #quran #guessthesurah #quranquiz #islamicquiz #quranverses #islam #muslim #alafasy
+```
+
+**Seyyidü'l-İstiğfâr hikâye videosu, 5 Aralık** (sahibinin panelde onayladığı caption; 13:07 UTC'de paylaşıldı)
+```
+There is a du'a: say it with certainty, die that day, and you are from the people of Paradise.
+
+The Prophet ﷺ called it Sayyid al-Istighfar: "The most superior way of asking for forgiveness from Allah."
+
+It takes less than a minute. Save this and say it every morning and every night.
+
+Hadith: Sahih al-Bukhari 6306
+
+Follow @thehalalalgorithm for more.
+
+#islam #hadith #sunnah #dua #istighfar #jannah #islamicreminder #muslim
 ```
