@@ -4,8 +4,14 @@
   {
    "id": "n1",
    "kind": "ours",
-   "d": "There is a du'a: say it with certainty, die that day, and you are from the people of Paradise.",
-   "s": "There is a dua: say it with certainty, die that day, and you are from the people of Paradise."
+   "d": "There is a du'a:",
+   "s": "There is a du'aa."
+  },
+  {
+   "id": "n1b",
+   "kind": "ours",
+   "d": "say it with certainty, die that day, and you are from the people of Paradise.",
+   "s": "Say it with certainty, die that day, and you are from the people of Paradise."
   },
   {
    "id": "n2",

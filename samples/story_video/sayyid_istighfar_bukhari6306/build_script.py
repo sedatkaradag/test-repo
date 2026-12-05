@@ -36,8 +36,9 @@ v0 = en.index("added. \"") + len("added. \"")
 virtue = en[v0:].split("; ")                                      # day / night
 
 S = [
- {"id": "n1", "kind": "ours", "d": "There is a du'a: say it with certainty, die that day, and you are from the people of Paradise.",
-  "s": "There is a dua: say it with certainty, die that day, and you are from the people of Paradise."},
+ {"id": "n1", "kind": "ours", "d": "There is a du'a:", "s": "There is a du'aa."},          # read on its own (owner)
+ {"id": "n1b", "kind": "ours", "d": "say it with certainty, die that day, and you are from the people of Paradise.",
+  "s": "Say it with certainty, die that day, and you are from the people of Paradise."},
  {"id": "n2", "kind": "ours", "d": "It takes less than a minute.", "s": "It takes less than a minute."},
  {"id": "n3", "kind": "ours", "d": "Do you know it by heart?", "s": "Do you know it by heart?"},
  {"id": "n4", "kind": "ours", "d": "The Prophet ﷺ called it", "s": "The Prophet, peace be upon him, called it"},
@@ -70,11 +71,19 @@ def tts_ar(x, wasla=False):
     x = x.replace("الاِ", "الِا").replace("إِلَهَ", "إِلٰهَ")
     if wasla:
         x = re.sub("(^|\\s|فَ|وَ)ا(?=[ء-ي]ْ)", "\\1ٱ", x)
-    return x.replace("،", "")
-# v4: the word read after each phrase is always كَذَلِكَ: it starts with a "k", whose closure is a moment of silence, so
-# the cut is clean (the real next word "wa…" or the filler "sub…" ran on into the phrase: "ʿabduka-w", "anta-sub").
-# The long ā of إِلَهَ is written out with an alif for the TTS (إِلَاهَ). Phrase 7 is read in two pieces, cut at its comma.
-FILLER = "كَذَلِكَ"
+    return x
+# v5: every phrase is read on its own, nothing added and nothing cut (anything read after a phrase and cut off colours its
+# last vowel: "ʿabduka-w", "anta-k"). So that the engine does not drop the last short vowel at the pause ("ant",
+# "mastaṭaʿt"), the TTS input writes it long, as it is drawn out in a recited du'a: أَنْتَا, عَبْدُكَا, ٱسْتَطَعْتُو, عَلَيَّا.
+# The long ā of إِلَهَ is written with an alif (إِلَاهَ). Phrase 7 is read in two pieces, at its comma.
+LONG = {"\u064E": "ا", "\u064F": "و", "\u0650": "ي"}
+def hold_last(x):
+    w = x.split(" ")
+    x = w[-1]
+    v = x[-1] if x[-1] in LONG else (x[-2] if x[-1] == "\u0651" and x[-2] in LONG else None)   # ends in a short vowel (عَلَيَّ too)
+    if v:
+        w[-1] = x + LONG[v]
+    return " ".join(w)
 def pieces(p):                      # display words of each piece of a phrase (split after a word that ends with a comma)
     out, cur = [], []
     for w in p.split(" "):
@@ -83,16 +92,24 @@ def pieces(p):                      # display words of each piece of a phrase (s
             out.append(cur); cur = []
     return out + ([cur] if cur else [])
 say_tts = tts_ar(sayyid)
-ar_in = {"filler": FILLER, "sayyid_tts": say_tts, "pieces": {}, "text": {}}
+ar_in = {"sayyid_tts": say_tts, "pieces": {}, "text": {}}
 for k, p in enumerate(ph):
-    pp = pieces(p) if k == 6 else [p.split(" ")]
+    pp = [p.split(" ")]   # phrase 7 whole: read alone, "فَٱغْفِرْ لِي" came out "farfir"; its comma gives the pause
     for j, ws in enumerate(pp):
         pid = f"d{k + 1}" + ("abc"[j] if len(pp) > 1 else "")
         ar_in["pieces"].setdefault(f"d{k + 1}", []).append({"id": pid, "words": ws})
-        ar_in["text"][pid] = tts_ar(" ".join(ws), True).replace("إِلٰهَ", "إِلَاهَ") + " " + FILLER
+        ar_in["text"][pid] = hold_last(tts_ar(" ".join(ws), True).replace("إِلٰهَ", "إِلَاهَ").strip())
 
-silma = [{"id": pid, "text": t, "speed": 0.72, "seed": 1} for pid, t in ar_in["text"].items()] + \
-        [{"id": pid + "_s2", "text": t, "speed": 0.72, "seed": 2} for pid, t in ar_in["text"].items()]
+silma = [{"id": f"d7_v62_s{sd}", "text": ar_in["text"]["d7"], "speed": 0.62, "seed": sd} for sd in (1, 2, 3)] + \
+        [{"id": f"d7f_v62_s{sd}", "text": ar_in["text"]["d7"].replace("فَٱغْفِرْ", "فَغْفِرْ"), "speed": 0.62, "seed": sd} for sd in (1, 2, 3)]
+# English: "There is a du'a." on its own, at a normal pace, and the rest of the old first line
+eng = [{"id": "n1_dua", "text": "There is a dua."}, {"id": "n1_duaa", "text": "There is a du'aa."}, {"id": "n1b", "text": S[1]["s"]}]
+cb = {"lines": eng, "configs": [
+    {"name": "e7_s2", "ref_voice": "am_echo", "ref_speed": 0.88, "exaggeration": 0.7, "cfg": 0.35, "seed": 2},
+    {"name": "e5_c5_s2", "ref_voice": "am_echo", "ref_speed": 0.88, "exaggeration": 0.5, "cfg": 0.5, "seed": 2},
+    {"name": "e5_c5_s3_r100", "ref_voice": "am_echo", "ref_speed": 1.0, "exaggeration": 0.5, "cfg": 0.5, "seed": 3},
+    {"name": "e6_c5_s1_r100", "ref_voice": "am_echo", "ref_speed": 1.0, "exaggeration": 0.6, "cfg": 0.5, "seed": 1}]}
+json.dump(cb, open(HERE / "tts" / "cb_lines.json", "w"), ensure_ascii=False, indent=1)
 json.dump(silma, open(HERE / "tts" / "silma_lines.json", "w"), ensure_ascii=False, indent=1)
 json.dump(ar_in, open(HERE / "tts" / "ar_tts_input.json", "w"), ensure_ascii=False, indent=1)
 for l in S:

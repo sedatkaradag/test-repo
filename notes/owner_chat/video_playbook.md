@@ -424,5 +424,11 @@ kaynaktan programla 8 parçaya böler ve parçaların birleşiminin kaynağı bi
   Virgüllü cümleyi iki parça okut, arada 0,22 sn; son ünlüyü (sessizlikten önceki son 0,13 sn) atempo ile ×1,3-1,45 uzat.
   TTS'e "إِلَاهَ" (elifle). Girişte "a" ile "du'aa" arasındaki 0,15 sn sessizlik 35 ms'ye indirildi (`SHRINK`). Kapanış:
   "And follow The Halal Algorithm for more reminders." (sahibinin seçimi, duygu 0.5).
+- **v5, doğru yol (sahibi: "illa bi şey okutmak zorunda mıyız, neden normal yapamıyoruz?"):** arkaya ne okutup kesersek
+  kesilim, son ünlü o kelimeye doğru şekil alıyor ve duyuluyor (v, k, sub). Doğrusu: **her cümleyi tek başına okut, hiçbir şey
+  ekleme, hiçbir şey kesme; son kısa ünlüyü TTS girdisinde uzun yaz** (أَنْتَا, عَبْدُكَا, ٱسْتَطَعْتُو), dua okumasındaki gibi
+  hafif uzatılarak biter. Virgüllü cümleyi bütün okut, virgüle 0,2 sn sessizlik ekle (kesme yok). SILMA hız 0.62 + 0.92 tempo.
+  "There is a dua." tek başına, normal hızda ayrı okutuldu (duraksama gitti). Göndermeden önce bitmiş videonun kendi sesini
+  faster-whisper ile dök (Arapça ve İngilizce ayrı) ve kontrol et.
 - Arapça için başka ses: Microsoft Edge'in ücretsiz çevrimiçi Arapça sesleri (`edge_voice`, tts-work'te), Chatterbox VC ile bizim
   sesin tınısına çevrilebiliyor. Resmî bir API değil; sahibi seçmeden yayında kullanma.

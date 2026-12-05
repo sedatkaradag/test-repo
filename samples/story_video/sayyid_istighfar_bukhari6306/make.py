@@ -21,8 +21,8 @@ TTS = Path(os.environ.get("TTS", str(HERE / "tts")))
 DUA = Path(os.environ.get("DUA", str(HERE / "tts")))
 WT = Path(os.environ.get("WT", str(HERE / "tts" / "whisper_words.json")))
 CTC = Path(os.environ.get("CTC", str(HERE / "tts" / "dua_ctc.json")))
-ARTEMPO = float(os.environ.get("ARTEMPO", "0.88"))   # the Arabic a little slower (pitch kept), to follow along
-N1 = os.environ.get("N1", "a")                      # which take of n1 (file n1<N1>)
+ARTEMPO = float(os.environ.get("ARTEMPO", "0.92"))   # the Arabic a little slower (pitch kept), to follow along
+N1 = os.environ.get("N1", "")                       # which take of n1 (file n1<N1>)
 N10 = os.environ.get("N10", "d")                    # which take of the closing line (file n10<N10>)
 AR_TTS = json.load(open(HERE / "tts" / "ar_tts_input.json"))
 SR, FPS = 44100, 30
@@ -56,7 +56,7 @@ def src(d, n):
     return d / f"{n}.wav" if (d / f"{n}.wav").exists() else HERE / "tts" / f"{n}.flac"
 
 
-SHRINK = {"n1": (0.45, 1.05, 0.035)}         # owner: a hesitation between "There is a" and "du'a": silences there kept to 35 ms
+SHRINK = {}                                  # line -> (t0, t1, keep): shorten quiet runs inside a line
 CUTS = {}
 
 
@@ -103,8 +103,9 @@ AR_IDS = ["n5a"] + [p["id"] for d in DUA_IDS for p in PIECES[d]]
 AR_WORDS = {"n5a": L["n5a"]["ar"].split(" ")}
 for d in DUA_IDS:
     for p in PIECES[d]:
-        AR_WORDS[p["id"]] = p["words"] + [AR_TTS["filler"]]
-TAIL = {"d7a": 1.3, "d7b": 1.45}             # owner: hold the last ī a little ("bidhanbī", "faghfir lī")
+        AR_WORDS[p["id"]] = p["words"]
+TAIL = {"d7": 1.3}                           # owner: hold the last ī of "faghfir lī" a little
+COMMA = {"d7": (2, 0.2)}                     # phrase -> (word after which, seconds): a pause added at the comma (bidhanbī,)
 PIECE_GAP = 0.22                             # the comma inside phrase 7
 
 
@@ -153,25 +154,29 @@ def stretch_tail(a, factor, dur=0.13):
 
 
 def ar_parts(A):
-    """Every piece was read with كَذَلِكَ after it (so its own last vowel is not dropped at a pause); cut that word off at the
-    quietest point in the 0.12 s before CTC hears it (the closure of its "k"). Word times from CTC on wt_prepare's dua.wav."""
+    """Every piece is read on its own (its last vowel written long in the TTS input, so it is not dropped at the pause) and
+    used whole: nothing added, nothing cut. Word times from CTC on wt_prepare's dua.wav (same tempo)."""
     ctc = json.load(open(CTC)); offs = json.load(open(CTC.parent / "dua_offsets.json"))
     cw = list(zip(ctc["words"], ctc["times"]))
     k, cut, name = 0, {}, None
     for n in AR_IDS:
         m = len(AR_WORDS[n]); o = offs[n][0]
-        ws = [(w, tt[0] - o, tt[1] - o) for w, tt in cw[k:k + m]]; k += m
+        ws = [{"d": w, "t0": tt[0] - o, "t1": tt[1] - o} for w, tt in cw[k:k + m]]; k += m
         if n == "n5a":
-            name = [{"d": w, "t0": t0, "t1": t1} for w, t0, t1 in ws]
+            name = ws
             continue
         a = A[n][0]
-        nx0 = ws[-1][1]
-        c1 = quietest(a, nx0 - 0.12, nx0 + 0.03)
-        seg = a[:int(c1 * SR)]
+        if n in COMMA:   # add silence at the quietest point between the two words; nothing is cut
+            j, dur = COMMA[n]
+            c = quietest(a, ws[j]["t1"] - 0.06, ws[j + 1]["t0"] + 0.02)
+            i = int(c * SR)
+            a = np.concatenate([fade(a[:i], 1, 15), np.zeros(int(dur * SR), np.float32), fade(a[i:], 15, 1)])
+            for w in ws[j + 1:]:
+                w["t0"] += dur; w["t1"] += dur
         if n in TAIL:
-            seg = stretch_tail(seg, TAIL[n])
-        cut[n] = (fade(seg), [{"d": w, "t0": t0, "t1": min(t1, c1)} for w, t0, t1 in ws[:-1]])
-        cut[n][1][-1]["t1"] = len(seg) / SR
+            a = stretch_tail(a, TAIL[n])
+        ws[-1]["t1"] = len(a) / SR
+        cut[n] = (fade(a, 5, 40), ws)
     out = {}
     for d in DUA_IDS:
         segs, words, t = [], [], 0.0
@@ -229,7 +234,7 @@ def line_words(l, heard_all, off):
     return [{"d": d, "t0": sh(max(0.0, t0 - a)), "t1": sh(max(0.12, t1 - a))} for d, (t0, t1) in zip(disp, align_words(disp, heard))]
 
 
-GAP = {"n1": 0.7, "n2": 0.5, "n3": 0.8, "n4": 0.35, "n5a": 0.35, "n5": 0.9, "n6": 1.0, "d8": 1.3, "n7": 0.35, "v1": 0.7, "v2": 1.1, "n8": 0.6, "n9": 2.0}
+GAP = {"n1": 0.3, "n1b": 0.7, "n2": 0.5, "n3": 0.8, "n4": 0.35, "n5a": 0.35, "n5": 0.9, "n6": 1.0, "d8": 1.3, "n7": 0.35, "v1": 0.7, "v2": 1.1, "n8": 0.6, "n9": 2.0}
 
 
 def build():
@@ -307,7 +312,8 @@ def main():
         ws = [norm(w["d"]) for w in lines[i]["words"]]; p = [norm(x) for x in phrase.split(" ")]
         return next(j for j in range(len(ws)) if ws[j:j + len(p)] == p)
     G = lambda i, *ps: [(p, at(i, p)) for p in ps]
-    heads = [head("n1", G("n1", "die that day,", "people of Paradise."), send["hook"]),
+    lines["hook"] = {"t0": T("n1"), "t1": E("n1b"), "words": lines["n1"]["words"] + lines["n1b"]["words"]}   # one headline, two takes
+    heads = [head("hook", G("hook", "die that day,", "people of Paradise."), send["hook"]),
              head("n2", G("n2", "less than a minute."), send["clock"]),
              head("n3", G("n3", "by heart?"), send["crowd"]),
              head("n6", G("n6", "Here it is."), send["here"]),
@@ -325,7 +331,7 @@ def main():
     w1 = kw("v1"); w1[0]["d"] = "“" + w1[0]["d"]; w2[-1]["d"] += "”"
     virtue = {"t0": T("v1") - 0.4, "t1": E("v2") + 0.9, "split": T("v2") - 0.25, "w1": w1, "w2": w2,
               "s1a": T("v1") - 0.2, "s1b": E("v1") + 0.25, "s2a": T("v2") - 0.2, "s2b": E("v2") + 0.9}
-    cue = {"gate": 0.3, "ring": W("n1", "die") - 0.3, "day0": W("n1", "die"), "day1": W("n1", "day") + 0.7, "para": W("n1", "people"),
+    cue = {"gate": 0.3, "ring": W("n1b", "die") - 0.3, "day0": W("n1b", "die"), "day1": W("n1b", "day") + 0.7, "para": W("n1b", "people"),
            "clock": T("n2"), "crowd": T("n3"), "title": T("n4"), "crown": T("n5a"), "kneel": T("n6") + 0.5, "ring2": T("d8"), "duaEnd": E("d8") + 0.9,
            "v10": T("v1"), "v11": E("v1"), "night": T("v2") - 0.4, "para1": W("v1", "paradise"), "para2": W("v2", "paradise"),
            "save": T("n8"), "chips": W("n8", "say") - 0.2, "morning": W("n8", "morning"), "nightW": W("n8", "night"), "chipsEnd": send["save"],
