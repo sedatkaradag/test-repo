@@ -1,0 +1,107 @@
+{
+  "entry_id": "quran:17:82",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Israa 17:82",
+  "slot": "2026-12-06_reel-us",
+  "publish_at": "2026-12-07T01:31:01Z",
+  "local_slot": "2026-12-06 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-06_reel-us.jpg",
+  "video": "queue/2026-12-06_reel-us.mp4",
+  "cover": "queue/2026-12-06_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "For the nights you feel broken inside\n\nAllah says He sends down the Qur'an as a healing and mercy for the believers. Before you sleep tonight, let a few verses be your medicine.\n\nSurah Al-Israa 17:82\n\nWhich surah brings your heart the most peace?\n\n#quranhealing #healingverses #surahisra #nightreminder\n\nRecitation: Mohamed Siddiq Al-Minshawi",
+  "alt_text": "We send down the Qur’an as a healing and mercy for the believers, but it does not increase the wrongdoers except in loss (Surah Al-Israa 17:82)",
+  "theme": "healing / the Qur'an is healing and mercy",
+  "review": "approve r1: Arabic, English, reference, reel frame and caption checked",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:17:82",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "For the nights you feel broken inside",
+    "hook_lines": [
+      "For the nights you feel",
+      "broken inside"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "017082",
+        "lines": [
+          "وَنُنَزِّلُ مِنَ ٱلۡقُرۡءَانِ مَا هُوَ شِفَآءٞ وَرَحۡمَةٞ",
+          "لِّلۡمُؤۡمِنِينَ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا",
+          "خَسَارٗا ٨٢"
+        ],
+        "y": 636.4,
+        "meal": [
+          "We send down the Qur’an as a healing and mercy",
+          "for the believers, but it does not increase the",
+          "wrongdoers except in loss."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1134.4,
+    "full": "We send down the Qur’an as a healing and mercy for the believers, but it does not increase the wrongdoers except in loss.",
+    "full_lines": [
+      "We send down the Qur’an as a healing and mercy",
+      "for the believers, but it does not increase the",
+      "wrongdoers except in loss."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Israa 17:82",
+    "ref_y": 1347.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Which surah brings your heart the most peace?",
+    "cta_lines": [
+      "Which surah brings your heart the most peace?"
+    ],
+    "cta_size": 48,
+    "line_y": 1405.4,
+    "handle_y": 1485.4,
+    "handle_size": 27
+  },
+  "layout_hash": "09e7c7e790b05c71678ff54b",
+  "created_at": "2026-12-05T05:49:41+00:00",
+  "audio": {
+    "reciter": "Minshawy_Murattal_128kbps",
+    "reciter_name": "Mohamed Siddiq Al-Minshawi",
+    "ayahs": [
+      "017082"
+    ],
+    "done": false
+  }
+}

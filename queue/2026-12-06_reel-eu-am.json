@@ -1,0 +1,113 @@
+{
+  "entry_id": "quran:33:21",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Ahzaab 33:21",
+  "slot": "2026-12-06_reel-eu-am",
+  "publish_at": "2026-12-06T07:14:59Z",
+  "local_slot": "2026-12-06 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-06_reel-eu-am.jpg",
+  "video": "queue/2026-12-06_reel-eu-am.mp4",
+  "cover": "queue/2026-12-06_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Who should you really be copying today?\n\nAllah says that in the Messenger of Allah you have an excellent example, for those who look forward to Allah and the Last Day and remember Allah much. Begin your Sunday by following one Sunnah on purpose.\n\nSurah Al-Ahzaab 33:21\n\nName one Sunnah you will bring back into your day.\n\n#rolemodel #followthesunnah #sunnahdaily #surahahzab\n\nRecitation: Abdul Rahman Al-Sudais",
+  "alt_text": "Indeed, in the Messenger of Allah you have an excellent example for those who look forward to Allah and the Last Day, and remember Allah much (Surah Al-Ahzaab 33:21)",
+  "theme": "role model / the Prophet as the excellent example (Sunday)",
+  "review": "approve r1: Arabic, English, reference, reel frame and caption checked",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:33:21",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Who should you really be copying today?",
+    "hook_lines": [
+      "Who should you really be",
+      "copying today?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "033021",
+        "lines": [
+          "لَّقَدۡ كَانَ لَكُمۡ فِي رَسُولِ ٱللَّهِ أُسۡوَةٌ",
+          "حَسَنَةٞ لِّمَن كَانَ يَرۡجُواْ ٱللَّهَ وَٱلۡيَوۡمَ ٱلۡأٓخِرَ",
+          "وَذَكَرَ ٱللَّهَ كَثِيرٗا ٢١"
+        ],
+        "y": 594.4,
+        "meal": [
+          "Indeed, in the Messenger of Allah you have an",
+          "excellent example for those who look forward to",
+          "Allah and the Last Day, and remember Allah",
+          "much."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "Indeed, in the Messenger of Allah you have an excellent example for those who look forward to Allah and the Last Day, and remember Allah much.",
+    "full_lines": [
+      "Indeed, in the Messenger of Allah you have an",
+      "excellent example for those who look forward to",
+      "Allah and the Last Day, and remember Allah",
+      "much."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Ahzaab 33:21",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Name one Sunnah you will bring back into your day.",
+    "cta_lines": [
+      "Name one Sunnah you will bring back into",
+      "your day."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "4b1c73dd224de9fee62e5706",
+  "created_at": "2026-12-05T05:48:10+00:00",
+  "audio": {
+    "reciter": "Abdurrahmaan_As-Sudais_192kbps",
+    "reciter_name": "Abdul Rahman Al-Sudais",
+    "ayahs": [
+      "033021"
+    ],
+    "done": false
+  }
+}

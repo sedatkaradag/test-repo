@@ -1,0 +1,113 @@
+{
+  "entry_id": "quran:42:40",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Ash-Shura 42:40",
+  "slot": "2026-12-06_reel-pk",
+  "publish_at": "2026-12-06T15:33:48Z",
+  "local_slot": "2026-12-06 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-06_reel-pk.jpg",
+  "video": "queue/2026-12-06_reel-pk.mp4",
+  "cover": "queue/2026-12-06_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "Someone hurt you. What does Allah say about pardoning?\n\nAllah says the retribution of harm is its equivalent harm, but whoever pardons and seeks reconciliation, his reward is with Allah. Tonight, think of one person you could forgive.\n\nSurah Ash-Shura 42:40\n\nSend this to someone trying to let go of an old hurt.\n\n#forgiveness #pardon #lettinggo #surahshura\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "The retribution of harm is its equivalent harm, but whoever pardons and seeks reconciliation, his reward is with Allah. Indeed, He does not like the wrongdoers (Surah Ash-Shura 42:40)",
+  "theme": "forgiveness / whoever pardons and reconciles, his reward is with Allah",
+  "review": "approve r2: Arabic, English, reference, reel frame and caption checked",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:42:40",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Someone hurt you. What does Allah say about pardoning?",
+    "hook_lines": [
+      "Someone hurt you. What",
+      "does Allah say about",
+      "pardoning?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 70,
+    "verses": [
+      {
+        "ayah": "042040",
+        "lines": [
+          "وَجَزَٰٓؤُاْ سَيِّئَةٖ سَيِّئَةٞ مِّثۡلُهَاۖ فَمَنۡ عَفَا وَأَصۡلَحَ",
+          "فَأَجۡرُهُۥ عَلَى ٱللَّهِۚ إِنَّهُۥ لَا يُحِبُّ ٱلظَّٰلِمِينَ ٤٠"
+        ],
+        "y": 731.0,
+        "meal": [
+          "The retribution of harm is its equivalent harm,",
+          "but whoever pardons and seeks reconciliation,",
+          "his reward is with Allah. Indeed, He does not like",
+          "the wrongdoers."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1033.0,
+    "full": "The retribution of harm is its equivalent harm, but whoever pardons and seeks reconciliation, his reward is with Allah. Indeed, He does not like the wrongdoers.",
+    "full_lines": [
+      "The retribution of harm is its equivalent harm,",
+      "but whoever pardons and seeks reconciliation,",
+      "his reward is with Allah. Indeed, He does not like",
+      "the wrongdoers."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Ash-Shura 42:40",
+    "ref_y": 1309.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone trying to let go of an old hurt.",
+    "cta_lines": [
+      "Send this to someone trying to let go of an old",
+      "hurt."
+    ],
+    "cta_size": 48,
+    "line_y": 1367.0,
+    "handle_y": 1513.0,
+    "handle_size": 27
+  },
+  "layout_hash": "2ee96716d76e944bb3da234c",
+  "created_at": "2026-12-05T05:48:38+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "042040"
+    ],
+    "done": false
+  }
+}
