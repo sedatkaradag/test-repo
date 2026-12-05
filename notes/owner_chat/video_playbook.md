@@ -409,3 +409,10 @@ kaynaktan programla 8 parçaya böler ve parçaların birleşiminin kaynağı bi
   config'inde `"lang": "ar"`, `"lines": "lines_ar"`) uydurma kelimeler üretti, kullanılmadı. İngilizce: echo seed 2 (seed 1'de
   n8 sonuna "King K" eklenmiş).
 - Başlıklar örnekteki gibi kalın dar yazı (Oswald, OFL, klasörde), anlatılan kelime kelime belirir; anahtar kelimeler altın.
+- v2 (sahibi): "there is a dua" garip → TTS'e "du'aa" yazıldı. "Sayyid al-Istighfar" İngilizce TTS'te yanlış → Arapçası SILMA ile.
+  Arapça duada son harekeler düşüyordu ("ent", "mastatat", "illai ent", "binimetike ala"): **duayı tek nefeste (virgülsüz)
+  okut, sonuna fazladan bir kelime ekle, cümlelere kelime başlarından böl, fazlalığı at**; TTS girdisinde harekeleri standart
+  yazıma taşı (`لاَ`→`لَا`, `إِلاَّ`→`إِلَّا`, `عَلَىَّ`→`عَلَيَّ`), ekranda kaynak aynen kalır. Kapanışta "Follow The Halal Algorithm"
+  yalnızca sesli; Follow düğmesi o sırada hafifçe parlayıp eski haline döner.
+- Arapça için başka ses: Microsoft Edge'in ücretsiz çevrimiçi Arapça sesleri (`edge_voice`, tts-work'te), Chatterbox VC ile bizim
+  sesin tınısına çevrilebiliyor. Resmî bir API değil; sahibi seçmeden yayında kullanma.

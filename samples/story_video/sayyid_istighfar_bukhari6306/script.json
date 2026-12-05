@@ -26,11 +26,15 @@
    "s": "The Prophet, peace be upon him, called it"
   },
   {
-   "id": "n5",
+   "id": "n5a",
    "kind": "name",
-   "d": "Sayyid al-Istighfar: the most superior way of asking for forgiveness from Allah.",
-   "s": "Sayyid al-Istighfaar: the most superior way of asking for forgiveness from Allah.",
    "ar": "سَيِّدُ الاِسْتِغْفَارِ"
+  },
+  {
+   "id": "n5",
+   "kind": "hadith",
+   "d": "The most superior way of asking for forgiveness from Allah.",
+   "s": "The most superior way of asking for forgiveness from Allah."
   },
   {
    "id": "n6",
@@ -115,6 +119,13 @@
    "kind": "ours",
    "d": "Because none of us knows which day will be our last.",
    "s": "Because none of us knows which day will be our last."
+  },
+  {
+   "id": "n10",
+   "kind": "ours",
+   "d": "Follow The Halal Algorithm.",
+   "s": "Follow The Halal Algorithm.",
+   "spoken_only": true
   }
  ]
 }

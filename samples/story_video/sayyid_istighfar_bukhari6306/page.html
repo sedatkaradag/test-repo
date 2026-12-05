@@ -70,7 +70,7 @@ html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; backgro
 <div id="card"></div>
 <div id="slider"><div class="l"></div><div class="bar"></div><div class="fill"></div><div class="r"></div><div class="knob"></div></div>
 <div id="chips"><span><b>☀</b> MORNING</span><span><b>☾</b> NIGHT</span></div>
-<div id="logo"><div class="box"><img src="file:///home/claude/test-repo/samples/logo_draw/frames_800/059.png"></div><div style="font-family:Marcellus;letter-spacing:8px;color:#e8c66a;font-size:40px;margin-top:30px">THE HALAL ALGORITHM</div><div style="font-family:Marcellus;letter-spacing:4px;color:#f6efdc;font-size:32px;margin-top:40px;border:2px solid #e8c66a;display:inline-block;padding:14px 36px;border-radius:40px">+ FOLLOW</div></div>
+<div id="logo"><div class="box"><img src="file:///home/claude/test-repo/samples/logo_draw/frames_800/059.png"></div><div style="font-family:Marcellus;letter-spacing:8px;color:#e8c66a;font-size:40px;margin-top:30px">THE HALAL ALGORITHM</div><div id="follow" style="font-family:Marcellus;letter-spacing:4px;color:#f6efdc;font-size:32px;margin-top:40px;border:2px solid #e8c66a;display:inline-block;padding:14px 36px;border-radius:40px">+ FOLLOW</div></div>
 <div id="handle">@thehalalalgorithm</div>
 <div id="black"></div>
 <script>
@@ -291,6 +291,11 @@ window.render = (t) => {
   $("chips").style.opacity = fadeIO(t, C.chips, C.chipsEnd, 0.4);
   $("chips").querySelectorAll("span").forEach((s, j) => { const on = t >= [C.morning, C.nightW][j]; s.style.borderColor = on ? "#f2c14e" : "rgba(242,193,78,.4)"; s.style.boxShadow = on ? "0 0 26px rgba(242,193,78,.45)" : "none"; });
   $("logo").style.opacity = ramp(t, C.close, 0.6);
+  // "Follow The Halal Algorithm" is only said: the follow button lights up gently while it is said, then settles back
+  const fg = ramp(t, C.follow - 0.1, 0.45) * (1 - ramp(t, C.follow1 + 0.5, 0.9)), fb = $("follow");
+  fb.style.boxShadow = `0 0 ${36 * fg}px rgba(242,193,78,${0.75 * fg}), inset 0 0 ${18 * fg}px rgba(242,193,78,${0.35 * fg})`;
+  fb.style.background = `rgba(242,193,78,${0.16 * fg})`; fb.style.color = fg > 0.01 ? `rgb(${246 + 9 * fg},${239 - 10 * fg},${220 - 90 * fg})` : "#f6efdc";
+  fb.style.transform = `scale(${1 + 0.06 * fg})`;
   $("black").style.opacity = 1 - ramp(t, 0, 0.3);
 };
 window.ready = document.fonts.ready.then(() => true);

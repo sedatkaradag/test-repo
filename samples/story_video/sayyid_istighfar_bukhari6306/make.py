@@ -8,7 +8,7 @@ python3 make.py <out_dir> [--stills=t1,t2,...]
 python3 make.py --wt-prepare <dir>     (en.wav + en_offsets.json for faster-whisper; dua.wav + dua_offsets.json +
                                         dua_words.json for faster-whisper (ar) and CTC on asr-work)
 Inputs (env, defaults): TTS=./tts (English lines <id>.wav, else ./tts/<id>.flac), DUA=./tts (d1..d8), WT=./tts/whisper_words.json
-(+ en_offsets.json), CTC=./tts/dua_ctc.json (+ dua_offsets.json), ARTEMPO=0.88 (tempo of the Arabic, pitch kept), CTC_TEMPO=1.0 (tempo of the audio the CTC times were measured on).
+(+ en_offsets.json), CTC=./tts/dua_ctc.json (+ dua_offsets.json), ARTEMPO=0.88 (tempo of the Arabic, pitch kept; CTC is measured on the slowed dua.wav), N1 (spelling take of n1).
 """
 import json, os, re, subprocess, sys
 from difflib import SequenceMatcher
@@ -21,8 +21,9 @@ TTS = Path(os.environ.get("TTS", str(HERE / "tts")))
 DUA = Path(os.environ.get("DUA", str(HERE / "tts")))
 WT = Path(os.environ.get("WT", str(HERE / "tts" / "whisper_words.json")))
 CTC = Path(os.environ.get("CTC", str(HERE / "tts" / "dua_ctc.json")))
-ARTEMPO = float(os.environ.get("ARTEMPO", "0.88"))   # the du'a a little slower than SILMA speed 0.72 (pitch kept), to follow along
-CTC_TEMPO = float(os.environ.get("CTC_TEMPO", "1.0"))   # the tempo the CTC word times were measured at
+ARTEMPO = float(os.environ.get("ARTEMPO", "0.88"))   # the Arabic a little slower (pitch kept), to follow along
+N1 = os.environ.get("N1", "a")                      # which spelling of "du'a" the n1 take used: "", "a", "b", "c" (file n1<N1>)
+AR_TTS = json.load(open(HERE / "tts" / "ar_tts_input.json"))
 SR, FPS = 44100, 30
 J = json.load(open(HERE / "script.json"))
 S = J["lines"]
@@ -55,31 +56,61 @@ def src(d, n):
 
 
 def tts_lines():
+    """English lines (TTS dir) and the two Arabic takes (DUA dir): n5a, the name, and dua_full, the whole du'a in one breath."""
     out = {}
     for l in S:
         if "s" in l:
-            out[l["id"]] = trim(load(src(TTS, l["id"])))
-        elif l["kind"] == "dua":
-            out[l["id"]] = trim(load(src(DUA, l["id"]), tempo=ARTEMPO))
+            out[l["id"]] = trim(load(src(TTS, l["id"] + (N1 if l["id"] == "n1" else ""))))
+    for n in ("n5a", "dua_full"):
+        out[n] = trim(load(src(DUA, n), tempo=ARTEMPO))
     return {k: (level(a), o) for k, (a, o) in out.items()}
+
+
+DUA_IDS = [l["id"] for l in S if l["kind"] == "dua"]
+AR_WORDS = {"n5a": L["n5a"]["ar"].split(" "), "dua_full": [w for d in DUA_IDS for w in L[d]["ar"].split(" ")] + [AR_TTS["filler"]]}
 
 
 def wt_prepare(dst):
     A = tts_lines()
-    for kind, name in (("en", "en"), ("dua", "dua")):
-        parts, offs, t, words = [], {}, 0.0, []
-        for l in S:
-            if (kind == "en" and "s" in l) or (kind == "dua" and l["kind"] == "dua"):
-                a = A[l["id"]][0]
-                offs[l["id"]] = [t, t + len(a) / SR]
-                parts += [a, np.zeros(SR, np.float32)]
-                t += len(a) / SR + 1.0
-                if kind == "dua":
-                    words += l["ar"].split(" ")
-        sf.write(f"{dst}/{name}.wav", np.concatenate(parts), SR)
-        json.dump(offs, open(f"{dst}/{name}_offsets.json", "w"), indent=1)
-        if kind == "dua":
-            json.dump(words, open(f"{dst}/dua_words.json", "w"), ensure_ascii=False)
+    parts, offs, t = [], {}, 0.0
+    for l in S:
+        if "s" in l:
+            a = A[l["id"]][0]; offs[l["id"]] = [t, t + len(a) / SR]; parts += [a, np.zeros(SR, np.float32)]; t += len(a) / SR + 1.0
+    sf.write(f"{dst}/en.wav", np.concatenate(parts), SR); json.dump(offs, open(f"{dst}/en_offsets.json", "w"), indent=1)
+    parts, offs, t, words = [], {}, 0.0, []
+    for n in ("n5a", "dua_full"):
+        a = A[n][0]; offs[n] = [t, t + len(a) / SR]; parts += [a, np.zeros(SR, np.float32)]; t += len(a) / SR + 1.0; words += AR_WORDS[n]
+    sf.write(f"{dst}/dua.wav", np.concatenate(parts), SR); json.dump(offs, open(f"{dst}/dua_offsets.json", "w"), indent=1)
+    json.dump(words, open(f"{dst}/dua_words.json", "w"), ensure_ascii=False)
+
+
+def fade(a, ms=10):
+    n = min(len(a) // 2, int(ms / 1000 * SR)); r = np.linspace(0, 1, n, dtype=np.float32)
+    a = a.copy(); a[:n] *= r; a[-n:] *= r[::-1]; return a
+
+
+def ar_parts(A):
+    """Cut the one-breath du'a into its 8 phrases just before the first word of the next phrase (the filler for the last), so
+    every phrase keeps its last vowel; word times from CTC, measured on wt_prepare's dua.wav (same tempo)."""
+    ctc = json.load(open(CTC)); offs = json.load(open(CTC.parent / "dua_offsets.json"))
+    cw = list(zip(ctc["words"], ctc["times"]))
+    nn = len(AR_WORDS["n5a"])
+    o = offs["n5a"][0]
+    name = [{"d": w, "t0": tt[0] - o, "t1": tt[1] - o} for w, tt in cw[:nn]]
+    o = offs["dua_full"][0]
+    rest = [(w, tt[0] - o, tt[1] - o) for w, tt in cw[nn:]]
+    a = A["dua_full"][0]
+    starts, k = [], 0
+    for d in DUA_IDS:
+        starts.append(k); k += len(L[d]["ar"].split(" "))
+    starts.append(k)  # the filler
+    out = {}
+    for j, d in enumerate(DUA_IDS):
+        c0 = 0.0 if j == 0 else rest[starts[j]][1] - 0.03
+        c1 = rest[starts[j + 1]][1] - 0.02
+        seg = fade(a[int(c0 * SR):int(c1 * SR)])
+        out[d] = (seg, [{"d": w, "t0": t0 - c0, "t1": t1 - c0} for w, t0, t1 in rest[starts[j]:starts[j + 1]]])
+    return name, out
 
 
 def norm(w):
@@ -126,27 +157,29 @@ def line_words(l, heard_all, off):
     return [{"d": d, "t0": max(0.0, t0 - a), "t1": max(0.12, t1 - a)} for d, (t0, t1) in zip(disp, align_words(disp, heard))]
 
 
-GAP = {"n1": 0.7, "n2": 0.5, "n3": 0.8, "n4": 0.35, "n5": 0.9, "n6": 1.0, "d8": 1.3, "n7": 0.35, "v1": 0.7, "v2": 1.1, "n8": 0.6}
+GAP = {"n1": 0.7, "n2": 0.5, "n3": 0.8, "n4": 0.35, "n5a": 0.35, "n5": 0.9, "n6": 1.0, "d8": 1.3, "n7": 0.35, "v1": 0.7, "v2": 1.1, "n8": 0.6, "n9": 2.0}
 
 
 def build():
     A = tts_lines()
     heard = [w for s in json.load(open(WT))["segments"] for w in s["words"]]
     offs = json.load(open(WT.parent / "en_offsets.json"))
-    ctc = json.load(open(CTC)); doffs = json.load(open(CTC.parent / "dua_offsets.json"))
-    cw = list(zip(ctc["words"], ctc["times"]))
+    name, parts = ar_parts(A)
     t = 0.8
     mix = np.zeros(int(150 * SR), np.float32)
     lines = {}
-    k = 0
     for l in S:
-        a, _ = A[l["id"]]
+        if l["kind"] == "dua":
+            a, ws = parts[l["id"]]
+        else:
+            a = A[l["id"]][0]
         i = int(t * SR); mix[i:i + len(a)] += a
         if l["kind"] == "dua":
-            n = len(l["ar"].split(" ")); o = doffs[l["id"]][0]
-            r = CTC_TEMPO / ARTEMPO   # times stretch when the audio is slowed
-            wl = [{"d": w, "t0": t + (tt[0] - o) * r, "t1": t + (tt[1] - o) * r} for w, tt in cw[k:k + n]]; k += n
+            wl = [{"d": w["d"], "t0": t + w["t0"], "t1": t + w["t1"]} for w in ws]
             gap = GAP.get(l["id"], 0.75)
+        elif l["kind"] == "name":
+            wl = [{"d": w["d"], "t0": t + w["t0"], "t1": t + w["t1"]} for w in name]
+            gap = GAP.get(l["id"], 0.5)
         else:
             wl = [{**w, "t0": t + w["t0"], "t1": t + w["t1"]} for w in line_words(l, heard, offs[l["id"]])]
             gap = GAP.get(l["id"], 0.5)
@@ -165,7 +198,7 @@ def main():
         ws = [w for w in lines[i]["words"] if norm(w["d"]).startswith(norm(word))]
         return ws[nth]["t0"]
     close = E("n9") + 1.4
-    END = close + 3.4
+    END = E("n10") + 2.2
     n = int(END * SR)
     voice = mix[:n]
     # ---------- music: our own A minor bed; it opens up through the du'a, a boom at the name and at "people of Paradise" ----------
@@ -176,9 +209,9 @@ def main():
             (W("v1", "he", 0) - 0.2, T("v2") - 0.3, "C"), (T("v2") - 0.3, W("v2", "he", 0) - 0.2, "Am"), (W("v2", "he", 0) - 0.2, T("n8") - 0.3, "C"),
             (T("n8") - 0.3, T("n9") - 0.3, "F"), (T("n9") - 0.3, close, "Esus"), (close, END, "Am9")]
     lit = lambda x: min(1, max(0, (x - T("d1")) / (E("d8") - T("d1"))))
-    bright = lambda x: 600 + 900 * lit(x) * (1 if x < T("n7") else 0.6) + 500 * min(1, max(0, (x - T("n5")) / 1.5)) * (1 if x < T("n6") else 0)
+    bright = lambda x: 600 + 900 * lit(x) * (1 if x < T("n7") else 0.6) + 500 * min(1, max(0, (x - T("n5a")) / 1.5)) * (1 if x < T("n6") else 0)
     glint = [x for x in np.arange(1.5, END - 2, 2.3)]
-    hits = [(T("n5"), 1.6), (T("d1") - 0.3, 0), (W("v2", "people"), 2.0)]
+    hits = [(T("n5a"), 1.6), (T("d1") - 0.3, 0), (W("v2", "people"), 2.0)]
     bg = music.bed(END, secs, bright, glint, hits)
     sf.write("/tmp/si_bg.wav", bg, SR); sf.write("/tmp/si_voice.wav", voice, SR)
     VCHAIN = ("highpass=f=70,equalizer=f=140:t=q:w=1:g=2.5,equalizer=f=350:t=q:w=1.2:g=-2,equalizer=f=2400:t=q:w=1.2:g=3.5,"
@@ -211,9 +244,9 @@ def main():
     labels = [{"t0": T("n4") - 0.2, "t1": send["title"], "text": "THE PROPHET ﷺ CALLED IT"},
               {"t0": T("d1") - 0.6, "t1": send["dua"], "text": "SAYYID AL-ISTIGHFAR", "ref": J["source"].upper()},
               {"t0": T("n7") - 0.2, "t1": send["virtue"], "text": "THE PROPHET ﷺ ADDED", "ref": J["source"].upper()}]
-    nw = lines["n5"]["words"]
-    title = {"t0": T("n5") - 0.5, "t1": send["title"], "ar": [{"d": w, "t0": round(nw[j]["t0"], 3), "t1": round(nw[j]["t1"], 3)} for j, w in enumerate(L["n5"]["ar"].split(" "))],
-             "en0": nw[0]["t0"], "sub": L["n5"]["d"].split(": ", 1)[1].rstrip("."), "sub0": nw[2]["t0"]}
+    aw = lines["n5a"]["words"]
+    title = {"t0": T("n5a") - 0.5, "t1": send["title"], "ar": [{"d": w["d"], "t0": round(w["t0"], 3), "t1": round(max(w["t1"], w["t0"] + 0.2), 3)} for w in aw],
+             "en0": aw[0]["t0"] + 0.2, "sub": L["n5"]["d"].rstrip("."), "sub0": T("n5")}
     duaD = [{"id": d, "t0": round(T(d), 3), "tr": L[d]["tr"], "ar": [{"d": w["d"], "t0": round(w["t0"], 3), "t1": round(max(w["t1"], w["t0"] + 0.15), 3)} for w in lines[d]["words"]]} for d in dua]
     kw = lambda i: [{"d": w["d"], "t0": round(w["t0"], 3), "t1": round(max(w["t1"], w["t0"] + 0.15), 3)} for w in lines[i]["words"]]
     w2 = kw("v2"); w2[0]["d"] = "…" + w2[0]["d"]
@@ -221,10 +254,10 @@ def main():
     virtue = {"t0": T("v1") - 0.4, "t1": E("v2") + 0.9, "split": T("v2") - 0.25, "w1": w1, "w2": w2,
               "s1a": T("v1") - 0.2, "s1b": E("v1") + 0.25, "s2a": T("v2") - 0.2, "s2b": E("v2") + 0.9}
     cue = {"gate": 0.3, "ring": W("n1", "die") - 0.3, "day0": W("n1", "die"), "day1": W("n1", "day") + 0.7, "para": W("n1", "people"),
-           "clock": T("n2"), "crowd": T("n3"), "title": T("n4"), "crown": T("n5"), "kneel": T("n6") + 0.5, "ring2": T("d8"), "duaEnd": E("d8") + 0.9,
+           "clock": T("n2"), "crowd": T("n3"), "title": T("n4"), "crown": T("n5a"), "kneel": T("n6") + 0.5, "ring2": T("d8"), "duaEnd": E("d8") + 0.9,
            "v10": T("v1"), "v11": E("v1"), "night": T("v2") - 0.4, "para1": W("v1", "paradise"), "para2": W("v2", "paradise"),
            "save": T("n8"), "chips": W("n8", "say") - 0.2, "morning": W("n8", "morning"), "nightW": W("n8", "night"), "chipsEnd": send["save"],
-           "cal": T("n9"), "close": close}
+           "cal": T("n9"), "close": close, "follow": T("n10"), "follow1": E("n10")}
     data = {"scenes": scenes, "cue": cue, "heads": heads, "labels": labels, "title": title, "dua": duaD, "virtue": virtue}
     (HERE / "page_run.html").write_text((HERE / "page.html").read_text().replace("__DATA__", json.dumps(data, ensure_ascii=False)))
     json.dump({k: [round(v["t0"], 2), round(v["t1"], 2)] for k, v in lines.items()}, open(out / "timeline.json", "w"), indent=0)
