@@ -1,0 +1,17 @@
+{
+ "text": "Letter Eff.",
+ "source": "L_F",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.15,
+   "end": 0.27999999999999403
+  },
+  {
+   "text": "F.",
+   "start": 0.27999999999999403,
+   "end": 0.72
+  }
+ ],
+ "duration": 1.12
+}

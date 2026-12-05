@@ -1,0 +1,17 @@
+{
+ "text": "Letter Dee.",
+ "source": "L_D",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.15,
+   "end": 0.28000000000000114
+  },
+  {
+   "text": "D.",
+   "start": 0.20000000000000112,
+   "end": 0.91
+  }
+ ],
+ "duration": 1.2
+}

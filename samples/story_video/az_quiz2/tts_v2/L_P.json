@@ -1,0 +1,17 @@
+{
+ "text": "Letter Pee.",
+ "source": "L_P",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.15,
+   "end": 0.3399999999999892
+  },
+  {
+   "text": "P.",
+   "start": 0.3399999999999892,
+   "end": 0.96
+  }
+ ],
+ "duration": 1.2
+}

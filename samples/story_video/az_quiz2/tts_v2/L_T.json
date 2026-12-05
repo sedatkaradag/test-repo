@@ -1,0 +1,17 @@
+{
+ "text": "Letter Tee.",
+ "source": "L_T",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.17,
+   "end": 0.29999999999999716
+  },
+  {
+   "text": "T.",
+   "start": 0.29999999999999716,
+   "end": 0.9400000000000001
+  }
+ ],
+ "duration": 1.12
+}

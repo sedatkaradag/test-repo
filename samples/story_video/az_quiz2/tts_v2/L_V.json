@@ -1,0 +1,17 @@
+{
+ "text": "Letter Vee.",
+ "source": "L_V",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.16,
+   "end": 0.28000000000001535
+  },
+  {
+   "text": "V.",
+   "start": 0.28000000000001535,
+   "end": 0.87
+  }
+ ],
+ "duration": 1.0
+}

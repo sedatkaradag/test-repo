@@ -1,0 +1,254 @@
+[
+ {
+  "id": "a_A_s1",
+  "text": "أَبُو بَكْر, may Allah be pleased with him.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_B_s1",
+  "text": "بِلَال, may Allah be pleased with him.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_D_s1",
+  "text": "دَاوُد, peace be upon him.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_E_s1",
+  "text": "عِيدُ الْفِطْر.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_F_s1",
+  "text": "الْفَاتِحَة.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_G_s1",
+  "text": "Gabriel, جِبْرِيل, peace be upon him.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_H_s1",
+  "text": "هَاجَر, the mother of إِسْمَاعِيل.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_I_s1",
+  "text": "إِبْرَاهِيم, peace be upon him.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_J_s1",
+  "text": "Mount الْجُودِيّ.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_K_s1",
+  "text": "الْكَوْثَر.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_L_s1",
+  "text": "لُقْمَان.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_M_s1",
+  "text": "مَرْيَم, the mother of عِيسَى.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_N_s1",
+  "text": "نُوح, peace be upon him.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_Q_s1",
+  "text": "الْقِبْلَة.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_R_s1",
+  "text": "رَمَضَان.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_S_s1",
+  "text": "الصَّفَا.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_T_s1",
+  "text": "سُورَةُ التَّوْبَة.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_U_s1",
+  "text": "Mount أُحُد.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_W_s1",
+  "text": "الْوُضُوء.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_Y_s1",
+  "text": "يُونُس, peace be upon him.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_Z_s1",
+  "text": "زَيْدُ بْنُ حَارِثَة.",
+  "speed": 0.8,
+  "seed": 1
+ },
+ {
+  "id": "a_A_s2",
+  "text": "أَبُو بَكْر, may Allah be pleased with him.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_B_s2",
+  "text": "بِلَال, may Allah be pleased with him.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_D_s2",
+  "text": "دَاوُد, peace be upon him.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_E_s2",
+  "text": "عِيدُ الْفِطْر.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_F_s2",
+  "text": "الْفَاتِحَة.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_G_s2",
+  "text": "Gabriel, جِبْرِيل, peace be upon him.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_H_s2",
+  "text": "هَاجَر, the mother of إِسْمَاعِيل.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_I_s2",
+  "text": "إِبْرَاهِيم, peace be upon him.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_J_s2",
+  "text": "Mount الْجُودِيّ.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_K_s2",
+  "text": "الْكَوْثَر.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_L_s2",
+  "text": "لُقْمَان.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_M_s2",
+  "text": "مَرْيَم, the mother of عِيسَى.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_N_s2",
+  "text": "نُوح, peace be upon him.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_Q_s2",
+  "text": "الْقِبْلَة.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_R_s2",
+  "text": "رَمَضَان.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_S_s2",
+  "text": "الصَّفَا.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_T_s2",
+  "text": "سُورَةُ التَّوْبَة.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_U_s2",
+  "text": "Mount أُحُد.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_W_s2",
+  "text": "الْوُضُوء.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_Y_s2",
+  "text": "يُونُس, peace be upon him.",
+  "speed": 0.8,
+  "seed": 2
+ },
+ {
+  "id": "a_Z_s2",
+  "text": "زَيْدُ بْنُ حَارِثَة.",
+  "speed": 0.8,
+  "seed": 2
+ }
+]

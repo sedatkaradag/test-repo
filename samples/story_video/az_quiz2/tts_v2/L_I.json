@@ -1,0 +1,17 @@
+{
+ "text": "Letter Eye.",
+ "source": "L_I",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.15,
+   "end": 0.3199999999999932
+  },
+  {
+   "text": "I.",
+   "start": 0.3199999999999932,
+   "end": 1.03
+  }
+ ],
+ "duration": 1.2
+}

@@ -1,0 +1,17 @@
+{
+ "text": "Letter Kay.",
+ "source": "L_K",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.15,
+   "end": 0.21999999999999886
+  },
+  {
+   "text": "K.",
+   "start": 0.21999999999999886,
+   "end": 0.85
+  }
+ ],
+ "duration": 1.12
+}

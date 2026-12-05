@@ -1,0 +1,17 @@
+{
+ "text": "Letter See.",
+ "source": "L_C",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.15,
+   "end": 0.259999999999998
+  },
+  {
+   "text": "C.",
+   "start": 0.259999999999998,
+   "end": 0.8300000000000001
+  }
+ ],
+ "duration": 1.16
+}

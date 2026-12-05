@@ -1,0 +1,37 @@
+{
+ "text": "Which celebration comes right after Ramadan?",
+ "source": "q_E",
+ "tokens": [
+  {
+   "text": "Which",
+   "start": 0.16,
+   "end": 0.2799999999999727
+  },
+  {
+   "text": "celebration",
+   "start": 0.2799999999999727,
+   "end": 0.7599999999999767
+  },
+  {
+   "text": "comes",
+   "start": 0.7599999999999767,
+   "end": 1.4199999999999733
+  },
+  {
+   "text": "right",
+   "start": 1.4199999999999733,
+   "end": 1.9599999999999795
+  },
+  {
+   "text": "after",
+   "start": 1.9599999999999795,
+   "end": 2.6599999999999824
+  },
+  {
+   "text": "Ramadan?",
+   "start": 2.6599999999999824,
+   "end": 3.59
+  }
+ ],
+ "duration": 3.72
+}

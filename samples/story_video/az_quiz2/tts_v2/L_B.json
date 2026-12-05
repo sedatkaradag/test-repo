@@ -1,0 +1,17 @@
+{
+ "text": "Letter Bee.",
+ "source": "L_B",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.15,
+   "end": 0.3000000000000007
+  },
+  {
+   "text": "B.",
+   "start": 0.3000000000000007,
+   "end": 0.9500000000000001
+  }
+ ],
+ "duration": 1.2
+}

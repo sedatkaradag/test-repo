@@ -1,0 +1,17 @@
+{
+ "text": "Letter Aitch.",
+ "source": "L_H",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.18,
+   "end": 0.3399999999999892
+  },
+  {
+   "text": "H.",
+   "start": 0.3399999999999892,
+   "end": 1.06
+  }
+ ],
+ "duration": 1.2
+}

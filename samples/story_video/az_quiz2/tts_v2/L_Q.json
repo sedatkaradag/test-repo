@@ -1,0 +1,17 @@
+{
+ "text": "Letter Kyoo.",
+ "source": "L_Q",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.15,
+   "end": 0.3400000000000034
+  },
+  {
+   "text": "Q.",
+   "start": 0.2900000000000034,
+   "end": 1.09
+  }
+ ],
+ "duration": 1.27
+}

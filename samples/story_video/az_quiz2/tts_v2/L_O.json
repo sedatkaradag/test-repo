@@ -1,0 +1,17 @@
+{
+ "text": "Letter Oh.",
+ "source": "L_O",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.15,
+   "end": 0.28000000000000114
+  },
+  {
+   "text": "O.",
+   "start": 0.28000000000000114,
+   "end": 0.89
+  }
+ ],
+ "duration": 1.04
+}

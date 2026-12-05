@@ -1,0 +1,17 @@
+{
+ "text": "Letter Jee.",
+ "source": "L_G",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.15,
+   "end": 0.27999999999999403
+  },
+  {
+   "text": "G.",
+   "start": 0.27999999999999403,
+   "end": 0.93
+  }
+ ],
+ "duration": 1.28
+}

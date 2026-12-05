@@ -1,0 +1,17 @@
+{
+ "text": "Letter Em.",
+ "source": "L_M",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.15,
+   "end": 0.3399999999999963
+  },
+  {
+   "text": "M.",
+   "start": 0.3399999999999963,
+   "end": 0.99
+  }
+ ],
+ "duration": 1.2
+}

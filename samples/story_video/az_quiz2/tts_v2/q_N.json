@@ -1,0 +1,32 @@
+{
+ "text": "Which prophet built the ark?",
+ "source": "q_N",
+ "tokens": [
+  {
+   "text": "Which",
+   "start": 0.09,
+   "end": 0.23999999999998067
+  },
+  {
+   "text": "prophet",
+   "start": 0.23999999999998067,
+   "end": 0.6199999999999761
+  },
+  {
+   "text": "built",
+   "start": 0.6199999999999761,
+   "end": 1.099999999999966
+  },
+  {
+   "text": "the",
+   "start": 1.099999999999966,
+   "end": 1.3199999999999648
+  },
+  {
+   "text": "Ark?",
+   "start": 1.3199999999999648,
+   "end": 1.85
+  }
+ ],
+ "duration": 2.08
+}

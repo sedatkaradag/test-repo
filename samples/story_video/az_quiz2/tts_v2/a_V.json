@@ -1,0 +1,17 @@
+{
+ "text": "The Victory.",
+ "source": "a_V",
+ "tokens": [
+  {
+   "text": "The",
+   "start": 0.1,
+   "end": 0.1999999999999602
+  },
+  {
+   "text": "victory",
+   "start": 0.1999999999999602,
+   "end": 0.81
+  }
+ ],
+ "duration": 0.96
+}

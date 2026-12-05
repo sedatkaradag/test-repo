@@ -1,0 +1,17 @@
+{
+ "text": "Letter Double-you.",
+ "source": "L_W",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.1,
+   "end": 0.3200000000000216
+  },
+  {
+   "text": "W.",
+   "start": 0.3200000000000216,
+   "end": 1.56
+  }
+ ],
+ "duration": 1.72
+}

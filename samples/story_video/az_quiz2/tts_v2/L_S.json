@@ -1,0 +1,17 @@
+{
+ "text": "Letter Ess.",
+ "source": "L_S",
+ "tokens": [
+  {
+   "text": "letter",
+   "start": 0.15,
+   "end": 0.21999999999998465
+  },
+  {
+   "text": "S,",
+   "start": 0.21999999999998465,
+   "end": 1.09
+  }
+ ],
+ "duration": 1.2
+}

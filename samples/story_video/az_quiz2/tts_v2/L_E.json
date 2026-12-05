@@ -1,0 +1,17 @@
+{
+ "text": "Letter Ee.",
+ "source": "L_E",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.09,
+   "end": 0.23999999999999488
+  },
+  {
+   "text": "E.",
+   "start": 0.23999999999999488,
+   "end": 0.85
+  }
+ ],
+ "duration": 0.96
+}

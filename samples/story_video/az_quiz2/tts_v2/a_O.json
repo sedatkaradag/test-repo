@@ -1,0 +1,17 @@
+{
+ "text": "An orphan.",
+ "source": "a_O",
+ "tokens": [
+  {
+   "text": "An",
+   "start": 0.1,
+   "end": 0.07999999999995566
+  },
+  {
+   "text": "orphan",
+   "start": 0.07999999999995566,
+   "end": 0.8200000000000001
+  }
+ ],
+ "duration": 1.0
+}

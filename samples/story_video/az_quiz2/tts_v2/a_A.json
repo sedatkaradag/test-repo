@@ -1,0 +1,47 @@
+{
+ "text": "أَبُو بَكْر, may Allah be pleased with him.",
+ "source": "a_A_s1",
+ "tokens": [
+  {
+   "text": "Abu",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "text": "Bakr,",
+   "start": 0.12,
+   "end": 0.62
+  },
+  {
+   "text": "may",
+   "start": 0.66,
+   "end": 1.46
+  },
+  {
+   "text": "Allah",
+   "start": 1.46,
+   "end": 1.74
+  },
+  {
+   "text": "be",
+   "start": 1.74,
+   "end": 2.06
+  },
+  {
+   "text": "pleased",
+   "start": 2.06,
+   "end": 2.42
+  },
+  {
+   "text": "with",
+   "start": 2.42,
+   "end": 2.64
+  },
+  {
+   "text": "him.",
+   "start": 2.64,
+   "end": 2.99
+  }
+ ],
+ "duration": 3.629375
+}

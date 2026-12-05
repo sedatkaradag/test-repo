@@ -1,0 +1,17 @@
+{
+ "text": "Letter Jay.",
+ "source": "L_J",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.15,
+   "end": 0.259999999999998
+  },
+  {
+   "text": "J.",
+   "start": 0.259999999999998,
+   "end": 0.73
+  }
+ ],
+ "duration": 0.96
+}

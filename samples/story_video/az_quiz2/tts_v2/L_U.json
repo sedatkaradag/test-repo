@@ -1,0 +1,17 @@
+{
+ "text": "Letter You.",
+ "source": "L_U",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.1,
+   "end": 0.28000000000000114
+  },
+  {
+   "text": "U.",
+   "start": 0.28000000000000114,
+   "end": 1.09
+  }
+ ],
+ "duration": 1.28
+}

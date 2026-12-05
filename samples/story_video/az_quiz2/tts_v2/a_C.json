@@ -1,0 +1,17 @@
+{
+ "text": "A calf.",
+ "source": "a_C",
+ "tokens": [
+  {
+   "text": "A",
+   "start": 0.15,
+   "end": 0.1999999999999318
+  },
+  {
+   "text": "calf",
+   "start": 0.1999999999999318,
+   "end": 0.74
+  }
+ ],
+ "duration": 0.96
+}

@@ -1,0 +1,17 @@
+{
+ "text": "Letter A.",
+ "source": "cb_echo_e7_s2/L_A_v1",
+ "tokens": [
+  {
+   "text": "Letter",
+   "start": 0.38,
+   "end": 0.47999999999998977
+  },
+  {
+   "text": "A",
+   "start": 0.47999999999998977,
+   "end": 1.0
+  }
+ ],
+ "duration": 1.24
+}
