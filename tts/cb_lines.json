@@ -1,236 +1,48 @@
 {
  "lines": [
   {
-   "id": "intro_1",
-   "text": "Ay to Zee Islamic quiz, part one! Let's see how many you can get. Ready? Let's begin."
+   "id": "L_A_v1",
+   "text": "Letter A."
   },
   {
-   "id": "intro_2",
-   "text": "Ay to Zee Islamic quiz, part two! Let's see how many you can get. Ready? Let's begin."
+   "id": "L_A_v2",
+   "text": "Letter, A."
   },
   {
-   "id": "outro_1",
-   "text": "How many did you get out of thirteen? Tell us in the comments, and send this to a friend."
+   "id": "L_A_v3",
+   "text": "Letter Ey."
   },
   {
-   "id": "outro_2",
-   "text": "How many did you get out of twelve? Tell us in the comments, and send this to a friend."
+   "id": "L_A_v4",
+   "text": "Letter Eh."
   },
   {
-   "id": "L_A",
-   "text": "Letter Ay."
+   "id": "intro_1_v1",
+   "text": "A to Z Islamic quiz, part one! Let's see how many you can get. Ready? Let's begin."
   },
   {
-   "id": "L_B",
-   "text": "Letter Bee."
+   "id": "intro_2_v1",
+   "text": "A to Z Islamic quiz, part two! Let's see how many you can get. Ready? Let's begin."
   },
   {
-   "id": "L_C",
-   "text": "Letter See."
+   "id": "intro_1_v2",
+   "text": "Ey to Zee Islamic quiz, part one! Let's see how many you can get. Ready? Let's begin."
   },
   {
-   "id": "L_D",
-   "text": "Letter Dee."
+   "id": "intro_2_v2",
+   "text": "Ey to Zee Islamic quiz, part two! Let's see how many you can get. Ready? Let's begin."
   },
   {
-   "id": "L_E",
-   "text": "Letter Ee."
+   "id": "q_J_v1",
+   "text": "On which mountain did the ark of Nuh come to rest?"
   },
   {
-   "id": "L_F",
-   "text": "Letter Eff."
+   "id": "q_J_v2",
+   "text": "On which mountain did the ark of Noo-h come to rest?"
   },
   {
-   "id": "L_G",
-   "text": "Letter Jee."
-  },
-  {
-   "id": "L_H",
-   "text": "Letter Aitch."
-  },
-  {
-   "id": "L_I",
-   "text": "Letter Eye."
-  },
-  {
-   "id": "L_J",
-   "text": "Letter Jay."
-  },
-  {
-   "id": "L_K",
-   "text": "Letter Kay."
-  },
-  {
-   "id": "L_L",
-   "text": "Letter Ell."
-  },
-  {
-   "id": "L_M",
-   "text": "Letter Em."
-  },
-  {
-   "id": "L_N",
-   "text": "Letter En."
-  },
-  {
-   "id": "L_O",
-   "text": "Letter Oh."
-  },
-  {
-   "id": "L_P",
-   "text": "Letter Pee."
-  },
-  {
-   "id": "L_Q",
-   "text": "Letter Kyoo."
-  },
-  {
-   "id": "L_R",
-   "text": "Letter Ar."
-  },
-  {
-   "id": "L_S",
-   "text": "Letter Ess."
-  },
-  {
-   "id": "L_T",
-   "text": "Letter Tee."
-  },
-  {
-   "id": "L_U",
-   "text": "Letter You."
-  },
-  {
-   "id": "L_V",
-   "text": "Letter Vee."
-  },
-  {
-   "id": "L_W",
-   "text": "Letter Double-you."
-  },
-  {
-   "id": "L_Y",
-   "text": "Letter Why."
-  },
-  {
-   "id": "L_Z",
-   "text": "Letter Zee."
-  },
-  {
-   "id": "q_A",
-   "text": "Who was with the Prophet, peace be upon him, in the cave during the Hijra?"
-  },
-  {
-   "id": "q_B",
-   "text": "Whose footsteps did the Prophet, peace be upon him, hear ahead of him in Paradise?"
-  },
-  {
-   "id": "q_C",
-   "text": "What did the people of Moosa worship while he was away?"
-  },
-  {
-   "id": "q_D",
-   "text": "Which prophet was given the Zaboor, the Psalms?"
-  },
-  {
-   "id": "q_E",
-   "text": "Which celebration comes right after Ramadan?"
-  },
-  {
-   "id": "q_F",
-   "text": "What is the name of the first soorah of the Qur'an?"
-  },
-  {
-   "id": "q_G",
-   "text": "Which angel brought the revelation to the Prophet, peace be upon him?"
-  },
-  {
-   "id": "q_H",
-   "text": "Who ran between Safaa and Marwa, looking for water for her baby?"
-  },
-  {
-   "id": "q_I",
-   "text": "Which prophet was thrown into a fire that Allah made cool?"
-  },
-  {
-   "id": "q_J",
-   "text": "On which mountain did the ark of Nooh come to rest?"
-  },
-  {
-   "id": "q_K",
-   "text": "What is the river in Paradise given to the Prophet, peace be upon him, called?"
-  },
-  {
-   "id": "q_L",
-   "text": "Which wise man gives advice to his son in the Qur'an?"
-  },
-  {
-   "id": "q_M",
-   "text": "Who is the only woman named in the Qur'an?"
-  },
-  {
-   "id": "q_N",
-   "text": "Which prophet built the ark?"
-  },
-  {
-   "id": "q_O",
-   "text": "What does Allah say the Prophet, peace be upon him, was, when He found him and gave him shelter?"
-  },
-  {
-   "id": "q_P",
-   "text": "What did Maryam shake to make fresh dates fall?"
-  },
-  {
-   "id": "q_Q",
-   "text": "What is the direction Muslims face in prayer called?"
-  },
-  {
-   "id": "q_R",
-   "text": "In which month was the Qur'an revealed?"
-  },
-  {
-   "id": "q_S",
-   "text": "Which hill, with Marwa, is among the symbols of Allah?"
-  },
-  {
-   "id": "q_T",
-   "text": "Which soorah is the only one that does not begin with Bismillah?"
-  },
-  {
-   "id": "q_U",
-   "text": "Which mountain did the Prophet, peace be upon him, say loves us, and we love it?"
-  },
-  {
-   "id": "q_V",
-   "text": "What does the name of Soorah al-Fath mean?"
-  },
-  {
-   "id": "q_W",
-   "text": "What is the washing before prayer called?"
-  },
-  {
-   "id": "q_Y",
-   "text": "Which prophet was swallowed by a big fish?"
-  },
-  {
-   "id": "q_Z",
-   "text": "Which companion is the only one named in the Qur'an?"
-  },
-  {
-   "id": "a_C",
-   "text": "A calf."
-  },
-  {
-   "id": "a_O",
-   "text": "An orphan."
-  },
-  {
-   "id": "a_P",
-   "text": "The trunk of a palm tree."
-  },
-  {
-   "id": "a_V",
-   "text": "The Victory."
+   "id": "q_J_v3",
+   "text": "On which mountain did the ark of Nooh, come to rest?"
   }
  ],
  "configs": [
@@ -249,6 +61,14 @@
    "exaggeration": 0.7,
    "cfg": 0.35,
    "seed": 2
+  },
+  {
+   "name": "cb_echo_e7_s3",
+   "ref_voice": "am_echo",
+   "ref_speed": 0.88,
+   "exaggeration": 0.7,
+   "cfg": 0.35,
+   "seed": 3
   }
  ]
 }
