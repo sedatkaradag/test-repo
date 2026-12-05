@@ -8,12 +8,15 @@
   "seconds": 83.2,
   "video": "manual/2026-12-05-sayyid-istighfar-bukhari-6306/video.mp4",
   "cover": "manual/2026-12-05-sayyid-istighfar-bukhari-6306/cover.jpg",
-  "status": "pending",
+  "status": "queued",
   "created_at": "2026-12-05T13:02:41Z",
   "version": 5,
   "notes": [
     "v2: du'aa spelled for the TTS, the name read in Arabic, spoken closing line",
     "v3-v4: du'a phrase endings (tried reading a word after each phrase and cutting it; dropped)",
     "v5: each du'a phrase read alone and used whole, last vowel written long for the TTS, slower; 'There is a du'a.' read on its own; closing 'And follow The Halal Algorithm for more reminders.'"
-  ]
+  ],
+  "slot": "2026-12-05_handmade-1306",
+  "approved_caption": "There is a du'a: say it with certainty, die that day, and you are from the people of Paradise.\n\nThe Prophet ﷺ called it Sayyid al-Istighfar: \"The most superior way of asking for forgiveness from Allah.\"\n\nIt takes less than a minute. Save this and say it every morning and every night.\n\nHadith: Sahih al-Bukhari 6306\n\nFollow @thehalalalgorithm for more.\n\n#islam #hadith #sunnah #dua #istighfar #jannah #islamicreminder #muslim",
+  "approved_at": "2026-12-05T13:04:58Z"
 }
