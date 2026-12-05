@@ -419,5 +419,10 @@ kaynaktan programla 8 parçaya böler ve parçaların birleşiminin kaynağı bi
   okut; o kelimeyi CTC'nin onu duyduğu andan önceki 0,12 sn içindeki en sessiz noktadan kes** (daha erken arama "an|ta"daki
   t kapanışına düşüp son heceyi siliyor). Sessiz bağlayıcı elif ٱ ile işaretlendi (فَٱغْفِرْ). Edge Hamed "ebûk" okudu, elendi.
   "There is a" ve kapanış için duygu 0.5 (0.7 fazla dramatik); seçenek dosyaları sahibine gönderildi.
+- v4 (sahibi: "abduke-v", "aleyye-v", "ente-sub", "ilâhe" kısa, "bizenbî," ve "lî" uzasın): cümlenin arkasına sonraki kelime
+  yerine hep **كَذَلِكَ** okut: "k"nin kapanışı gerçek sessizlik, kesim temiz (و ve س ile başlayan kelimeler cümleye akıyordu).
+  Virgüllü cümleyi iki parça okut, arada 0,22 sn; son ünlüyü (sessizlikten önceki son 0,13 sn) atempo ile ×1,3-1,45 uzat.
+  TTS'e "إِلَاهَ" (elifle). Girişte "a" ile "du'aa" arasındaki 0,15 sn sessizlik 35 ms'ye indirildi (`SHRINK`). Kapanış:
+  "And follow The Halal Algorithm for more reminders." (sahibinin seçimi, duygu 0.5).
 - Arapça için başka ses: Microsoft Edge'in ücretsiz çevrimiçi Arapça sesleri (`edge_voice`, tts-work'te), Chatterbox VC ile bizim
   sesin tınısına çevrilebiliyor. Resmî bir API değil; sahibi seçmeden yayında kullanma.

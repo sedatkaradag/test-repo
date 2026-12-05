@@ -50,7 +50,7 @@ S = [
  {"id": "v2", "kind": "hadith", "d": virtue[1], "s": virtue[1] + "."},
  {"id": "n8", "kind": "ours", "d": "So save this, and say it every morning and every night.", "s": "So save this, and say it every morning and every night."},
  {"id": "n9", "kind": "ours", "d": "Because none of us knows which day will be our last.", "s": "Because none of us knows which day will be our last."},
- {"id": "n10", "kind": "ours", "d": "Follow The Halal Algorithm for more.", "s": "Follow the Halal Algorithm for more.", "spoken_only": True},
+ {"id": "n10", "kind": "ours", "d": "And follow The Halal Algorithm for more reminders.", "s": "And follow The Halal Algorithm for more reminders.", "spoken_only": True},
 ]
 json.dump({"source": H["reference"], "lines": S}, open(HERE / "script.json", "w"), ensure_ascii=False, indent=1)
 
@@ -71,31 +71,31 @@ def tts_ar(x, wasla=False):
     if wasla:
         x = re.sub("(^|\\s|فَ|وَ)ا(?=[ء-ي]ْ)", "\\1ٱ", x)
     return x.replace("،", "")
-FILLER = "سُبْحَانَكَ"
-nxt = [p.split(" ")[0] for p in ph[1:]] + [FILLER]          # the word read after each phrase, then cut off
+# v4: the word read after each phrase is always كَذَلِكَ: it starts with a "k", whose closure is a moment of silence, so
+# the cut is clean (the real next word "wa…" or the filler "sub…" ran on into the phrase: "ʿabduka-w", "anta-sub").
+# The long ā of إِلَهَ is written out with an alif for the TTS (إِلَاهَ). Phrase 7 is read in two pieces, cut at its comma.
+FILLER = "كَذَلِكَ"
+def pieces(p):                      # display words of each piece of a phrase (split after a word that ends with a comma)
+    out, cur = [], []
+    for w in p.split(" "):
+        cur.append(w)
+        if w.endswith("،"):
+            out.append(cur); cur = []
+    return out + ([cur] if cur else [])
 say_tts = tts_ar(sayyid)
-ar_in = {"filler": FILLER, "next": nxt, "sayyid_tts": say_tts,
-         "A": [tts_ar(ph[k]) + " " + tts_ar(nxt[k]) for k in range(8)],
-         "B": [tts_ar(ph[k], True) + " " + tts_ar(nxt[k], True) for k in range(8)]}
+ar_in = {"filler": FILLER, "sayyid_tts": say_tts, "pieces": {}, "text": {}}
+for k, p in enumerate(ph):
+    pp = pieces(p) if k == 6 else [p.split(" ")]
+    for j, ws in enumerate(pp):
+        pid = f"d{k + 1}" + ("abc"[j] if len(pp) > 1 else "")
+        ar_in["pieces"].setdefault(f"d{k + 1}", []).append({"id": pid, "words": ws})
+        ar_in["text"][pid] = tts_ar(" ".join(ws), True).replace("إِلٰهَ", "إِلَاهَ") + " " + FILLER
 
-# English (Chatterbox echo, seed 2 as before): options for n1 and the closing line
-n1rest = S[0]["s"].split(": ", 1)[1]
-eng = [{"id": "n1a", "text": "There is a du'aa: " + n1rest}, {"id": "n1d", "text": "There's a du'aa: " + n1rest},
-       {"id": "n10a", "text": "Follow The Halal Algorithm."}, {"id": "n10b", "text": "Follow the Halal Algorithm for more."},
-       {"id": "n10c", "text": "Follow The Halaal Algorithm."}, {"id": "n10d", "text": "And follow The Halal Algorithm for more reminders."}]
-lines_ar = [{"id": f"dA{k + 1}", "text": ar_in["A"][k]} for k in range(8)]
-cb = {"lines": eng, "lines_ar": lines_ar,
-      "configs": [{"name": "cb_echo_e7_s2", "ref_voice": "am_echo", "ref_speed": 0.88, "exaggeration": 0.7, "cfg": 0.35, "seed": 2},
-                  {"name": "cb_echo_e5_s2", "ref_voice": "am_echo", "ref_speed": 0.88, "exaggeration": 0.5, "cfg": 0.35, "seed": 2},
-                  {"name": "cb_echo_e5_s3", "ref_voice": "am_echo", "ref_speed": 0.88, "exaggeration": 0.5, "cfg": 0.4, "seed": 3},
-                  {"name": "edge_hamed", "edge_voice": "ar-SA-HamedNeural", "rate": "-15%", "vc": True, "lines": "lines_ar", "ref_voice": "am_echo", "ref_speed": 0.88}]}
-silma = ([{"id": f"dA{k + 1}", "text": ar_in["A"][k], "speed": 0.72, "seed": 1} for k in range(8)]
-         + [{"id": f"dA{k + 1}_s2", "text": ar_in["A"][k], "speed": 0.72, "seed": 2} for k in range(8)]
-         + [{"id": f"dB{k + 1}", "text": ar_in["B"][k], "speed": 0.72, "seed": 1} for k in range(8)])
-json.dump(cb, open(HERE / "tts" / "cb_lines.json", "w"), ensure_ascii=False, indent=1)
+silma = [{"id": pid, "text": t, "speed": 0.72, "seed": 1} for pid, t in ar_in["text"].items()] + \
+        [{"id": pid + "_s2", "text": t, "speed": 0.72, "seed": 2} for pid, t in ar_in["text"].items()]
 json.dump(silma, open(HERE / "tts" / "silma_lines.json", "w"), ensure_ascii=False, indent=1)
 json.dump(ar_in, open(HERE / "tts" / "ar_tts_input.json", "w"), ensure_ascii=False, indent=1)
 for l in S:
     print(l["id"], l.get("ar", ""), "|", l.get("tr", l.get("d", "")))
-for a, b in zip(ar_in["A"], ar_in["B"]):
-    print(a, "||", b)
+for pid, t in ar_in["text"].items():
+    print(pid, t)
