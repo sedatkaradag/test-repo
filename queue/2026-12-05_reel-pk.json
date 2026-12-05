@@ -17,7 +17,7 @@
   "review": "approve r1: Arabic checked at zoom, English/reference match, caption accurate",
   "flags": [],
   "integrity": "passed",
-  "status": "publishing",
+  "status": "published",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -120,5 +120,9 @@
     ],
     "timing": "verse by verse",
     "added_at": "2026-12-04T05:47:55+00:00"
-  }
+  },
+  "story_media_id": "18657251599037814",
+  "story_kind": "video",
+  "media_id": "18116181824147124",
+  "posted_at": "2026-12-05T15:31:39+00:00"
 }
