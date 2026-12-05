@@ -17,7 +17,7 @@
   "review": "approve r1: Arabic, English, reference, reel frame and caption checked",
   "flags": [],
   "integrity": "passed",
-  "status": "audio_pending",
+  "status": "ready",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -102,6 +102,15 @@
     "ayahs": [
       "017082"
     ],
-    "done": false
+    "done": true,
+    "failed": false,
+    "tried": [],
+    "seconds": 16.4,
+    "video_seconds": 19.6,
+    "verse_seconds": [
+      16.4
+    ],
+    "timing": "verse by verse",
+    "added_at": "2026-12-05T05:52:41+00:00"
   }
 }
