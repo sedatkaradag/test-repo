@@ -430,5 +430,8 @@ kaynaktan programla 8 parçaya böler ve parçaların birleşiminin kaynağı bi
   hafif uzatılarak biter. Virgüllü cümleyi bütün okut, virgüle 0,2 sn sessizlik ekle (kesme yok). SILMA hız 0.62 + 0.92 tempo.
   "There is a dua." tek başına, normal hızda ayrı okutuldu (duraksama gitti). Göndermeden önce bitmiş videonun kendi sesini
   faster-whisper ile dök (Arapça ve İngilizce ayrı) ve kontrol et.
+- **Panele koyarken repoyu unutma:** panel dokümanı tek başına yetmiyor; `python3 scripts/manual_post.py add --id <id> ...` ile
+  `manual/<id>/` (video.mp4, cover.jpg, post.json) repoya da eklenmeli, her yeni versiyonda `--replace`. Seyyidü'l-İstiğfar'da
+  bu atlandı, sahibi Paylaş'a basınca "REJECT: no manual post" aldı (5 Ara).
 - Arapça için başka ses: Microsoft Edge'in ücretsiz çevrimiçi Arapça sesleri (`edge_voice`, tts-work'te), Chatterbox VC ile bizim
   sesin tınısına çevrilebiliyor. Resmî bir API değil; sahibi seçmeden yayında kullanma.
