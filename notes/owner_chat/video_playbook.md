@@ -435,3 +435,13 @@ kaynaktan programla 8 parçaya böler ve parçaların birleşiminin kaynağı bi
   bu atlandı, sahibi Paylaş'a basınca "REJECT: no manual post" aldı (5 Ara).
 - Arapça için başka ses: Microsoft Edge'in ücretsiz çevrimiçi Arapça sesleri (`edge_voice`, tts-work'te), Chatterbox VC ile bizim
   sesin tınısına çevrilebiliyor. Resmî bir API değil; sahibi seçmeden yayında kullanma.
+
+## A to Z quiz, ses v2 (5 Ara) — `samples/story_video/az_quiz2/` (`build_v2.py`, `tts_v2/`)
+Sahibi: "A" kısa, Arapça isimler yanlış (Musa, al-Fatihah, Safa, Hajar, Ismail, al-Kawthar…), yeni ses yöntemlerini uygula.
+- Anlatım Chatterbox (am_echo, duygu 0.7, iki tohum); sorulardaki isimler İngilizce sese göre yazıldı (Moosa, Zaboor, Safaa,
+  Marwa, soorah, Qur'an). Arapça isim olan cevaplar SILMA ile, isimler Arapça harflerle cümlenin içinde (هَاجَر, the mother of
+  إِسْمَاعِيل). SILMA'da bozulanlar başka yazımla düzeldi: بِلَال→"Bilaal", يُونُس→"Yoonus", Uhud→"Mount أُحُدٍ".
+- "Ay" yazımı "I" diye okundu; düz "Letter A." / "A to Z" en iyisi. "Nuh" İngilizce seste "Nu" gibi kalabiliyor.
+- Seçim: her satır iki tohumla okutuldu, faster-whisper ile kontrol, ayrıca **enerji eğrisiyle sondaki fazla ses taraması**
+  (L_R'nin bir tohumu "Letter R. R." diyordu; satır sınırlı döküm bunu kaçırdı). "Letter X" içindeki uzun boşluklar 80 ms'ye.
+- Ses: vokal zinciri + -14,5 LUFS, `sayyid_istighfar_bukhari6306/music.py` ile her soruda akor değişen ambient yatak, tik ve damga.
