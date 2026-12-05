@@ -1,0 +1,48 @@
+{
+"text": "Which prophet built the ark?",
+"tokens": [
+{
+"text": "Which",
+"ws": " ",
+"ph": "w\u02cc\u026a\u02a7",
+"start": 0.275,
+"end": 0.6
+},
+{
+"text": "prophet",
+"ws": " ",
+"ph": "p\u0279\u02c8\u0251f\u0259t",
+"start": 0.6,
+"end": 1.163
+},
+{
+"text": "built",
+"ws": " ",
+"ph": "b\u02c8\u026alt",
+"start": 1.163,
+"end": 1.5
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0i",
+"start": 1.5,
+"end": 1.663
+},
+{
+"text": "ark",
+"ws": "",
+"ph": "\u02c8\u0251\u0279k",
+"start": 1.663,
+"end": 2.45
+},
+{
+"text": "?",
+"ws": "",
+"ph": "?",
+"start": 2.45,
+"end": 2.65
+}
+],
+"duration": 2.75
+}

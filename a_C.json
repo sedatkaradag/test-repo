@@ -1,0 +1,27 @@
+{
+"text": "A calf.",
+"tokens": [
+{
+"text": "A",
+"ws": " ",
+"ph": "\u0250",
+"start": 0.3,
+"end": 0.438
+},
+{
+"text": "calf",
+"ws": "",
+"ph": "k\u02c8\u00e6f",
+"start": 0.438,
+"end": 1.2
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 1.2,
+"end": 1.375
+}
+],
+"duration": 1.5
+}

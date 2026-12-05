@@ -1,0 +1,20 @@
+{
+"text": "Letter L.",
+"tokens": [
+{
+"text": "Letter",
+"ws": " ",
+"ph": "l\u02c8\u025bT\u0259\u0279",
+"start": 0.325,
+"end": 0.812
+},
+{
+"text": "L.",
+"ws": "",
+"ph": "\u02c8\u025bl",
+"start": 0.812,
+"end": 1.3
+}
+],
+"duration": 1.5
+}

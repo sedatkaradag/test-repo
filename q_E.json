@@ -1,0 +1,55 @@
+{
+"text": "Which celebration comes right after Ramadan?",
+"tokens": [
+{
+"text": "Which",
+"ws": " ",
+"ph": "w\u02cc\u026a\u02a7",
+"start": 0.275,
+"end": 0.463
+},
+{
+"text": "celebration",
+"ws": " ",
+"ph": "s\u02cc\u025bl\u0259b\u0279\u02c8A\u0283\u0259n",
+"start": 0.463,
+"end": 1.25
+},
+{
+"text": "comes",
+"ws": " ",
+"ph": "k\u02c8\u028cmz",
+"start": 1.25,
+"end": 1.625
+},
+{
+"text": "right",
+"ws": " ",
+"ph": "\u0279\u02c8It",
+"start": 1.625,
+"end": 2.15
+},
+{
+"text": "after",
+"ws": " ",
+"ph": "\u02c8\u00e6ft\u0259\u0279",
+"start": 2.15,
+"end": 2.55
+},
+{
+"text": "Ramadan",
+"ws": "",
+"ph": "\u0279\u02cc\u0251m\u0259d\u02c8\u0251n",
+"start": 2.55,
+"end": 3.725
+},
+{
+"text": "?",
+"ws": "",
+"ph": "?",
+"start": 3.725,
+"end": 3.925
+}
+],
+"duration": 4.025
+}

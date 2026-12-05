@@ -1,0 +1,55 @@
+{
+"text": "[Ibrahim](/\u026ab\u0279\u0251\u02c8hi\u02d0m/), peace be upon him.",
+"tokens": [
+{
+"text": "Ibrahim",
+"ws": "",
+"ph": "\u026ab\u0279\u0251\u02c8hi\u02d0m",
+"start": 0.275,
+"end": 1.025
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 1.025,
+"end": 1.087
+},
+{
+"text": "peace",
+"ws": " ",
+"ph": "p\u02c8is",
+"start": 1.087,
+"end": 1.5
+},
+{
+"text": "be",
+"ws": " ",
+"ph": "bi",
+"start": 1.5,
+"end": 1.65
+},
+{
+"text": "upon",
+"ws": " ",
+"ph": "\u0259p\u02c8\u0251n",
+"start": 1.65,
+"end": 2.05
+},
+{
+"text": "him",
+"ws": "",
+"ph": "h\u02cc\u026am",
+"start": 2.05,
+"end": 2.725
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 2.725,
+"end": 2.9
+}
+],
+"duration": 3.0
+}
