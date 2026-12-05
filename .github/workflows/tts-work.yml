@@ -38,7 +38,7 @@ jobs:
         if: hashFiles('tts/demo_bi.txt') != ''
         continue-on-error: true
         timeout-minutes: 20
-        run: python -m venv /tmp/cb && /tmp/cb/bin/pip install -q chatterbox-tts soundfile && (/tmp/cb/bin/pip uninstall -y -q kernels || true) && /tmp/cb/bin/python tts/demo_bilingual.py chatterbox
+        run: python -m venv /tmp/cb && /tmp/cb/bin/pip install -q chatterbox-tts soundfile edge-tts && (/tmp/cb/bin/pip uninstall -y -q kernels || true) && /tmp/cb/bin/python tts/demo_bilingual.py chatterbox
       - name: bilingual demo - SILMA TTS
         if: hashFiles('tts/demo_bi.txt') != ''
         continue-on-error: true
@@ -111,7 +111,7 @@ jobs:
       - if: env.SKIP != '1'
         run: pip install -q "kokoro>=0.9.4" soundfile && python tts/cb_lines.py ref
       - if: env.SKIP != '1'
-        run: python -m venv /tmp/cb && /tmp/cb/bin/pip install -q chatterbox-tts soundfile && (/tmp/cb/bin/pip uninstall -y -q kernels || true) && /tmp/cb/bin/python tts/cb_lines.py run ${{ matrix.k }}
+        run: python -m venv /tmp/cb && /tmp/cb/bin/pip install -q chatterbox-tts soundfile edge-tts && (/tmp/cb/bin/pip uninstall -y -q kernels || true) && /tmp/cb/bin/python tts/cb_lines.py run ${{ matrix.k }}
       - if: env.SKIP != '1'
         run: |
           cd out
