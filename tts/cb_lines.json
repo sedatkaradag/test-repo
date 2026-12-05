@@ -1,67 +1,21 @@
 {
  "lines": [
   {
-   "id": "n1a",
-   "text": "There is a du'aa: say it with certainty, die that day, and you are from the people of Paradise."
+   "id": "n1_dua",
+   "text": "There is a dua."
   },
   {
-   "id": "n1d",
-   "text": "There's a du'aa: say it with certainty, die that day, and you are from the people of Paradise."
+   "id": "n1_duaa",
+   "text": "There is a du'aa."
   },
   {
-   "id": "n10a",
-   "text": "Follow The Halal Algorithm."
-  },
-  {
-   "id": "n10b",
-   "text": "Follow the Halal Algorithm for more."
-  },
-  {
-   "id": "n10c",
-   "text": "Follow The Halaal Algorithm."
-  },
-  {
-   "id": "n10d",
-   "text": "And follow The Halal Algorithm for more reminders."
-  }
- ],
- "lines_ar": [
-  {
-   "id": "dA1",
-   "text": "اللَّهُمَّ أَنْتَ رَبِّي لَا"
-  },
-  {
-   "id": "dA2",
-   "text": "لَا إِلٰهَ إِلَّا أَنْتَ خَلَقْتَنِي"
-  },
-  {
-   "id": "dA3",
-   "text": "خَلَقْتَنِي وَأَنَا عَبْدُكَ وَأَنَا"
-  },
-  {
-   "id": "dA4",
-   "text": "وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ أَعُوذُ"
-  },
-  {
-   "id": "dA5",
-   "text": "أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ أَبُوءُ"
-  },
-  {
-   "id": "dA6",
-   "text": "أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوءُ"
-  },
-  {
-   "id": "dA7",
-   "text": "وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ"
-  },
-  {
-   "id": "dA8",
-   "text": "فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ سُبْحَانَكَ"
+   "id": "n1b",
+   "text": "Say it with certainty, die that day, and you are from the people of Paradise."
   }
  ],
  "configs": [
   {
-   "name": "cb_echo_e7_s2",
+   "name": "e7_s2",
    "ref_voice": "am_echo",
    "ref_speed": 0.88,
    "exaggeration": 0.7,
@@ -69,29 +23,28 @@
    "seed": 2
   },
   {
-   "name": "cb_echo_e5_s2",
+   "name": "e5_c5_s2",
    "ref_voice": "am_echo",
    "ref_speed": 0.88,
    "exaggeration": 0.5,
-   "cfg": 0.35,
+   "cfg": 0.5,
    "seed": 2
   },
   {
-   "name": "cb_echo_e5_s3",
+   "name": "e5_c5_s3_r100",
    "ref_voice": "am_echo",
-   "ref_speed": 0.88,
+   "ref_speed": 1.0,
    "exaggeration": 0.5,
-   "cfg": 0.4,
+   "cfg": 0.5,
    "seed": 3
   },
   {
-   "name": "edge_hamed",
-   "edge_voice": "ar-SA-HamedNeural",
-   "rate": "-15%",
-   "vc": true,
-   "lines": "lines_ar",
+   "name": "e6_c5_s1_r100",
    "ref_voice": "am_echo",
-   "ref_speed": 0.88
+   "ref_speed": 1.0,
+   "exaggeration": 0.6,
+   "cfg": 0.5,
+   "seed": 1
   }
  ]
 }
