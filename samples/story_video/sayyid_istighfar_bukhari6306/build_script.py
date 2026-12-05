@@ -50,39 +50,52 @@ S = [
  {"id": "v2", "kind": "hadith", "d": virtue[1], "s": virtue[1] + "."},
  {"id": "n8", "kind": "ours", "d": "So save this, and say it every morning and every night.", "s": "So save this, and say it every morning and every night."},
  {"id": "n9", "kind": "ours", "d": "Because none of us knows which day will be our last.", "s": "Because none of us knows which day will be our last."},
- {"id": "n10", "kind": "ours", "d": "Follow The Halal Algorithm.", "s": "Follow The Halal Algorithm.", "spoken_only": True},
+ {"id": "n10", "kind": "ours", "d": "Follow The Halal Algorithm for more.", "s": "Follow the Halal Algorithm for more.", "spoken_only": True},
 ]
 json.dump({"source": H["reference"], "lines": S}, open(HERE / "script.json", "w"), ensure_ascii=False, indent=1)
 
 # ---------- TTS input for the Arabic (pronunciation only: the screen always shows the source as it is) ----------
 # The source types some marks in an order TTS engines misread: a fatha or shadda written after the alif of "lā"/"illā"
 # ("لاَ", "إِلاَّ" -> read "illai"), alif maqsura carrying a shadda ("عَلَىَّ" -> read "ʿalā" for "ʿalayya"), a kasra on the
-# connecting alif of "al-" ("الاِسْتِغْفَارِ"). These are moved to the standard spelling of the same words for the TTS only.
-# The du'a is read as one breath with no commas (a pause makes the engine drop the last vowel: "ant", "mastaṭaʿt"), with one
-# extra word after it that make.py cuts off (so "anta" at the end keeps its vowel); make.py cuts the phrases apart at word starts.
+# connecting alif of "al-" ("الاِسْتِغْفَارِ"), "إِلَهَ" without the small alif of its long ā. For the TTS only these are written
+# the standard way; variant "w" also marks the silent connecting alif with ٱ (فَٱغْفِرْ, مَا ٱسْتَطَعْتُ: read "faghfir", not "fa-aghfir").
+# Each phrase is read on its own (SILMA splits long text into chunks and stops between them) followed by the first word of the
+# next phrase (a phrase-final pause makes the engine drop the last vowel: "ant", "mastaṭaʿt"); make.py cuts that word off at
+# the quietest point before it.
 import re
-DIAC = "\u064B-\u0652"
-def tts_ar(x):
-    x = re.sub("([\u0621-\u064A])ا([\u064E\u0651]+)", lambda m: m.group(1) + "".join(sorted(m.group(2), key=lambda c: c != "\u0651")) + "ا", x)   # lā, illā: the marks before the alif
+DIAC = "ً-ْ"
+def tts_ar(x, wasla=False):
+    x = re.sub("([ء-ي])ا([َّ]+)", lambda m: m.group(1) + "".join(sorted(m.group(2), key=lambda c: c != "ّ")) + "ا", x)   # lā, illā: the marks before the alif
     x = re.sub("ى(?=[" + DIAC + "])", "ي", x)                                       # عَلَىَّ -> عَلَيَّ
-    x = x.replace("الاِ", "الِا")
-    return x
+    x = x.replace("الاِ", "الِا").replace("إِلَهَ", "إِلٰهَ")
+    if wasla:
+        x = re.sub("(^|\\s|فَ|وَ)ا(?=[ء-ي]ْ)", "\\1ٱ", x)
+    return x.replace("،", "")
 FILLER = "سُبْحَانَكَ"
-dua_tts = tts_ar(" ".join(ph).replace("، ", " ")) + " " + FILLER
+nxt = [p.split(" ")[0] for p in ph[1:]] + [FILLER]          # the word read after each phrase, then cut off
 say_tts = tts_ar(sayyid)
+ar_in = {"filler": FILLER, "next": nxt, "sayyid_tts": say_tts,
+         "A": [tts_ar(ph[k]) + " " + tts_ar(nxt[k]) for k in range(8)],
+         "B": [tts_ar(ph[k], True) + " " + tts_ar(nxt[k], True) for k in range(8)]}
 
-# English (Chatterbox, echo seed 2 as before): the new and changed lines only; three spellings of "du'a" for n1
-eng = [{"id": "n1" + k, "text": t} for k, t in (("a", "There is a du'aa: "), ("b", "There is a doo-ah: "), ("c", "There is a du-aa: "))
-       for t in [t + S[0]["s"].split(": ", 1)[1]]] + [{"id": l["id"], "text": l["s"]} for l in S if l["id"] in ("n5", "n10")]
-ar = [{"id": "dua_full", "text": dua_tts}, {"id": "n5a", "text": say_tts}]
-cb = {"lines": eng, "lines_ar": ar,
+# English (Chatterbox echo, seed 2 as before): options for n1 and the closing line
+n1rest = S[0]["s"].split(": ", 1)[1]
+eng = [{"id": "n1a", "text": "There is a du'aa: " + n1rest}, {"id": "n1d", "text": "There's a du'aa: " + n1rest},
+       {"id": "n10a", "text": "Follow The Halal Algorithm."}, {"id": "n10b", "text": "Follow the Halal Algorithm for more."},
+       {"id": "n10c", "text": "Follow The Halaal Algorithm."}, {"id": "n10d", "text": "And follow The Halal Algorithm for more reminders."}]
+lines_ar = [{"id": f"dA{k + 1}", "text": ar_in["A"][k]} for k in range(8)]
+cb = {"lines": eng, "lines_ar": lines_ar,
       "configs": [{"name": "cb_echo_e7_s2", "ref_voice": "am_echo", "ref_speed": 0.88, "exaggeration": 0.7, "cfg": 0.35, "seed": 2},
-                  {"name": "edge_hamed", "edge_voice": "ar-SA-HamedNeural", "rate": "-12%", "vc": True, "lines": "lines_ar", "ref_voice": "am_echo", "ref_speed": 0.88},
-                  {"name": "edge_shakir", "edge_voice": "ar-EG-ShakirNeural", "rate": "-12%", "vc": True, "lines": "lines_ar", "ref_voice": "am_echo", "ref_speed": 0.88}]}
-silma = [{**x, "speed": 0.72, "seed": 1} for x in ar] + [{"id": x["id"] + "_s2", "text": x["text"], "speed": 0.72, "seed": 2} for x in ar]
+                  {"name": "cb_echo_e5_s2", "ref_voice": "am_echo", "ref_speed": 0.88, "exaggeration": 0.5, "cfg": 0.35, "seed": 2},
+                  {"name": "cb_echo_e5_s3", "ref_voice": "am_echo", "ref_speed": 0.88, "exaggeration": 0.5, "cfg": 0.4, "seed": 3},
+                  {"name": "edge_hamed", "edge_voice": "ar-SA-HamedNeural", "rate": "-15%", "vc": True, "lines": "lines_ar", "ref_voice": "am_echo", "ref_speed": 0.88}]}
+silma = ([{"id": f"dA{k + 1}", "text": ar_in["A"][k], "speed": 0.72, "seed": 1} for k in range(8)]
+         + [{"id": f"dA{k + 1}_s2", "text": ar_in["A"][k], "speed": 0.72, "seed": 2} for k in range(8)]
+         + [{"id": f"dB{k + 1}", "text": ar_in["B"][k], "speed": 0.72, "seed": 1} for k in range(8)])
 json.dump(cb, open(HERE / "tts" / "cb_lines.json", "w"), ensure_ascii=False, indent=1)
 json.dump(silma, open(HERE / "tts" / "silma_lines.json", "w"), ensure_ascii=False, indent=1)
-json.dump({"filler": FILLER, "dua_tts": dua_tts, "sayyid_tts": say_tts}, open(HERE / "tts" / "ar_tts_input.json", "w"), ensure_ascii=False, indent=1)
+json.dump(ar_in, open(HERE / "tts" / "ar_tts_input.json", "w"), ensure_ascii=False, indent=1)
 for l in S:
     print(l["id"], l.get("ar", ""), "|", l.get("tr", l.get("d", "")))
-print(dua_tts); print(say_tts)
+for a, b in zip(ar_in["A"], ar_in["B"]):
+    print(a, "||", b)

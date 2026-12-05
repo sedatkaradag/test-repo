@@ -22,7 +22,8 @@ DUA = Path(os.environ.get("DUA", str(HERE / "tts")))
 WT = Path(os.environ.get("WT", str(HERE / "tts" / "whisper_words.json")))
 CTC = Path(os.environ.get("CTC", str(HERE / "tts" / "dua_ctc.json")))
 ARTEMPO = float(os.environ.get("ARTEMPO", "0.88"))   # the Arabic a little slower (pitch kept), to follow along
-N1 = os.environ.get("N1", "a")                      # which spelling of "du'a" the n1 take used: "", "a", "b", "c" (file n1<N1>)
+N1 = os.environ.get("N1", "a")                      # which take of n1 (file n1<N1>)
+N10 = os.environ.get("N10", "b")                    # which take of the closing line (file n10<N10>)
 AR_TTS = json.load(open(HERE / "tts" / "ar_tts_input.json"))
 SR, FPS = 44100, 30
 J = json.load(open(HERE / "script.json"))
@@ -56,18 +57,20 @@ def src(d, n):
 
 
 def tts_lines():
-    """English lines (TTS dir) and the two Arabic takes (DUA dir): n5a, the name, and dua_full, the whole du'a in one breath."""
+    """English lines (TTS dir) and the Arabic (DUA dir): n5a, the name, and d1..d8, each du'a phrase read with the next word after it."""
     out = {}
     for l in S:
         if "s" in l:
-            out[l["id"]] = trim(load(src(TTS, l["id"] + (N1 if l["id"] == "n1" else ""))))
-    for n in ("n5a", "dua_full"):
+            out[l["id"]] = trim(load(src(TTS, l["id"] + {"n1": N1, "n10": N10}.get(l["id"], ""))))
+    for n in ["n5a"] + DUA_IDS:
         out[n] = trim(load(src(DUA, n), tempo=ARTEMPO))
     return {k: (level(a), o) for k, (a, o) in out.items()}
 
 
 DUA_IDS = [l["id"] for l in S if l["kind"] == "dua"]
-AR_WORDS = {"n5a": L["n5a"]["ar"].split(" "), "dua_full": [w for d in DUA_IDS for w in L[d]["ar"].split(" ")] + [AR_TTS["filler"]]}
+AR_WORDS = {"n5a": L["n5a"]["ar"].split(" ")}
+for k, d in enumerate(DUA_IDS):
+    AR_WORDS[d] = L[d]["ar"].split(" ") + [AR_TTS["next"][k]]
 
 
 def wt_prepare(dst):
@@ -78,38 +81,45 @@ def wt_prepare(dst):
             a = A[l["id"]][0]; offs[l["id"]] = [t, t + len(a) / SR]; parts += [a, np.zeros(SR, np.float32)]; t += len(a) / SR + 1.0
     sf.write(f"{dst}/en.wav", np.concatenate(parts), SR); json.dump(offs, open(f"{dst}/en_offsets.json", "w"), indent=1)
     parts, offs, t, words = [], {}, 0.0, []
-    for n in ("n5a", "dua_full"):
+    for n in ["n5a"] + DUA_IDS:
         a = A[n][0]; offs[n] = [t, t + len(a) / SR]; parts += [a, np.zeros(SR, np.float32)]; t += len(a) / SR + 1.0; words += AR_WORDS[n]
     sf.write(f"{dst}/dua.wav", np.concatenate(parts), SR); json.dump(offs, open(f"{dst}/dua_offsets.json", "w"), indent=1)
     json.dump(words, open(f"{dst}/dua_words.json", "w"), ensure_ascii=False)
 
 
-def fade(a, ms=10):
-    n = min(len(a) // 2, int(ms / 1000 * SR)); r = np.linspace(0, 1, n, dtype=np.float32)
-    a = a.copy(); a[:n] *= r; a[-n:] *= r[::-1]; return a
+def fade(a, ms_in=8, ms_out=30):
+    a = a.copy()
+    n = min(len(a) // 2, int(ms_in / 1000 * SR)); a[:n] *= np.linspace(0, 1, n, dtype=np.float32)
+    n = min(len(a) // 2, int(ms_out / 1000 * SR)); a[-n:] *= np.linspace(1, 0, n, dtype=np.float32)
+    return a
+
+
+def quietest(a, t0, t1, fr=0.01):
+    """the start of the quietest 10 ms frame between t0 and t1 (s): where one word ends and the next begins"""
+    i0, i1 = max(0, int(t0 * SR)), min(len(a), int(t1 * SR))
+    n = int(fr * SR)
+    e = [np.sqrt(np.mean(a[i:i + n] ** 2)) for i in range(i0, max(i0 + 1, i1 - n), n // 2)]
+    return (i0 + int(np.argmin(e)) * (n // 2)) / SR
 
 
 def ar_parts(A):
-    """Cut the one-breath du'a into its 8 phrases just before the first word of the next phrase (the filler for the last), so
-    every phrase keeps its last vowel; word times from CTC, measured on wt_prepare's dua.wav (same tempo)."""
+    """Each phrase was read with the next word after it (so its own last vowel is not dropped at a pause); cut that word off
+    at the quietest point just before it. Word times from CTC, measured on wt_prepare's dua.wav (same tempo)."""
     ctc = json.load(open(CTC)); offs = json.load(open(CTC.parent / "dua_offsets.json"))
     cw = list(zip(ctc["words"], ctc["times"]))
-    nn = len(AR_WORDS["n5a"])
-    o = offs["n5a"][0]
-    name = [{"d": w, "t0": tt[0] - o, "t1": tt[1] - o} for w, tt in cw[:nn]]
-    o = offs["dua_full"][0]
-    rest = [(w, tt[0] - o, tt[1] - o) for w, tt in cw[nn:]]
-    a = A["dua_full"][0]
-    starts, k = [], 0
-    for d in DUA_IDS:
-        starts.append(k); k += len(L[d]["ar"].split(" "))
-    starts.append(k)  # the filler
-    out = {}
-    for j, d in enumerate(DUA_IDS):
-        c0 = 0.0 if j == 0 else rest[starts[j]][1] - 0.03
-        c1 = rest[starts[j + 1]][1] - 0.02
-        seg = fade(a[int(c0 * SR):int(c1 * SR)])
-        out[d] = (seg, [{"d": w, "t0": t0 - c0, "t1": t1 - c0} for w, t0, t1 in rest[starts[j]:starts[j + 1]]])
+    k, out, name = 0, {}, None
+    for n in ["n5a"] + DUA_IDS:
+        m = len(AR_WORDS[n]); o = offs[n][0]
+        ws = [(w, tt[0] - o, tt[1] - o) for w, tt in cw[k:k + m]]; k += m
+        if n == "n5a":
+            name = [{"d": w, "t0": t0, "t1": t1} for w, t0, t1 in ws]
+            continue
+        a = A[n][0]
+        nx0 = ws[-1][1]                      # where CTC hears the extra word
+        # search only just before the extra word: a stop inside the last word ("an|ta", "mastaṭaʿ|tu") is quieter still, and
+        # cutting there drops the last syllable
+        c1 = quietest(a, nx0 - 0.12, nx0 + 0.03)
+        out[n] = (fade(a[:int(c1 * SR)]), [{"d": w, "t0": t0, "t1": min(t1, c1)} for w, t0, t1 in ws[:-1]])
     return name, out
 
 

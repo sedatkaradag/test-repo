@@ -414,5 +414,10 @@ kaynaktan programla 8 parçaya böler ve parçaların birleşiminin kaynağı bi
   okut, sonuna fazladan bir kelime ekle, cümlelere kelime başlarından böl, fazlalığı at**; TTS girdisinde harekeleri standart
   yazıma taşı (`لاَ`→`لَا`, `إِلاَّ`→`إِلَّا`, `عَلَىَّ`→`عَلَيَّ`), ekranda kaynak aynen kalır. Kapanışta "Follow The Halal Algorithm"
   yalnızca sesli; Follow düğmesi o sırada hafifçe parlayıp eski haline döner.
+- v3 (sahibi: cümle sonlarında sonraki kelimenin sesi, "faağfirli", cümle içinde durmalar): tek nefes SILMA'da bozuldu, çünkü
+  SILMA uzun metni parçalara bölüp aralarında duruyor. **Her cümleyi ayrı, sonuna bir sonraki cümlenin ilk kelimesini ekleyerek
+  okut; o kelimeyi CTC'nin onu duyduğu andan önceki 0,12 sn içindeki en sessiz noktadan kes** (daha erken arama "an|ta"daki
+  t kapanışına düşüp son heceyi siliyor). Sessiz bağlayıcı elif ٱ ile işaretlendi (فَٱغْفِرْ). Edge Hamed "ebûk" okudu, elendi.
+  "There is a" ve kapanış için duygu 0.5 (0.7 fazla dramatik); seçenek dosyaları sahibine gönderildi.
 - Arapça için başka ses: Microsoft Edge'in ücretsiz çevrimiçi Arapça sesleri (`edge_voice`, tts-work'te), Chatterbox VC ile bizim
   sesin tınısına çevrilebiliyor. Resmî bir API değil; sahibi seçmeden yayında kullanma.
