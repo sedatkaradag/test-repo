@@ -57,6 +57,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 - 20 Kas, kâri yok (TTS anlatım): A to Z Islamic Quiz Part 2 (diğer 12 harf, 12 soru; peygamberler, sahabe, Kur'an; ayet yok) — paylaşıldı.
 - 30 Kas, kâri yok (TTS anlatım, 3D kesit): Zemzem kuyusu neden kurumuyor (ayet/hadis yok) — paylaşıldı.
 - 1 Ara, Yasser Al-Dosari (tilavet) + TTS anlatım (3D tur): Aal-i-Imraan 3:96 · Sahih al-Bukhari 505 (Kâbe'nin içi) — paylaşıldı.
+- 5 Ara, kâri yok (Chatterbox TTS anlatım + SILMA Arapça isimler): A to Z Islamic Quiz yeni tur Part 1 (13 harf, 13 soru; peygamberler, sahabe, Kur'an; ayet yok) — paylaşıldı.
 
 **Ayet Reels · kelime kelime**
 - 16 Kas, Alafasy: Az-Zukhruf 43:68-70 (eşlerinizle birlikte cennete) — paylaşıldı.
@@ -109,6 +110,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 | 2026-12-03 16:58 | Guess the Surah (93,3 sn) | 6:162, 109:2-3, 21:35, 35:15 · Alafasy | Can you name all 4 Surahs? The last one is hard. | — | — | — | — | — | — | — | — |
 | 2026-12-04 (elle, deneme Reels) | Hikâye + müzik · Chatterbox TTS + tilavet + meal (53,9 sn) | 78:8 (+ altyazıda 9:51) · Alafasy | Sometimes they both ask the same question: "Why is it taking so long?" | — | — | — | — | — | — | — | — |
 | 2026-12-05 13:07 | Hikâye + müzik · Chatterbox TTS anlatım + SILMA Arapça dua (83,2 sn) | Buhârî 6306 (Seyyidü'l-İstiğfâr) | There is a du'a: say it with certainty, die that day, and you are from the people of Paradise. | — | — | — | — | — | — | — | — |
+| 2026-12-05 16:50 | Animasyon · Chatterbox TTS anlatım + SILMA Arapça isimler · müzik (115,2 sn) | A to Z Islamic Quiz yeni tur Part 1 (13 harf) · ayet yok | A to Z Islamic Quiz, Part 1: a brand-new round. How many can you get? | — | — | — | — | — | — | — | — |
 
 İlk iki quiz için uygulama içi ek istatistikler (tutma eğrisi, kaynak, takip) `notes/strategy.md` →
 "Elle yapılan testler" bölümünde.
@@ -521,4 +523,15 @@ Hadith: Sahih al-Bukhari 6306
 Follow @thehalalalgorithm for more.
 
 #islam #hadith #sunnah #dua #istighfar #jannah #islamicreminder #muslim
+```
+
+**A to Z Islamic Quiz (yeni tur) Part 1, 5 Aralık** (sahibinin panelde onayladığı caption; 16:50 UTC'de paylaşıldı)
+```
+A to Z Islamic Quiz, Part 1: a brand-new round. How many can you get?
+
+13 letters, 13 questions about the prophets, the Companions and the Qur'an, from easy to hard. Pause if you need more time, and be honest with your score.
+
+Comment your score out of 13. Part 2 with the other 12 letters is coming next, follow so you don't miss it.
+
+#islam #muslim #islamicquiz #quran #deen #islamicreminder #muslimquiz #learnislam
 ```
