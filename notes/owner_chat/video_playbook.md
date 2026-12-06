@@ -338,6 +338,37 @@ zikir 3 kez (sayaç 1/3, daireler dolar, yığın büyür). Sahibi: "aynısında
   "these would outweigh them and these words are:", araya 0.12 sn). Bir boşluk şikâyetinde önce SILMA'nın parça sınırına bak.
 - Kefedeki yığın: boncuklar sıra sıra (her sıra daha dar), en alt sıra kefenin içinde, kefe boncukların önüne çizilir.
 
+## KONTROL LİSTESİ: Arapça ses (önce bunu oku) — 7 Ara
+
+Ayrıntılar ve nedenleri aşağıda (Seyyidü'l-İstiğfar v1-v5, A to Z, Rabbana). Sırayla:
+
+**A. Dua/zikir/isim TTS ile Arapça okunacaksa (SILMA, tts-work):**
+1. Metin yalnızca find.py'den, programla kesilir; ekranda kaynak aynen kalır. Değişiklik yalnızca TTS girdisinde.
+2. TTS girdisinde yazımı düzelt: `لاَ`→`لَا`, `إِلاَّ`→`إِلَّا` (hareke elif'ten önce), `عَلَىَّ`→`عَلَيَّ`, `إِلَهَ`→`إِلَاهَ`, sessiz
+   bağlayıcı elif `ٱ` (`فَٱغْفِرْ`), şedde harekeden önce. Örnek: `samples/story_video/sayyid_istighfar_bukhari6306/build_script.py`.
+3. **Her cümleyi tek başına okut. Arkasına kelime ekleyip KESME** (son ünlü o kelimeye kayar, "v", "k", "sub" duyulur).
+   Tek nefes de okutma (SILMA uzun metni bölüp arada duruyor). Son kısa ünlüyü TTS girdisinde uzun yaz: أَنْتَا, عَبْدُكَا,
+   ٱسْتَطَعْتُو. Virgüllü cümleyi bütün okut, virgüle sessizlik ekle (kesme yok).
+4. Hız: SILMA 0.62 + make.py'de 0.92 tempo (dua okuması). İki tohum üret.
+5. Seçim: faster-whisper (asr-work, `lang ar`) ile kelime kelime karşılaştır + **enerji eğrisiyle sondaki fazla ses taraması**.
+   İsim tek başına bozulursa (Bilal → "Bilili") İngilizce okunuş yazımı dene ("Bilaal").
+6. İngilizce anlatım: Chatterbox echo. Kısa vurgulu cümle (kapak, "There is a dua.") tek başına, duygu 0.6 cfg 0.5 Kokoro
+   ref hızı 1.0 tohum 1. "dua" İngilizce seste düz "dua" ya da "du'aas" yaz; "Ay", "Nooh" gibi yazımlar ters tepebiliyor.
+
+**B. Kur'an tilavetinden parça kesilecekse (audio-fetch):**
+1. Kelime zamanı için quran-align'a güvenme (2:250'de 2,3 sn kaymış): **CTC** (asr-work, `words_<k>.json` = ayetin kelimeleri).
+2. Kâri önceki kelimeyi bağlıyorsa ("kâlû rabbenâ") kesim: CTC'nin kelimeyi duyduğu andan önceki 0,18 sn içindeki en sessiz
+   10 ms + 50 ms fade-in.
+3. Kâri tekrar ediyorsa (Afasy 18:10: "…rahmah" sonra "fekâlû rabbenâ…" baştan) CTC kelime listesine tekrarı ekle; tekrar
+   tespiti: CTC'de bir kelimeye 3 sn gibi anormal süre düşer. Parlatma kârinin okuduğu kelimeyi izler, başa dönüşte öncekiler soluklaşır.
+4. Kâri hızı: Afasy orta (9 Rabbena duası 124 sn), Husarî en yavaş (161 sn), Minşâvî bu kayıtta daha hızlı. Reels ≤ 180 sn.
+
+**C. Her video bitince:**
+1. Bitmiş videonun kendi sesini dök (Arapça ve İngilizce ayrı); whisper sessizlikte uydurabilir ("16.", "the the"), şüpheliyi tek başına tekrar dök.
+2. Kareleri gözle kontrol et.
+3. `python3 scripts/manual_post.py add --id … --video … --cover … --caption …` ile `manual/<id>/` repoya, sonra panel dokümanı.
+   Yeni versiyonda `--replace`.
+
 ## Format: hikâye + müzik (sinematik ses), An-Naba 78:8 "two stories" (4 Ara) — `samples/story_video/two_stories_78_8/`
 
 Sahibi v2'den sonra: "Videodaki her şey gerçekten iyi. Bu şekilde belki başka şeyler üretebiliriz ... sisteme ayrı olarak kaydet".
