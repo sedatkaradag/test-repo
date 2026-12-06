@@ -1,31 +1,23 @@
 {
  "lines": [
   {
-   "id": "cover",
-   "text": "Every Muslim must know these duas from the Qur'an."
+   "id": "cover2_a",
+   "text": "Learn them in two minutes."
   },
   {
-   "id": "cover_b",
-   "text": "Every Muslim must know these du'aas from the Qur'an."
+   "id": "cover2_b",
+   "text": "Learn them in just two minutes."
+  },
+  {
+   "id": "end_a",
+   "text": "Save this, and recite them every day. And follow The Halal Algorithm for more reminders."
+  },
+  {
+   "id": "end_b",
+   "text": "Save this and recite them every day. Follow The Halal Algorithm for more."
   }
  ],
  "configs": [
-  {
-   "name": "cb_echo_e7_s1",
-   "ref_voice": "am_echo",
-   "ref_speed": 0.88,
-   "exaggeration": 0.7,
-   "cfg": 0.35,
-   "seed": 1
-  },
-  {
-   "name": "cb_echo_e7_s2",
-   "ref_voice": "am_echo",
-   "ref_speed": 0.88,
-   "exaggeration": 0.7,
-   "cfg": 0.35,
-   "seed": 2
-  },
   {
    "name": "cb_echo_e6_c5_s1_r100",
    "ref_voice": "am_echo",
@@ -35,10 +27,26 @@
    "seed": 1
   },
   {
-   "name": "cb_echo_e8_c5_s2_r100",
+   "name": "cb_echo_e6_c5_s2_r100",
    "ref_voice": "am_echo",
    "ref_speed": 1.0,
-   "exaggeration": 0.8,
+   "exaggeration": 0.6,
+   "cfg": 0.5,
+   "seed": 2
+  },
+  {
+   "name": "cb_echo_e6_c5_s3_r100",
+   "ref_voice": "am_echo",
+   "ref_speed": 1.0,
+   "exaggeration": 0.6,
+   "cfg": 0.5,
+   "seed": 3
+  },
+  {
+   "name": "cb_echo_e5_c5_s2",
+   "ref_voice": "am_echo",
+   "ref_speed": 0.88,
+   "exaggeration": 0.5,
    "cfg": 0.5,
    "seed": 2
   }
