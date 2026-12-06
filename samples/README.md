@@ -95,7 +95,7 @@ Full list with dates, captions and results: `notes/owner_chat/content_log.md` (a
 - Finish the Ayah, Alafasy: 59:18, 2:156, 3:200, 2:32 (posted Dec 2) (options from 2:110, 2:173, 5:2, 2:245, 5:18, 23:79, 2:21, 2:52, 2:73, 2:127-129)
 - Trivia, Alafasy: 37:142, 21:69, 97:3 (Nov 7) | 20:20, 19:25, 50:38 (Nov 8)
 - Voice note: 17:32 (Alafasy, posted Nov 10); 49:6 (first draft, not posted)
-- A to Z Islamic Quiz, TTS: Part 1, 13 letters, no verses (posted Nov 19) | Part 2, 12 letters, no verses (posted Nov 20) | new round Part 1, 13 letters, no verses, Chatterbox + SILMA (posted Dec 5)
+- A to Z Islamic Quiz, TTS: Part 1, 13 letters, no verses (posted Nov 19) | Part 2, 12 letters, no verses (posted Nov 20) | new round Part 1, 13 letters, no verses, Chatterbox + SILMA (posted Dec 5) | new round Part 2, 12 letters, no verses, Chatterbox + SILMA (posted Dec 6)
 - Who said it?, Alafasy · Minshawi · Husary: 21:87, 12:18, 37:102 (Nov 25)
 - Story + music, two stories (trial Reel, posted by hand Dec 4): 78:8 (Alafasy), Chatterbox echo (Dec 4)
 - Story video, eyebrows (trial Reel, pending): Bukhari 4886, 59:7, 39:53 (Alafasy), SILMA TTS (Dec 3)
