@@ -8,11 +8,14 @@
   "seconds": 116.3,
   "video": "manual/2026-12-02-az-islamic-quiz-2-part2/video.mp4",
   "cover": "manual/2026-12-02-az-islamic-quiz-2-part2/cover.jpg",
-  "status": "pending",
+  "status": "queued",
   "created_at": "2026-12-02T12:09:49Z",
   "version": 2,
   "notes": [
     "v2: new voice (Chatterbox echo, as in the story videos) with our music bed and voice processing; Arabic-name answers read by SILMA from Arabic script; 'Letter A' and the names fixed; each line checked by transcription"
   ],
-  "updated_at": "2026-12-05T16:21:43Z"
+  "updated_at": "2026-12-05T16:21:43Z",
+  "slot": "2026-12-06_handmade-1846",
+  "approved_caption": "A to Z Islamic Quiz, Part 2: the other 12 letters of the new round.\n\n12 questions about the prophets, the Companions and the Qur'an, from easy to hard. Pause if you need more time, and be honest with your score.\n\nComment your score out of 12, and add your Part 1 score for the full A to Z. Missed Part 1? It's on our page.\n\n#islam #muslim #islamicquiz #quran #deen #islamicreminder #muslimquiz #learnislam",
+  "approved_at": "2026-12-06T18:44:55Z"
 }
