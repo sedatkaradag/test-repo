@@ -17,7 +17,7 @@
   "review": "approve r2: Arabic, English, reference, reel frame and caption checked",
   "flags": [],
   "integrity": "passed",
-  "status": "publishing",
+  "status": "published",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -118,5 +118,9 @@
     ],
     "timing": "verse by verse",
     "added_at": "2026-12-05T05:52:11+00:00"
-  }
+  },
+  "story_media_id": "18101718890399291",
+  "story_kind": "video",
+  "media_id": "17991976413107299",
+  "posted_at": "2026-12-06T15:35:44+00:00"
 }
