@@ -1,0 +1,163 @@
+{
+  "entry_id": "quran:28:12-13",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Qasas 28:12-13",
+  "slot": "2026-12-07_reel-eu",
+  "publish_at": "2026-12-07T18:03:13Z",
+  "local_slot": "2026-12-07 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-07_reel-eu.jpg",
+  "video": "queue/2026-12-07_reel-eu.mp4",
+  "cover": "queue/2026-12-07_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Allah returned a baby to his worried mother\n\nAllah kept every wet-nurse from baby Musa until He returned him to his mother, so that she would be comforted and not grieve, and know that Allah's promise is true. Hold on to His promise today.\n\nSurah Al-Qasas 28:12-13\n\nSend this to a mother who is waiting on Allah's promise.\n\n#prophetmusa #worriedmother #allahspromise #surahqasas\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "We had already forbidden for him all wet-nurses, then she said, “Shall I direct you to a household who will nurse him for you and take good care of him?” Then We returned him to his mother, so that she would be comforted and not grieve, and so that she would know that Allah’s promise is true. Yet most of them do not know (Surah Al-Qasas 28:12-13)",
+  "theme": "worried mother / Musa returned so she would not grieve",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked mark by mark on card and reel, caption ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:28:12-13",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Allah returned a baby to his worried mother",
+    "hook_lines": [
+      "Allah returned a baby to his",
+      "worried mother"
+    ],
+    "hook_size": 82,
+    "arabic_size": 56,
+    "verses": [
+      {
+        "ayah": "028012",
+        "lines": [
+          "وَحَرَّمۡنَا عَلَيۡهِ ٱلۡمَرَاضِعَ مِن قَبۡلُ فَقَالَتۡ هَلۡ أَدُلُّكُمۡ",
+          "عَلَىٰٓ أَهۡلِ بَيۡتٖ يَكۡفُلُونَهُۥ لَكُمۡ وَهُمۡ لَهُۥ نَٰصِحُونَ ١٢"
+        ],
+        "y": 639.6,
+        "meal": [
+          "We had already forbidden for him all wet-nurses, then she said,",
+          "“Shall I direct you to a household who will nurse him for you and",
+          "take good care of him?”"
+        ]
+      },
+      {
+        "ayah": "028013",
+        "lines": [
+          "فَرَدَدۡنَٰهُ إِلَىٰٓ أُمِّهِۦ كَيۡ تَقَرَّ عَيۡنُهَا وَلَا تَحۡزَنَ وَلِتَعۡلَمَ أَنَّ",
+          "وَعۡدَ ٱللَّهِ حَقّٞ وَلَٰكِنَّ أَكۡثَرَهُمۡ لَا يَعۡلَمُونَ ١٣"
+        ],
+        "y": 857.6,
+        "meal": [
+          "Then We returned him to his mother, so that she would be",
+          "comforted and not grieve, and so that she would know that Allah’s",
+          "promise is true. Yet most of them do not know."
+        ]
+      }
+    ],
+    "meal_size": 34,
+    "meal_y": 1105.6,
+    "full": "We had already forbidden for him all wet-nurses, then she said, “Shall I direct you to a household who will nurse him for you and take good care of him?” Then We returned him to his mother, so that she would be comforted and not grieve, and so that she would know that Allah’s promise is true. Yet most of them do not know.",
+    "full_lines": [
+      "We had already forbidden for him all wet-nurses, then she said,",
+      "“Shall I direct you to a household who will nurse him for you and",
+      "take good care of him?” Then We returned him to his mother, so",
+      "that she would be comforted and not grieve, and so that she would",
+      "know that Allah’s promise is true. Yet most of them do not know."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "ref": "Surah Al-Qasas 28:12-13",
+    "ref_y": 1359.6,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to a mother who is waiting on Allah's promise.",
+    "cta_lines": [
+      "Send this to a mother who is waiting on Allah's promise."
+    ],
+    "cta_size": 36,
+    "line_y": 1417.6,
+    "handle_y": 1480.6,
+    "handle_size": 27
+  },
+  "layout_hash": "82c62c15f7942315230ee082",
+  "created_at": "2026-12-06T05:46:53+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "028012",
+      "028013"
+    ],
+    "done": false
+  }
+}

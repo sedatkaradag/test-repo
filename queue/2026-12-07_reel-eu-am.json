@@ -1,0 +1,124 @@
+{
+  "entry_id": "quran:33:43",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Ahzaab 33:43",
+  "slot": "2026-12-07_reel-eu-am",
+  "publish_at": "2026-12-07T07:16:30Z",
+  "local_slot": "2026-12-07 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-07_reel-eu-am.jpg",
+  "video": "queue/2026-12-07_reel-eu-am.mp4",
+  "cover": "queue/2026-12-07_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Allah's mercy: even the angels pray for you\n\nAllah says it is He Who confers blessings upon you, and His angels pray for you, so that He may bring you out of the depths of darkness into the light. Start your Monday walking toward that light.\n\nSurah Al-Ahzaab 33:43\n\nSend this to someone who feels stuck in the dark lately.\n\n#allahsmercy #outofdarkness #mondayreminder #surahahzab\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "It is He Who confers blessings upon you, and His angels pray for you, so that He may bring you out of the depths of darkness into the light. And He is Most Merciful to the believers (Surah Al-Ahzaab 33:43)",
+  "theme": "Allah's mercy / He and His angels bring you out of darkness into light (Monday)",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked mark by mark on card and reel, caption ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:33:43",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Allah's mercy: even the angels pray for you",
+    "hook_lines": [
+      "Allah's mercy: even the",
+      "angels pray for you"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "033043",
+        "lines": [
+          "هُوَ ٱلَّذِي يُصَلِّي عَلَيۡكُمۡ وَمَلَٰٓئِكَتُهُۥ",
+          "لِيُخۡرِجَكُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۚ وَكَانَ",
+          "بِٱلۡمُؤۡمِنِينَ رَحِيمٗا ٤٣"
+        ],
+        "y": 594.4,
+        "meal": [
+          "It is He Who confers blessings upon you, and",
+          "His angels pray for you, so that He may bring",
+          "you out of the depths of darkness into the light.",
+          "And He is Most Merciful to the believers."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "It is He Who confers blessings upon you, and His angels pray for you, so that He may bring you out of the depths of darkness into the light. And He is Most Merciful to the believers.",
+    "full_lines": [
+      "It is He Who confers blessings upon you, and",
+      "His angels pray for you, so that He may bring",
+      "you out of the depths of darkness into the light.",
+      "And He is Most Merciful to the believers."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Ahzaab 33:43",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who feels stuck in the dark lately.",
+    "cta_lines": [
+      "Send this to someone who feels stuck in the",
+      "dark lately."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "1ad7f959f87779a0ce366492",
+  "created_at": "2026-12-06T05:45:29+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "033043"
+    ],
+    "done": false
+  }
+}

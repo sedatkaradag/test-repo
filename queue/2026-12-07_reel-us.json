@@ -1,0 +1,110 @@
+{
+  "entry_id": "quran:10:67",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Yunus 10:67",
+  "slot": "2026-12-07_reel-us",
+  "publish_at": "2026-12-08T01:32:40Z",
+  "local_slot": "2026-12-07 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-07_reel-us.jpg",
+  "video": "queue/2026-12-07_reel-us.mp4",
+  "cover": "queue/2026-12-07_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "Overthinking at night? Allah made it for rest\n\nAllah says He made the night for you to rest in and the day bright, and that there are signs in this for people who listen. Put the phone down, remember Him, and let the night be what it was made for.\n\nSurah Yunus 10:67\n\nWhat helps you switch off before sleep?\n\n#overthinking #sleepbetter #restfulnight #surahyunus\n\nRecitation: Mahmoud Khalil Al-Husary",
+  "alt_text": "It is He Who made the night for you to rest therein and the day bright. Indeed, there are signs in this for people who listen (Surah Yunus 10:67)",
+  "theme": "overthinking at night / the night made for rest",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked mark by mark on card and reel, caption ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:10:67",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Overthinking at night? Allah made it for rest",
+    "hook_lines": [
+      "Overthinking at night?",
+      "Allah made it for rest"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "010067",
+        "lines": [
+          "هُوَ ٱلَّذِي جَعَلَ لَكُمُ ٱلَّيۡلَ لِتَسۡكُنُواْ",
+          "فِيهِ وَٱلنَّهَارَ مُبۡصِرًاۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ",
+          "لِّقَوۡمٖ يَسۡمَعُونَ ٦٧"
+        ],
+        "y": 636.4,
+        "meal": [
+          "It is He Who made the night for you to rest",
+          "therein and the day bright. Indeed, there are signs",
+          "in this for people who listen."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1134.4,
+    "full": "It is He Who made the night for you to rest therein and the day bright. Indeed, there are signs in this for people who listen.",
+    "full_lines": [
+      "It is He Who made the night for you to rest",
+      "therein and the day bright. Indeed, there are signs",
+      "in this for people who listen."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Yunus 10:67",
+    "ref_y": 1347.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "What helps you switch off before sleep?",
+    "cta_lines": [
+      "What helps you switch off before sleep?"
+    ],
+    "cta_size": 48,
+    "line_y": 1405.4,
+    "handle_y": 1485.4,
+    "handle_size": 27
+  },
+  "layout_hash": "6b1d05c51167799f9a1ffa41",
+  "created_at": "2026-12-06T05:47:24+00:00",
+  "audio": {
+    "reciter": "Husary_128kbps",
+    "reciter_name": "Mahmoud Khalil Al-Husary",
+    "ayahs": [
+      "010067"
+    ],
+    "done": false
+  }
+}

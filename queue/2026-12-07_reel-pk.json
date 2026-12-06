@@ -1,0 +1,111 @@
+{
+  "entry_id": "quran:31:22",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Luqman 31:22",
+  "slot": "2026-12-07_reel-pk",
+  "publish_at": "2026-12-07T15:29:53Z",
+  "local_slot": "2026-12-07 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-07_reel-pk.jpg",
+  "video": "queue/2026-12-07_reel-pk.mp4",
+  "cover": "queue/2026-12-07_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "Trust in Allah: the firmest handhold there is\n\nAllah says whoever submits himself to Him and does good has certainly grasped the firmest handhold, and to Allah is the ultimate decision of all matters. Tonight, hand Him what you cannot control.\n\nSurah Luqman 31:22\n\nName one worry you will leave with Allah tonight.\n\n#trustinallah #tawakkul #holdon #surahluqman\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "Whoever submits himself to Allah and does good, he has certainly grasped the firmest handhold. To Allah is the ultimate decision of all matters (Surah Luqman 31:22)",
+  "theme": "trust in Allah / grasping the firmest handhold",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked mark by mark on card and reel, caption ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:31:22",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Trust in Allah: the firmest handhold there is",
+    "hook_lines": [
+      "Trust in Allah: the firmest",
+      "handhold there is"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "031022",
+        "lines": [
+          "وَمَن يُسۡلِمۡ وَجۡهَهُۥٓ إِلَى ٱللَّهِ وَهُوَ مُحۡسِنٞ",
+          "فَقَدِ ٱسۡتَمۡسَكَ بِٱلۡعُرۡوَةِ ٱلۡوُثۡقَىٰۗ وَإِلَى ٱللَّهِ",
+          "عَٰقِبَةُ ٱلۡأُمُورِ ٢٢"
+        ],
+        "y": 594.4,
+        "meal": [
+          "Whoever submits himself to Allah and does",
+          "good, he has certainly grasped the firmest",
+          "handhold. To Allah is the ultimate decision of all",
+          "matters."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "Whoever submits himself to Allah and does good, he has certainly grasped the firmest handhold. To Allah is the ultimate decision of all matters.",
+    "full_lines": [
+      "Whoever submits himself to Allah and does",
+      "good, he has certainly grasped the firmest",
+      "handhold. To Allah is the ultimate decision of all",
+      "matters."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Luqman 31:22",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Name one worry you will leave with Allah tonight.",
+    "cta_lines": [
+      "Name one worry you will leave with Allah",
+      "tonight."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "babdde256b124c3718b8f8d8",
+  "created_at": "2026-12-06T05:46:01+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "031022"
+    ],
+    "done": false
+  }
+}
