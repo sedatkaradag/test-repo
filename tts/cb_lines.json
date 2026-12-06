@@ -1,48 +1,12 @@
 {
  "lines": [
   {
-   "id": "L_A_v1",
-   "text": "Letter A."
+   "id": "cover",
+   "text": "Every Muslim must know these duas from the Qur'an."
   },
   {
-   "id": "L_A_v2",
-   "text": "Letter, A."
-  },
-  {
-   "id": "L_A_v3",
-   "text": "Letter Ey."
-  },
-  {
-   "id": "L_A_v4",
-   "text": "Letter Eh."
-  },
-  {
-   "id": "intro_1_v1",
-   "text": "A to Z Islamic quiz, part one! Let's see how many you can get. Ready? Let's begin."
-  },
-  {
-   "id": "intro_2_v1",
-   "text": "A to Z Islamic quiz, part two! Let's see how many you can get. Ready? Let's begin."
-  },
-  {
-   "id": "intro_1_v2",
-   "text": "Ey to Zee Islamic quiz, part one! Let's see how many you can get. Ready? Let's begin."
-  },
-  {
-   "id": "intro_2_v2",
-   "text": "Ey to Zee Islamic quiz, part two! Let's see how many you can get. Ready? Let's begin."
-  },
-  {
-   "id": "q_J_v1",
-   "text": "On which mountain did the ark of Nuh come to rest?"
-  },
-  {
-   "id": "q_J_v2",
-   "text": "On which mountain did the ark of Noo-h come to rest?"
-  },
-  {
-   "id": "q_J_v3",
-   "text": "On which mountain did the ark of Nooh, come to rest?"
+   "id": "cover_b",
+   "text": "Every Muslim must know these du'aas from the Qur'an."
   }
  ],
  "configs": [
@@ -63,12 +27,20 @@
    "seed": 2
   },
   {
-   "name": "cb_echo_e7_s3",
+   "name": "cb_echo_e6_c5_s1_r100",
    "ref_voice": "am_echo",
-   "ref_speed": 0.88,
-   "exaggeration": 0.7,
-   "cfg": 0.35,
-   "seed": 3
+   "ref_speed": 1.0,
+   "exaggeration": 0.6,
+   "cfg": 0.5,
+   "seed": 1
+  },
+  {
+   "name": "cb_echo_e8_c5_s2_r100",
+   "ref_voice": "am_echo",
+   "ref_speed": 1.0,
+   "exaggeration": 0.8,
+   "cfg": 0.5,
+   "seed": 2
   }
  ]
 }
