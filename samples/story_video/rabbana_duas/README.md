@@ -1,8 +1,8 @@
-# Top 9 Rabbana du'as from the Qur'an (trial Reel, 7 Dec 2026)
+# Top 9 Rabbana du'as from the Qur'an (7 Dec 2026; made as a trial Reel, the owner posts it as a normal Reel)
 
 After Instagram DgLGis3yO_7 (the same nine du'as; our own look). Owner: recitation instead of a voice, not a fast reciter,
 a cover "EVERY MUSLIM MUST KNOW THESE DU'AS FROM QUR'AN" read in the first 3 s with "TOP 9 RABBANA DU'AS" small under it
-(not read), no music, trial Reel.
+(not read), no music.
 
 ```
 # recitation + timings (audio-fetch), then
