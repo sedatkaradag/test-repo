@@ -17,7 +17,7 @@
   "review": "Independent reviewer approved: integrity ok, Arabic checked mark by mark on card and reel, caption ok",
   "flags": [],
   "integrity": "passed",
-  "status": "publishing",
+  "status": "failed",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -116,5 +116,6 @@
     ],
     "timing": "verse by verse",
     "added_at": "2026-12-06T05:51:53+00:00"
-  }
+  },
+  "error": "18119378723160369: {'message': 'Application request limit reached', 'type': 'OAuthException', 'is_transient': True, 'code': 4, 'error_subcode': 1349210, 'error_user_title': 'Rate Limit Exceeded', 'error_user_msg': 'You are hitting rate-limits on the node that you are attempting to fetch. Please wait and try again later.', 'fbtrace_id': 'AJy2J7uhi6Bv5KsmrhMuDGS'}"
 }
