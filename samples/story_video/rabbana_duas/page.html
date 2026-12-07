@@ -21,6 +21,11 @@ html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; backgro
 #cover2 .t { position: absolute; top: 760px; left: 80px; right: 80px; text-align: center; font: 700 132px/1.05 Oswald; color: #173d39; text-transform: uppercase; }
 #cover2 .t span { display: inline-block; }
 #cover2 .t span.g { color: #b8893a; }
+#ask .t { position: absolute; top: 660px; left: 80px; right: 80px; text-align: center; font: 700 118px/1.06 Oswald; color: #173d39; text-transform: uppercase; }
+#ask .t span { display: inline-block; }
+#ask .t span.g { color: #b8893a; }
+#ask .s { position: absolute; top: 1200px; left: 0; right: 0; text-align: center; font: 400 44px Marcellus; letter-spacing: 6px; color: #a87b30; }
+#ask svg { position: absolute; left: 0; top: 1300px; width: 1080px; height: 200px; }
 #end .f { position: absolute; top: 1440px; left: 0; right: 0; text-align: center; }
 #end .f span { display: inline-block; font: 400 34px Marcellus; letter-spacing: 5px; color: #173d39; border: 2.5px solid #b8893a; padding: 16px 44px; border-radius: 44px; }
 #dua .ar { position: absolute; top: 700px; left: 70px; right: 70px; height: 470px; display: flex; flex-wrap: wrap; align-content: center; justify-content: center;
@@ -44,6 +49,7 @@ html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; backgro
 <div id="cover" class="layer"><div class="t"></div><div class="s">TOP 9 RABBANA DU'AS</div></div>
 <div id="cover2" class="layer"><div class="t"></div></div>
 <div id="dua" class="layer"><div class="lab"></div><div class="ar"></div><div class="en"></div><div class="ref"></div><div class="ref2"></div></div>
+<div id="ask" class="layer"><div class="t"></div><div class="s">COMMENT ITS NUMBER</div><svg viewBox="0 0 1080 200"></svg></div>
 <div id="end" class="layer"><div class="t">Save this.</div><div class="s">Recite them every day.</div><div class="f"><span>+ FOLLOW</span></div>
   <div class="logo"><div class="box"><img src="file:///home/claude/test-repo/samples/logo_draw/frames_800/059.png" style="filter: brightness(.55) sepia(.5)"></div><div class="nm">THE HALAL ALGORITHM</div></div></div>
 <div id="handle">@thehalalalgorithm</div>
@@ -65,7 +71,7 @@ const N = D.duas.length;
 function arc(t) {
   const cx = 540, cy = 1250, R = 900;
   const cur = D.duas.findIndex((d, i) => t >= d.t0 - 0.3 && (i + 1 === N || t < D.duas[i + 1].t0 - 0.3));
-  const onCover = t < D.cover2.t1 - 0.3, onEnd = t >= D.end.t0 - 0.3;
+  const onCover = t < D.cover2.t1 - 0.3, onEnd = t >= D.ask.t0 - 0.3;
   // the arc turns so that the current bead sits at the top
   const step = 0.16, base = -Math.PI / 2;
   let k = onCover ? 4 : (onEnd ? 4 : cur);
@@ -129,9 +135,9 @@ window.render = (t) => {
   // du'as
   const i = D.duas.findIndex((d, j) => t >= d.t0 - 0.35 && (j + 1 === N || t < D.duas[j + 1].t0 - 0.35));
   const du = $("#dua");
-  if (i >= 0 && t < D.end.t0) {
+  if (i >= 0 && t < D.ask.t0) {
     const d = D.duas[i], nx = D.duas[i + 1];
-    du.style.opacity = Math.min(ramp(t, d.t0 - 0.35, 0.35), nx ? 1 - ramp(t, nx.t0 - 0.7, 0.35) : 1 - ramp(t, D.end.t0 - 0.35, 0.35));
+    du.style.opacity = Math.min(ramp(t, d.t0 - 0.35, 0.35), nx ? 1 - ramp(t, nx.t0 - 0.7, 0.35) : 1 - ramp(t, D.ask.t0 - 0.35, 0.35));
     const ar = $("#dua .ar");
     if (ar.dataset.k != i) { ar.dataset.k = i; ar.innerHTML = ""; d.ar.forEach((w) => { const s = document.createElement("span"); s.textContent = w.d; ar.appendChild(s); });
       $("#dua .lab").textContent = d.label; $("#dua .en").textContent = d.en; $("#dua .ref").textContent = d.ref; $("#dua .ref2").textContent = d.ref2 || ""; }
@@ -143,6 +149,16 @@ window.render = (t) => {
     lab.style.filter = sw > 0 && sw < 1 ? `drop-shadow(0 0 ${10 * Math.sin(Math.PI * sw)}px rgba(232,190,100,.7))` : "none";
     $("#dua .en").style.opacity = ramp(t, d.t0 - 0.1, 0.5);
   } else du.style.opacity = 0;
+  // the question: which one do you recite the most? the nine numbers light up one by one
+  const A = D.ask, ak = $("#ask"); ak.style.opacity = fadeIO(t, A.t0, A.t1, 0.35);
+  const at = $("#ask .t");
+  if (!at.dataset.n) { at.dataset.n = 1; A.words.forEach((w, j) => { const s = document.createElement("span"); s.textContent = w.d; if (w.g) s.className = "g"; at.appendChild(s); if (j < A.words.length - 1) at.appendChild(document.createTextNode(" ")); }); }
+  at.querySelectorAll("span").forEach((s, j) => { const k = ramp(t, A.words[j].t0 - 0.12, 0.2); s.style.opacity = k; s.style.transform = `translateY(${16 * (1 - k)}px)`; });
+  $("#ask .s").style.opacity = ramp(t, A.comment - 0.1, 0.4);
+  let row = ""; for (let j = 0; j < N; j++) { const k = ramp(t, A.comment + j * 0.13, 0.25), x = 100 + j * 110;
+    row += `<circle cx="${x}" cy="100" r="${38 + 4 * k}" fill="${k > .5 ? "#b8893a" : "#f7f3ea"}" stroke="#b8893a" stroke-width="3" opacity="${.35 + .65 * k}"/>
+            <text x="${x}" y="${116}" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="44" fill="${k > .5 ? "#fffdf6" : "#b8893a"}" opacity="${.35 + .65 * k}">${j + 1}</text>`; }
+  $("#ask svg").innerHTML = row;
   $("#end").style.opacity = endOn;
   // "follow …" is said: the button lights up, then settles
   const fg = ramp(t, D.end.follow - 0.1, 0.4) * (1 - ramp(t, D.end.follow1 + 0.4, 0.8)), fb = $("#end .f span");

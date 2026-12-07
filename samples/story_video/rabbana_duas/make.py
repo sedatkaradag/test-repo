@@ -24,6 +24,7 @@ AUD = Path(os.environ.get("AUD", "/tmp/rb_Alafasy_128kbps"))
 COVER = Path(os.environ.get("COVER", str(HERE / "tts" / "cover.flac")))
 COVER_WT = Path(os.environ.get("COVER_WT", str(HERE / "tts" / "cover_words.json")))
 COVER2 = Path(os.environ.get("COVER2", str(HERE / "tts" / "cover2.flac")))   # "Learn them in two minutes."
+ASK = Path(os.environ.get("ASK", str(HERE / "tts" / "ask.flac")))            # "Which one do you recite the most? Comment its number."
 END_TTS = Path(os.environ.get("END_TTS", str(HERE / "tts" / "end.flac")))     # "Save this, … follow The Halal Algorithm …"
 SR, FPS = 44100, 30
 ALIGN = json.load(open(AUD / "align.json"))
@@ -129,6 +130,15 @@ def main():
                      "ar": [{"d": w["d"], "t0": round(r0 + w["t0"], 3), "t1": round(r0 + max(w["t1"], w["t0"] + .2), 3),
                              **({"p": [[round(r0 + a, 3), round(r0 + max(b, a + .2), 3)] for a, b in w["p"]]} if "p" in w else {})} for w in d["ar"]]})
         t = r0 + d["voice_end"] + 1.15
+    ak = load(ASK); aa, ab = voiced(ak); aw = wt(ASK)
+    AT = t + 0.35 - aa
+    q_shown = "WHICH ONE DO YOU RECITE THE MOST?".split(" ")
+    qn = len(q_shown)
+    assert [re.sub(r"[^a-z]", "", w["w"].lower()) for w in aw[:qn]] == [re.sub(r"[^a-z]", "", w.lower()) for w in q_shown], [w["w"] for w in aw]
+    cm = [w for w in aw if re.sub(r"[^a-z]", "", w["w"].lower()) == "comment"][0]
+    ask = {"t0": t, "t1": AT + ab + 0.7, "comment": round(AT + cm["s"], 3),
+           "words": [{"d": d, "t0": round(AT + h["s"], 3), "g": d in ("RECITE", "MOST?")} for d, h in zip(q_shown, aw)]}
+    t = ask["t1"]
     ed = load(END_TTS); ea, eb = voiced(ed); ew = wt(END_TTS)
     ET = t + 0.45 - ea
     fw = [w for w in ew if re.sub(r"[^a-z]", "", w["w"].lower()) == "follow"][0]
@@ -138,7 +148,7 @@ def main():
     n = int(END * SR)
     voice = np.zeros(n, np.float32); recit = np.zeros(n, np.float32)
     i = int(T0 * SR); voice[i:i + len(cv)] += cv[:n - i]
-    for st0, a in ((C2T, c2), (ET, ed)):
+    for st0, a in ((C2T, c2), (AT, ak), (ET, ed)):
         i = int(st0 * SR); voice[i:i + len(a)] += a[:n - i]
     for r0, a in rec:
         i = int(r0 * SR); recit[i:i + len(a)] += a[:n - i]
@@ -149,9 +159,9 @@ def main():
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "/tmp/rb_voice.wav", "-i", "/tmp/rb_rec.wav", "-filter_complex",
                     f"[0]{VCHAIN},loudnorm=I=-15:LRA=4:TP=-1.5,aresample={SR}[v];[1]loudnorm=I=-15:LRA=9:TP=-1.5,aresample={SR}[r];"
                     "[v][r]amix=inputs=2:normalize=0,alimiter=limit=0.95", "-ar", str(SR), "-ac", "2", str(out / "audio.wav")], check=True)
-    data = {"cover": cover, "cover2": cover2, "duas": duas, "end": end}
+    data = {"cover": cover, "cover2": cover2, "duas": duas, "ask": ask, "end": end}
     (HERE / "page_run.html").write_text((HERE / "page.html").read_text().replace("__DATA__", json.dumps(data, ensure_ascii=False)))
-    json.dump({"cover": [0, round(cover["t1"], 2)], "cover2": [round(cover2["t0"], 2), round(cover2["t1"], 2)], **{f"dua{k + 1}": [d["t0"], round(d["ar"][-1]["t1"], 2)] for k, d in enumerate(duas)}, "end": [round(end["t0"], 2), round(END, 2)]},
+    json.dump({"cover": [0, round(cover["t1"], 2)], "cover2": [round(cover2["t0"], 2), round(cover2["t1"], 2)], **{f"dua{k + 1}": [d["t0"], round(d["ar"][-1]["t1"], 2)] for k, d in enumerate(duas)}, "ask": [round(ask["t0"], 2), round(ask["t1"], 2)], "end": [round(end["t0"], 2), round(END, 2)]},
               open(out / "timeline.json", "w"), indent=0)
     print("length", round(END, 1))
     from playwright.sync_api import sync_playwright

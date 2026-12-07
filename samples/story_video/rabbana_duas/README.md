@@ -22,3 +22,5 @@ python3 make.py /tmp/out          # ~3 min, 150 s
   `tts/ctc_alafasy.json` "reads" has the order as read with CTC times, and the lighting follows the reciter (faqālū is not
   shown); at the go-back the words lit so far fade a little and light again as they are read. A go-back shows as a word with
   an impossible CTC length (3.4 s for "rabbana").
+- v3 (owner): a screen before the end card, "Which one do you recite the most? Comment its number." read (`tts/ask.flac`,
+  same voice and seed as the covers), with the nine numbers lighting up one by one; the same line in the caption.
