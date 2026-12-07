@@ -62,6 +62,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 
 **Ayet Reels · kelime kelime**
 - 16 Kas, Alafasy: Az-Zukhruf 43:68-70 (eşlerinizle birlikte cennete) — paylaşıldı.
+- 7 Ara, Alafasy (tilavet) + kapak Chatterbox TTS, müziksiz (Top 9 Rabbana duası): Al-Baqara 2:127 · Ibrahim 14:41 · Ibrahim 14:40 · Al-Baqara 2:250 · Al-Baqara 2:201 (caption'da Sahih al-Bukhari 6389) · Al-Kahf 18:10 · Al-A'raaf 7:23 · Al-Furqaan 25:74 · Aal-i-Imraan 3:8 — paylaşıldı.
 
 **Animasyon · tilavet**
 - 20 Kas, Alafasy: Al-Qiyamah 75:26-40 (hayatın son anları ve sonrası, ayet ayet) — paylaşıldı.
@@ -113,6 +114,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 | 2026-12-05 13:07 | Hikâye + müzik · Chatterbox TTS anlatım + SILMA Arapça dua (83,2 sn) | Buhârî 6306 (Seyyidü'l-İstiğfâr) | There is a du'a: say it with certainty, die that day, and you are from the people of Paradise. | — | — | — | — | — | — | — | — |
 | 2026-12-05 16:50 | Animasyon · Chatterbox TTS anlatım + SILMA Arapça isimler · müzik (115,2 sn) | A to Z Islamic Quiz yeni tur Part 1 (13 harf) · ayet yok | A to Z Islamic Quiz, Part 1: a brand-new round. How many can you get? | — | — | — | — | — | — | — | — |
 | 2026-12-06 18:48 | Animasyon · Chatterbox TTS anlatım + SILMA Arapça isimler · müzik (116,3 sn) | A to Z Islamic Quiz yeni tur Part 2 (12 harf) · ayet yok | A to Z Islamic Quiz, Part 2: the other 12 letters of the new round. | — | — | — | — | — | — | — | — |
+| 2026-12-07 00:53 | Ayet videosu · tilavet + kapak Chatterbox TTS · müziksiz (161,4 sn) | Top 9 Rabbana duası: 2:127, 14:41, 14:40, 2:250, 2:201, 18:10, 7:23, 25:74, 3:8 (+ altyazıda Buhârî 6389) · Alafasy | Every Muslim must know these du'as from the Qur'an. Top 9 Rabbana du'as. | — | — | — | — | — | — | — | — |
 
 İlk iki quiz için uygulama içi ek istatistikler (tutma eğrisi, kaynak, takip) `notes/strategy.md` →
 "Elle yapılan testler" bölümünde.
@@ -547,4 +549,29 @@ A to Z Islamic Quiz, Part 2: the other 12 letters of the new round.
 Comment your score out of 12, and add your Part 1 score for the full A to Z. Missed Part 1? It's on our page.
 
 #islam #muslim #islamicquiz #quran #deen #islamicreminder #muslimquiz #learnislam
+```
+
+**Top 9 Rabbana duası, 7 Aralık** (sahibinin panelde onayladığı caption; 00:53 UTC'de paylaşıldı)
+```
+Every Muslim must know these du'as from the Qur'an. Top 9 Rabbana du'as.
+
+Learn one a day and keep them for life. Save this and send it to someone you love.
+
+1. Al-Baqara 2:127
+2. Ibrahim 14:41
+3. Ibrahim 14:40
+4. Al-Baqara 2:250
+5. Al-Baqara 2:201 (Sahih al-Bukhari 6389)
+6. Al-Kahf 18:10
+7. Al-A'raaf 7:23
+8. Al-Furqaan 25:74
+9. Aal-i-Imraan 3:8
+
+Recitation: Mishary Rashid Alafasy
+
+Which one do you recite the most? Comment its number.
+
+Follow @thehalalalgorithm for more.
+
+#quran #dua #rabbana #islam #muslim #islamicreminder #quranverses #alafasy
 ```
