@@ -17,7 +17,7 @@
   "review": "approve: integrity ok, no flags | Arabic checked word by word and mark by mark on card and Reel frame | English, reference, hook and closing match | caption faithful, no added claims",
   "flags": [],
   "integrity": "passed",
-  "status": "audio_pending",
+  "status": "ready",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -134,6 +134,15 @@
     "ayahs": [
       "002214"
     ],
-    "done": false
+    "done": true,
+    "failed": false,
+    "tried": [],
+    "seconds": 52.0,
+    "video_seconds": 55.2,
+    "verse_seconds": [
+      52.01
+    ],
+    "timing": "verse by verse",
+    "added_at": "2026-12-07T05:48:25+00:00"
   }
 }
