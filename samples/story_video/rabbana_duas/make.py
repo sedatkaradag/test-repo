@@ -23,10 +23,14 @@ import render as R  # noqa: E402  (the Mushaf text split into words, as on every
 AUD = Path(os.environ.get("AUD", "/tmp/rb_Alafasy_128kbps"))
 COVER = Path(os.environ.get("COVER", str(HERE / "tts" / "cover.flac")))
 COVER_WT = Path(os.environ.get("COVER_WT", str(HERE / "tts" / "cover_words.json")))
+COVER2 = Path(os.environ.get("COVER2", str(HERE / "tts" / "cover2.flac")))   # "Learn them in two minutes."
+END_TTS = Path(os.environ.get("END_TTS", str(HERE / "tts" / "end.flac")))     # "Save this, … follow The Halal Algorithm …"
 SR, FPS = 44100, 30
 ALIGN = json.load(open(AUD / "align.json"))
 # word times: CTC on the same recordings (quran-align put 2:250's "Rabbana" 2.3 s early, so "qālū" came in with it)
-CTC = json.load(open(HERE / "tts" / "ctc_alafasy.json"))["verses"]
+_C = json.load(open(HERE / "tts" / "ctc_alafasy.json"))
+CTC = _C["verses"]
+READS = _C.get("reads", {})   # verses the reciter does not read straight through: the word order as read, with CTC times
 JOIN = "⁣"   # stands for a space inside a word in the source (a mark after a space, e.g. وَ ٰ⁠لِدَیَّ)
 
 
@@ -54,6 +58,15 @@ def dua(entry):
     k0 = next(i for i, w in enumerate(words) if bare(w) in ("ربنا", "رب"))
     key = f"{s:03d}{a:03d}"
     st = [x[0] for x in CTC[v]]; en = [x[1] for x in CTC[v]]
+    passes, reset = None, None
+    if v in READS:   # e.g. 18:10: Alafasy reads up to rahmatan, then goes back to faqalu and reads on to the end
+        order, tm = READS[v]["order"], READS[v]["times"]
+        firsts = [j for j, k in enumerate(order) if k == order[order.index(k0)]]
+        st[k0], en[k0] = tm[firsts[0]]
+        passes = {}
+        for k, tt in zip(order, tm):
+            passes.setdefault(k, []).append(tt)
+        reset = tm[firsts[1]][0] if len(firsts) > 1 else None
     m = re.search(r"(Our|My) Lord", e["english"])
     meaning = e["english"][m.start():].strip().strip("“”\"'’ ")
     audio = load(AUD / "audio" / f"{key}.mp3")
@@ -68,9 +81,14 @@ def dua(entry):
     seg = audio[int(c0 * SR):int(c1 * SR)].copy()
     n = int(0.05 * SR); seg[:n] *= np.linspace(0, 1, n, dtype=np.float32)
     n = int(0.35 * SR); seg[-n:] *= np.linspace(1, 0, n, dtype=np.float32)
-    ar = [{"d": words[k].replace(JOIN, " "), "t0": st[k] - c0, "t1": en[k] - c0} for k in range(k0, len(words))]
+    ar = []
+    for k in range(k0, len(words)):
+        w = {"d": words[k].replace(JOIN, " "), "t0": st[k] - c0, "t1": en[k] - c0}
+        if passes:
+            w["p"] = [[a - c0, b - c0] for a, b in passes[k]]; w["t0"], w["t1"] = w["p"][0]
+        ar.append(w)
     return {"ar": ar, "en": meaning, "audio": seg, "voice_end": last - c0, "ref": f"QUR'AN {v}", "ref2": entry.get("extra_ref", "").upper(),
-            "label": entry["label"]}
+            "label": entry["label"], "reset": None if reset is None else reset - c0}
 
 
 def main():
@@ -88,6 +106,18 @@ def main():
     cv_end = (max(i for i in range(0, len(cv) - fr, fr) if 20 * np.log10(np.sqrt(np.mean(cv[i:i + fr] ** 2)) + 1e-9) - ref > -40) + fr) / SR
     t = max(3.2, T0 + cv_end + 0.7)
     cover = {"t0": 0, "t1": t, "words": cover_words, "sub0": T0 + cv_end - 0.4}
+    def voiced(a):
+        fr = int(0.01 * SR); ref = 20 * np.log10(np.abs(a).max() + 1e-9)
+        on = [i for i in range(0, len(a) - fr, fr) if 20 * np.log10(np.sqrt(np.mean(a[i:i + fr] ** 2)) + 1e-9) - ref > -40]
+        return on[0] / SR, (on[-1] + fr) / SR
+    def wt(p):
+        return json.load(open(p.with_name(p.stem + "_words.json")))
+    c2 = load(COVER2); c2a, c2b = voiced(c2); c2w = wt(COVER2)
+    C2T = t + 0.1 - c2a
+    shown2 = "LEARN THEM IN 2 MINUTES".split(" ")
+    assert len(c2w) == len(shown2), [w["w"] for w in c2w]
+    cover2 = {"t0": t, "t1": C2T + c2b + 0.55, "words": [{"d": d, "t0": round(C2T + h["s"], 3), "g": d in ("2", "MINUTES")} for d, h in zip(shown2, c2w)]}
+    t = cover2["t1"]
     rec = []
     duas = []
     t += 0.35
@@ -95,13 +125,21 @@ def main():
         r0 = t + 0.55
         rec.append((r0, d["audio"]))
         duas.append({"t0": round(t, 3), "label": d["label"], "en": d["en"], "ref": d["ref"], "ref2": d["ref2"],
-                     "ar": [{"d": w["d"], "t0": round(r0 + w["t0"], 3), "t1": round(r0 + max(w["t1"], w["t0"] + .2), 3)} for w in d["ar"]]})
+                     "reset": None if d["reset"] is None else round(r0 + d["reset"], 3),
+                     "ar": [{"d": w["d"], "t0": round(r0 + w["t0"], 3), "t1": round(r0 + max(w["t1"], w["t0"] + .2), 3),
+                             **({"p": [[round(r0 + a, 3), round(r0 + max(b, a + .2), 3)] for a, b in w["p"]]} if "p" in w else {})} for w in d["ar"]]})
         t = r0 + d["voice_end"] + 1.15
-    end = {"t0": t}
-    END = t + 3.0
+    ed = load(END_TTS); ea, eb = voiced(ed); ew = wt(END_TTS)
+    ET = t + 0.45 - ea
+    fw = [w for w in ew if re.sub(r"[^a-z]", "", w["w"].lower()) == "follow"][0]
+    rw = [w for w in ew if re.sub(r"[^a-z]", "", w["w"].lower()) == "recite"][0]
+    end = {"t0": t, "follow": round(ET + fw["s"], 3), "follow1": round(ET + ew[-1]["e"], 3), "recite": round(ET + rw["s"] - 0.1, 3)}
+    END = ET + eb + 1.6
     n = int(END * SR)
     voice = np.zeros(n, np.float32); recit = np.zeros(n, np.float32)
     i = int(T0 * SR); voice[i:i + len(cv)] += cv[:n - i]
+    for st0, a in ((C2T, c2), (ET, ed)):
+        i = int(st0 * SR); voice[i:i + len(a)] += a[:n - i]
     for r0, a in rec:
         i = int(r0 * SR); recit[i:i + len(a)] += a[:n - i]
     sf.write("/tmp/rb_voice.wav", voice, SR); sf.write("/tmp/rb_rec.wav", recit, SR)
@@ -111,9 +149,9 @@ def main():
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "/tmp/rb_voice.wav", "-i", "/tmp/rb_rec.wav", "-filter_complex",
                     f"[0]{VCHAIN},loudnorm=I=-15:LRA=4:TP=-1.5,aresample={SR}[v];[1]loudnorm=I=-15:LRA=9:TP=-1.5,aresample={SR}[r];"
                     "[v][r]amix=inputs=2:normalize=0,alimiter=limit=0.95", "-ar", str(SR), "-ac", "2", str(out / "audio.wav")], check=True)
-    data = {"cover": cover, "duas": duas, "end": end}
+    data = {"cover": cover, "cover2": cover2, "duas": duas, "end": end}
     (HERE / "page_run.html").write_text((HERE / "page.html").read_text().replace("__DATA__", json.dumps(data, ensure_ascii=False)))
-    json.dump({"cover": [0, round(cover["t1"], 2)], **{f"dua{k + 1}": [d["t0"], round(d["ar"][-1]["t1"], 2)] for k, d in enumerate(duas)}, "end": [round(end["t0"], 2), round(END, 2)]},
+    json.dump({"cover": [0, round(cover["t1"], 2)], "cover2": [round(cover2["t0"], 2), round(cover2["t1"], 2)], **{f"dua{k + 1}": [d["t0"], round(d["ar"][-1]["t1"], 2)] for k, d in enumerate(duas)}, "end": [round(end["t0"], 2), round(END, 2)]},
               open(out / "timeline.json", "w"), indent=0)
     print("length", round(END, 1))
     from playwright.sync_api import sync_playwright

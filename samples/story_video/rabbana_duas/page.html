@@ -16,6 +16,13 @@ html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; backgro
 #cover .t span.g { color: #b8893a; }
 #cover .s { position: absolute; top: 1330px; left: 0; right: 0; text-align: center; font: 400 44px Marcellus; letter-spacing: 6px; color: #b8893a; }
 #dua .lab { position: absolute; top: 590px; left: 90px; right: 90px; text-align: center; font: 400 36px/1.3 Marcellus, Amiri; letter-spacing: 3px; color: #a87b30; text-transform: uppercase; }
+#dua .lab.sweep { color: transparent; background-image: linear-gradient(100deg, #a87b30 0%, #a87b30 42%, #fff0b8 50%, #a87b30 58%, #a87b30 100%);
+                  background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; }
+#cover2 .t { position: absolute; top: 760px; left: 80px; right: 80px; text-align: center; font: 700 132px/1.05 Oswald; color: #173d39; text-transform: uppercase; }
+#cover2 .t span { display: inline-block; }
+#cover2 .t span.g { color: #b8893a; }
+#end .f { position: absolute; top: 1440px; left: 0; right: 0; text-align: center; }
+#end .f span { display: inline-block; font: 400 34px Marcellus; letter-spacing: 5px; color: #173d39; border: 2.5px solid #b8893a; padding: 16px 44px; border-radius: 44px; }
 #dua .ar { position: absolute; top: 700px; left: 70px; right: 70px; height: 470px; display: flex; flex-wrap: wrap; align-content: center; justify-content: center;
            direction: rtl; font: 400 86px/1.85 Hafs; color: #173d39; }
 #dua .ar span { padding: 0 9px; }
@@ -35,8 +42,9 @@ html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; backgro
 <svg id="pat" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
 <svg id="arc" class="layer" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
 <div id="cover" class="layer"><div class="t"></div><div class="s">TOP 9 RABBANA DU'AS</div></div>
+<div id="cover2" class="layer"><div class="t"></div></div>
 <div id="dua" class="layer"><div class="lab"></div><div class="ar"></div><div class="en"></div><div class="ref"></div><div class="ref2"></div></div>
-<div id="end" class="layer"><div class="t">Save this.</div><div class="s">Learn one du'a a day.</div>
+<div id="end" class="layer"><div class="t">Save this.</div><div class="s">Recite them every day.</div><div class="f"><span>+ FOLLOW</span></div>
   <div class="logo"><div class="box"><img src="file:///home/claude/test-repo/samples/logo_draw/frames_800/059.png" style="filter: brightness(.55) sepia(.5)"></div><div class="nm">THE HALAL ALGORITHM</div></div></div>
 <div id="handle">@thehalalalgorithm</div>
 <script>
@@ -57,7 +65,7 @@ const N = D.duas.length;
 function arc(t) {
   const cx = 540, cy = 1250, R = 900;
   const cur = D.duas.findIndex((d, i) => t >= d.t0 - 0.3 && (i + 1 === N || t < D.duas[i + 1].t0 - 0.3));
-  const onCover = t < D.duas[0].t0 - 0.3, onEnd = t >= D.end.t0 - 0.3;
+  const onCover = t < D.cover2.t1 - 0.3, onEnd = t >= D.end.t0 - 0.3;
   // the arc turns so that the current bead sits at the top
   const step = 0.16, base = -Math.PI / 2;
   let k = onCover ? 4 : (onEnd ? 4 : cur);
@@ -82,8 +90,20 @@ function arc(t) {
   $("#arc").style.transition = "none";
 }
 
-function glow(el, t, w) {   // our word-glow standard: dim until said, gold while said, then full
-  const k1 = ramp(t, w.t0 - 0.12, 0.3), k2 = ramp(t, w.t0 - 0.12, 0.3) * (1 - ramp(t, w.t1 - 0.05, 0.6));
+function glow(el, t, w, reset) {   // our word-glow standard: dim until said, gold while said, then full
+  // a word may be read more than once (the reciter goes back): it follows the reading; after a go-back the words lit
+  // before it fade a little until they are read again
+  const ps = w.p || [[w.t0, w.t1]];
+  let p = null;
+  for (const q of ps) if (t >= q[0] - 0.12) p = q;
+  let k1, k2;
+  if (reset != null && t >= reset - 0.25) {
+    const fresh = p && p[0] >= reset - 0.25;
+    const fade = ramp(t, reset - 0.25, 0.35);
+    if (fresh) { k1 = ramp(t, p[0] - 0.12, 0.3); k2 = k1 * (1 - ramp(t, p[1] - 0.05, 0.6)); k1 = Math.max(k1, 0.45); }
+    else { const was = ps[0][0] < reset - 0.25 && t >= ps[0][0]; k1 = was ? 1 - 0.55 * fade : 0; k2 = 0; }
+  } else if (p) { k1 = ramp(t, p[0] - 0.12, 0.3); k2 = k1 * (1 - ramp(t, p[1] - 0.05, 0.6)); }
+  else { k1 = 0; k2 = 0; }
   const c0 = [23, 61, 57], c1 = [184, 137, 58];
   el.style.color = `rgba(${c0.map((v, j) => Math.round(v + (c1[j] - v) * k2)).join(",")},${0.28 + 0.72 * k1})`;
   el.style.textShadow = k2 > .02 ? `0 0 ${22 * k2}px rgba(214,170,80,${.55 * k2})` : "none";
@@ -91,9 +111,9 @@ function glow(el, t, w) {   // our word-glow standard: dim until said, gold whil
 
 window.render = (t) => {
   // the arc sits higher during the du'as
-  const coverOn = 1 - ramp(t, D.cover.t1 - 0.35, 0.35), endOn = ramp(t, D.end.t0 - 0.3, 0.4);
+  const coverOn = 1 - ramp(t, D.cover.t1 - 0.3, 0.3), endOn = ramp(t, D.end.t0 - 0.3, 0.4);
   arc(t);
-  const sh = ramp(t, D.cover.t1 - 0.4, 0.6);
+  const sh = ramp(t, D.cover2.t1 - 0.4, 0.6);
   $("#arc").style.transform = `translateY(${70 * sh}px)`;
   // cover
   $("#cover").style.opacity = coverOn;
@@ -101,6 +121,11 @@ window.render = (t) => {
   if (!ct.dataset.n) { ct.dataset.n = 1; D.cover.words.forEach((w, i) => { const s = document.createElement("span"); s.textContent = w.d; if (w.g) s.className = "g"; ct.appendChild(s); if (i < D.cover.words.length - 1) ct.appendChild(document.createTextNode(" ")); }); }
   ct.querySelectorAll("span").forEach((s, i) => { const k = ramp(t, D.cover.words[i].t0 - 0.12, 0.2); s.style.opacity = k; s.style.transform = `translateY(${16 * (1 - k)}px) scale(${0.96 + 0.04 * k})`; });
   $("#cover .s").style.opacity = ramp(t, D.cover.sub0, 0.5);
+  // second cover
+  const c2 = $("#cover2"); c2.style.opacity = fadeIO(t, D.cover2.t0, D.cover2.t1, 0.3);
+  const c2t = $("#cover2 .t");
+  if (!c2t.dataset.n) { c2t.dataset.n = 1; D.cover2.words.forEach((w, i) => { const s = document.createElement("span"); s.textContent = w.d; if (w.g) s.className = "g"; c2t.appendChild(s); if (i < D.cover2.words.length - 1) c2t.appendChild(document.createTextNode(" ")); }); }
+  c2t.querySelectorAll("span").forEach((s, i) => { const k = ramp(t, D.cover2.words[i].t0 - 0.12, 0.2); s.style.opacity = k; s.style.transform = `translateY(${16 * (1 - k)}px) scale(${0.96 + 0.04 * k})`; });
   // du'as
   const i = D.duas.findIndex((d, j) => t >= d.t0 - 0.35 && (j + 1 === N || t < D.duas[j + 1].t0 - 0.35));
   const du = $("#dua");
@@ -110,10 +135,19 @@ window.render = (t) => {
     const ar = $("#dua .ar");
     if (ar.dataset.k != i) { ar.dataset.k = i; ar.innerHTML = ""; d.ar.forEach((w) => { const s = document.createElement("span"); s.textContent = w.d; ar.appendChild(s); });
       $("#dua .lab").textContent = d.label; $("#dua .en").textContent = d.en; $("#dua .ref").textContent = d.ref; $("#dua .ref2").textContent = d.ref2 || ""; }
-    ar.querySelectorAll("span").forEach((s, j) => glow(s, t, d.ar[j]));
+    ar.querySelectorAll("span").forEach((s, j) => glow(s, t, d.ar[j], d.reset));
+    // the small line on top: one quick pass of light when it appears
+    const lab = $("#dua .lab"), sw = clamp((t - d.t0 - 0.15) / 1.1, 0, 1);
+    lab.classList.toggle("sweep", sw > 0 && sw < 1);
+    lab.style.backgroundPosition = `${100 - 100 * sw}% 0`;
+    lab.style.filter = sw > 0 && sw < 1 ? `drop-shadow(0 0 ${10 * Math.sin(Math.PI * sw)}px rgba(232,190,100,.7))` : "none";
     $("#dua .en").style.opacity = ramp(t, d.t0 - 0.1, 0.5);
   } else du.style.opacity = 0;
   $("#end").style.opacity = endOn;
+  // "follow …" is said: the button lights up, then settles
+  const fg = ramp(t, D.end.follow - 0.1, 0.4) * (1 - ramp(t, D.end.follow1 + 0.4, 0.8)), fb = $("#end .f span");
+  fb.style.boxShadow = `0 0 ${34 * fg}px rgba(214,170,80,${.7 * fg})`; fb.style.background = `rgba(232,190,100,${.22 * fg})`; fb.style.transform = `scale(${1 + .06 * fg})`;
+  $("#end .t").style.opacity = ramp(t, D.end.t0, 0.4); $("#end .s").style.opacity = ramp(t, D.end.recite, 0.4);
 };
 window.ready = document.fonts.ready.then(() => true);
 </script>

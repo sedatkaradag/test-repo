@@ -16,3 +16,9 @@ python3 make.py /tmp/out          # ~3 min, 150 s
   0.18 s before CTC hears it, with a 50 ms fade in. Checked: faster-whisper on the finished video hears every du'a from
   "Rabbana", with nothing of the word before.
 - Cover voice: Chatterbox (am_echo, emotion 0.6, cfg 0.5, Kokoro reference at speed 1.0, seed 1), "du'aas" spelled for the TTS.
+- v2 (owner): a second cover "LEARN THEM IN 2 MINUTES" (read), each small line on top gets one quick pass of light, the end
+  card is read: "Save this, and recite them every day, and follow The Halal Algorithm for more reminders." (the Follow button
+  lights up while it is said). In 18:10 Alafasy reads up to "raḥmatan", then goes back to "faqālū" and reads to the end:
+  `tts/ctc_alafasy.json` "reads" has the order as read with CTC times, and the lighting follows the reciter (faqālū is not
+  shown); at the go-back the words lit so far fade a little and light again as they are read. A go-back shows as a word with
+  an impossible CTC length (3.4 s for "rabbana").
