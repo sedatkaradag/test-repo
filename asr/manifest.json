@@ -1,1 +1,125 @@
-{"0":{"what":"cb_onyx_e7"},"1":{"what":"cb_echo_e7"},"2":{"what":"cb_default_e6"},"3":{"what":"cb_fenrir_e7"}}
+{
+ "0": [
+  {
+   "file": "/tmp/tc/c0/cb_echo_e6_c5_s1_r100/hook.wav",
+   "start": 0,
+   "dur": 4.28
+  },
+  {
+   "file": "/tmp/tc/c0/cb_echo_e6_c5_s1_r100/said.wav",
+   "start": 5.78,
+   "dur": 2.4
+  },
+  {
+   "file": "/tmp/tc/c0/cb_echo_e6_c5_s1_r100/h1.wav",
+   "start": 9.68,
+   "dur": 1.28
+  },
+  {
+   "file": "/tmp/tc/c0/cb_echo_e6_c5_s1_r100/h2.wav",
+   "start": 12.46,
+   "dur": 7.0
+  },
+  {
+   "file": "/tmp/tc/c0/cb_echo_e6_c5_s1_r100/follow.wav",
+   "start": 20.96,
+   "dur": 3.56
+  }
+ ],
+ "1": [
+  {
+   "file": "/tmp/tc/c1/cb_echo_e6_c5_s2_r100/hook.wav",
+   "start": 0,
+   "dur": 3.84
+  },
+  {
+   "file": "/tmp/tc/c1/cb_echo_e6_c5_s2_r100/said.wav",
+   "start": 5.34,
+   "dur": 2.76
+  },
+  {
+   "file": "/tmp/tc/c1/cb_echo_e6_c5_s2_r100/h1.wav",
+   "start": 9.6,
+   "dur": 1.16
+  },
+  {
+   "file": "/tmp/tc/c1/cb_echo_e6_c5_s2_r100/h2.wav",
+   "start": 12.26,
+   "dur": 5.6
+  },
+  {
+   "file": "/tmp/tc/c1/cb_echo_e6_c5_s2_r100/follow.wav",
+   "start": 19.36,
+   "dur": 3.16
+  }
+ ],
+ "2": [
+  {
+   "file": "/tmp/tc/c2/cb_echo_e6_c5_s3_r100/hook.wav",
+   "start": 0,
+   "dur": 3.88
+  },
+  {
+   "file": "/tmp/tc/c2/cb_echo_e6_c5_s3_r100/said.wav",
+   "start": 5.38,
+   "dur": 2.52
+  },
+  {
+   "file": "/tmp/tc/c2/cb_echo_e6_c5_s3_r100/h1.wav",
+   "start": 9.4,
+   "dur": 1.16
+  },
+  {
+   "file": "/tmp/tc/c2/cb_echo_e6_c5_s3_r100/h2.wav",
+   "start": 12.06,
+   "dur": 6.64
+  },
+  {
+   "file": "/tmp/tc/c2/cb_echo_e6_c5_s3_r100/follow.wav",
+   "start": 20.2,
+   "dur": 3.84
+  },
+  {
+   "file": "/tmp/tc/c3/cb_echo_e7_s2/hook.wav",
+   "start": 25.54,
+   "dur": 4.48
+  },
+  {
+   "file": "/tmp/tc/c3/cb_echo_e7_s2/said.wav",
+   "start": 31.52,
+   "dur": 3.96
+  },
+  {
+   "file": "/tmp/tc/c3/cb_echo_e7_s2/h1.wav",
+   "start": 36.98,
+   "dur": 1.12
+  },
+  {
+   "file": "/tmp/tc/c3/cb_echo_e7_s2/h2.wav",
+   "start": 39.6,
+   "dur": 7.08
+  },
+  {
+   "file": "/tmp/tc/c3/cb_echo_e7_s2/follow.wav",
+   "start": 48.18,
+   "dur": 3.68
+  }
+ ],
+ "3": [
+  {
+   "file": "/tmp/tc/s0/dhikr_s1.wav",
+   "start": 0,
+   "dur": 2.227042
+  },
+  {
+   "file": "/tmp/tc/s1/dhikr_s2.wav",
+   "start": 3.727,
+   "dur": 2.359083
+  },
+  {
+   "file": "/tmp/tc/s2/dhikr_s3.wav",
+   "start": 7.586,
+   "dur": 2.167833
+  }
+ ]
+}
