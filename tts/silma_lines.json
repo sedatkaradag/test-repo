@@ -1,110 +1,20 @@
 [
  {
-  "id": "a_B_v1_s1",
-  "text": "بِلَالٌ, may Allah be pleased with him.",
-  "speed": 0.8,
+  "id": "dhikr_s1",
+  "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+  "speed": 0.72,
   "seed": 1
  },
  {
-  "id": "a_B_v1_s2",
-  "text": "بِلَالٌ, may Allah be pleased with him.",
-  "speed": 0.8,
+  "id": "dhikr_s2",
+  "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+  "speed": 0.72,
   "seed": 2
  },
  {
-  "id": "a_B_v2_s1",
-  "text": "Bilaal, may Allah be pleased with him.",
+  "id": "dhikr_s3",
+  "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
   "speed": 0.8,
-  "seed": 1
- },
- {
-  "id": "a_B_v2_s2",
-  "text": "Bilaal, may Allah be pleased with him.",
-  "speed": 0.8,
-  "seed": 2
- },
- {
-  "id": "a_B_v3_s1",
-  "text": "بلال, may Allah be pleased with him.",
-  "speed": 0.8,
-  "seed": 1
- },
- {
-  "id": "a_B_v3_s2",
-  "text": "بلال, may Allah be pleased with him.",
-  "speed": 0.8,
-  "seed": 2
- },
- {
-  "id": "a_Y_v1_s1",
-  "text": "يُونُسُ, peace be upon him.",
-  "speed": 0.8,
-  "seed": 1
- },
- {
-  "id": "a_Y_v1_s2",
-  "text": "يُونُسُ, peace be upon him.",
-  "speed": 0.8,
-  "seed": 2
- },
- {
-  "id": "a_Y_v2_s1",
-  "text": "Yoonus, peace be upon him.",
-  "speed": 0.8,
-  "seed": 1
- },
- {
-  "id": "a_Y_v2_s2",
-  "text": "Yoonus, peace be upon him.",
-  "speed": 0.8,
-  "seed": 2
- },
- {
-  "id": "a_Y_v3_s1",
-  "text": "يونس, peace be upon him.",
-  "speed": 0.8,
-  "seed": 1
- },
- {
-  "id": "a_Y_v3_s2",
-  "text": "يونس, peace be upon him.",
-  "speed": 0.8,
-  "seed": 2
- },
- {
-  "id": "a_U_v1_s1",
-  "text": "Mount أُحُدٍ.",
-  "speed": 0.8,
-  "seed": 1
- },
- {
-  "id": "a_U_v1_s2",
-  "text": "Mount أُحُدٍ.",
-  "speed": 0.8,
-  "seed": 2
- },
- {
-  "id": "a_U_v2_s1",
-  "text": "Mount Uhud.",
-  "speed": 0.8,
-  "seed": 1
- },
- {
-  "id": "a_U_v2_s2",
-  "text": "Mount Uhud.",
-  "speed": 0.8,
-  "seed": 2
- },
- {
-  "id": "a_U_v3_s1",
-  "text": "جَبَلُ أُحُد.",
-  "speed": 0.8,
-  "seed": 1
- },
- {
-  "id": "a_U_v3_s2",
-  "text": "جَبَلُ أُحُد.",
-  "speed": 0.8,
-  "seed": 2
+  "seed": 3
  }
 ]

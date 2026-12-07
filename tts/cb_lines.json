@@ -1,12 +1,24 @@
 {
  "lines": [
   {
-   "id": "ask_a",
-   "text": "Which one do you recite the most? Comment its number."
+   "id": "hook",
+   "text": "Say it once with each jump. Watch what one hundred can do."
   },
   {
-   "id": "ask_b",
-   "text": "Which one do you recite the most? Comment its number below."
+   "id": "said",
+   "text": "The Prophet, peace be upon him, said:"
+  },
+  {
+   "id": "h1",
+   "text": "Whoever says,"
+  },
+  {
+   "id": "h2",
+   "text": "one hundred times a day, will be forgiven all his sins even if they were as much as the foam of the sea."
+  },
+  {
+   "id": "follow",
+   "text": "And follow The Halal Algorithm for more reminders."
   }
  ],
  "configs": [
@@ -35,11 +47,11 @@
    "seed": 3
   },
   {
-   "name": "cb_echo_e5_c5_s2",
+   "name": "cb_echo_e7_s2",
    "ref_voice": "am_echo",
    "ref_speed": 0.88,
-   "exaggeration": 0.5,
-   "cfg": 0.5,
+   "exaggeration": 0.7,
+   "cfg": 0.35,
    "seed": 2
   }
  ]
