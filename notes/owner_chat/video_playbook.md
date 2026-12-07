@@ -476,3 +476,12 @@ Sahibi: "A" kısa, Arapça isimler yanlış (Musa, al-Fatihah, Safa, Hajar, Isma
 - Seçim: her satır iki tohumla okutuldu, faster-whisper ile kontrol, ayrıca **enerji eğrisiyle sondaki fazla ses taraması**
   (L_R'nin bir tohumu "Letter R. R." diyordu; satır sınırlı döküm bunu kaçırdı). "Letter X" içindeki uzun boşluklar 80 ms'ye.
 - Ses: vokal zinciri + -14,5 LUFS, `sayyid_istighfar_bukhari6306/music.py` ile her soruda akor değişen ambient yatak, tik ve damga.
+
+## Tesbih tırmanışı (7 Ara, trial) — samples/story_video/tasbih_climb
+- Sahibin örneği: 100 zıplamalı SubhanAllah tırmanışı. Bizde Buhari 6405 zikri, 100'de ada + hadis karaoke, müzik yok, efektler sentez.
+- Canvas sahnesi: kamera figüre kilitlenirse zıplama görünmüyor, gecikmeli kamera kullan; figüre kontur ver (beyaz bulutta kayboluyor);
+  arka bulutları soluk/küçük yap ki platformla karışmasın; logo üstte.
+- Whisper bir cümleyi iki klibe bölebilir ("100" önceki klibin sonuna düştü): kelime sayısını satır metninden al, sınırda kalan kelimeyi elle ata.
+- Whisper tekrar eden Arapça klipleri tek okuyor; ilk klip doğrulandıysa diğerlerine enerji eğrisiyle bak.
+- Panel videosu 32 MiB'den büyükse crf 24 ile yeniden kodla (repodaki de aynı dosya olsun).
+- GitHub Actions kesintisinde push'lar run başlatmaz ve sonradan da başlamaz: kesinti bitince yeni bir commit push et.

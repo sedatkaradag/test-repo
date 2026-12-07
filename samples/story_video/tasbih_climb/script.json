@@ -1,0 +1,47 @@
+{
+ "source": "Sahih al-Bukhari 6405",
+ "dhikr_ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+ "dhikr_tr": "Subhan Allah wa bihamdihi",
+ "dhikr_en": "Glory is to Allah, and with His Praise",
+ "meaning_source": "Jami` at-Tirmidhi 3466",
+ "saying": "Whoever says, 'Subhan Allah wa bihamdihi,' one hundred times a day, will be forgiven all his sins even if they were as much as the foam of the sea",
+ "lines": [
+  {
+   "id": "hook",
+   "kind": "ours",
+   "d": "Say it once with each jump. Watch what 100 can do.",
+   "s": "Say it once with each jump. Watch what one hundred can do."
+  },
+  {
+   "id": "dhikr",
+   "kind": "hadith_ar",
+   "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ"
+  },
+  {
+   "id": "said",
+   "kind": "ours",
+   "d": "The Prophet ﷺ said:",
+   "s": "The Prophet, peace be upon him, said:"
+  },
+  {
+   "id": "h1",
+   "kind": "hadith",
+   "s": "Whoever says,"
+  },
+  {
+   "id": "h_dhikr",
+   "kind": "hadith_ar",
+   "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ"
+  },
+  {
+   "id": "h2",
+   "kind": "hadith",
+   "s": "one hundred times a day, will be forgiven all his sins even if they were as much as the foam of the sea."
+  },
+  {
+   "id": "follow",
+   "kind": "ours",
+   "s": "And follow The Halal Algorithm for more reminders."
+  }
+ ]
+}
