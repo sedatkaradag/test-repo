@@ -1,0 +1,162 @@
+{
+  "entry_id": "quran:15:45-48",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Hijr 15:45-48",
+  "slot": "2026-12-08_reel-us",
+  "publish_at": "2026-12-09T01:33:35Z",
+  "local_slot": "2026-12-08 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-08_reel-us.jpg",
+  "video": "queue/2026-12-08_reel-us.mp4",
+  "cover": "queue/2026-12-08_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "In Paradise, no heart will carry a grudge\n\nAllah says the righteous will be in gardens and springs, told to enter in peace and safety. He will remove all ill feelings from their hearts, and they will never be made to leave. Let that hope soften your heart tonight.\n\nSurah Al-Hijr 15:45-48\n\nWho do you hope to sit beside in Jannah?\n\n#paradise #brotherhood #softheart #surahhijr\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "The righteous will be in gardens and springs. “Enter in peace and safety!” We will remove all ill feelings from their hearts; like brothers, seated on couches facing one another. No fatigue will ever touch them therein, nor will they ever be made to leave (Surah Al-Hijr 15:45-48)",
+  "theme": "hope of Paradise / ill feelings removed from hearts",
+  "review": "approve: integrity ok, no flags | Arabic checked word by word and mark by mark on card and Reel frame | English, reference, hook and closing match | caption faithful, no added claims",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:15:45-48",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "In Paradise, no heart will carry a grudge",
+    "hook_lines": [
+      "In Paradise, no heart will",
+      "carry a grudge"
+    ],
+    "hook_size": 82,
+    "arabic_size": 60,
+    "verses": [
+      {
+        "ayah": "015045",
+        "lines": [
+          "إِنَّ ٱلۡمُتَّقِينَ فِي جَنَّٰتٖ وَعُيُونٍ ٤٥"
+        ],
+        "y": 598.4,
+        "meal": [
+          "The righteous will be in gardens and springs."
+        ]
+      },
+      {
+        "ayah": "015046",
+        "lines": [
+          "ٱدۡخُلُوهَا بِسَلَٰمٍ ءَامِنِينَ ٤٦"
+        ],
+        "y": 715.4,
+        "meal": [
+          "“Enter in peace and safety!”"
+        ]
+      },
+      {
+        "ayah": "015047",
+        "lines": [
+          "وَنَزَعۡنَا مَا فِي صُدُورِهِم مِّنۡ غِلٍّ إِخۡوَٰنًا عَلَىٰ سُرُرٖ",
+          "مُّتَقَٰبِلِينَ ٤٧"
+        ],
+        "y": 832.4,
+        "meal": [
+          "We will remove all ill feelings from their hearts; like brothers,",
+          "seated on couches facing one another."
+        ]
+      },
+      {
+        "ayah": "015048",
+        "lines": [
+          "لَا يَمَسُّهُمۡ فِيهَا نَصَبٞ وَمَا هُم مِّنۡهَا بِمُخۡرَجِينَ ٤٨"
+        ],
+        "y": 1066.4,
+        "meal": [
+          "No fatigue will ever touch them therein, nor will they ever be",
+          "made to leave."
+        ]
+      }
+    ],
+    "meal_size": 34,
+    "meal_y": 1213.4,
+    "full": "The righteous will be in gardens and springs. “Enter in peace and safety!” We will remove all ill feelings from their hearts; like brothers, seated on couches facing one another. No fatigue will ever touch them therein, nor will they ever be made to leave.",
+    "full_lines": [
+      "The righteous will be in gardens and springs. “Enter in peace and",
+      "safety!” We will remove all ill feelings from their hearts; like",
+      "brothers, seated on couches facing one another. No fatigue will",
+      "ever touch them therein, nor will they ever be made to leave."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "ref": "Surah Al-Hijr 15:45-48",
+    "ref_y": 1421.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Who do you hope to sit beside in Jannah?",
+    "cta_lines": [
+      "Who do you hope to sit beside in Jannah?"
+    ],
+    "cta_size": 36,
+    "line_y": 1479.4,
+    "handle_y": 1542.4,
+    "handle_size": 27
+  },
+  "layout_hash": "b1fe82b19c03f1224841a68d",
+  "created_at": "2026-12-07T05:45:19+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "015045",
+      "015046",
+      "015047",
+      "015048"
+    ],
+    "done": false
+  }
+}

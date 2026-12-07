@@ -1,0 +1,110 @@
+{
+  "entry_id": "quran:37:99-100",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah As-Saaffaat 37:99-100",
+  "slot": "2026-12-08_reel-eu-am",
+  "publish_at": "2026-12-08T07:18:02Z",
+  "local_slot": "2026-12-08 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-08_reel-eu-am.jpg",
+  "video": "queue/2026-12-08_reel-eu-am.mp4",
+  "cover": "queue/2026-12-08_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Starting over? Hear what Ibrahim said as he left\n\nIbrahim said he was going to his Lord, Who would guide him. Then he asked for righteous offspring. Take both into your Tuesday: trust in Allah's guidance, and a dua for what you long for.\n\nSurah As-Saaffaat 37:99-100\n\nSend this to someone who is beginning a new chapter.\n\n#prophetibrahim #newbeginnings #duaforchildren #surahsaffat\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "He said, “I am going to my Lord; He will guide me. My Lord, grant me righteous offspring.” (Surah As-Saaffaat 37:99-100)",
+  "theme": "new beginnings / Ibrahim: my Lord will guide me (Tuesday)",
+  "review": "approve: integrity ok, no flags | Arabic checked word by word and mark by mark on card and Reel frame | English, reference, hook and closing match | caption faithful, no added claims",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:37:99-100",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Starting over? Hear what Ibrahim said as he left",
+    "hook_lines": [
+      "Starting over? Hear what",
+      "Ibrahim said as he left"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "037099",
+        "lines": [
+          "وَقَالَ إِنِّي ذَاهِبٌ إِلَىٰ رَبِّي سَيَهۡدِينِ ٩٩"
+        ],
+        "y": 697.6,
+        "meal": [
+          "He said, “I am going to my Lord; He will guide",
+          "me."
+        ]
+      },
+      {
+        "ayah": "037100",
+        "lines": [
+          "رَبِّ هَبۡ لِي مِنَ ٱلصَّٰلِحِينَ ١٠٠"
+        ],
+        "y": 853.6,
+        "meal": [
+          "My Lord, grant me righteous offspring.”"
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1039.6,
+    "full": "He said, “I am going to my Lord; He will guide me. My Lord, grant me righteous offspring.”",
+    "full_lines": [
+      "He said, “I am going to my Lord; He will guide",
+      "me. My Lord, grant me righteous offspring.”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "ref": "Surah As-Saaffaat 37:99-100",
+    "ref_y": 1189.6,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who is beginning a new chapter.",
+    "cta_lines": [
+      "Send this to someone who is beginning a new",
+      "chapter."
+    ],
+    "cta_size": 48,
+    "line_y": 1247.6,
+    "handle_y": 1393.6,
+    "handle_size": 27
+  },
+  "layout_hash": "cdb6de30078b56a774aed51c",
+  "created_at": "2026-12-07T05:42:47+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "037099",
+      "037100"
+    ],
+    "done": false
+  }
+}

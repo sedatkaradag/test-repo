@@ -1,0 +1,113 @@
+{
+  "entry_id": "quran:4:40",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah An-Nisaa 4:40",
+  "slot": "2026-12-08_reel-eu",
+  "publish_at": "2026-12-08T18:03:50Z",
+  "local_slot": "2026-12-08 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-08_reel-eu.jpg",
+  "video": "queue/2026-12-08_reel-eu.mp4",
+  "cover": "queue/2026-12-08_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Did your good deed go unnoticed? Not by Allah\n\nAllah does not do injustice, not even as much as an atom's weight. If it is a good deed, He multiplies it and gives a great reward from Himself. Keep going, even when nobody says thank you.\n\nSurah An-Nisaa 4:40\n\nWhich quiet good deed will you do today?\n\n#unseeneffort #allahisjust #rewardfromallah #surahnisa\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Allah does not do injustice as much as an atom’s weight. And if it is a good deed, He will multiply it and give from Himself a great reward (Surah An-Nisaa 4:40)",
+  "theme": "unnoticed effort / Allah multiplies a good deed",
+  "review": "approve: integrity ok, no flags | Arabic checked word by word and mark by mark on card and Reel frame | English, reference, hook and closing match | caption faithful, no added claims",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:4:40",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Did your good deed go unnoticed? Not by Allah",
+    "hook_lines": [
+      "Did your good deed go",
+      "unnoticed? Not by Allah"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "004040",
+        "lines": [
+          "إِنَّ ٱللَّهَ لَا يَظۡلِمُ مِثۡقَالَ ذَرَّةٖۖ وَإِن تَكُ",
+          "حَسَنَةٗ يُضَٰعِفۡهَا وَيُؤۡتِ مِن لَّدُنۡهُ أَجۡرًا",
+          "عَظِيمٗا ٤٠"
+        ],
+        "y": 636.4,
+        "meal": [
+          "Allah does not do injustice as much as an atom’s",
+          "weight. And if it is a good deed, He will multiply",
+          "it and give from Himself a great reward."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1134.4,
+    "full": "Allah does not do injustice as much as an atom’s weight. And if it is a good deed, He will multiply it and give from Himself a great reward.",
+    "full_lines": [
+      "Allah does not do injustice as much as an atom’s",
+      "weight. And if it is a good deed, He will multiply",
+      "it and give from Himself a great reward."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah An-Nisaa 4:40",
+    "ref_y": 1347.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Which quiet good deed will you do today?",
+    "cta_lines": [
+      "Which quiet good deed will you do today?"
+    ],
+    "cta_size": 48,
+    "line_y": 1405.4,
+    "handle_y": 1485.4,
+    "handle_size": 27
+  },
+  "layout_hash": "857022a91435f6117b63047d",
+  "created_at": "2026-12-07T05:43:59+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "004040"
+    ],
+    "done": false
+  }
+}
