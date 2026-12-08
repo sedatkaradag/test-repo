@@ -17,7 +17,7 @@
   "review": "approve: integrity ok, no flags | Arabic checked word by word and mark by mark on card and Reel frame | English, reference, hook and closing match | caption faithful, no added claims",
   "flags": [],
   "integrity": "passed",
-  "status": "publishing",
+  "status": "published",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -144,5 +144,9 @@
     ],
     "timing": "verse by verse",
     "added_at": "2026-12-07T05:48:25+00:00"
-  }
+  },
+  "story_media_id": "17923006944531156",
+  "story_kind": "video",
+  "media_id": "17924661090462248",
+  "posted_at": "2026-12-08T15:29:59+00:00"
 }
