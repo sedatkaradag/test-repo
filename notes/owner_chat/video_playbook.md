@@ -485,3 +485,15 @@ Sahibi: "A" kısa, Arapça isimler yanlış (Musa, al-Fatihah, Safa, Hajar, Isma
 - Whisper tekrar eden Arapça klipleri tek okuyor; ilk klip doğrulandıysa diğerlerine enerji eğrisiyle bak.
 - Panel videosu 32 MiB'den büyükse crf 24 ile yeniden kodla (repodaki de aynı dosya olsun).
 - GitHub Actions kesintisinde push'lar run başlatmaz ve sonradan da başlamaz: kesinti bitince yeni bir commit push et.
+
+## Tesbih koşusu v2 (8 Ara, trial) — samples/story_video/tasbih_run
+- İlk sürüm (tasbih_climb, 2D tırmanış + hadis okuma) reddedildi: "örnekle alakası yok". DERS: örnek videoyu kare kare
+  incele (Chrome'da video'yu canvas'a çizip kontak sayfası çıkar), ses için WebAudio analiz (MediaElementSource,
+  analyser'ı hoparlöre bağlama, Instagram muted'ı her karede geri açıyor). Örnek ne gösteriyorsa onu yap, kendi kurguyu ekleme.
+- Örnek: birinci şahıs koşu, alt kenarda bacak + spor ayakkabı, buluttan buluta zıplama, her inişte sayaç (1 sn aralık),
+  ekranda yalnız سُبْحَانَ اللَّهِ / SubhanAllah / Glory be to Allah, seslendirme yok; 100'de çiçekli çayır + nehir.
+- Yapım: three.js (npm three@0.170.0, vendor/ commit edilmez), Playwright + SwiftShader WebGL. WebGL 720x1280, yazılar 1080x1920.
+  2 çekirdekte ~1.3 sn/kare, 108 sn video ≈ 70 dk. 300 karelik parçalar, yeniden başlatılabilir.
+- GLSL'de `#include` satır başında olmalı. IcosahedronGeometry zaten non-indexed. Bulutlar: küre normali kullan (pürüzsüz),
+  bulutların arası boşluk olmalı yoksa "yol" gibi görünüyor. Yakın çimen tutamı küçük olsun (büyük koni = diken).
+- Panel 32 MiB sınırı: detaylı 3D video crf ile küçülmüyor, 2 geçişli 2050k kullan.

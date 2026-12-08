@@ -1,0 +1,15 @@
+{
+ "dhikr_ar": "سُبْحَانَ اللَّهِ",
+ "dhikr_ar_source": "Sahih al-Bukhari 6405",
+ "dhikr_tr": "SubhanAllah",
+ "dhikr_en": "Glory is to Allah.",
+ "meaning_source": "Jami` at-Tirmidhi 3466",
+ "hook": {
+  "kind": "ours",
+  "l1": "One SubhanAllah",
+  "l2": "with each jump.",
+  "l3": "Watch what 100 can do."
+ },
+ "reward": "the Messenger of Allah (ﷺ) said to those sitting with him: “Is one of you incapable of attaining a thousand good deeds?” So a questioner among those seated with him asked him: “How can one of us earn a thousand good deeds?” He said: “(When) one of you recites a hundred Tasbīḥāt a thousand good deeds are written for him, and a thousand evil deeds are wiped away from him.”",
+ "reward_source": "Jami at-Tirmidhi 3463"
+}
