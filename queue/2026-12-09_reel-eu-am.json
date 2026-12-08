@@ -1,0 +1,116 @@
+{
+  "entry_id": "quran:37:75-76",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah As-Saaffaat 37:75-76",
+  "slot": "2026-12-09_reel-eu-am",
+  "publish_at": "2026-12-09T07:18:35Z",
+  "local_slot": "2026-12-09 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-09_reel-eu-am.jpg",
+  "video": "queue/2026-12-09_reel-eu-am.mp4",
+  "cover": "queue/2026-12-09_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Does your dua feel unheard? Remember Nuh\n\nAllah says Nuh called upon Him, and how excellent He is at responding. He saved him and his household from the great distress. Bring Him your own distress this Wednesday morning.\n\nSurah As-Saaffaat 37:75-76\n\nSend this to someone who is still making the same dua.\n\n#prophetnuh #powerofdua #duainhardship #morningdua\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Indeed, Noah called upon Us; how excellent are We at responding. And We saved him and his household from the great distress (Surah As-Saaffaat 37:75-76)",
+  "theme": "dua / Nuh called upon Allah and was saved from distress (Wednesday)",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked mark by mark on card and reel, caption ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:37:75-76",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Does your dua feel unheard? Remember Nuh",
+    "hook_lines": [
+      "Does your dua feel unheard?",
+      "Remember Nuh"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "037075",
+        "lines": [
+          "وَلَقَدۡ نَادَىٰنَا نُوحٞ فَلَنِعۡمَ ٱلۡمُجِيبُونَ ٧٥"
+        ],
+        "y": 672.4,
+        "meal": [
+          "Indeed, Noah called upon Us; how excellent are",
+          "We at responding."
+        ]
+      },
+      {
+        "ayah": "037076",
+        "lines": [
+          "وَنَجَّيۡنَٰهُ وَأَهۡلَهُۥ مِنَ ٱلۡكَرۡبِ ٱلۡعَظِيمِ ٧٦"
+        ],
+        "y": 828.4,
+        "meal": [
+          "And We saved him and his household from the",
+          "great distress."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1014.4,
+    "full": "Indeed, Noah called upon Us; how excellent are We at responding. And We saved him and his household from the great distress.",
+    "full_lines": [
+      "Indeed, Noah called upon Us; how excellent are",
+      "We at responding. And We saved him and his",
+      "household from the great distress."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "ref": "Surah As-Saaffaat 37:75-76",
+    "ref_y": 1227.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who is still making the same dua.",
+    "cta_lines": [
+      "Send this to someone who is still making the",
+      "same dua."
+    ],
+    "cta_size": 48,
+    "line_y": 1285.4,
+    "handle_y": 1431.4,
+    "handle_size": 27
+  },
+  "layout_hash": "f8d18258f6bb5e85a91335f4",
+  "created_at": "2026-12-08T05:41:51+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "037075",
+      "037076"
+    ],
+    "done": false
+  }
+}

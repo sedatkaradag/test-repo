@@ -1,0 +1,123 @@
+{
+  "entry_id": "quran:42:27",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Ash-Shura 42:27",
+  "slot": "2026-12-09_reel-pk",
+  "publish_at": "2026-12-09T15:32:47Z",
+  "local_slot": "2026-12-09 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-09_reel-pk.jpg",
+  "video": "queue/2026-12-09_reel-pk.mp4",
+  "cover": "queue/2026-12-09_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "Worried about provision? Allah sends it in due measure\n\nAllah says that if He gave abundant provision to all His slaves, they would transgress on earth. He sends down what He wills in due measure, and He is All-Aware and All-Seeing of His slaves.\n\nSurah Ash-Shura 42:27\n\nSend this to someone who is stressed about money tonight.\n\n#rizq #moneyworries #contentment #surahshura\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "If Allah were to give abundant provision to [all] His slaves, they would transgress on earth; but He sends down what He wills in due measure. Indeed, He is All-Aware and All-Seeing of His slaves (Surah Ash-Shura 42:27)",
+  "theme": "money worries / provision sent down in due measure",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked mark by mark on card and reel, caption ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:42:27",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Worried about provision? Allah sends it in due measure",
+    "hook_lines": [
+      "Worried about provision?",
+      "Allah sends it in due",
+      "measure"
+    ],
+    "hook_size": 82,
+    "arabic_size": 62,
+    "verses": [
+      {
+        "ayah": "042027",
+        "lines": [
+          "وَلَوۡ بَسَطَ ٱللَّهُ ٱلرِّزۡقَ لِعِبَادِهِۦ لَبَغَوۡاْ فِي ٱلۡأَرۡضِ",
+          "وَلَٰكِن يُنَزِّلُ بِقَدَرٖ مَّا يَشَآءُۚ إِنَّهُۥ بِعِبَادِهِۦ خَبِيرُۢ",
+          "بَصِيرٞ ٢٧"
+        ],
+        "y": 710.2,
+        "meal": [
+          "If Allah were to give abundant provision to [all] His",
+          "slaves, they would transgress on earth; but He sends",
+          "down what He wills in due measure. Indeed, He is",
+          "All-Aware and All-Seeing of His slaves."
+        ]
+      }
+    ],
+    "meal_size": 42,
+    "meal_y": 1100.2,
+    "full": "If Allah were to give abundant provision to [all] His slaves, they would transgress on earth; but He sends down what He wills in due measure. Indeed, He is All-Aware and All-Seeing of His slaves.",
+    "full_lines": [
+      "If Allah were to give abundant provision to [all] His",
+      "slaves, they would transgress on earth; but He sends",
+      "down what He wills in due measure. Indeed, He is",
+      "All-Aware and All-Seeing of His slaves."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Ash-Shura 42:27",
+    "ref_y": 1352.2,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who is stressed about money tonight.",
+    "cta_lines": [
+      "Send this to someone who is stressed about money",
+      "tonight."
+    ],
+    "cta_size": 44,
+    "line_y": 1410.2,
+    "handle_y": 1544.2,
+    "handle_size": 27
+  },
+  "layout_hash": "f3be678494689711f28aa909",
+  "created_at": "2026-12-08T05:42:21+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "042027"
+    ],
+    "done": false
+  }
+}

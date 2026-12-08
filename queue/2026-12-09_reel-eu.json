@@ -1,0 +1,89 @@
+{
+  "entry_id": "quran:21:69",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Anbiyaa 21:69",
+  "slot": "2026-12-09_reel-eu",
+  "publish_at": "2026-12-09T18:03:49Z",
+  "local_slot": "2026-12-09 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-09_reel-eu.jpg",
+  "video": "queue/2026-12-09_reel-eu.mp4",
+  "cover": "queue/2026-12-09_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "What Allah said to the fire around Ibrahim\n\nAllah commanded the fire to be cool and safe for Ibrahim. When something frightens you today, remember Who the fire was told to obey, and turn to Him.\n\nSurah Al-Anbiyaa 21:69\n\nWhat fear will you hand over to Allah today?\n\n#prophetibrahim #facingfear #surahanbiya #quranstories\n\nRecitation: Ahmed Al-Ajmi",
+  "alt_text": "We said, “O fire, be cool and safe for Abraham.” (Surah Al-Anbiyaa 21:69)",
+  "theme": "fear / the fire made cool and safe for Ibrahim",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked mark by mark on card and reel, caption ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:21:69",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "What Allah said to the fire around Ibrahim",
+    "hook_lines": [
+      "What Allah said to the fire",
+      "around Ibrahim"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "021069",
+        "lines": [
+          "قُلۡنَا يَٰنَارُ كُونِي بَرۡدٗا وَسَلَٰمًا عَلَىٰٓ",
+          "إِبۡرَٰهِيمَ ٦٩"
+        ],
+        "y": 749.2,
+        "meal": [
+          "We said, “O fire, be cool and safe for Abraham.”"
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1091.2,
+    "full": "We said, “O fire, be cool and safe for Abraham.”",
+    "full_lines": [
+      "We said, “O fire, be cool and safe for Abraham.”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Anbiyaa 21:69",
+    "ref_y": 1178.2,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "What fear will you hand over to Allah today?",
+    "cta_lines": [
+      "What fear will you hand over to Allah today?"
+    ],
+    "cta_size": 48,
+    "line_y": 1236.2,
+    "handle_y": 1316.2,
+    "handle_size": 27
+  },
+  "layout_hash": "aebcb62f87114f94801cd629",
+  "created_at": "2026-12-08T05:42:39+00:00",
+  "audio": {
+    "reciter": "ahmed_ibn_ali_al_ajamy_128kbps",
+    "reciter_name": "Ahmed Al-Ajmi",
+    "ayahs": [
+      "021069"
+    ],
+    "done": false
+  }
+}
