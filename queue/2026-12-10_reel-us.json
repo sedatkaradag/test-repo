@@ -1,0 +1,128 @@
+{
+  "entry_id": "quran:17:110",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Israa 17:110",
+  "slot": "2026-12-10_reel-us",
+  "publish_at": "2026-12-11T01:27:45Z",
+  "local_slot": "2026-12-10 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-10_reel-us.jpg",
+  "video": "queue/2026-12-10_reel-us.mp4",
+  "cover": "queue/2026-12-10_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "Call on Allah by His most beautiful names tonight\n\nWhether you call upon Allah or upon the Most Compassionate, to Him belong the Most Beautiful Names. The same verse teaches a middle way in prayer, not too loud and not too quiet.\n\nSurah Al-Israa 17:110\n\nChoose one of His names and make your dua with it tonight.\n\n#namesofallah #asmaulhusna #nightdua #surahisra\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "Say, “Call upon Allah or call upon the Most Compassionate – whichever name you call, to Him belong the Most Beautiful Names.” Do not be too loud in your prayer, nor too quiet, but seek a way in between (Surah Al-Israa 17:110)",
+  "theme": "names of Allah / call upon Him by the Most Beautiful Names (Friday eve)",
+  "review": "Independent reviewer approved: Arabic checked word/mark, English and reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:17:110",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Call on Allah by His most beautiful names tonight",
+    "hook_lines": [
+      "Call on Allah by His most",
+      "beautiful names tonight"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "017110",
+        "lines": [
+          "قُلِ ٱدۡعُواْ ٱللَّهَ أَوِ ٱدۡعُواْ ٱلرَّحۡمَٰنَۖ أَيّٗا مَّا تَدۡعُواْ فَلَهُ",
+          "ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ وَلَا تَجۡهَرۡ بِصَلَاتِكَ وَلَا تُخَافِتۡ",
+          "بِهَا وَٱبۡتَغِ بَيۡنَ ذَٰلِكَ سَبِيلٗا ١١٠"
+        ],
+        "y": 598.0,
+        "meal": [
+          "Say, “Call upon Allah or call upon the Most",
+          "Compassionate – whichever name you call, to",
+          "Him belong the Most Beautiful Names.” Do not",
+          "be too loud in your prayer, nor too quiet, but",
+          "seek a way in between."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1000.0,
+    "full": "Say, “Call upon Allah or call upon the Most Compassionate – whichever name you call, to Him belong the Most Beautiful Names.” Do not be too loud in your prayer, nor too quiet, but seek a way in between.",
+    "full_lines": [
+      "Say, “Call upon Allah or call upon the Most",
+      "Compassionate – whichever name you call, to",
+      "Him belong the Most Beautiful Names.” Do not",
+      "be too loud in your prayer, nor too quiet, but",
+      "seek a way in between."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Israa 17:110",
+    "ref_y": 1339.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Choose one of His names and make your dua with it tonight.",
+    "cta_lines": [
+      "Choose one of His names and make your dua",
+      "with it tonight."
+    ],
+    "cta_size": 48,
+    "line_y": 1397.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "1f7885be20dfe4f16afe6ee0",
+  "created_at": "2026-12-09T05:46:31+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "017110"
+    ],
+    "done": false
+  }
+}

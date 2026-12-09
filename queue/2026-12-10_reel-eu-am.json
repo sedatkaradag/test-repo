@@ -1,0 +1,122 @@
+{
+  "entry_id": "quran:8:63",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Anfaal 8:63",
+  "slot": "2026-12-10_reel-eu-am",
+  "publish_at": "2026-12-10T07:15:29Z",
+  "local_slot": "2026-12-10 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-10_reel-eu-am.jpg",
+  "video": "queue/2026-12-10_reel-eu-am.mp4",
+  "cover": "queue/2026-12-10_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Grateful for a friend who just gets you?\n\nAllah says that even if all that is on earth had been spent, those hearts could not have been brought together, but Allah brought them together. A close bond between believing hearts is a gift from Him.\n\nSurah Al-Anfaal 8:63\n\nSend this to the friend Allah placed in your life.\n\n#friendship #muslimfriends #brotherhoodinislam #surahanfal\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "He brought their hearts together, even if you had spent all that is on earth, you could not have brought their hearts together, but Allah has brought them together, for He is All-Mighty, All-Wise (Surah Al-Anfaal 8:63)",
+  "theme": "friendship / Allah brought their hearts together (Thursday, 1 Rajab)",
+  "review": "Independent reviewer approved: Arabic checked word/mark, English and reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:8:63",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Grateful for a friend who just gets you?",
+    "hook_lines": [
+      "Grateful for a friend who",
+      "just gets you?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 74,
+    "verses": [
+      {
+        "ayah": "008063",
+        "lines": [
+          "وَأَلَّفَ بَيۡنَ قُلُوبِهِمۡۚ لَوۡ أَنفَقۡتَ مَا فِي ٱلۡأَرۡضِ",
+          "جَمِيعٗا مَّآ أَلَّفۡتَ بَيۡنَ قُلُوبِهِمۡ وَلَٰكِنَّ ٱللَّهَ",
+          "أَلَّفَ بَيۡنَهُمۡۚ إِنَّهُۥ عَزِيزٌ حَكِيمٞ ٦٣"
+        ],
+        "y": 600.4,
+        "meal": [
+          "He brought their hearts together, even if you had",
+          "spent all that is on earth, you could not have",
+          "brought their hearts together, but Allah has",
+          "brought them together, for He is All-Mighty,",
+          "All-Wise."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1062.4,
+    "full": "He brought their hearts together, even if you had spent all that is on earth, you could not have brought their hearts together, but Allah has brought them together, for He is All-Mighty, All-Wise.",
+    "full_lines": [
+      "He brought their hearts together, even if you had",
+      "spent all that is on earth, you could not have",
+      "brought their hearts together, but Allah has",
+      "brought them together, for He is All-Mighty,",
+      "All-Wise."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Anfaal 8:63",
+    "ref_y": 1401.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to the friend Allah placed in your life.",
+    "cta_lines": [
+      "Send this to the friend Allah placed in your life."
+    ],
+    "cta_size": 48,
+    "line_y": 1459.4,
+    "handle_y": 1539.4,
+    "handle_size": 27
+  },
+  "layout_hash": "1897a86a39177356fda128d9",
+  "created_at": "2026-12-09T05:44:31+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "008063"
+    ],
+    "done": false
+  }
+}

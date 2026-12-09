@@ -1,0 +1,127 @@
+{
+  "entry_id": "quran:18:16",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Kahf 18:16",
+  "slot": "2026-12-10_reel-pk",
+  "publish_at": "2026-12-10T15:25:15Z",
+  "local_slot": "2026-12-10 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-10_reel-pk.jpg",
+  "video": "queue/2026-12-10_reel-pk.mp4",
+  "cover": "queue/2026-12-10_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "For the days you feel there is no way out\n\nThe people of the cave distanced themselves from what their people worshipped besides Allah. They were told to take refuge in the cave, and that their Lord would extend His mercy to them and make an easy way out of their ordeal.\n\nSurah Al-Kahf 18:16\n\nSend this to someone who feels cornered right now.\n\n#surahkahf #peopleofthecave #wayout #hardtimes\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "When you have distanced yourselves from them and what they worship other than Allah, take refuge in the cave; your Lord will extend His mercy to you and make for you an easy way out of your ordeal.” (Surah Al-Kahf 18:16)",
+  "theme": "no way out / people of the cave: an easy way out of your ordeal",
+  "review": "Independent reviewer approved: Arabic checked word/mark, English and reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:18:16",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "For the days you feel there is no way out",
+    "hook_lines": [
+      "For the days you feel there is",
+      "no way out"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "018016",
+        "lines": [
+          "وَإِذِ ٱعۡتَزَلۡتُمُوهُمۡ وَمَا يَعۡبُدُونَ إِلَّا ٱللَّهَ فَأۡوُۥٓاْ إِلَى",
+          "ٱلۡكَهۡفِ يَنشُرۡ لَكُمۡ رَبُّكُم مِّن رَّحۡمَتِهِۦ وَيُهَيِّئۡ",
+          "لَكُم مِّنۡ أَمۡرِكُم مِّرۡفَقٗا ١٦"
+        ],
+        "y": 598.0,
+        "meal": [
+          "When you have distanced yourselves from them",
+          "and what they worship other than Allah, take",
+          "refuge in the cave; your Lord will extend His",
+          "mercy to you and make for you an easy way out",
+          "of your ordeal."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1000.0,
+    "full": "When you have distanced yourselves from them and what they worship other than Allah, take refuge in the cave; your Lord will extend His mercy to you and make for you an easy way out of your ordeal.",
+    "full_lines": [
+      "When you have distanced yourselves from them",
+      "and what they worship other than Allah, take",
+      "refuge in the cave; your Lord will extend His",
+      "mercy to you and make for you an easy way out",
+      "of your ordeal."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Kahf 18:16",
+    "ref_y": 1339.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who feels cornered right now.",
+    "cta_lines": [
+      "Send this to someone who feels cornered right",
+      "now."
+    ],
+    "cta_size": 48,
+    "line_y": 1397.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "8d886e37448993d1ccdbfdb5",
+  "created_at": "2026-12-09T05:45:12+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "018016"
+    ],
+    "done": false
+  }
+}
