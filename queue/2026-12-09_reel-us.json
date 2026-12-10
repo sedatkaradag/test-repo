@@ -17,7 +17,7 @@
   "review": "Independent reviewer approved: integrity ok, Arabic checked mark by mark on card and reel, caption ok",
   "flags": [],
   "integrity": "passed",
-  "status": "publishing",
+  "status": "published",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -106,5 +106,9 @@
     ],
     "timing": "verse by verse",
     "added_at": "2026-12-08T05:46:22+00:00"
-  }
+  },
+  "story_media_id": "17982800373153730",
+  "story_kind": "video",
+  "media_id": "18183806311441548",
+  "posted_at": "2026-12-10T01:31:05+00:00"
 }
