@@ -1,0 +1,20 @@
+{
+"text": "Letter O.",
+"tokens": [
+{
+"text": "Letter",
+"ws": " ",
+"ph": "l\u02c8\u025bT\u0259\u0279",
+"start": 0.325,
+"end": 0.8
+},
+{
+"text": "O.",
+"ws": "",
+"ph": "\u02c8O",
+"start": 0.8,
+"end": 1.25
+}
+],
+"duration": 1.525
+}
