@@ -1,24 +1,8 @@
 {
  "lines": [
   {
-   "id": "hook",
-   "text": "Say it once with each jump. Watch what one hundred can do."
-  },
-  {
-   "id": "said",
-   "text": "The Prophet, peace be upon him, said:"
-  },
-  {
-   "id": "h1",
-   "text": "Whoever says,"
-  },
-  {
-   "id": "h2",
-   "text": "one hundred times a day, will be forgiven all his sins even if they were as much as the foam of the sea."
-  },
-  {
-   "id": "follow",
-   "text": "And follow The Halal Algorithm for more reminders."
+   "id": "dua_en",
+   "text": "O God, bless us in Rajab and Shaabaan, and bring us to Ramadaan."
   }
  ],
  "configs": [
