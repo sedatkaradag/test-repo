@@ -576,5 +576,5 @@ Follow @thehalalalgorithm for more.
 #quran #dua #rabbana #islam #muslim #islamicreminder #quranverses #alafasy
 ```
 
-- 2026-12-08 SubhanAllah x100 first-person cloud run (trial, samples/story_video/tasbih_run): owner posted as a trial Reel; did not take off ("tutmadı"). Likely: 108 s long, simpler-looking 3D than the reference.
+- 2026-12-08 SubhanAllah x100 first-person cloud run (trial, samples/story_video/tasbih_run): owner posted as a trial Reel; did not take off ("tutmadı"). Owner: the same format works well on other channels, so do not draw conclusions from this one result.
 - 2026-12-10 Rajab has begun (trial, samples/story_video/rajab_begun): 9:36 Alafasy to anfusakum + Rajab du'a (Mishkat 1369, weak, owner's one-off exception), 12-month ring, 41 s. Caption first line: "Rajab has begun. And it comes with a warning from Allah."

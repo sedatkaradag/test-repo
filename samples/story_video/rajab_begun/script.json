@@ -191,5 +191,11 @@
   "kind": "ours",
   "l1": "Type “Ameen”",
   "l2": "and send it to someone you want to reach Ramadan with."
+ },
+ "dua_tts": {
+  "file": "tts/dua.flac",
+  "offset": 0.7,
+  "dur": 5.4,
+  "voice": "SILMA, speed 0.62, seed 1 (TTS input: last vowel written long)"
  }
 }

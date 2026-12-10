@@ -51,6 +51,11 @@ for c0 in np.arange(0.5, TL["END"], 0.9):
         for r in range(3):
             s = int((c0 + r * 0.06) * SR); L = int(0.035 * SR)
             if s + L < n: crick[s:s + L] += np.sin(2 * np.pi * 4300 * np.arange(L) / SR) * np.hanning(L) * 0.006
+VCHAIN = ("highpass=f=70,equalizer=f=140:t=q:w=1:g=2.5,equalizer=f=350:t=q:w=1.2:g=-2,equalizer=f=2400:t=q:w=1.2:g=3.5,"
+          "equalizer=f=9000:t=h:w=2000:g=2,acompressor=threshold=-22dB:ratio=3.5:attack=8:release=120:makeup=4,aecho=0.85:0.5:38|61:0.18|0.12")
+subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(HERE / S["dua_tts"]["file"]), "-af", f"{VCHAIN},loudnorm=I=-15.5:TP=-1.5:LRA=7,aresample={SR}",
+                "-ac", "2", str(OUT / "dua.wav")], check=True)
+dua, _ = sf.read(OUT / "dua.wav"); j0 = int(TL["DS"] * SR); mix[j0:j0 + len(dua)] += dua[: n - j0]
 mix += wind; mix[:, 0] += crick; mix[:, 1] += np.roll(crick, 300)
 fo = int(0.8 * SR); mix[-fo:] *= np.linspace(1, 0, fo)[:, None]
 mix[: int(0.3 * SR)] *= np.linspace(0, 1, int(0.3 * SR))[:, None]

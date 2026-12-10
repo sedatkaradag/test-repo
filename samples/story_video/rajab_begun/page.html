@@ -34,8 +34,8 @@ canvas { position:absolute; left:0; top:0; }
 <div id="handle" class="t">@thehalalalgorithm</div>
 <script>
 const S = window.SCRIPT;
-const RS = 2.3, REND = RS + S.audio_end, DUA = REND + 0.45, CTA = DUA + 4.2, END = CTA + 4.6;
-window.TL = { RS, REND, DUA, CTA, END };
+const RS = 2.3, REND = RS + S.audio_end, DUA = REND + 0.45, DS = DUA + S.dua_tts.offset, DE = DS + S.dua_tts.dur, CTA = DE + 0.5, END = CTA + 4.6;
+window.TL = { RS, REND, DUA, DS, DE, CTA, END };
 const $ = id => document.getElementById(id);
 $('h1').textContent = S.hook.l1; $('h2').textContent = S.hook.l2;
 $('verse').innerHTML = S.words.map((w, i) => `<span id="w${i}">${w}</span>`).join(' ');
@@ -143,6 +143,9 @@ function render(t) {
   const dA = sm(DUA, DUA + 0.7, t);
   for (const id of ['dl', 'dar', 'den', 'dref']) $(id).style.opacity = dA * (id === 'dref' ? 1 : 1);
   $('dar').style.transform = `translateY(${(1 - dA) * 16}px)`;
+  const sp = sm(DS - 0.1, DS + 0.3, t) * (1 - sm(DE - 0.3, DE + 0.4, t));
+  $('dar').style.color = sp > 0.01 ? `rgb(${246 - 3 * sp}, ${239 - 27 * sp}, ${224 - 88 * sp})` : '';
+  $('dar').style.textShadow = sp > 0.01 ? `0 0 ${22 * sp}px rgba(243,212,136,${0.65 * sp}), 0 2px 14px rgba(0,0,0,.55)` : '';
   const cA = sm(CTA, CTA + 0.6, t); $('c1').style.opacity = cA; $('c2').style.opacity = sm(CTA + 0.5, CTA + 1.1, t);
   $('c1').style.transform = `scale(${1 + 0.06 * Math.exp(-Math.max(0, t - CTA) * 4) * (t > CTA ? 1 : 0)})`;
   // fade to black at the very end

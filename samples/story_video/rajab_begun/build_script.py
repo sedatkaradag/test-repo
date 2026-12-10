@@ -28,6 +28,7 @@ S = {"verse_ref": "At-Tawbah 9:36", "words": words, "times": times, "chunks": ch
      "months": {"kind": "ours", "names": ["Muharram", "Safar", "Rabi' I", "Rabi' II", "Jumada I", "Jumada II", "Rajab", "Sha'ban",
                                            "Ramadan", "Shawwal", "Dhul-Qa'dah", "Dhul-Hijjah"], "sacred": [0, 6, 10, 11]},
      "dua": {"label": "The Rajab du'a", "ar": dua["dua_ar"], "en": dua["dua_en"], "ref": "Mishkat al-Masabih 1369"},
+     "dua_tts": {"file": "tts/dua.flac", "offset": 0.7, "dur": 5.4, "voice": "SILMA, speed 0.62, seed 1 (TTS input: last vowel written long)"},
      "cta": {"kind": "ours", "l1": "Type “Ameen”", "l2": "and send it to someone you want to reach Ramadan with."}}
 json.dump(S, open(HERE / "script.json", "w"), ensure_ascii=False, indent=1)
 print(" ".join(words)); [print(c) for c in chunks]
