@@ -56,6 +56,15 @@ VCHAIN = ("highpass=f=70,equalizer=f=140:t=q:w=1:g=2.5,equalizer=f=350:t=q:w=1.2
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(HERE / S["dua_tts"]["file"]), "-af", f"{VCHAIN},loudnorm=I=-15.5:TP=-1.5:LRA=7,aresample={SR}",
                 "-ac", "2", str(OUT / "dua.wav")], check=True)
 dua, _ = sf.read(OUT / "dua.wav"); j0 = int(TL["DS"] * SR); mix[j0:j0 + len(dua)] += dua[: n - j0]
+# soft bed under the du'a and the end: a warm low drone (A2, E3, A3, slow swells) and a breath of air, no melody
+bed = np.zeros((n, 2)); b0 = TL["REND"] - 0.4
+tb = t - b0
+env_b = np.clip(tb / 2.0, 0, 1) ** 2 * (tb > 0)
+dr = sum(a * np.sin(2 * np.pi * f * t + ph) * (0.75 + 0.25 * np.sin(2 * np.pi * lf * t + ph))
+         for f, a, lf, ph in ((110.0, 1.0, 0.07, 0.0), (164.81, 0.55, 0.11, 1.3), (220.0, 0.35, 0.09, 2.1), (329.63, 0.12, 0.13, 0.7)))
+air = sosfilt(butter(2, [350, 1400], btype="band", fs=SR, output="sos"), rng.standard_normal(n)) * (0.55 + 0.45 * np.sin(2 * np.pi * 0.08 * t))
+bed[:, 0] = (dr * 0.022 + air * 0.035) * env_b; bed[:, 1] = (np.roll(dr, 240) * 0.022 + np.roll(air, 700) * 0.035) * env_b
+mix += bed
 mix += wind; mix[:, 0] += crick; mix[:, 1] += np.roll(crick, 300)
 fo = int(0.8 * SR); mix[-fo:] *= np.linspace(1, 0, fo)[:, None]
 mix[: int(0.3 * SR)] *= np.linspace(0, 1, int(0.3 * SR))[:, None]

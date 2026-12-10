@@ -195,7 +195,7 @@
  "dua_tts": {
   "file": "tts/dua.flac",
   "offset": 0.7,
-  "dur": 5.4,
-  "voice": "SILMA, speed 0.62, seed 1 (TTS input: last vowel written long)"
+  "dur": 4.85,
+  "voice": "SILMA, speed 0.66, seed 1; TTS input: بَارِكْ and لَنَا written as one word (no pause after barik), sukun on the last letter of رَمَضَانْ (owner's wish)"
  }
 }

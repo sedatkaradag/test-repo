@@ -497,3 +497,8 @@ Sahibi: "A" kısa, Arapça isimler yanlış (Musa, al-Fatihah, Safa, Hajar, Isma
 - GLSL'de `#include` satır başında olmalı. IcosahedronGeometry zaten non-indexed. Bulutlar: küre normali kullan (pürüzsüz),
   bulutların arası boşluk olmalı yoksa "yol" gibi görünüyor. Yakın çimen tutamı küçük olsun (büyük koni = diken).
 - Panel 32 MiB sınırı: detaylı 3D video crf ile küçülmüyor, 2 geçişli 2050k kullan.
+
+## Recep duası (10 Ara) — SILMA notları
+- "Allahümme bârik lenâ": bârik'ten sonra duraksama oldu. TTS girdisinde بَارِكْلَنَا tek kelime yazınca düzeldi (ekranda kaynak metin aynı).
+- Sahibin isteği: sondaki "Ramazan" cezmli (رَمَضَانْ) okunsun, uzatılmasın. Hız 0.66, whisper + boşluk taraması (80 ms üstü boşluklar) ile seçildi.
+- Dua ekranı sessiz kalınca boş duruyor: alçak drone (A2/E3/A3, yavaş dalga) + hafif hava sesi, sesin ~24 dB altında.
