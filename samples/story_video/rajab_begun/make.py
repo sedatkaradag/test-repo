@@ -1,0 +1,60 @@
+"""python3 make.py OUTDIR [--stills=t1,t2] [AUDIO_MP3]  -> OUTDIR/rajab_begun.mp4
+Frames of page.html (Playwright, 30 fps) + Alafasy 9:36 (cut after anfusakum at the waqf) + soft night ambience."""
+import json, math, subprocess, sys
+from pathlib import Path
+import numpy as np, soundfile as sf
+from playwright.sync_api import sync_playwright
+
+HERE = Path(__file__).resolve().parent
+FPS = 30
+args = [a for a in sys.argv[1:] if not a.startswith("--")]
+OUT = Path(args[0]); OUT.mkdir(parents=True, exist_ok=True)
+MP3 = args[1] if len(args) > 1 else "/tmp/aud/audio/009036.mp3"
+stills = next((a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--stills=")), None)
+S = json.load(open(HERE / "script.json"))
+
+with sync_playwright() as p:
+    b = p.chromium.launch(args=["--allow-file-access-from-files"])
+    pg = b.new_page(viewport={"width": 1080, "height": 1920})
+    pg.on("pageerror", lambda e: print("pageerror:", e))
+    pg.add_init_script("window.SCRIPT = " + json.dumps(S, ensure_ascii=False) + ";")
+    pg.goto((HERE / "page.html").as_uri()); pg.wait_for_function("window.READY === true"); pg.evaluate("document.fonts.ready")
+    TL = pg.evaluate("window.TL")
+    if stills:
+        for t in map(float, stills.split(",")):
+            pg.evaluate(f"render({t})"); pg.screenshot(path=str(OUT / f"s_{t:06.2f}.jpg"), type="jpeg", quality=90)
+        b.close(); sys.exit()
+    nf = math.ceil(TL["END"] * FPS)
+    tmp = OUT / "tmp_video.mp4"
+    ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-",
+                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", str(tmp)], stdin=subprocess.PIPE)
+    for i in range(nf):
+        pg.evaluate(f"render({i / FPS})"); ff.stdin.write(pg.screenshot(type="jpeg", quality=92))
+    ff.stdin.close(); assert ff.wait() == 0
+    b.close()
+
+# audio
+SR = 48000
+subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", MP3, "-t", str(S["audio_end"]), "-af",
+                f"afade=t=out:st={S['audio_end'] - 0.3}:d=0.3,loudnorm=I=-15:TP=-1.5:LRA=11,aresample={SR}", "-ac", "2", str(OUT / "rec.wav")], check=True)
+rec, _ = sf.read(OUT / "rec.wav")
+n = int(TL["END"] * SR); mix = np.zeros((n, 2))
+i0 = int(TL["RS"] * SR); mix[i0:i0 + len(rec)] += rec[: n - i0]
+rng = np.random.default_rng(4)
+from scipy.signal import butter, sosfilt
+wind = sosfilt(butter(2, 300, fs=SR, output="sos"), rng.standard_normal((n, 2)), axis=0)
+t = np.arange(n) / SR
+wind *= (0.6 + 0.4 * np.sin(t * 0.5))[:, None] * 0.05
+crick = np.zeros(n)
+for c0 in np.arange(0.5, TL["END"], 0.9):
+    if rng.random() < 0.55:
+        for r in range(3):
+            s = int((c0 + r * 0.06) * SR); L = int(0.035 * SR)
+            if s + L < n: crick[s:s + L] += np.sin(2 * np.pi * 4300 * np.arange(L) / SR) * np.hanning(L) * 0.006
+mix += wind; mix[:, 0] += crick; mix[:, 1] += np.roll(crick, 300)
+fo = int(0.8 * SR); mix[-fo:] *= np.linspace(1, 0, fo)[:, None]
+mix[: int(0.3 * SR)] *= np.linspace(0, 1, int(0.3 * SR))[:, None]
+sf.write(OUT / "mix.wav", np.clip(mix, -1, 1), SR)
+subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp), "-i", str(OUT / "mix.wav"), "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+                "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(OUT / "tmp_final.mp4")], check=True)
+(OUT / "tmp_final.mp4").rename(OUT / "rajab_begun.mp4"); print("ok", OUT / "rajab_begun.mp4", TL)

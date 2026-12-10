@@ -1,0 +1,153 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Corm'; src: url('fonts/cormorant-garamond-latin-500-normal.woff2'); font-weight: 500; }
+@font-face { font-family: 'Corm'; src: url('fonts/cormorant-garamond-latin-600-normal.woff2'); font-weight: 600; }
+@font-face { font-family: 'Corm'; src: url('fonts/cormorant-garamond-latin-700-normal.woff2'); font-weight: 700; }
+@font-face { font-family: 'Corm'; src: url('fonts/cormorant-garamond-latin-500-italic.woff2'); font-weight: 500; font-style: italic; }
+@font-face { font-family: 'Hafs'; src: url('file:///home/claude/test-repo/assets/fonts/KFGQPC-UthmanicHafs-v18.ttf'); }
+@font-face { font-family: 'Amiri'; src: url('file:///home/claude/test-repo/assets/fonts/Amiri-Bold.ttf'); }
+html,body { margin:0; width:1080px; height:1920px; overflow:hidden; background:#070b1d; }
+canvas { position:absolute; left:0; top:0; }
+.t { position:absolute; left:60px; width:960px; text-align:center; color:#f6efe0; font-family:'Corm',serif;
+     text-shadow: 0 2px 14px rgba(0,0,0,.55); }
+#h1 { top:860px; font-weight:600; font-size:96px; line-height:1.05; }
+#h2 { top:985px; font-style:italic; font-weight:500; font-size:60px; color:#ecc97a; line-height:1.15; }
+#verse { top:1005px; direction:rtl; font-family:'Hafs'; font-size:60px; line-height:1.9; }
+#verse span { transition:none; }
+#en { top:1415px; font-weight:500; font-size:46px; line-height:1.25; }
+#en.gold { color:#f0cf7e; font-style:italic; font-size:54px; }
+#ref { top:1640px; font-size:32px; font-weight:600; letter-spacing:.12em; color:rgba(246,239,224,.7); text-transform:uppercase; }
+#dl { top:760px; font-size:36px; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:#ecc97a; }
+#dar { top:830px; direction:rtl; font-family:'Amiri'; font-size:80px; line-height:1.75; }
+#den { top:1105px; font-size:50px; font-weight:500; line-height:1.25; }
+#dref { top:1250px; font-size:30px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:rgba(246,239,224,.65); }
+#c1 { top:1390px; font-size:78px; font-weight:700; color:#f3d488; }
+#c2 { top:1490px; font-size:40px; font-weight:500; font-style:italic; }
+#handle { top:1846px; font-size:30px; font-weight:600; letter-spacing:.06em; color:rgba(246,239,224,.5); }
+</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div id="h1" class="t"></div><div id="h2" class="t"></div>
+<div id="verse" class="t"></div><div id="en" class="t"></div><div id="ref" class="t"></div>
+<div id="dl" class="t"></div><div id="dar" class="t"></div><div id="den" class="t"></div><div id="dref" class="t"></div>
+<div id="c1" class="t"></div><div id="c2" class="t"></div>
+<div id="handle" class="t">@thehalalalgorithm</div>
+<script>
+const S = window.SCRIPT;
+const RS = 2.3, REND = RS + S.audio_end, DUA = REND + 0.45, CTA = DUA + 4.2, END = CTA + 4.6;
+window.TL = { RS, REND, DUA, CTA, END };
+const $ = id => document.getElementById(id);
+$('h1').textContent = S.hook.l1; $('h2').textContent = S.hook.l2;
+$('verse').innerHTML = S.words.map((w, i) => `<span id="w${i}">${w}</span>`).join(' ');
+$('ref').textContent = S.verse_ref;
+$('dl').textContent = S.dua.label; $('dar').textContent = S.dua.ar; $('den').textContent = S.dua.en; $('dref').textContent = S.dua.ref;
+$('c1').textContent = S.cta.l1; $('c2').textContent = S.cta.l2;
+const cv = $('c'), g = cv.getContext('2d');
+const sm = (a, b, x) => { const t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+const lerp = (a, b, u) => a + (b - a) * u;
+function rnd(s) { return () => { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; }; }
+const R = rnd(11);
+const stars = Array.from({ length: 340 }, () => ({ x: R() * 1080, y: R() * 1500, r: 0.6 + R() * 1.8, p: R() * 6.28, s: 0.6 + R() * 1.6 }));
+// skyline: domes and minarets
+const sky = [];
+{ const r = rnd(5); let x = -20;
+  while (x < 1100) { const k = r();
+    if (k < 0.18) { sky.push({ t: 'min', x, w: 26 + r() * 10, h: 260 + r() * 140 }); x += 60 + r() * 60; }
+    else if (k < 0.5) { sky.push({ t: 'dome', x, w: 140 + r() * 120, h: 90 + r() * 80 }); x += 150 + r() * 120; }
+    else { sky.push({ t: 'box', x, w: 90 + r() * 120, h: 60 + r() * 70 }); x += 80 + r() * 100; } } }
+function skyline(base, col) {
+  g.fillStyle = col; g.beginPath(); g.moveTo(0, 1920); g.lineTo(0, base);
+  for (const s of sky) {
+    if (s.t === 'box') { g.lineTo(s.x, base - s.h); g.lineTo(s.x + s.w, base - s.h); g.lineTo(s.x + s.w, base); }
+    else if (s.t === 'dome') { const cx = s.x + s.w / 2, top = base - s.h; g.lineTo(s.x, top + s.w * 0.28);
+      g.quadraticCurveTo(s.x, top - s.w * 0.12, cx, top - s.w * 0.2); g.quadraticCurveTo(s.x + s.w, top - s.w * 0.12, s.x + s.w, top + s.w * 0.28);
+      g.lineTo(s.x + s.w, base); g.lineTo(cx, base); g.lineTo(cx, top - s.w * 0.2 - 30); g.lineTo(cx, base); }
+    else { const top = base - s.h; g.lineTo(s.x, top + 40); g.lineTo(s.x - 6, top + 34); g.lineTo(s.x - 6, top + 26); g.lineTo(s.x + 2, top + 26);
+      g.lineTo(s.x + s.w / 2, top - 30); g.lineTo(s.x + s.w - 2, top + 26); g.lineTo(s.x + s.w + 6, top + 26); g.lineTo(s.x + s.w + 6, top + 34);
+      g.lineTo(s.x + s.w, top + 40); g.lineTo(s.x + s.w, base); } }
+  g.lineTo(1080, base); g.lineTo(1080, 1920); g.closePath(); g.fill();
+}
+function crescent(x, y, r, phase, glow, col) { // phase: 0..1 (thin crescent .. full)
+  if (glow > 0) { const gr = g.createRadialGradient(x, y, r * 0.6, x, y, r * 4.2);
+    gr.addColorStop(0, `rgba(255,226,160,${0.38 * glow})`); gr.addColorStop(1, 'rgba(255,226,160,0)'); g.fillStyle = gr;
+    g.beginPath(); g.arc(x, y, r * 4.2, 0, 6.283); g.fill(); }
+  const oc = crescent.oc || (crescent.oc = document.createElement('canvas')); const sz = Math.ceil(r * 2 + 4);
+  oc.width = sz; oc.height = sz; const o = oc.getContext('2d');
+  o.fillStyle = col || '#f7e9c6'; o.beginPath(); o.arc(sz / 2, sz / 2, r, 0, 6.283); o.fill();
+  if (phase < 0.999) { o.globalCompositeOperation = 'destination-out'; o.beginPath();
+    o.arc(sz / 2 - r * (0.35 + 1.5 * phase), sz / 2 - r * 0.18 * (1 - phase), r * 0.98, 0, 6.283); o.fill(); }
+  g.drawImage(oc, x - sz / 2, y - sz / 2);
+}
+const ringC = { x: 540, y: 600 }, RR = 290;
+const angle = i => (-90 + (i - 6) * 30) * Math.PI / 180;     // Rajab at the top
+function wordAt(t) { const a = t - RS; let k = -1; for (let i = 0; i < S.times.length; i++) if (a >= S.times[i][0] - 0.05) k = i; return k; }
+function render(t) {
+  // sky
+  const gr = g.createLinearGradient(0, 0, 0, 1920);
+  gr.addColorStop(0, '#05081a'); gr.addColorStop(0.45, '#111a42'); gr.addColorStop(0.78, '#2b2b5e'); gr.addColorStop(1, '#3a2f5c');
+  g.fillStyle = gr; g.fillRect(0, 0, 1080, 1920);
+  const hz = g.createRadialGradient(540, 1700, 50, 540, 1700, 900); hz.addColorStop(0, 'rgba(236,180,120,0.22)'); hz.addColorStop(1, 'rgba(236,180,120,0)');
+  g.fillStyle = hz; g.fillRect(0, 900, 1080, 1020);
+  for (const s of stars) { const a = 0.35 + 0.65 * (0.5 + 0.5 * Math.sin(t * s.s + s.p)); g.fillStyle = `rgba(255,248,230,${a * 0.85})`;
+    g.beginPath(); g.arc(s.x, s.y + t * 2, s.r, 0, 6.283); g.fill(); }
+  skyline(1880 - 8 * Math.sin(t * 0.1), '#0f1230'); skyline(1930, '#05060f');
+  // big crescent (hook) -> Rajab slot on the ring -> big again for the du'a
+  const toRing = sm(2.5, 3.4, t), back = sm(REND + 0.1, DUA + 0.4, t);
+  const big = { x: 540, y: 560, r: 120 }, slot = { x: ringC.x + RR * Math.cos(angle(6)), y: ringC.y + RR * Math.sin(angle(6)), r: 30 }, duaP = { x: 540, y: 470, r: 105 };
+  let m = { x: lerp(big.x, slot.x, toRing), y: lerp(big.y, slot.y, toRing), r: lerp(big.r, slot.r, toRing) };
+  m = { x: lerp(m.x, duaP.x, back), y: lerp(m.y, duaP.y, back), r: lerp(m.r, duaP.r, back) };
+  const sacredOn = sm(RS + S.times[16][0] - 0.1, RS + S.times[16][0] + 0.7, t) * (1 - back);
+  const goldLine = sm(RS + S.times[21][0] - 0.2, RS + S.times[21][0] + 0.4, t) * (1 - back);
+  // ring
+  const ringA = sm(3.0, 3.8, t) * (1 - sm(REND, DUA, t));
+  if (ringA > 0.01) {
+    g.save(); g.globalAlpha = ringA * 0.35; g.strokeStyle = '#d9c9a0'; g.lineWidth = 1.5; g.setLineDash([3, 9]);
+    g.beginPath(); g.arc(ringC.x, ringC.y, RR, 0, 6.283); g.stroke(); g.restore();
+    for (let i = 0; i < 12; i++) { if (i === 6) continue;
+      const ai = sm(3.0 + Math.abs(i - 6) * 0.07, 3.5 + Math.abs(i - 6) * 0.07, t) * ringA;
+      const x = ringC.x + RR * Math.cos(angle(i)), y = ringC.y + RR * Math.sin(angle(i));
+      const sac = S.months.sacred.includes(i);
+      const dim = 1 - 0.55 * sacredOn * (sac ? 0 : 1) - 0.4 * goldLine * (sac ? 0 : 1);
+      g.save(); g.globalAlpha = ai * dim;
+      crescent(x, y, 24, 0.12 + 0.75 * (0.5 - 0.5 * Math.cos(i * 0.52)), sac ? sacredOn * 0.9 : 0, sac && sacredOn > 0.3 ? '#f2d38a' : '#e9e3d3');
+      g.font = `600 ${sac ? 27 : 25}px Corm`; g.textAlign = 'center'; g.fillStyle = sac && sacredOn > 0.3 ? '#efcf86' : '#e9e3d3';
+      const ly = y + (Math.sin(angle(i)) > 0.2 ? 56 : -42); g.fillText(S.months.names[i], x, ly);
+      g.restore(); }
+    // Rajab label
+    g.save(); g.globalAlpha = ringA; g.font = `700 ${lerp(30, 38, sacredOn)}px Corm`; g.textAlign = 'center';
+    g.fillStyle = '#f3d488'; g.fillText(S.months.names[6].toUpperCase(), slot.x, slot.y - 52); g.restore();
+    // centre: 12 / 4
+    g.save(); g.globalAlpha = ringA * (1 - sacredOn); g.textAlign = 'center'; g.fillStyle = '#f6efe0'; g.font = '600 120px Corm';
+    g.fillText('12', ringC.x, ringC.y + 30); g.font = '600 30px Corm'; g.fillText('MONTHS', ringC.x, ringC.y + 78); g.restore();
+    g.save(); g.globalAlpha = ringA * sacredOn; g.textAlign = 'center'; g.fillStyle = '#f3d488'; g.font = '600 120px Corm';
+    g.fillText('4', ringC.x, ringC.y + 30); g.font = '600 30px Corm'; g.fillText('SACRED', ringC.x, ringC.y + 78); g.restore();
+  }
+  const pulse = 0.75 + 0.25 * Math.sin(t * 3.2);
+  crescent(m.x, m.y, m.r, 0.18, Math.max(0.55, sacredOn * pulse, goldLine * pulse) , '#f7e9c6');
+  // text layers
+  const hk = sm(0.25, 0.9, t) * (1 - sm(2.3, 2.9, t)); $('h1').style.opacity = hk; $('h1').style.transform = `translateY(${(1 - sm(0.25, 0.9, t)) * 18}px)`;
+  const h2 = sm(1.0, 1.6, t) * (1 - sm(2.3, 2.9, t)); $('h2').style.opacity = h2; $('h2').style.transform = `translateY(${(1 - sm(1.0, 1.6, t)) * 14}px)`;
+  const vA = sm(RS - 0.2, RS + 0.5, t) * (1 - sm(REND, DUA, t));
+  $('verse').style.opacity = vA; $('ref').style.opacity = vA; $('en').style.opacity = 0;
+  const k = wordAt(t);
+  for (let i = 0; i < S.words.length; i++) { const el = $('w' + i);
+    if (i === k) { el.style.color = '#f3d488'; el.style.textShadow = '0 0 18px rgba(243,212,136,.75), 0 2px 10px rgba(0,0,0,.5)'; }
+    else if (i < k) { el.style.color = i >= 21 ? '#efcf86' : '#f6efe0'; el.style.textShadow = ''; }
+    else { el.style.color = 'rgba(246,239,224,.38)'; el.style.textShadow = ''; } }
+  // english chunk for the current word
+  let ch = null; for (const c of S.chunks) if (k >= c.w0) ch = c;
+  if (ch && vA > 0) { const t0 = RS + S.times[ch.w0][0]; const a = sm(t0 - 0.1, t0 + 0.45, t);
+    const en = $('en'); if (en.textContent !== ch.text) en.textContent = ch.text; en.className = 't' + (ch.gold ? ' gold' : '');
+    en.style.opacity = a * vA; en.style.transform = `translateY(${(1 - a) * 12}px)`; }
+  // du'a
+  const dA = sm(DUA, DUA + 0.7, t);
+  for (const id of ['dl', 'dar', 'den', 'dref']) $(id).style.opacity = dA * (id === 'dref' ? 1 : 1);
+  $('dar').style.transform = `translateY(${(1 - dA) * 16}px)`;
+  const cA = sm(CTA, CTA + 0.6, t); $('c1').style.opacity = cA; $('c2').style.opacity = sm(CTA + 0.5, CTA + 1.1, t);
+  $('c1').style.transform = `scale(${1 + 0.06 * Math.exp(-Math.max(0, t - CTA) * 4) * (t > CTA ? 1 : 0)})`;
+  // fade to black at the very end
+  const fo = sm(END - 0.6, END, t); if (fo > 0) { g.fillStyle = `rgba(0,0,0,${fo})`; }
+  document.body.style.filter = fo > 0 ? `brightness(${1 - fo})` : '';
+}
+window.render = render; window.READY = true;
+</script></body></html>
