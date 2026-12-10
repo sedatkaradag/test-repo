@@ -1,0 +1,126 @@
+{
+  "entry_id": "quran:8:29",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Anfaal 8:29",
+  "slot": "2026-12-11_reel-us",
+  "publish_at": "2026-12-12T01:25:13Z",
+  "local_slot": "2026-12-11 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-11_reel-us.jpg",
+  "video": "queue/2026-12-11_reel-us.mp4",
+  "cover": "queue/2026-12-11_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "Struggling to tell right from wrong?\n\nAllah promises those who believe and fear Him an insight to distinguish between right and wrong. He also absolves their sins and forgives them, and He is the Lord of great bounty.\n\nSurah Al-Anfaal 8:29\n\nAsk Allah tonight for clarity in the decision on your mind.\n\n#taqwa #clarity #rightandwrong #nightreminder\n\nRecitation: Abdul Rahman Al-Sudais",
+  "alt_text": "O you who believe, if you fear Allah, He will provide you with an insight to distinguish between right and wrong, absolve you of your sins and forgive you, for Allah is the Lord of great bounty (Surah Al-Anfaal 8:29)",
+  "theme": "clarity in decisions / taqwa gives insight between right and wrong",
+  "review": "Independent reviewer approved: Arabic checked word by word and mark by mark on card and reel frame; English, reference, hook and closing match; caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:8:29",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Struggling to tell right from wrong?",
+    "hook_lines": [
+      "Struggling to tell right from",
+      "wrong?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "008029",
+        "lines": [
+          "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِن تَتَّقُواْ ٱللَّهَ يَجۡعَل لَّكُمۡ",
+          "فُرۡقَانٗا وَيُكَفِّرۡ عَنكُمۡ سَيِّـَٔاتِكُمۡ وَيَغۡفِرۡ لَكُمۡۗ",
+          "وَٱللَّهُ ذُو ٱلۡفَضۡلِ ٱلۡعَظِيمِ ٢٩"
+        ],
+        "y": 598.0,
+        "meal": [
+          "O you who believe, if you fear Allah, He will",
+          "provide you with an insight to distinguish",
+          "between right and wrong, absolve you of your",
+          "sins and forgive you, for Allah is the Lord of",
+          "great bounty."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1000.0,
+    "full": "O you who believe, if you fear Allah, He will provide you with an insight to distinguish between right and wrong, absolve you of your sins and forgive you, for Allah is the Lord of great bounty.",
+    "full_lines": [
+      "O you who believe, if you fear Allah, He will",
+      "provide you with an insight to distinguish",
+      "between right and wrong, absolve you of your",
+      "sins and forgive you, for Allah is the Lord of",
+      "great bounty."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Anfaal 8:29",
+    "ref_y": 1339.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Ask Allah tonight for clarity in the decision on your mind.",
+    "cta_lines": [
+      "Ask Allah tonight for clarity in the decision on",
+      "your mind."
+    ],
+    "cta_size": 48,
+    "line_y": 1397.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "e148f8be52b3a6584ee62fa4",
+  "created_at": "2026-12-10T05:46:19+00:00",
+  "audio": {
+    "reciter": "Abdurrahmaan_As-Sudais_192kbps",
+    "reciter_name": "Abdul Rahman Al-Sudais",
+    "ayahs": [
+      "008029"
+    ],
+    "done": false
+  }
+}

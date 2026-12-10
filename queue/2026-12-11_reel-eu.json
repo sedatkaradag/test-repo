@@ -1,0 +1,116 @@
+{
+  "entry_id": "quran:6:160",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-An'aam 6:160",
+  "slot": "2026-12-11_reel-eu",
+  "publish_at": "2026-12-11T17:57:15Z",
+  "local_slot": "2026-12-11 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-11_reel-eu.jpg",
+  "video": "queue/2026-12-11_reel-eu.mp4",
+  "cover": "queue/2026-12-11_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "One good deed, rewarded ten times over\n\nAllah tells us that whoever comes with a good deed will be rewarded tenfold, while an evil deed is only punished with its like. And no one will be wronged.\n\nSurah Al-An'aam 6:160\n\nWhich small good deed will you start before the day ends?\n\n#gooddeeds #tenfold #muslimhabits #dailyreminder\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Whoever comes with a good deed will be rewarded tenfold, but whoever comes with an evil deed will only be punished with its like; and none will be wronged (Surah Al-An'aam 6:160)",
+  "theme": "good deeds / a good deed rewarded tenfold",
+  "review": "Independent reviewer approved: Arabic checked word by word and mark by mark on card and reel frame; English, reference, hook and closing match; caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:6:160",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "One good deed, rewarded ten times over",
+    "hook_lines": [
+      "One good deed, rewarded",
+      "ten times over"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "006160",
+        "lines": [
+          "مَن جَآءَ بِٱلۡحَسَنَةِ فَلَهُۥ عَشۡرُ أَمۡثَالِهَاۖ",
+          "وَمَن جَآءَ بِٱلسَّيِّئَةِ فَلَا يُجۡزَىٰٓ إِلَّا مِثۡلَهَا",
+          "وَهُمۡ لَا يُظۡلَمُونَ ١٦٠"
+        ],
+        "y": 594.4,
+        "meal": [
+          "Whoever comes with a good deed will be",
+          "rewarded tenfold, but whoever comes with an",
+          "evil deed will only be punished with its like; and",
+          "none will be wronged."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "Whoever comes with a good deed will be rewarded tenfold, but whoever comes with an evil deed will only be punished with its like; and none will be wronged.",
+    "full_lines": [
+      "Whoever comes with a good deed will be",
+      "rewarded tenfold, but whoever comes with an",
+      "evil deed will only be punished with its like; and",
+      "none will be wronged."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-An'aam 6:160",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Which small good deed will you start before the day ends?",
+    "cta_lines": [
+      "Which small good deed will you start before",
+      "the day ends?"
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "434bad838edeb40737fab068",
+  "created_at": "2026-12-10T05:45:47+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "006160"
+    ],
+    "done": false
+  }
+}

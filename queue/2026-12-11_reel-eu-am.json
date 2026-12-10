@@ -1,0 +1,122 @@
+{
+  "entry_id": "quran:8:2",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Anfaal 8:2",
+  "slot": "2026-12-11_reel-eu-am",
+  "publish_at": "2026-12-11T07:10:59Z",
+  "local_slot": "2026-12-11 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-11_reel-eu-am.jpg",
+  "video": "queue/2026-12-11_reel-eu-am.mp4",
+  "cover": "queue/2026-12-11_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Feel your faith grow with every verse you hear\n\nAllah describes the true believers: their hearts are filled with awe when He is mentioned, their faith increases when His verses are recited to them, and they put their trust only in their Lord.\n\nSurah Al-Anfaal 8:2\n\nListen to one more verse today before you scroll on.\n\n#imaan #faithboost #jumuahreminder #quranrecitation\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "The true believers are those whose hearts are filled with awe when Allah is mentioned, and their faith increases when His verses are recited to them, and they put their trust only in their Lord (Surah Al-Anfaal 8:2)",
+  "theme": "faith / hearts filled with awe, faith increases with His verses (Friday)",
+  "review": "Independent reviewer approved: Arabic checked word by word and mark by mark on card and reel frame; English, reference, hook and closing match; caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:8:2",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Feel your faith grow with every verse you hear",
+    "hook_lines": [
+      "Feel your faith grow with",
+      "every verse you hear"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "008002",
+        "lines": [
+          "إِنَّمَا ٱلۡمُؤۡمِنُونَ ٱلَّذِينَ إِذَا ذُكِرَ ٱللَّهُ",
+          "وَجِلَتۡ قُلُوبُهُمۡ وَإِذَا تُلِيَتۡ عَلَيۡهِمۡ ءَايَٰتُهُۥ",
+          "زَادَتۡهُمۡ إِيمَٰنٗا وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ ٢"
+        ],
+        "y": 594.4,
+        "meal": [
+          "The true believers are those whose hearts are",
+          "filled with awe when Allah is mentioned, and",
+          "their faith increases when His verses are recited to",
+          "them, and they put their trust only in their Lord."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "The true believers are those whose hearts are filled with awe when Allah is mentioned, and their faith increases when His verses are recited to them, and they put their trust only in their Lord.",
+    "full_lines": [
+      "The true believers are those whose hearts are",
+      "filled with awe when Allah is mentioned, and",
+      "their faith increases when His verses are recited to",
+      "them, and they put their trust only in their Lord."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Anfaal 8:2",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Listen to one more verse today before you scroll on.",
+    "cta_lines": [
+      "Listen to one more verse today before you",
+      "scroll on."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "878422d0bab3f1f66787b710",
+  "created_at": "2026-12-10T05:44:46+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "008002"
+    ],
+    "done": false
+  }
+}

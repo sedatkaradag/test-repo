@@ -1,0 +1,131 @@
+{
+  "entry_id": "quran:2:262",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Baqara 2:262",
+  "slot": "2026-12-11_reel-pk",
+  "publish_at": "2026-12-11T15:25:27Z",
+  "local_slot": "2026-12-11 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-11_reel-pk.jpg",
+  "video": "queue/2026-12-11_reel-pk.mp4",
+  "cover": "queue/2026-12-11_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "Charity that is never followed by a reminder\n\nThose who spend for the sake of Allah and do not follow their charity with reminders of their generosity or hurtful words will have their reward with their Lord. They will have no fear, nor will they grieve.\n\nSurah Al-Baqara 2:262\n\nGive something quietly today and never mention it.\n\n#sadaqah #charityinislam #secretcharity #givingback\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "Those who spend their wealth for the sake of Allah, then do not follow up their charity with reminders of generosity or hurtful words; they will have their reward with their Lord, and they will have no fear, nor will they grieve (Surah Al-Baqara 2:262)",
+  "theme": "charity / give without reminders or hurtful words",
+  "review": "Independent reviewer approved: Arabic checked word by word and mark by mark on card and reel frame; English, reference, hook and closing match; caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:2:262",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Charity that is never followed by a reminder",
+    "hook_lines": [
+      "Charity that is never",
+      "followed by a reminder"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "002262",
+        "lines": [
+          "ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُمۡ فِي سَبِيلِ ٱللَّهِ ثُمَّ لَا",
+          "يُتۡبِعُونَ مَآ أَنفَقُواْ مَنّٗا وَلَآ أَذٗى لَّهُمۡ أَجۡرُهُمۡ عِندَ",
+          "رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ ٢٦٢"
+        ],
+        "y": 598.0,
+        "meal": [
+          "Those who spend their wealth for the sake of",
+          "Allah, then do not follow up their charity with",
+          "reminders of generosity or hurtful words; they",
+          "will have their reward with their Lord, and they",
+          "will have no fear, nor will they grieve."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1000.0,
+    "full": "Those who spend their wealth for the sake of Allah, then do not follow up their charity with reminders of generosity or hurtful words; they will have their reward with their Lord, and they will have no fear, nor will they grieve.",
+    "full_lines": [
+      "Those who spend their wealth for the sake of",
+      "Allah, then do not follow up their charity with",
+      "reminders of generosity or hurtful words; they",
+      "will have their reward with their Lord, and they",
+      "will have no fear, nor will they grieve."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Baqara 2:262",
+    "ref_y": 1339.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Give something quietly today and never mention it.",
+    "cta_lines": [
+      "Give something quietly today and never",
+      "mention it."
+    ],
+    "cta_size": 48,
+    "line_y": 1397.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "ce04d9a2039181dd35bd813a",
+  "created_at": "2026-12-10T05:45:19+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "002262"
+    ],
+    "done": false
+  }
+}
