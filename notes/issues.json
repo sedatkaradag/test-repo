@@ -269,15 +269,5 @@
     "source": "Günlük içerik, 2026-12-04",
     "status": "open",
     "opened_at": "2026-12-04T05:46:11Z"
-  },
-  {
-    "id": "S-024",
-    "kind": "publish",
-    "title": "2026-12-07 reel-pk (quran:31:22) yayınlanamadı: Instagram API istek sınırı",
-    "detail": "Durum failed. Hata: OAuthException code 4 / subcode 1349210, 'Application request limit reached' (is_transient). Reels paylaşılmadı; o slot boş geçti. Tekrar yayın kararı sahibinde.",
-    "ref": "2026-12-07_reel-pk",
-    "source": "Günlük içerik, 2026-12-10",
-    "status": "open",
-    "opened_at": "2026-12-10T05:47:55Z"
   }
 ]
