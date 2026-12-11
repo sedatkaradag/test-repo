@@ -1,0 +1,107 @@
+{
+  "entry_id": "quran:7:201",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-A'raaf 7:201",
+  "slot": "2026-12-12_reel-eu-am",
+  "publish_at": "2026-12-12T07:10:58Z",
+  "local_slot": "2026-12-12 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-12_reel-eu-am.jpg",
+  "video": "queue/2026-12-12_reel-eu-am.mp4",
+  "cover": "queue/2026-12-12_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "When an evil whisper comes, remember Allah\n\nAllah describes those who fear Him: when an evil whisper from Satan comes to them, they remember Him and immediately come back to their senses.\n\nSurah Al-A'raaf 7:201\n\nPick one dhikr to say the next time that whisper comes.\n\n#dhikr #shaytan #selfcontrol #muslimreminder\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Those who fear Allah, when an evil whisper comes to them from Satan, they remember Him and immediately come back to their senses (Surah Al-A'raaf 7:201)",
+  "theme": "evil whispers / remember Allah and come back to your senses (Saturday)",
+  "review": "Independent verifier approved: integrity ok, Arabic checked word by word and mark by mark on card and reel frame, English and reference match, caption correct",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:7:201",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "When an evil whisper comes, remember Allah",
+    "hook_lines": [
+      "When an evil whisper",
+      "comes, remember Allah"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "007201",
+        "lines": [
+          "إِنَّ ٱلَّذِينَ ٱتَّقَوۡاْ إِذَا مَسَّهُمۡ طَٰٓئِفٞ مِّنَ",
+          "ٱلشَّيۡطَٰنِ تَذَكَّرُواْ فَإِذَا هُم مُّبۡصِرُونَ ٢٠١"
+        ],
+        "y": 672.4,
+        "meal": [
+          "Those who fear Allah, when an evil whisper",
+          "comes to them from Satan, they remember Him",
+          "and immediately come back to their senses."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1014.4,
+    "full": "Those who fear Allah, when an evil whisper comes to them from Satan, they remember Him and immediately come back to their senses.",
+    "full_lines": [
+      "Those who fear Allah, when an evil whisper",
+      "comes to them from Satan, they remember Him",
+      "and immediately come back to their senses."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-A'raaf 7:201",
+    "ref_y": 1227.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Pick one dhikr to say the next time that whisper comes.",
+    "cta_lines": [
+      "Pick one dhikr to say the next time that",
+      "whisper comes."
+    ],
+    "cta_size": 48,
+    "line_y": 1285.4,
+    "handle_y": 1431.4,
+    "handle_size": 27
+  },
+  "layout_hash": "4146569df0e4d68c2db9d83f",
+  "created_at": "2026-12-11T05:42:47+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "007201"
+    ],
+    "done": false
+  }
+}

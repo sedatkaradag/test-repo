@@ -1,0 +1,123 @@
+{
+  "entry_id": "quran:45:12",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Jaathiya 45:12",
+  "slot": "2026-12-12_reel-eu",
+  "publish_at": "2026-12-12T18:01:58Z",
+  "local_slot": "2026-12-12 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-12_reel-eu.jpg",
+  "video": "queue/2026-12-12_reel-eu.mp4",
+  "cover": "queue/2026-12-12_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "A reminder of gratitude for your daily work\n\nAllah reminds us that He subjected the sea so ships may sail by His command, so that we may seek His bounty and be grateful. Seeking His bounty and being grateful go together in this verse.\n\nSurah Al-Jaathiya 45:12\n\nName one thing in your work today you can thank Allah for.\n\n#gratitude #halalrizq #shukr #workingmuslim\n\nRecitation: Mishary Alafasy",
+  "alt_text": "It is Allah Who has subjected for you the sea, so that the ships may sail on it by His command, and so that you may seek His bounty, and so that you may be grateful (Surah Al-Jaathiya 45:12)",
+  "theme": "gratitude and work / seek His bounty and be grateful",
+  "review": "Independent verifier approved: integrity ok, Arabic checked word by word and mark by mark on card and reel frame, English and reference match, caption correct",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:45:12",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "A reminder of gratitude for your daily work",
+    "hook_lines": [
+      "A reminder of gratitude for",
+      "your daily work"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "045012",
+        "lines": [
+          "ٱللَّهُ ٱلَّذِي سَخَّرَ لَكُمُ ٱلۡبَحۡرَ لِتَجۡرِيَ",
+          "ٱلۡفُلۡكُ فِيهِ بِأَمۡرِهِۦ وَلِتَبۡتَغُواْ مِن فَضۡلِهِۦ",
+          "وَلَعَلَّكُمۡ تَشۡكُرُونَ ١٢"
+        ],
+        "y": 594.4,
+        "meal": [
+          "It is Allah Who has subjected for you the sea, so",
+          "that the ships may sail on it by His command,",
+          "and so that you may seek His bounty, and so that",
+          "you may be grateful."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "It is Allah Who has subjected for you the sea, so that the ships may sail on it by His command, and so that you may seek His bounty, and so that you may be grateful.",
+    "full_lines": [
+      "It is Allah Who has subjected for you the sea, so",
+      "that the ships may sail on it by His command,",
+      "and so that you may seek His bounty, and so that",
+      "you may be grateful."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Jaathiya 45:12",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Name one thing in your work today you can thank Allah for.",
+    "cta_lines": [
+      "Name one thing in your work today you can",
+      "thank Allah for."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "908b92dda0a447c45857514a",
+  "created_at": "2026-12-11T05:43:35+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "045012"
+    ],
+    "done": false
+  }
+}
