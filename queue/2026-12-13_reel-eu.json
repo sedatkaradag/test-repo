@@ -1,0 +1,132 @@
+{
+  "entry_id": "quran:19:24-25",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Maryam 19:24-25",
+  "slot": "2026-12-13_reel-eu",
+  "publish_at": "2026-12-13T18:01:27Z",
+  "local_slot": "2026-12-13 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-13_reel-eu.jpg",
+  "video": "queue/2026-12-13_reel-eu.mp4",
+  "cover": "queue/2026-12-13_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "When you are too exhausted to keep going\n\nMaryam was told not to grieve, because her Lord had provided a stream beneath her. She was also told to shake the trunk of the palm tree, and fresh ripe dates would drop upon her.\n\nSurah Maryam 19:24-25\n\nTake one small step today and trust Allah with the rest.\n\n#maryam #donotgrieve #tiredmuslim #quranstories\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Then the baby called her from beneath her, “Do not grieve; your Lord has provided a stream beneath you. Shake the trunk of the palm tree towards yourself; fresh ripe dates will drop upon you (Surah Maryam 19:24-25)",
+  "theme": "exhaustion / Maryam: do not grieve, your Lord has provided",
+  "review": "Approved: Arabic checked on card and Reel, English and reference match, caption accurate",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:19:24-25",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "When you are too exhausted to keep going",
+    "hook_lines": [
+      "When you are too exhausted",
+      "to keep going"
+    ],
+    "hook_size": 82,
+    "arabic_size": 62,
+    "verses": [
+      {
+        "ayah": "019024",
+        "lines": [
+          "فَنَادَىٰهَا مِن تَحۡتِهَآ أَلَّا تَحۡزَنِي قَدۡ جَعَلَ رَبُّكِ تَحۡتَكِ",
+          "سَرِيّٗا ٢٤"
+        ],
+        "y": 594.4,
+        "meal": [
+          "Then the baby called her from beneath her, “Do not",
+          "grieve; your Lord has provided a stream beneath you."
+        ]
+      },
+      {
+        "ayah": "019025",
+        "lines": [
+          "وَهُزِّيٓ إِلَيۡكِ بِجِذۡعِ ٱلنَّخۡلَةِ تُسَٰقِطۡ عَلَيۡكِ رُطَبٗا",
+          "جَنِيّٗا ٢٥"
+        ],
+        "y": 834.4,
+        "meal": [
+          "Shake the trunk of the palm tree towards yourself;",
+          "fresh ripe dates will drop upon you.”"
+        ]
+      }
+    ],
+    "meal_size": 42,
+    "meal_y": 1104.4,
+    "full": "Then the baby called her from beneath her, “Do not grieve; your Lord has provided a stream beneath you. Shake the trunk of the palm tree towards yourself; fresh ripe dates will drop upon you.”",
+    "full_lines": [
+      "Then the baby called her from beneath her, “Do not",
+      "grieve; your Lord has provided a stream beneath you.",
+      "Shake the trunk of the palm tree towards yourself;",
+      "fresh ripe dates will drop upon you.”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "ref": "Surah Maryam 19:24-25",
+    "ref_y": 1356.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Take one small step today and trust Allah with the rest.",
+    "cta_lines": [
+      "Take one small step today and trust Allah with the",
+      "rest."
+    ],
+    "cta_size": 44,
+    "line_y": 1414.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "9c073c862cfbe5e481850996",
+  "created_at": "2026-12-12T05:45:25+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "019024",
+      "019025"
+    ],
+    "done": false
+  }
+}

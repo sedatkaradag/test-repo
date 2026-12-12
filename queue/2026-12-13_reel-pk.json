@@ -1,0 +1,156 @@
+{
+  "entry_id": "quran:13:27-28",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Ar-Ra'd 13:27-28",
+  "slot": "2026-12-13_reel-pk",
+  "publish_at": "2026-12-13T15:31:05Z",
+  "local_slot": "2026-12-13 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-13_reel-pk.jpg",
+  "video": "queue/2026-12-13_reel-pk.mp4",
+  "cover": "queue/2026-12-13_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "For the anxious heart that cannot find rest\n\nAllah guides to Himself whoever turns to Him, and He tells us where hearts find tranquility: in the remembrance of Allah. When your mind is racing tonight, turn to His remembrance.\n\nSurah Ar-Ra'd 13:27-28\n\nWhich words of remembrance will you hold on to when anxiety returns?\n\n#anxiety #innerpeace #peaceofmind #remembrance\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "Those who disbelieve say, “Why has no sign been sent down to him from his Lord?” Say, “Allah causes to stray whom He wills and guides to Himself who turns to Him; those who believe and whose hearts find tranquility in the remembrance of Allah, for indeed in the remembrance of Allah do hearts find tranquility (Surah Ar-Ra'd 13:27-28)",
+  "theme": "anxiety / hearts find tranquility in the remembrance of Allah",
+  "review": "Approved: Arabic checked on card and Reel, pause signs in place, English and reference match, caption accurate",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:13:27-28",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "For the anxious heart that cannot find rest",
+    "hook_lines": [
+      "For the anxious heart that",
+      "cannot find rest"
+    ],
+    "hook_size": 82,
+    "arabic_size": 58,
+    "verses": [
+      {
+        "ayah": "013027",
+        "lines": [
+          "وَيَقُولُ ٱلَّذِينَ كَفَرُواْ لَوۡلَآ أُنزِلَ عَلَيۡهِ ءَايَةٞ مِّن رَّبِّهِۦۚ",
+          "قُلۡ إِنَّ ٱللَّهَ يُضِلُّ مَن يَشَآءُ وَيَهۡدِيٓ إِلَيۡهِ مَنۡ أَنَابَ ٢٧"
+        ],
+        "y": 613.6,
+        "meal": [
+          "Those who disbelieve say, “Why has no sign been sent down to",
+          "him from his Lord?” Say, “Allah causes to stray whom He wills and",
+          "guides to Himself who turns to Him;"
+        ]
+      },
+      {
+        "ayah": "013028",
+        "lines": [
+          "ٱلَّذِينَ ءَامَنُواْ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ",
+          "تَطۡمَئِنُّ ٱلۡقُلُوبُ ٢٨"
+        ],
+        "y": 839.6,
+        "meal": [
+          "those who believe and whose hearts find tranquility in the",
+          "remembrance of Allah, for indeed in the remembrance of Allah do",
+          "hearts find tranquility.”"
+        ]
+      }
+    ],
+    "meal_size": 34,
+    "meal_y": 1095.6,
+    "full": "Those who disbelieve say, “Why has no sign been sent down to him from his Lord?” Say, “Allah causes to stray whom He wills and guides to Himself who turns to Him; those who believe and whose hearts find tranquility in the remembrance of Allah, for indeed in the remembrance of Allah do hearts find tranquility.”",
+    "full_lines": [
+      "Those who disbelieve say, “Why has no sign been sent down to",
+      "him from his Lord?” Say, “Allah causes to stray whom He wills and",
+      "guides to Himself who turns to Him; those who believe and whose",
+      "hearts find tranquility in the remembrance of Allah, for indeed in",
+      "the remembrance of Allah do hearts find tranquility.”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "ref": "Surah Ar-Ra'd 13:27-28",
+    "ref_y": 1349.6,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Which words of remembrance will you hold on to when anxiety returns?",
+    "cta_lines": [
+      "Which words of remembrance will you hold on to when",
+      "anxiety returns?"
+    ],
+    "cta_size": 36,
+    "line_y": 1407.6,
+    "handle_y": 1519.6,
+    "handle_size": 27
+  },
+  "layout_hash": "8deaa263331d6d301abb42f4",
+  "created_at": "2026-12-12T05:44:55+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "013027",
+      "013028"
+    ],
+    "done": false
+  }
+}

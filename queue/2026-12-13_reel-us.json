@@ -1,0 +1,116 @@
+{
+  "entry_id": "quran:67:19",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Mulk 67:19",
+  "slot": "2026-12-13_reel-us",
+  "publish_at": "2026-12-14T01:30:39Z",
+  "local_slot": "2026-12-13 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-13_reel-us.jpg",
+  "video": "queue/2026-12-13_reel-us.mp4",
+  "cover": "queue/2026-12-13_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "None holds them up except the Most Compassionate\n\nAllah points to the birds above us, spreading and folding their wings in the open sky. Nothing keeps them aloft but Him, and He sees everything.\n\nSurah Al-Mulk 67:19\n\nSend this to someone who could use this reminder tonight.\n\n#surahmulk #birds #allahsees #trustallah\n\nRecitation: Abdul Rahman Al-Sudais",
+  "alt_text": "Do they not see the birds above them, spreading out and folding in their wings? None holds them up except the Most Compassionate. He is indeed All-Seeing of everything (Surah Al-Mulk 67:19)",
+  "theme": "feeling held / birds held up by the Most Compassionate",
+  "review": "Approved: Arabic checked on card and Reel, pause signs in place, English and reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:67:19",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "None holds them up except the Most Compassionate",
+    "hook_lines": [
+      "None holds them up except",
+      "the Most Compassionate"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "067019",
+        "lines": [
+          "أَوَلَمۡ يَرَوۡاْ إِلَى ٱلطَّيۡرِ فَوۡقَهُمۡ صَٰٓفَّٰتٖ",
+          "وَيَقۡبِضۡنَۚ مَا يُمۡسِكُهُنَّ إِلَّا ٱلرَّحۡمَٰنُۚ إِنَّهُۥ",
+          "بِكُلِّ شَيۡءِۭ بَصِيرٌ ١٩"
+        ],
+        "y": 594.4,
+        "meal": [
+          "Do they not see the birds above them, spreading",
+          "out and folding in their wings? None holds them",
+          "up except the Most Compassionate. He is indeed",
+          "All-Seeing of everything."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "Do they not see the birds above them, spreading out and folding in their wings? None holds them up except the Most Compassionate. He is indeed All-Seeing of everything.",
+    "full_lines": [
+      "Do they not see the birds above them, spreading",
+      "out and folding in their wings? None holds them",
+      "up except the Most Compassionate. He is indeed",
+      "All-Seeing of everything."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Mulk 67:19",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who could use this reminder tonight.",
+    "cta_lines": [
+      "Send this to someone who could use this",
+      "reminder tonight."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "53714a2c55d863ade8e962e8",
+  "created_at": "2026-12-12T05:47:44+00:00",
+  "audio": {
+    "reciter": "Abdurrahmaan_As-Sudais_192kbps",
+    "reciter_name": "Abdul Rahman Al-Sudais",
+    "ayahs": [
+      "067019"
+    ],
+    "done": false
+  }
+}

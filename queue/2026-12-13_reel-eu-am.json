@@ -1,0 +1,110 @@
+{
+  "entry_id": "quran:29:64",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Ankaboot 29:64",
+  "slot": "2026-12-13_reel-eu-am",
+  "publish_at": "2026-12-13T07:12:07Z",
+  "local_slot": "2026-12-13 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-13_reel-eu-am.jpg",
+  "video": "queue/2026-12-13_reel-eu-am.mp4",
+  "cover": "queue/2026-12-13_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Before you start scrolling this morning\n\nAllah tells us that the life of this world is nothing but amusement and play, and that the Abode of the Hereafter is the real life, if only they knew.\n\nSurah Al-Ankaboot 29:64\n\nGive your first ten minutes today to what lasts.\n\n#phonehabits #screentime #hereafter #muslimmindset\n\nRecitation: Abdul Rahman Al-Sudais",
+  "alt_text": "The life of this world is nothing but amusement and play, and the Abode of the Hereafter is indeed the real life, if only they knew (Surah Al-Ankaboot 29:64)",
+  "theme": "phone and time / this world is play, the Hereafter is real life (Sunday)",
+  "review": "Approved: Arabic checked on card and Reel, English and reference match, caption accurate",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:29:64",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Before you start scrolling this morning",
+    "hook_lines": [
+      "Before you start scrolling",
+      "this morning"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "029064",
+        "lines": [
+          "وَمَا هَٰذِهِ ٱلۡحَيَوٰةُ ٱلدُّنۡيَآ إِلَّا لَهۡوٞ وَلَعِبٞۚ",
+          "وَإِنَّ ٱلدَّارَ ٱلۡأٓخِرَةَ لَهِيَ ٱلۡحَيَوَانُۚ لَوۡ كَانُواْ",
+          "يَعۡلَمُونَ ٦٤"
+        ],
+        "y": 636.4,
+        "meal": [
+          "The life of this world is nothing but amusement",
+          "and play, and the Abode of the Hereafter is",
+          "indeed the real life, if only they knew."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1134.4,
+    "full": "The life of this world is nothing but amusement and play, and the Abode of the Hereafter is indeed the real life, if only they knew.",
+    "full_lines": [
+      "The life of this world is nothing but amusement",
+      "and play, and the Abode of the Hereafter is",
+      "indeed the real life, if only they knew."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Ankaboot 29:64",
+    "ref_y": 1347.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Give your first ten minutes today to what lasts.",
+    "cta_lines": [
+      "Give your first ten minutes today to what lasts."
+    ],
+    "cta_size": 48,
+    "line_y": 1405.4,
+    "handle_y": 1485.4,
+    "handle_size": 27
+  },
+  "layout_hash": "f4b023da1254c762fadde08b",
+  "created_at": "2026-12-12T05:44:11+00:00",
+  "audio": {
+    "reciter": "Abdurrahmaan_As-Sudais_192kbps",
+    "reciter_name": "Abdul Rahman Al-Sudais",
+    "ayahs": [
+      "029064"
+    ],
+    "done": false
+  }
+}

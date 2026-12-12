@@ -269,5 +269,25 @@
     "source": "Günlük içerik, 2026-12-04",
     "status": "open",
     "opened_at": "2026-12-04T05:46:11Z"
+  },
+  {
+    "id": "S-024",
+    "kind": "code",
+    "title": "Kart soru biçimindeki 94:1-4'ü nokta ile bitiriyor",
+    "detail": "content.py end_mark, 'Have We not reassured your heart...; ...; and raised high your fame for you' metnini soru olarak tanımıyor (cümle noktalı virgüllerle bölünmüş, 'Have We not' ile başlıyor) ve sonuna nokta koyuyor. Denetçi reddetti, 2026-12-13_reel-eu-am için başka içerik seçildi. Öneri: end_mark noktalı virgülle bölünmüş soru cümlelerinde ilk parçaya da baksın.",
+    "ref": "quran:94:1-4",
+    "source": "Günlük içerik, 2026-12-12",
+    "status": "open",
+    "opened_at": "2026-12-12T05:42:44Z"
+  },
+  {
+    "id": "S-025",
+    "kind": "rule",
+    "title": "Onaylı 18:23-24 Reels'i kuyruk anında kanca kuralına takıldı",
+    "detail": "18:23-24 kancası ('Before you plan tomorrow, remember this') --check'ten geçti ve denetçi onayladı; ama aynı çalışmada önce kuyruğa giren 2026-12-13_reel-eu-am kancası da 'Before you' ile başladığı için add-reel REJECT verdi. AGENT.md 7. adıma göre içerikten vazgeçildi, slot başka içerikle dolduruldu. Öneri: aynı çalışmada birden fazla Reels hazırlanırken --check, aynı çalışmada hazırlanan diğer kancaları da hesaba katsın (ya da ajan kancaları birbirine karşı kontrol etsin).",
+    "ref": "2026-12-13_reel-us",
+    "source": "Günlük içerik, 2026-12-12",
+    "status": "open",
+    "opened_at": "2026-12-12T05:45:36Z"
   }
 ]
