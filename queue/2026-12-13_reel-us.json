@@ -17,7 +17,7 @@
   "review": "Approved: Arabic checked on card and Reel, pause signs in place, English and reference match, caption faithful",
   "flags": [],
   "integrity": "passed",
-  "status": "audio_pending",
+  "status": "ready",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -111,6 +111,15 @@
     "ayahs": [
       "067019"
     ],
-    "done": false
+    "done": true,
+    "failed": false,
+    "tried": [],
+    "seconds": 19.4,
+    "video_seconds": 22.6,
+    "verse_seconds": [
+      19.38
+    ],
+    "timing": "verse by verse",
+    "added_at": "2026-12-12T05:52:22+00:00"
   }
 }
