@@ -1,0 +1,114 @@
+{
+  "entry_id": "quran:15:88",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Hijr 15:88",
+  "slot": "2026-12-14_reel-pk",
+  "publish_at": "2026-12-14T15:32:27Z",
+  "local_slot": "2026-12-14 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-14_reel-pk.jpg",
+  "video": "queue/2026-12-14_reel-pk.mp4",
+  "cover": "queue/2026-12-14_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "Stop comparing your life to theirs\n\nAllah tells the Prophet not to look longingly at the pleasures given to others, nor to grieve over them, and to lower his wing in humility to the believers. Turn your eyes back to the people around you.\n\nSurah Al-Hijr 15:88\n\nSend this to a friend who scrolls and feels behind.\n\n#comparison #envy #contentment #humility\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Do not look longingly at the pleasures We have given certain classes of them, nor grieve over them, but lower your wing [in humility] to the believers (Surah Al-Hijr 15:88)",
+  "theme": "comparison and envy / do not look longingly at what others were given",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked word by word, English/reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:15:88",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Stop comparing your life to theirs",
+    "hook_lines": [
+      "Stop comparing your life to",
+      "theirs"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "015088",
+        "lines": [
+          "لَا تَمُدَّنَّ عَيۡنَيۡكَ إِلَىٰ مَا مَتَّعۡنَا بِهِۦٓ",
+          "أَزۡوَٰجٗا مِّنۡهُمۡ وَلَا تَحۡزَنۡ عَلَيۡهِمۡ وَٱخۡفِضۡ",
+          "جَنَاحَكَ لِلۡمُؤۡمِنِينَ ٨٨"
+        ],
+        "y": 594.4,
+        "meal": [
+          "Do not look longingly at the pleasures We have",
+          "given certain classes of them, nor grieve over",
+          "them, but lower your wing [in humility] to the",
+          "believers."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "Do not look longingly at the pleasures We have given certain classes of them, nor grieve over them, but lower your wing [in humility] to the believers.",
+    "full_lines": [
+      "Do not look longingly at the pleasures We have",
+      "given certain classes of them, nor grieve over",
+      "them, but lower your wing [in humility] to the",
+      "believers."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Hijr 15:88",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to a friend who scrolls and feels behind.",
+    "cta_lines": [
+      "Send this to a friend who scrolls and feels",
+      "behind."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "6cbfa84c0220884a83bac886",
+  "created_at": "2026-12-13T05:45:20+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "015088"
+    ],
+    "done": false
+  }
+}

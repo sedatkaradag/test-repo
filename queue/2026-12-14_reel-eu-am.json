@@ -1,0 +1,116 @@
+{
+  "entry_id": "quran:17:70",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Israa 17:70",
+  "slot": "2026-12-14_reel-eu-am",
+  "publish_at": "2026-12-14T07:17:49Z",
+  "local_slot": "2026-12-14 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-14_reel-eu-am.jpg",
+  "video": "queue/2026-12-14_reel-eu-am.mp4",
+  "cover": "queue/2026-12-14_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Feeling worthless? Allah has honored you\n\nAllah says He has honored the children of Adam, carried them on land and sea, provided them with good things and favored them above many of His creation. Begin this week remembering that honor.\n\nSurah Al-Israa 17:70\n\nRemember this verse the next time you feel small.\n\n#selfworth #youarehonored #mondaymotivation #quranreminder\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "We have honored the children of Adam, carried them on land and sea, provided for them good things and favored them above many of those whom We have created (Surah Al-Israa 17:70)",
+  "theme": "self-worth / Allah has honored the children of Adam (Monday)",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked word by word, English/reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:17:70",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Feeling worthless? Allah has honored you",
+    "hook_lines": [
+      "Feeling worthless? Allah has",
+      "honored you"
+    ],
+    "hook_size": 82,
+    "arabic_size": 72,
+    "verses": [
+      {
+        "ayah": "017070",
+        "lines": [
+          "وَلَقَدۡ كَرَّمۡنَا بَنِيٓ ءَادَمَ وَحَمَلۡنَٰهُمۡ فِي ٱلۡبَرِّ",
+          "وَٱلۡبَحۡرِ وَرَزَقۡنَٰهُم مِّنَ ٱلطَّيِّبَٰتِ وَفَضَّلۡنَٰهُمۡ",
+          "عَلَىٰ كَثِيرٖ مِّمَّنۡ خَلَقۡنَا تَفۡضِيلٗا ٧٠"
+        ],
+        "y": 604.0,
+        "meal": [
+          "We have honored the children of Adam, carried",
+          "them on land and sea, provided for them good",
+          "things and favored them above many of those",
+          "whom We have created."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1054.0,
+    "full": "We have honored the children of Adam, carried them on land and sea, provided for them good things and favored them above many of those whom We have created.",
+    "full_lines": [
+      "We have honored the children of Adam, carried",
+      "them on land and sea, provided for them good",
+      "things and favored them above many of those",
+      "whom We have created."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Israa 17:70",
+    "ref_y": 1330.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Remember this verse the next time you feel small.",
+    "cta_lines": [
+      "Remember this verse the next time you feel",
+      "small."
+    ],
+    "cta_size": 48,
+    "line_y": 1388.0,
+    "handle_y": 1534.0,
+    "handle_size": 27
+  },
+  "layout_hash": "eaf540eb06119cd79e5a97a3",
+  "created_at": "2026-12-13T05:44:50+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "017070"
+    ],
+    "done": false
+  }
+}

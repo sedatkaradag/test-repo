@@ -1,0 +1,119 @@
+{
+  "entry_id": "quran:30:50",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Ar-Room 30:50",
+  "slot": "2026-12-14_reel-eu",
+  "publish_at": "2026-12-14T18:00:18Z",
+  "local_slot": "2026-12-14 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-14_reel-eu.jpg",
+  "video": "queue/2026-12-14_reel-eu.mp4",
+  "cover": "queue/2026-12-14_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "When your heart feels like dry ground\n\nAllah asks us to look at the effects of His mercy, how He revives the earth after its death. He is the One who will raise the dead, and He is Most Capable of all things.\n\nSurah Ar-Room 30:50\n\nName one sign of His mercy you noticed today.\n\n#signsofallah #hope #mercyofallah #newbeginnings\n\nRecitation: Mohamed Siddiq Al-Minshawi",
+  "alt_text": "See then the effects of Allah’s mercy, how He revives the earth after its death. Indeed, it is He Who will raise the dead, and He is Most Capable of all things (Surah Ar-Room 30:50)",
+  "theme": "hope / see the effects of Allah's mercy, He revives the earth",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked word by word, English/reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:30:50",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "When your heart feels like dry ground",
+    "hook_lines": [
+      "When your heart feels like",
+      "dry ground"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "030050",
+        "lines": [
+          "فَٱنظُرۡ إِلَىٰٓ ءَاثَٰرِ رَحۡمَتِ ٱللَّهِ كَيۡفَ يُحۡيِ",
+          "ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَآۚ إِنَّ ذَٰلِكَ لَمُحۡيِ ٱلۡمَوۡتَىٰۖ",
+          "وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ ٥٠"
+        ],
+        "y": 594.4,
+        "meal": [
+          "See then the effects of Allah’s mercy, how He",
+          "revives the earth after its death. Indeed, it is He",
+          "Who will raise the dead, and He is Most Capable",
+          "of all things."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "See then the effects of Allah’s mercy, how He revives the earth after its death. Indeed, it is He Who will raise the dead, and He is Most Capable of all things.",
+    "full_lines": [
+      "See then the effects of Allah’s mercy, how He",
+      "revives the earth after its death. Indeed, it is He",
+      "Who will raise the dead, and He is Most Capable",
+      "of all things."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Ar-Room 30:50",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Name one sign of His mercy you noticed today.",
+    "cta_lines": [
+      "Name one sign of His mercy you noticed",
+      "today."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "35733b9e0a265b3d34e7c89d",
+  "created_at": "2026-12-13T05:45:53+00:00",
+  "audio": {
+    "reciter": "Minshawy_Murattal_128kbps",
+    "reciter_name": "Mohamed Siddiq Al-Minshawi",
+    "ayahs": [
+      "030050"
+    ],
+    "done": false
+  }
+}
