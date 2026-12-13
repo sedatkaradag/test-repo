@@ -17,7 +17,7 @@
   "review": "Approved: Arabic checked on card and Reel, pause signs in place, English and reference match, caption accurate",
   "flags": [],
   "integrity": "passed",
-  "status": "publishing",
+  "status": "published",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -162,5 +162,9 @@
     ],
     "timing": "verse by verse",
     "added_at": "2026-12-12T05:50:41+00:00"
-  }
+  },
+  "story_media_id": "18106985315531979",
+  "story_kind": "video",
+  "media_id": "17899623783654519",
+  "posted_at": "2026-12-13T15:32:13+00:00"
 }
