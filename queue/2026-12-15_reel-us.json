@@ -17,7 +17,7 @@
   "review": "approve r2: integrity ok, Arabic card+reel checked, quote exact incl. condition",
   "flags": [],
   "integrity": "passed",
-  "status": "audio_pending",
+  "status": "ready",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -102,6 +102,15 @@
     "ayahs": [
       "017025"
     ],
-    "done": false
+    "done": true,
+    "failed": false,
+    "tried": [],
+    "seconds": 11.1,
+    "video_seconds": 14.3,
+    "verse_seconds": [
+      11.13
+    ],
+    "timing": "verse by verse",
+    "added_at": "2026-12-14T05:50:54+00:00"
   }
 }

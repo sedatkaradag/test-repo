@@ -17,7 +17,7 @@
   "review": "approve r1: integrity ok, Arabic card+reel checked, quote exact, calm tone",
   "flags": [],
   "integrity": "passed",
-  "status": "audio_pending",
+  "status": "ready",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -143,6 +143,16 @@
       "019046",
       "019047"
     ],
-    "done": false
+    "done": true,
+    "failed": false,
+    "tried": [],
+    "seconds": 33.0,
+    "video_seconds": 36.2,
+    "verse_seconds": [
+      19.67,
+      13.37
+    ],
+    "timing": "verse by verse",
+    "added_at": "2026-12-14T05:47:55+00:00"
   }
 }
