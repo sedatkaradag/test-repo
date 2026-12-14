@@ -289,5 +289,15 @@
     "source": "Günlük içerik, 2026-12-12",
     "status": "open",
     "opened_at": "2026-12-12T05:45:36Z"
+  },
+  {
+    "id": "S-028",
+    "kind": "other",
+    "title": "10-11 Aralık'ta art arda beş Reels ~150 erişimde kaldı",
+    "detail": "10 Ara 18:00 UTC - 11 Ara 18:00 UTC arasında paylaşılan beş ayet Reels'i (12:56, 17:110, 8:2, 2:262, 6:160) 151-169 reach'te kaldı (hafta ortalaması ~1250); aynı aralıktaki elle paylaşım ('Rajab has begun', 22:09 UTC) da 114. Hepsi published, hata yok; 12 Aralık'tan itibaren erişim normale döndü. Tema, kâri ve süre olağan; sebep veride görünmüyor, Instagram'ın geçici dağıtım kısıtı olabilir. Öneri: sahibi Instagram uygulamasında Ayarlar > Hesap durumu'na baksın (önerilme uygunluğu); tekrarlarsa paylaşım sıklığı ve elle paylaşımların içeriği gözden geçirilsin.",
+    "ref": "2026-12-10_reel-eu, 2026-12-10_reel-us, 2026-12-11_reel-eu-am, 2026-12-11_reel-pk, 2026-12-11_reel-eu",
+    "source": "Analist, 2026-12-14",
+    "status": "open",
+    "opened_at": "2026-12-14T06:26:26Z"
   }
 ]
