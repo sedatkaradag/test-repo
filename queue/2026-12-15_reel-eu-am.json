@@ -1,0 +1,111 @@
+{
+  "entry_id": "quran:18:7",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Kahf 18:7",
+  "slot": "2026-12-15_reel-eu-am",
+  "publish_at": "2026-12-15T07:13:45Z",
+  "local_slot": "2026-12-15 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-15_reel-eu-am.jpg",
+  "video": "queue/2026-12-15_reel-eu-am.mp4",
+  "cover": "queue/2026-12-15_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Why does everything on earth look so beautiful?\n\nAllah tells us He made all that is on earth an adornment, so that He may test which of us is best in deeds. Let today be about your deeds.\n\nSurah Al-Kahf 18:7\n\nPick one good deed to do before noon today.\n\n#lifeisatest #bestindeeds #surahkahf #tuesdayreminder\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "We have made all that is on earth as an adornment for it, so that We may test them as to which of them is best in deeds (Surah Al-Kahf 18:7)",
+  "theme": "life is a test / the earth's adornment, which of you is best in deeds (Tuesday)",
+  "review": "approve r1: integrity ok, Arabic card+reel checked mark by mark, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:18:7",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Why does everything on earth look so beautiful?",
+    "hook_lines": [
+      "Why does everything on",
+      "earth look so beautiful?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "018007",
+        "lines": [
+          "إِنَّا جَعَلۡنَا مَا عَلَى ٱلۡأَرۡضِ زِينَةٗ لَّهَا",
+          "لِنَبۡلُوَهُمۡ أَيُّهُمۡ أَحۡسَنُ عَمَلٗا ٧"
+        ],
+        "y": 698.8,
+        "meal": [
+          "We have made all that is on earth as an",
+          "adornment for it, so that We may test them as to",
+          "which of them is best in deeds."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1040.8,
+    "full": "We have made all that is on earth as an adornment for it, so that We may test them as to which of them is best in deeds.",
+    "full_lines": [
+      "We have made all that is on earth as an",
+      "adornment for it, so that We may test them as to",
+      "which of them is best in deeds."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Kahf 18:7",
+    "ref_y": 1253.8,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Pick one good deed to do before noon today.",
+    "cta_lines": [
+      "Pick one good deed to do before noon today."
+    ],
+    "cta_size": 48,
+    "line_y": 1311.8,
+    "handle_y": 1391.8,
+    "handle_size": 27
+  },
+  "layout_hash": "5d00c1f18d31e22c0cd108c5",
+  "created_at": "2026-12-14T05:45:04+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "018007"
+    ],
+    "done": false
+  }
+}

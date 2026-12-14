@@ -1,0 +1,128 @@
+{
+  "entry_id": "quran:12:18",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Yusuf 12:18",
+  "slot": "2026-12-15_reel-pk",
+  "publish_at": "2026-12-15T15:30:34Z",
+  "local_slot": "2026-12-15 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-15_reel-pk.jpg",
+  "video": "queue/2026-12-15_reel-pk.mp4",
+  "cover": "queue/2026-12-15_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "Betrayed by the people closest to you?\n\nThey brought his shirt stained with false blood. He said he would bear it with beautiful patience, and that it is Allah's help he seeks against what they claim.\n\nSurah Yusuf 12:18\n\nWho taught you what beautiful patience looks like?\n\n#sabrunjameel #beautifulpatience #patience #surahyusuf\n\nRecitation: Mahmoud Khalil Al-Husary",
+  "alt_text": "They brought his shirt, stained with false blood. He said, “Nay; rather your souls have enticed you to commit something. But I will bear it with beautiful patience. It is Allah’s help that I seek against what you claim.” (Surah Yusuf 12:18)",
+  "theme": "betrayal / Yaqub: beautiful patience, Allah's help is sought",
+  "review": "approve r2: integrity ok, Arabic card+reel checked, caption accurate",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:12:18",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Betrayed by the people closest to you?",
+    "hook_lines": [
+      "Betrayed by the people",
+      "closest to you?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "012018",
+        "lines": [
+          "وَجَآءُو عَلَىٰ قَمِيصِهِۦ بِدَمٖ كَذِبٖۚ قَالَ بَلۡ سَوَّلَتۡ",
+          "لَكُمۡ أَنفُسُكُمۡ أَمۡرٗاۖ فَصَبۡرٞ جَمِيلٞۖ وَٱللَّهُ",
+          "ٱلۡمُسۡتَعَانُ عَلَىٰ مَا تَصِفُونَ ١٨"
+        ],
+        "y": 598.0,
+        "meal": [
+          "They brought his shirt, stained with false blood.",
+          "He said, “Nay; rather your souls have enticed you",
+          "to commit something. But I will bear it with",
+          "beautiful patience. It is Allah’s help that I seek",
+          "against what you claim.”"
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1000.0,
+    "full": "They brought his shirt, stained with false blood. He said, “Nay; rather your souls have enticed you to commit something. But I will bear it with beautiful patience. It is Allah’s help that I seek against what you claim.”",
+    "full_lines": [
+      "They brought his shirt, stained with false blood.",
+      "He said, “Nay; rather your souls have enticed you",
+      "to commit something. But I will bear it with",
+      "beautiful patience. It is Allah’s help that I seek",
+      "against what you claim.”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Yusuf 12:18",
+    "ref_y": 1339.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Who taught you what beautiful patience looks like?",
+    "cta_lines": [
+      "Who taught you what beautiful patience looks",
+      "like?"
+    ],
+    "cta_size": 48,
+    "line_y": 1397.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "5591f1f49023f6927bf878bf",
+  "created_at": "2026-12-14T05:46:05+00:00",
+  "audio": {
+    "reciter": "Husary_128kbps",
+    "reciter_name": "Mahmoud Khalil Al-Husary",
+    "ayahs": [
+      "012018"
+    ],
+    "done": false
+  }
+}

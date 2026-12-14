@@ -1,0 +1,107 @@
+{
+  "entry_id": "quran:17:25",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Israa 17:25",
+  "slot": "2026-12-15_reel-us",
+  "publish_at": "2026-12-16T01:26:47Z",
+  "local_slot": "2026-12-15 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-15_reel-us.jpg",
+  "video": "queue/2026-12-15_reel-us.mp4",
+  "cover": "queue/2026-12-15_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "Allah knows what is really in your heart\n\nYour Lord knows best what is in your hearts. If you are righteous, He is All-Forgiving to those who constantly turn to Him. Tonight, turn back to Him with whatever you are carrying.\n\nSurah Al-Israa 17:25\n\nSave this for the day nobody understands you.\n\n#intentions #niyyah #allahknows #surahisra\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "Your Lord knows best what is in your hearts. If you are righteous, He is All-Forgiving to those who constantly turn to Him (Surah Al-Israa 17:25)",
+  "theme": "misunderstood intentions / your Lord knows best what is in your hearts",
+  "review": "approve r2: integrity ok, Arabic card+reel checked, quote exact incl. condition",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:17:25",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Allah knows what is really in your heart",
+    "hook_lines": [
+      "Allah knows what is really in",
+      "your heart"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "017025",
+        "lines": [
+          "رَّبُّكُمۡ أَعۡلَمُ بِمَا فِي نُفُوسِكُمۡۚ إِن",
+          "تَكُونُواْ صَٰلِحِينَ فَإِنَّهُۥ كَانَ لِلۡأَوَّٰبِينَ",
+          "غَفُورٗا ٢٥"
+        ],
+        "y": 636.4,
+        "meal": [
+          "Your Lord knows best what is in your hearts. If",
+          "you are righteous, He is All-Forgiving to those",
+          "who constantly turn to Him."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1134.4,
+    "full": "Your Lord knows best what is in your hearts. If you are righteous, He is All-Forgiving to those who constantly turn to Him.",
+    "full_lines": [
+      "Your Lord knows best what is in your hearts. If",
+      "you are righteous, He is All-Forgiving to those",
+      "who constantly turn to Him."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Israa 17:25",
+    "ref_y": 1347.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Save this for the day nobody understands you.",
+    "cta_lines": [
+      "Save this for the day nobody understands you."
+    ],
+    "cta_size": 48,
+    "line_y": 1405.4,
+    "handle_y": 1485.4,
+    "handle_size": 27
+  },
+  "layout_hash": "f6f19eee12cda65d85838586",
+  "created_at": "2026-12-14T05:46:26+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "017025"
+    ],
+    "done": false
+  }
+}

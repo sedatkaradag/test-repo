@@ -1,0 +1,148 @@
+{
+  "entry_id": "quran:19:46-47",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Maryam 19:46-47",
+  "slot": "2026-12-15_reel-eu",
+  "publish_at": "2026-12-15T18:03:43Z",
+  "local_slot": "2026-12-15 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-15_reel-eu.jpg",
+  "video": "queue/2026-12-15_reel-eu.mp4",
+  "cover": "queue/2026-12-15_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "When family answers you with harsh words\n\nHe was threatened and told to keep away. Abraham answered: “Peace be on you. I will seek my Lord’s forgiveness for you.” Answer harshness with peace today.\n\nSurah Maryam 19:46-47\n\nSend this to someone dealing with a hard family member.\n\n#prophetibrahim #familyties #respondwithpeace #surahmaryam\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "He said, “Are you turning away from my gods, O Abraham? If you do not desist, I will surely stone you. Keep away from me for a long time!” Abraham said, “Peace be on you. I will seek my Lord’s forgiveness for you. Indeed, He is Most Gracious to me (Surah Maryam 19:46-47)",
+  "theme": "harsh family / Ibrahim answered his father with peace",
+  "review": "approve r1: integrity ok, Arabic card+reel checked, quote exact, calm tone",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:19:46-47",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "When family answers you with harsh words",
+    "hook_lines": [
+      "When family answers you",
+      "with harsh words"
+    ],
+    "hook_size": 82,
+    "arabic_size": 68,
+    "verses": [
+      {
+        "ayah": "019046",
+        "lines": [
+          "قَالَ أَرَاغِبٌ أَنتَ عَنۡ ءَالِهَتِي يَٰٓإِبۡرَٰهِيمُۖ لَئِن لَّمۡ",
+          "تَنتَهِ لَأَرۡجُمَنَّكَۖ وَٱهۡجُرۡنِي مَلِيّٗا ٤٦"
+        ],
+        "y": 595.6,
+        "meal": [
+          "He said, “Are you turning away from my gods, O Abraham? If",
+          "you do not desist, I will surely stone you. Keep away from me",
+          "for a long time!”"
+        ]
+      },
+      {
+        "ayah": "019047",
+        "lines": [
+          "قَالَ سَلَٰمٌ عَلَيۡكَۖ سَأَسۡتَغۡفِرُ لَكَ رَبِّيٓۖ إِنَّهُۥ كَانَ",
+          "بِي حَفِيّٗا ٤٧"
+        ],
+        "y": 859.6,
+        "meal": [
+          "Abraham said, “Peace be on you. I will seek my Lord’s",
+          "forgiveness for you. Indeed, He is Most Gracious to me.”"
+        ]
+      }
+    ],
+    "meal_size": 36,
+    "meal_y": 1153.6,
+    "full": "He said, “Are you turning away from my gods, O Abraham? If you do not desist, I will surely stone you. Keep away from me for a long time!” Abraham said, “Peace be on you. I will seek my Lord’s forgiveness for you. Indeed, He is Most Gracious to me.”",
+    "full_lines": [
+      "He said, “Are you turning away from my gods, O Abraham? If",
+      "you do not desist, I will surely stone you. Keep away from me",
+      "for a long time!” Abraham said, “Peace be on you. I will seek",
+      "my Lord’s forgiveness for you. Indeed, He is Most Gracious to",
+      "me.”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "ref": "Surah Maryam 19:46-47",
+    "ref_y": 1422.6,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone dealing with a hard family member.",
+    "cta_lines": [
+      "Send this to someone dealing with a hard family member."
+    ],
+    "cta_size": 38,
+    "line_y": 1480.6,
+    "handle_y": 1546.6,
+    "handle_size": 27
+  },
+  "layout_hash": "10834c84e5cf5ba06a3a23be",
+  "created_at": "2026-12-14T05:45:34+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "019046",
+      "019047"
+    ],
+    "done": false
+  }
+}
