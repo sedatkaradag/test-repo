@@ -1,0 +1,116 @@
+{
+  "entry_id": "quran:40:61",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Ghafir 40:61",
+  "slot": "2026-12-16_reel-us",
+  "publish_at": "2026-12-17T01:33:11Z",
+  "local_slot": "2026-12-16 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-16_reel-us.jpg",
+  "video": "queue/2026-12-16_reel-us.mp4",
+  "cover": "queue/2026-12-16_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "The night was made for you to rest\n\nAllah made the night for you to rest and the day bright. Your sleep tonight is one of His favors. Before you close your eyes, thank Him for it.\n\nSurah Ghafir 40:61\n\nPut the phone down tonight and thank Allah for your rest.\n\n#sleep #nightroutine #gratitude #surahghafir\n\nRecitation: Mishary Alafasy",
+  "alt_text": "It is Allah Who has made the night for you to rest therein and the day bright. Indeed, Allah is Most Bountiful to people, but most people are ungrateful (Surah Ghafir 40:61)",
+  "theme": "sleep and rest / the night made for rest, a favor of Allah",
+  "review": "Independent reviewer approved: Arabic checked mark by mark on card and reel, English/reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:40:61",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "The night was made for you to rest",
+    "hook_lines": [
+      "The night was made for you",
+      "to rest"
+    ],
+    "hook_size": 82,
+    "arabic_size": 70,
+    "verses": [
+      {
+        "ayah": "040061",
+        "lines": [
+          "ٱللَّهُ ٱلَّذِي جَعَلَ لَكُمُ ٱلَّيۡلَ لِتَسۡكُنُواْ فِيهِ",
+          "وَٱلنَّهَارَ مُبۡصِرًاۚ إِنَّ ٱللَّهَ لَذُو فَضۡلٍ عَلَى ٱلنَّاسِ",
+          "وَلَٰكِنَّ أَكۡثَرَ ٱلنَّاسِ لَا يَشۡكُرُونَ ٦١"
+        ],
+        "y": 608.8,
+        "meal": [
+          "It is Allah Who has made the night for you to",
+          "rest therein and the day bright. Indeed, Allah is",
+          "Most Bountiful to people, but most people are",
+          "ungrateful."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1046.8,
+    "full": "It is Allah Who has made the night for you to rest therein and the day bright. Indeed, Allah is Most Bountiful to people, but most people are ungrateful.",
+    "full_lines": [
+      "It is Allah Who has made the night for you to",
+      "rest therein and the day bright. Indeed, Allah is",
+      "Most Bountiful to people, but most people are",
+      "ungrateful."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Ghafir 40:61",
+    "ref_y": 1322.8,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Put the phone down tonight and thank Allah for your rest.",
+    "cta_lines": [
+      "Put the phone down tonight and thank Allah",
+      "for your rest."
+    ],
+    "cta_size": 48,
+    "line_y": 1380.8,
+    "handle_y": 1526.8,
+    "handle_size": 27
+  },
+  "layout_hash": "51dd5a3bb1cdcdd8780a4871",
+  "created_at": "2026-12-15T05:45:31+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "040061"
+    ],
+    "done": false
+  }
+}

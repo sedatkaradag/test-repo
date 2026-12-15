@@ -1,0 +1,124 @@
+{
+  "entry_id": "quran:28:55",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Qasas 28:55",
+  "slot": "2026-12-16_reel-eu",
+  "publish_at": "2026-12-16T17:59:34Z",
+  "local_slot": "2026-12-16 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-16_reel-eu.jpg",
+  "video": "queue/2026-12-16_reel-eu.mp4",
+  "cover": "queue/2026-12-16_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Not every argument deserves your reply\n\nThis verse describes people who, when they hear vain talk, turn away from it and answer with peace. You do not owe every comment section your energy. Protect your heart today.\n\nSurah Al-Qasas 28:55\n\nName one argument you will walk away from this week.\n\n#arguments #letitgo #guardyourheart #islamicreminder\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "When they hear vain talk, they turn away from it and say, “We are accountable for our deeds and you for yours. Peace [is our response] to you! We do not want [to be with] the ignorant.” (Surah Al-Qasas 28:55)",
+  "theme": "pointless arguments / turning away from vain talk with peace",
+  "review": "Independent reviewer approved: Arabic checked mark by mark on card and reel, English/reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:28:55",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Not every argument deserves your reply",
+    "hook_lines": [
+      "Not every argument deserves",
+      "your reply"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "028055",
+        "lines": [
+          "وَإِذَا سَمِعُواْ ٱللَّغۡوَ أَعۡرَضُواْ عَنۡهُ وَقَالُواْ لَنَآ",
+          "أَعۡمَٰلُنَا وَلَكُمۡ أَعۡمَٰلُكُمۡ سَلَٰمٌ",
+          "عَلَيۡكُمۡ لَا نَبۡتَغِي ٱلۡجَٰهِلِينَ ٥٥"
+        ],
+        "y": 594.4,
+        "meal": [
+          "When they hear vain talk, they turn away from it",
+          "and say, “We are accountable for our deeds and",
+          "you for yours. Peace [is our response] to you! We",
+          "do not want [to be with] the ignorant.”"
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "When they hear vain talk, they turn away from it and say, “We are accountable for our deeds and you for yours. Peace [is our response] to you! We do not want [to be with] the ignorant.”",
+    "full_lines": [
+      "When they hear vain talk, they turn away from it",
+      "and say, “We are accountable for our deeds and",
+      "you for yours. Peace [is our response] to you! We",
+      "do not want [to be with] the ignorant.”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Qasas 28:55",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Name one argument you will walk away from this week.",
+    "cta_lines": [
+      "Name one argument you will walk away from",
+      "this week."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "6af32175f806dde7da0ddf4a",
+  "created_at": "2026-12-15T05:44:59+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "028055"
+    ],
+    "done": false
+  }
+}

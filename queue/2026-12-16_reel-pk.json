@@ -1,0 +1,115 @@
+{
+  "entry_id": "quran:28:35",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Qasas 28:35",
+  "slot": "2026-12-16_reel-pk",
+  "publish_at": "2026-12-16T15:31:35Z",
+  "local_slot": "2026-12-16 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-16_reel-pk.jpg",
+  "video": "queue/2026-12-16_reel-pk.mp4",
+  "cover": "queue/2026-12-16_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "Allah strengthened Musa through his brother\n\nAllah told Musa, “We will strengthen you through your brother.” Sometimes strength comes through the people Allah places beside us. Tonight, make dua for your brother or sister.\n\nSurah Al-Qasas 28:35\n\nSend this to the sibling who has always stood by you.\n\n#siblings #brotherhood #prophetmusa #surahqasas\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Allah said, “We will strengthen you through your brother and give you both power, so they cannot harm you. With Our signs, you and your followers will prevail.” (Surah Al-Qasas 28:35)",
+  "theme": "siblings / Musa strengthened through his brother",
+  "review": "Independent reviewer approved: Arabic checked mark by mark on card and reel, English/reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:28:35",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Allah strengthened Musa through his brother",
+    "hook_lines": [
+      "Allah strengthened Musa",
+      "through his brother"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "028035",
+        "lines": [
+          "قَالَ سَنَشُدُّ عَضُدَكَ بِأَخِيكَ وَنَجۡعَلُ",
+          "لَكُمَا سُلۡطَٰنٗا فَلَا يَصِلُونَ إِلَيۡكُمَا بِـَٔايَٰتِنَآۚ",
+          "أَنتُمَا وَمَنِ ٱتَّبَعَكُمَا ٱلۡغَٰلِبُونَ ٣٥"
+        ],
+        "y": 594.4,
+        "meal": [
+          "Allah said, “We will strengthen you through your",
+          "brother and give you both power, so they cannot",
+          "harm you. With Our signs, you and your",
+          "followers will prevail.”"
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "Allah said, “We will strengthen you through your brother and give you both power, so they cannot harm you. With Our signs, you and your followers will prevail.”",
+    "full_lines": [
+      "Allah said, “We will strengthen you through your",
+      "brother and give you both power, so they cannot",
+      "harm you. With Our signs, you and your",
+      "followers will prevail.”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Qasas 28:35",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to the sibling who has always stood by you.",
+    "cta_lines": [
+      "Send this to the sibling who has always stood",
+      "by you."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "7ffc864eecbeaffe17d40dde",
+  "created_at": "2026-12-15T05:44:31+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "028035"
+    ],
+    "done": false
+  }
+}
