@@ -17,7 +17,7 @@
   "review": "Independent reviewer approved: Arabic checked word by word and mark by mark on card and reel frame, English and reference match, caption ok",
   "flags": [],
   "integrity": "passed",
-  "status": "audio_pending",
+  "status": "ready",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -129,6 +129,15 @@
     "ayahs": [
       "065007"
     ],
-    "done": false
+    "done": true,
+    "failed": false,
+    "tried": [],
+    "seconds": 26.2,
+    "video_seconds": 29.4,
+    "verse_seconds": [
+      26.23
+    ],
+    "timing": "verse by verse",
+    "added_at": "2026-12-16T05:47:43+00:00"
   }
 }
