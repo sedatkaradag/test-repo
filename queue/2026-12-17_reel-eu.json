@@ -1,0 +1,134 @@
+{
+  "entry_id": "quran:65:7",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah At-Talaaq 65:7",
+  "slot": "2026-12-17_reel-eu",
+  "publish_at": "2026-12-17T18:01:17Z",
+  "local_slot": "2026-12-17 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-17_reel-eu.jpg",
+  "video": "queue/2026-12-17_reel-eu.mp4",
+  "cover": "queue/2026-12-17_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "When money is tight this month\n\n“Allah does not burden any soul beyond what He has given him. Allah will bring about ease after hardship.” Give from what you have, even if it is little, and trust the ease He promised.\n\nSurah At-Talaaq 65:7\n\nSend this to someone who is counting every coin this month.\n\n#moneyworries #easeafterhardship #rizq #surahtalaq\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "Let the wealthy man spend according to his means. As for the one with limited resources, he should spend according to whatever Allah has given him. Allah does not burden any soul beyond what He has given him. Allah will bring about ease after hardship (Surah At-Talaaq 65:7)",
+  "theme": "money is tight / Allah brings ease after hardship",
+  "review": "Independent reviewer approved: Arabic checked word by word and mark by mark on card and reel frame, English and reference match, caption ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:65:7",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "When money is tight this month",
+    "hook_lines": [
+      "When money is tight this",
+      "month"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "065007",
+        "lines": [
+          "لِيُنفِقۡ ذُو سَعَةٖ مِّن سَعَتِهِۦۖ وَمَن قُدِرَ عَلَيۡهِ رِزۡقُهُۥ",
+          "فَلۡيُنفِقۡ مِمَّآ ءَاتَىٰهُ ٱللَّهُۚ لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا",
+          "مَآ ءَاتَىٰهَاۚ سَيَجۡعَلُ ٱللَّهُ بَعۡدَ عُسۡرٖ يُسۡرٗا ٧"
+        ],
+        "y": 614.8,
+        "meal": [
+          "Let the wealthy man spend according to his means. As",
+          "for the one with limited resources, he should spend",
+          "according to whatever Allah has given him. Allah does",
+          "not burden any soul beyond what He has given him.",
+          "Allah will bring about ease after hardship."
+        ]
+      }
+    ],
+    "meal_size": 42,
+    "meal_y": 1016.8,
+    "full": "Let the wealthy man spend according to his means. As for the one with limited resources, he should spend according to whatever Allah has given him. Allah does not burden any soul beyond what He has given him. Allah will bring about ease after hardship.",
+    "full_lines": [
+      "Let the wealthy man spend according to his means. As",
+      "for the one with limited resources, he should spend",
+      "according to whatever Allah has given him. Allah does",
+      "not burden any soul beyond what He has given him.",
+      "Allah will bring about ease after hardship."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah At-Talaaq 65:7",
+    "ref_y": 1325.8,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who is counting every coin this month.",
+    "cta_lines": [
+      "Send this to someone who is counting every coin",
+      "this month."
+    ],
+    "cta_size": 44,
+    "line_y": 1383.8,
+    "handle_y": 1517.8,
+    "handle_size": 27
+  },
+  "layout_hash": "92366e1290d63be2d5eb950a",
+  "created_at": "2026-12-16T05:45:42+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "065007"
+    ],
+    "done": false
+  }
+}

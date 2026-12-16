@@ -1,0 +1,107 @@
+{
+  "entry_id": "quran:12:84",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Yusuf 12:84",
+  "slot": "2026-12-17_reel-us",
+  "publish_at": "2026-12-18T01:25:01Z",
+  "local_slot": "2026-12-17 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-17_reel-us.jpg",
+  "video": "queue/2026-12-17_reel-us.mp4",
+  "cover": "queue/2026-12-17_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "Grief touched the heart of a prophet too\n\nMissing his son, Yaqub said, “O my sorrow for Joseph!” and his eyes turned white because of suppressing his grief. If you are missing someone tonight, you are not alone in that pain.\n\nSurah Yusuf 12:84\n\nSend this to someone who is missing a person they love.\n\n#grief #prophetyaqub #missingsomeone #surahyusuf\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "He turned away from them and said, “O my sorrow for Joseph!” And his eyes turned white because of suppressing his grief (Surah Yusuf 12:84)",
+  "theme": "grief and missing someone / Yaqub's sorrow for Yusuf (Friday eve)",
+  "review": "Independent reviewer approved: Arabic checked word by word and mark by mark on card and reel frame, English and reference match, caption ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:12:84",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Grief touched the heart of a prophet too",
+    "hook_lines": [
+      "Grief touched the heart of a",
+      "prophet too"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "012084",
+        "lines": [
+          "وَتَوَلَّىٰ عَنۡهُمۡ وَقَالَ يَٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ",
+          "وَٱبۡيَضَّتۡ عَيۡنَاهُ مِنَ ٱلۡحُزۡنِ فَهُوَ",
+          "كَظِيمٞ ٨٤"
+        ],
+        "y": 610.0,
+        "meal": [
+          "He turned away from them and said, “O my",
+          "sorrow for Joseph!” And his eyes turned white",
+          "because of suppressing his grief."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1108.0,
+    "full": "He turned away from them and said, “O my sorrow for Joseph!” And his eyes turned white because of suppressing his grief.",
+    "full_lines": [
+      "He turned away from them and said, “O my",
+      "sorrow for Joseph!” And his eyes turned white",
+      "because of suppressing his grief."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Yusuf 12:84",
+    "ref_y": 1321.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who is missing a person they love.",
+    "cta_lines": [
+      "Send this to someone who is missing a person",
+      "they love."
+    ],
+    "cta_size": 48,
+    "line_y": 1379.0,
+    "handle_y": 1525.0,
+    "handle_size": 27
+  },
+  "layout_hash": "9e34264172931eafa0ec903d",
+  "created_at": "2026-12-16T05:46:07+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "012084"
+    ],
+    "done": false
+  }
+}

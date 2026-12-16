@@ -1,0 +1,117 @@
+{
+  "entry_id": "quran:20:2-3",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Taa-Haa 20:2-3",
+  "slot": "2026-12-17_reel-pk",
+  "publish_at": "2026-12-17T15:29:07Z",
+  "local_slot": "2026-12-17 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-17_reel-pk.jpg",
+  "video": "queue/2026-12-17_reel-pk.mp4",
+  "cover": "queue/2026-12-17_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "The Qur'an was not sent down to cause you distress\n\nAllah told the Prophet that the Qur’an was sent down “as a reminder for those who fear Allah.” Open it tonight as a reminder, not as a weight on your chest.\n\nSurah Taa-Haa 20:2-3\n\nOpen the Qur'an tonight and read just one page.\n\n#quranreminder #stress #surahtaha #readquran\n\nRecitation: Ahmed Al-Ajmi",
+  "alt_text": "We have not sent down the Qur’an to you [O Prophet] to cause you distress; but as a reminder for those who fear Allah (Surah Taa-Haa 20:2-3)",
+  "theme": "Qur'an and stress / not sent down to cause distress",
+  "review": "Independent reviewer approved: Arabic checked word by word and mark by mark on card and reel frame, English and reference match, caption ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:20:2-3",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "The Qur'an was not sent down to cause you distress",
+    "hook_lines": [
+      "The Qur'an was not sent",
+      "down to cause you distress"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "020002",
+        "lines": [
+          "مَآ أَنزَلۡنَا عَلَيۡكَ ٱلۡقُرۡءَانَ لِتَشۡقَىٰٓ ٢"
+        ],
+        "y": 672.4,
+        "meal": [
+          "We have not sent down the Qur’an to you [O",
+          "Prophet] to cause you distress;"
+        ]
+      },
+      {
+        "ayah": "020003",
+        "lines": [
+          "إِلَّا تَذۡكِرَةٗ لِّمَن يَخۡشَىٰ ٣"
+        ],
+        "y": 828.4,
+        "meal": [
+          "but as a reminder for those who fear Allah."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1014.4,
+    "full": "We have not sent down the Qur’an to you [O Prophet] to cause you distress; but as a reminder for those who fear Allah.",
+    "full_lines": [
+      "We have not sent down the Qur’an to you [O",
+      "Prophet] to cause you distress; but as a reminder",
+      "for those who fear Allah."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "ref": "Surah Taa-Haa 20:2-3",
+    "ref_y": 1227.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Open the Qur'an tonight and read just one page.",
+    "cta_lines": [
+      "Open the Qur'an tonight and read just one",
+      "page."
+    ],
+    "cta_size": 48,
+    "line_y": 1285.4,
+    "handle_y": 1431.4,
+    "handle_size": 27
+  },
+  "layout_hash": "c82e4769d74292f65d7df820",
+  "created_at": "2026-12-16T05:45:05+00:00",
+  "audio": {
+    "reciter": "ahmed_ibn_ali_al_ajamy_128kbps",
+    "reciter_name": "Ahmed Al-Ajmi",
+    "ayahs": [
+      "020002",
+      "020003"
+    ],
+    "done": false
+  }
+}

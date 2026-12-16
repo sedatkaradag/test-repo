@@ -1,0 +1,103 @@
+{
+  "entry_id": "quran:11:41",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Hud 11:41",
+  "slot": "2026-12-17_reel-eu-am",
+  "publish_at": "2026-12-17T07:10:38Z",
+  "local_slot": "2026-12-17 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-17_reel-eu-am.jpg",
+  "video": "queue/2026-12-17_reel-eu-am.mp4",
+  "cover": "queue/2026-12-17_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Say Bismillah before you start anything today\n\nNoah began the voyage with these words: “in the name of Allah it sails and anchors.” Begin your commute, your work and your whole day in His name too.\n\nSurah Hud 11:41\n\nPick one task today and begin it with Bismillah.\n\n#bismillah #prophetnuh #morningreminder #thursdayreminder\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "Noah said, “Board it; in the name of Allah it sails and anchors. My Lord is All-Forgiving, Most Merciful.” (Surah Hud 11:41)",
+  "theme": "Bismillah / Nuh: in the name of Allah it sails and anchors (Thursday)",
+  "review": "Independent reviewer approved: Arabic checked word by word and mark by mark on card and reel frame, English and reference match, caption ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:11:41",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Say Bismillah before you start anything today",
+    "hook_lines": [
+      "Say Bismillah before you",
+      "start anything today"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "011041",
+        "lines": [
+          "وَقَالَ ٱرۡكَبُواْ فِيهَا بِسۡمِ ٱللَّهِ مَجۡر۪ىٰهَا",
+          "وَمُرۡسَىٰهَآۚ إِنَّ رَبِّي لَغَفُورٞ رَّحِيمٞ ٤١"
+        ],
+        "y": 672.4,
+        "meal": [
+          "Noah said, “Board it; in the name of Allah it sails",
+          "and anchors. My Lord is All-Forgiving, Most",
+          "Merciful.”"
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1014.4,
+    "full": "Noah said, “Board it; in the name of Allah it sails and anchors. My Lord is All-Forgiving, Most Merciful.”",
+    "full_lines": [
+      "Noah said, “Board it; in the name of Allah it sails",
+      "and anchors. My Lord is All-Forgiving, Most",
+      "Merciful.”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Hud 11:41",
+    "ref_y": 1227.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Pick one task today and begin it with Bismillah.",
+    "cta_lines": [
+      "Pick one task today and begin it with",
+      "Bismillah."
+    ],
+    "cta_size": 48,
+    "line_y": 1285.4,
+    "handle_y": 1431.4,
+    "handle_size": 27
+  },
+  "layout_hash": "cb4dc83ece1954196ea86854",
+  "created_at": "2026-12-16T05:44:43+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "011041"
+    ],
+    "done": false
+  }
+}
