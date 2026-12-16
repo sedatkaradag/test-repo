@@ -17,7 +17,7 @@
   "review": "approve r2: integrity ok, Arabic card+reel checked, quote exact incl. condition",
   "flags": [],
   "integrity": "passed",
-  "status": "publishing",
+  "status": "published",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -112,5 +112,9 @@
     ],
     "timing": "verse by verse",
     "added_at": "2026-12-14T05:50:54+00:00"
-  }
+  },
+  "story_media_id": "17917048419573498",
+  "story_kind": "video",
+  "media_id": "18064494965800280",
+  "posted_at": "2026-12-16T01:27:55+00:00"
 }
