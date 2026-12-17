@@ -1,0 +1,111 @@
+{
+  "entry_id": "quran:17:36",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Israa 17:36",
+  "slot": "2026-12-18_reel-pk",
+  "publish_at": "2026-12-18T15:31:31Z",
+  "local_slot": "2026-12-18 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-18_reel-pk.jpg",
+  "video": "queue/2026-12-18_reel-pk.mp4",
+  "cover": "queue/2026-12-18_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "Before you believe what you heard about someone\n\nAllah says: do not follow that of which you have no knowledge, for the hearing, the sight and the heart will all be called to account. Tonight, let go of one assumption you cannot prove.\n\nSurah Al-Israa 17:36\n\nSend this to a friend before the next group chat rumor.\n\n#assumptions #gossip #guardyourtongue #surahisra\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Do not follow that of which you have no knowledge. Indeed, the hearing, the sight, and the heart, all of them will be called to account (Surah Al-Israa 17:36)",
+  "theme": "assumptions and rumors / do not follow what you have no knowledge of",
+  "review": "approve: Arabic checked word by word, pause sign correct, English/reference/hook/closing match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:17:36",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Before you believe what you heard about someone",
+    "hook_lines": [
+      "Before you believe what you",
+      "heard about someone"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "017036",
+        "lines": [
+          "وَلَا تَقۡفُ مَا لَيۡسَ لَكَ بِهِۦ عِلۡمٌۚ إِنَّ",
+          "ٱلسَّمۡعَ وَٱلۡبَصَرَ وَٱلۡفُؤَادَ كُلُّ أُوْلَٰٓئِكَ كَانَ",
+          "عَنۡهُ مَسۡـُٔولٗا ٣٦"
+        ],
+        "y": 610.0,
+        "meal": [
+          "Do not follow that of which you have no",
+          "knowledge. Indeed, the hearing, the sight, and",
+          "the heart, all of them will be called to account."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1108.0,
+    "full": "Do not follow that of which you have no knowledge. Indeed, the hearing, the sight, and the heart, all of them will be called to account.",
+    "full_lines": [
+      "Do not follow that of which you have no",
+      "knowledge. Indeed, the hearing, the sight, and",
+      "the heart, all of them will be called to account."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Israa 17:36",
+    "ref_y": 1321.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to a friend before the next group chat rumor.",
+    "cta_lines": [
+      "Send this to a friend before the next group chat",
+      "rumor."
+    ],
+    "cta_size": 48,
+    "line_y": 1379.0,
+    "handle_y": 1525.0,
+    "handle_size": 27
+  },
+  "layout_hash": "704a05255915a3e8980ce278",
+  "created_at": "2026-12-17T05:50:04+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "017036"
+    ],
+    "done": false
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "entry_id": "quran:7:204-205",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-A'raaf 7:204-205",
+  "slot": "2026-12-18_reel-eu-am",
+  "publish_at": "2026-12-18T07:15:33Z",
+  "local_slot": "2026-12-18 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-18_reel-eu-am.jpg",
+  "video": "queue/2026-12-18_reel-eu-am.mp4",
+  "cover": "queue/2026-12-18_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Remember Allah quietly this Friday morning\n\nAllah says to listen when the Qur'an is recited so that you may receive mercy, and to remember Him within yourself with humility and fear, without raising your voice, in the morning and evening. Give Him a few quiet minutes today.\n\nSurah Al-A'raaf 7:204-205\n\nWhich quiet dhikr will you keep with you today?\n\n#dhikr #remembrance #jumuah #surahaaraf\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "When the Qur’an is recited, listen to it attentively and maintain silence, so that you may receive mercy. And remember your Lord within yourself with humility and fear, without raising your voice, in the morning and evening, and do not be of those who are heedless (Surah Al-A'raaf 7:204-205)",
+  "theme": "quiet remembrance / remember your Lord within yourself, morning and evening (Friday)",
+  "review": "approve: Arabic checked word by word and mark by mark on card and reel frame, English/reference/hook/closing match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:7:204-205",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Remember Allah quietly this Friday morning",
+    "hook_lines": [
+      "Remember Allah quietly",
+      "this Friday morning"
+    ],
+    "hook_size": 82,
+    "arabic_size": 56,
+    "verses": [
+      {
+        "ayah": "007204",
+        "lines": [
+          "وَإِذَا قُرِئَ ٱلۡقُرۡءَانُ فَٱسۡتَمِعُواْ لَهُۥ وَأَنصِتُواْ لَعَلَّكُمۡ",
+          "تُرۡحَمُونَ ٢٠٤"
+        ],
+        "y": 639.6,
+        "meal": [
+          "When the Qur’an is recited, listen to it attentively and maintain",
+          "silence, so that you may receive mercy."
+        ]
+      },
+      {
+        "ayah": "007205",
+        "lines": [
+          "وَٱذۡكُر رَّبَّكَ فِي نَفۡسِكَ تَضَرُّعٗا وَخِيفَةٗ وَدُونَ ٱلۡجَهۡرِ مِنَ",
+          "ٱلۡقَوۡلِ بِٱلۡغُدُوِّ وَٱلۡأٓصَالِ وَلَا تَكُن مِّنَ ٱلۡغَٰفِلِينَ ٢٠٥"
+        ],
+        "y": 857.6,
+        "meal": [
+          "And remember your Lord within yourself with humility and fear,",
+          "without raising your voice, in the morning and evening, and do",
+          "not be of those who are heedless."
+        ]
+      }
+    ],
+    "meal_size": 34,
+    "meal_y": 1105.6,
+    "full": "When the Qur’an is recited, listen to it attentively and maintain silence, so that you may receive mercy. And remember your Lord within yourself with humility and fear, without raising your voice, in the morning and evening, and do not be of those who are heedless.",
+    "full_lines": [
+      "When the Qur’an is recited, listen to it attentively and maintain",
+      "silence, so that you may receive mercy. And remember your Lord",
+      "within yourself with humility and fear, without raising your voice,",
+      "in the morning and evening, and do not be of those who are",
+      "heedless."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "ref": "Surah Al-A'raaf 7:204-205",
+    "ref_y": 1359.6,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Which quiet dhikr will you keep with you today?",
+    "cta_lines": [
+      "Which quiet dhikr will you keep with you today?"
+    ],
+    "cta_size": 36,
+    "line_y": 1417.6,
+    "handle_y": 1480.6,
+    "handle_size": 27
+  },
+  "layout_hash": "c66590d7e3983aff30529e66",
+  "created_at": "2026-12-17T05:49:38+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "007204",
+      "007205"
+    ],
+    "done": false
+  }
+}

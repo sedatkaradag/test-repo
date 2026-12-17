@@ -299,5 +299,15 @@
     "source": "Analist, 2026-12-14",
     "status": "open",
     "opened_at": "2026-12-14T06:26:26Z"
+  },
+  {
+    "id": "S-029",
+    "kind": "code",
+    "title": "Kart ve Reels, soru olan 94:1-4 mealini nokta ile bitiriyor",
+    "detail": "94:1-4 (Have We not reassured your heart ... raised high your fame for you) kaynağında son işaret yok; render.py ve reels.py metni soru işareti yerine nokta ile bitiriyor. Denetçi bu yüzden reddetti, 2026-12-18_reel-us slotu 16:119 ile dolduruldu. Öneri: noktalama kuralı 'Have We not' gibi retorik soruları da soru olarak tanısın.",
+    "ref": "quran:94:1-4",
+    "source": "Günlük içerik, 2026-12-17",
+    "status": "open",
+    "opened_at": "2026-12-17T05:51:19Z"
   }
 ]

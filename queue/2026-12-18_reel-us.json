@@ -1,0 +1,112 @@
+{
+  "entry_id": "quran:16:119",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah An-Nahl 16:119",
+  "slot": "2026-12-18_reel-us",
+  "publish_at": "2026-12-19T01:33:32Z",
+  "local_slot": "2026-12-18 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-18_reel-us.jpg",
+  "video": "queue/2026-12-18_reel-us.mp4",
+  "cover": "queue/2026-12-18_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "Still thinking about a mistake you made?\n\nThis verse speaks of those who do wrong out of ignorance, then repent and mend their ways, and says that their Lord is All-Forgiving, Most Merciful. Tonight, turn back to Him and begin again.\n\nSurah An-Nahl 16:119\n\nSend this to someone who thinks it is too late to change.\n\n#repentance #tawbah #secondchances #surahnahl\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "As for those who commit evil out of ignorance then repent after that and mend their ways, then your Lord is indeed All-Forgiving, Most Merciful (Surah An-Nahl 16:119)",
+  "theme": "past mistakes / repent and mend your ways, your Lord is All-Forgiving (Friday night)",
+  "review": "approve (round 2, new reviewer): Arabic checked word by word and mark by mark, English/reference/hook/closing match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:16:119",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Still thinking about a mistake you made?",
+    "hook_lines": [
+      "Still thinking about a",
+      "mistake you made?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "016119",
+        "lines": [
+          "ثُمَّ إِنَّ رَبَّكَ لِلَّذِينَ عَمِلُواْ ٱلسُّوٓءَ بِجَهَٰلَةٖ",
+          "ثُمَّ تَابُواْ مِنۢ بَعۡدِ ذَٰلِكَ وَأَصۡلَحُوٓاْ إِنَّ رَبَّكَ",
+          "مِنۢ بَعۡدِهَا لَغَفُورٞ رَّحِيمٌ ١١٩"
+        ],
+        "y": 594.4,
+        "meal": [
+          "As for those who commit evil out of ignorance",
+          "then repent after that and mend their ways, then",
+          "your Lord is indeed All-Forgiving, Most",
+          "Merciful."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "As for those who commit evil out of ignorance then repent after that and mend their ways, then your Lord is indeed All-Forgiving, Most Merciful.",
+    "full_lines": [
+      "As for those who commit evil out of ignorance",
+      "then repent after that and mend their ways, then",
+      "your Lord is indeed All-Forgiving, Most",
+      "Merciful."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah An-Nahl 16:119",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who thinks it is too late to change.",
+    "cta_lines": [
+      "Send this to someone who thinks it is too late",
+      "to change."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "81dd64158c35b71dcaa929c6",
+  "created_at": "2026-12-17T05:51:19+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "016119"
+    ],
+    "done": false
+  }
+}
