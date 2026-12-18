@@ -1,0 +1,129 @@
+{
+  "entry_id": "quran:30:54",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Ar-Room 30:54",
+  "slot": "2026-12-19_reel-eu",
+  "publish_at": "2026-12-19T17:58:24Z",
+  "local_slot": "2026-12-19 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-19_reel-eu.jpg",
+  "video": "queue/2026-12-19_reel-eu.mp4",
+  "cover": "queue/2026-12-19_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Watching your parents grow older?\n\nThis verse says that Allah created you in a state of weakness, then gave you strength, then after strength made you weak and old. Be gentle with your parents today.\n\nSurah Ar-Room 30:54\n\nSend this to someone whose parents are growing older.\n\n#parents #growingolder #kindnesstoparents #surahrum\n\nRecitation: Abdul Rahman Al-Sudais",
+  "alt_text": "It is Allah Who created you in a state of weakness, then after weakness He gave you strength, then after strength He made you weak and old. He creates what He wills, and He is the All-Knowing, the Most Capable (Surah Ar-Room 30:54)",
+  "theme": "aging parents / weakness, strength, then weakness and old age",
+  "review": "Independent reviewer approved: Arabic checked word by word, English, reference, Reel frame and caption correct",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:30:54",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Watching your parents grow older?",
+    "hook_lines": [
+      "Watching your parents grow",
+      "older?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "030054",
+        "lines": [
+          "ٱللَّهُ ٱلَّذِي خَلَقَكُم مِّن ضَعۡفٖ ثُمَّ جَعَلَ مِنۢ",
+          "بَعۡدِ ضَعۡفٖ قُوَّةٗ ثُمَّ جَعَلَ مِنۢ بَعۡدِ قُوَّةٖ ضَعۡفٗا",
+          "وَشَيۡبَةٗۚ يَخۡلُقُ مَا يَشَآءُۚ وَهُوَ ٱلۡعَلِيمُ ٱلۡقَدِيرُ ٥٤"
+        ],
+        "y": 598.0,
+        "meal": [
+          "It is Allah Who created you in a state of",
+          "weakness, then after weakness He gave you",
+          "strength, then after strength He made you weak",
+          "and old. He creates what He wills, and He is the",
+          "All-Knowing, the Most Capable."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1000.0,
+    "full": "It is Allah Who created you in a state of weakness, then after weakness He gave you strength, then after strength He made you weak and old. He creates what He wills, and He is the All-Knowing, the Most Capable.",
+    "full_lines": [
+      "It is Allah Who created you in a state of",
+      "weakness, then after weakness He gave you",
+      "strength, then after strength He made you weak",
+      "and old. He creates what He wills, and He is the",
+      "All-Knowing, the Most Capable."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Ar-Room 30:54",
+    "ref_y": 1339.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone whose parents are growing older.",
+    "cta_lines": [
+      "Send this to someone whose parents are",
+      "growing older."
+    ],
+    "cta_size": 48,
+    "line_y": 1397.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "e5b8fd5c4e0a0c8befcb2601",
+  "created_at": "2026-12-18T05:45:04+00:00",
+  "audio": {
+    "reciter": "Abdurrahmaan_As-Sudais_192kbps",
+    "reciter_name": "Abdul Rahman Al-Sudais",
+    "ayahs": [
+      "030054"
+    ],
+    "done": false
+  }
+}

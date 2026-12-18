@@ -1,0 +1,102 @@
+{
+  "entry_id": "quran:20:7",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Taa-Haa 20:7",
+  "slot": "2026-12-19_reel-us",
+  "publish_at": "2026-12-20T01:34:38Z",
+  "local_slot": "2026-12-19 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-19_reel-us.jpg",
+  "video": "queue/2026-12-19_reel-us.mp4",
+  "cover": "queue/2026-12-19_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "When you can't say it out loud\n\nWhether you speak loudly or not, Allah surely knows what is secret and what is even more hidden. If you cannot find the words for your dua tonight, He already knows what you are carrying.\n\nSurah Taa-Haa 20:7\n\nSave this for the night you cannot find the words.\n\n#unspokenfeelings #dua #latenightthoughts #surahtaha\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Whether you speak loudly [or not], He surely knows what is secret and what is even more hidden (Surah Taa-Haa 20:7)",
+  "theme": "unspoken feelings / Allah knows the secret and what is even more hidden (Saturday night)",
+  "review": "Independent reviewer approved: Arabic checked word by word, English, reference, Reel frame and caption correct",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:20:7",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "When you can't say it out loud",
+    "hook_lines": [
+      "When you can't say it out",
+      "loud"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "020007",
+        "lines": [
+          "وَإِن تَجۡهَرۡ بِٱلۡقَوۡلِ فَإِنَّهُۥ يَعۡلَمُ ٱلسِّرَّ",
+          "وَأَخۡفَى ٧"
+        ],
+        "y": 672.4,
+        "meal": [
+          "Whether you speak loudly [or not], He surely",
+          "knows what is secret and what is even more",
+          "hidden."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1014.4,
+    "full": "Whether you speak loudly [or not], He surely knows what is secret and what is even more hidden.",
+    "full_lines": [
+      "Whether you speak loudly [or not], He surely",
+      "knows what is secret and what is even more",
+      "hidden."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Taa-Haa 20:7",
+    "ref_y": 1227.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Save this for the night you cannot find the words.",
+    "cta_lines": [
+      "Save this for the night you cannot find the",
+      "words."
+    ],
+    "cta_size": 48,
+    "line_y": 1285.4,
+    "handle_y": 1431.4,
+    "handle_size": 27
+  },
+  "layout_hash": "da00089a31fbccb8dcdf343e",
+  "created_at": "2026-12-18T05:45:20+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "020007"
+    ],
+    "done": false
+  }
+}

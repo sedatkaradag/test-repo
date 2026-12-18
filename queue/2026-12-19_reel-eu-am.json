@@ -1,0 +1,98 @@
+{
+  "entry_id": "quran:10:25",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Yunus 10:25",
+  "slot": "2026-12-19_reel-eu-am",
+  "publish_at": "2026-12-19T07:10:49Z",
+  "local_slot": "2026-12-19 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-19_reel-eu-am.jpg",
+  "video": "queue/2026-12-19_reel-eu-am.mp4",
+  "cover": "queue/2026-12-19_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "An invitation to the Home of Peace\n\nAllah invites to the Home of Peace and guides whom He wills to a straight path. Before this Saturday fills up, ask Him to guide you there.\n\nSurah Yunus 10:25\n\nWho would you love to meet again in the Home of Peace?\n\n#jannah #homeofpeace #guidance #surahyunus\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "Allah invites to the Home of Peace and guides whom He wills to a straight path (Surah Yunus 10:25)",
+  "theme": "paradise and hope / Allah invites to the Home of Peace (Saturday)",
+  "review": "Independent reviewer approved: Arabic checked word by word, English, reference, Reel frame and caption correct",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:10:25",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "An invitation to the Home of Peace",
+    "hook_lines": [
+      "An invitation to the Home",
+      "of Peace"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "010025",
+        "lines": [
+          "وَٱللَّهُ يَدۡعُوٓاْ إِلَىٰ دَارِ ٱلسَّلَٰمِ وَيَهۡدِي مَن",
+          "يَشَآءُ إِلَىٰ صِرَٰطٖ مُّسۡتَقِيمٖ ٢٥"
+        ],
+        "y": 697.6,
+        "meal": [
+          "Allah invites to the Home of Peace and guides",
+          "whom He wills to a straight path."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1039.6,
+    "full": "Allah invites to the Home of Peace and guides whom He wills to a straight path.",
+    "full_lines": [
+      "Allah invites to the Home of Peace and guides",
+      "whom He wills to a straight path."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Yunus 10:25",
+    "ref_y": 1189.6,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Who would you love to meet again in the Home of Peace?",
+    "cta_lines": [
+      "Who would you love to meet again in the",
+      "Home of Peace?"
+    ],
+    "cta_size": 48,
+    "line_y": 1247.6,
+    "handle_y": 1393.6,
+    "handle_size": 27
+  },
+  "layout_hash": "54645f0fe25247c8983aa7d5",
+  "created_at": "2026-12-18T05:44:12+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "010025"
+    ],
+    "done": false
+  }
+}
