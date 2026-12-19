@@ -309,5 +309,15 @@
     "source": "Günlük içerik, 2026-12-17",
     "status": "open",
     "opened_at": "2026-12-17T05:51:19Z"
+  },
+  {
+    "id": "S-030",
+    "kind": "code",
+    "title": "İstatistikler yorum gösteriyor ama yorum çekme işi hiç yorum bulmuyor",
+    "detail": "history/insights.json (19 Ara 01:41 UTC) 52 gönderide toplam 84 yorum gösteriyor (ör. 17 Ara 18:03 UTC Reels'inde 3). comments-fetch hatasız bitiyor ama 19 Ara 00:43 UTC çalışması '0 new comment(s), 0 in inbox' yazdı; inbox boş. Etkisi: takipçi yorumları varsa panele taslak düşmüyor. Sebep doğrulanmadı: yorum izni eksik olabilir ya da sayılanlar sayfanın kendi yorumlarıdır (kod bunları atlıyor). Öneri: ana ajan bu Reels'lerin yorumlarını Instagram'daki gerçek yorumlarla ve API yanıtıyla karşılaştırsın.",
+    "ref": "comments-fetch / comments/inbox.json",
+    "source": "Panel senkronu America/New_York, 2026-12-18",
+    "status": "open",
+    "opened_at": "2026-12-19T05:45:28Z"
   }
 ]
