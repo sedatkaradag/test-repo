@@ -1,0 +1,108 @@
+{
+  "entry_id": "quran:4:132",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah An-Nisaa 4:132",
+  "slot": "2026-12-20_reel-us",
+  "publish_at": "2026-12-21T01:34:52Z",
+  "local_slot": "2026-12-20 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-20_reel-us.jpg",
+  "video": "queue/2026-12-20_reel-us.mp4",
+  "cover": "queue/2026-12-20_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "Worried about the week ahead?\n\nEverything in the heavens and on earth belongs to Allah, and He is sufficient as a Trustee of Affairs. That includes whatever is waiting for you tomorrow. Do your part, and leave the rest with Him tonight.\n\nSurah An-Nisaa 4:132\n\nWhich worry will you leave with Allah before you sleep?\n\n#tawakkul #sundaynight #anxiety #surahnisa\n\nRecitation: Abdul Rahman Al-Sudais",
+  "alt_text": "To Allah belongs all that is in the heavens and all that is on earth, and Allah is sufficient as a Trustee of Affairs (Surah An-Nisaa 4:132)",
+  "theme": "week-ahead worries / Allah is sufficient as a Trustee of Affairs (Sunday night)",
+  "review": "Independent reviewer approved: Arabic checked word by word, English, reference, Reel frame and caption correct",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:4:132",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Worried about the week ahead?",
+    "hook_lines": [
+      "Worried about the week",
+      "ahead?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "004132",
+        "lines": [
+          "وَلِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۚ",
+          "وَكَفَىٰ بِٱللَّهِ وَكِيلًا ١٣٢"
+        ],
+        "y": 672.4,
+        "meal": [
+          "To Allah belongs all that is in the heavens and all",
+          "that is on earth, and Allah is sufficient as a",
+          "Trustee of Affairs."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1014.4,
+    "full": "To Allah belongs all that is in the heavens and all that is on earth, and Allah is sufficient as a Trustee of Affairs.",
+    "full_lines": [
+      "To Allah belongs all that is in the heavens and all",
+      "that is on earth, and Allah is sufficient as a",
+      "Trustee of Affairs."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah An-Nisaa 4:132",
+    "ref_y": 1227.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Which worry will you leave with Allah before you sleep?",
+    "cta_lines": [
+      "Which worry will you leave with Allah before",
+      "you sleep?"
+    ],
+    "cta_size": 48,
+    "line_y": 1285.4,
+    "handle_y": 1431.4,
+    "handle_size": 27
+  },
+  "layout_hash": "c834d6658cb9a3c3a99e1982",
+  "created_at": "2026-12-19T05:44:52+00:00",
+  "audio": {
+    "reciter": "Abdurrahmaan_As-Sudais_192kbps",
+    "reciter_name": "Abdul Rahman Al-Sudais",
+    "ayahs": [
+      "004132"
+    ],
+    "done": false
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "entry_id": "quran:25:54",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Furqaan 25:54",
+  "slot": "2026-12-20_reel-eu",
+  "publish_at": "2026-12-20T17:57:52Z",
+  "local_slot": "2026-12-20 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-20_reel-eu.jpg",
+  "video": "queue/2026-12-20_reel-eu.mp4",
+  "cover": "queue/2026-12-20_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Your family ties were made by Allah\n\nAllah created human beings from water, then made between them bonds of kinship and marriage. The people you call family, by blood or by marriage, are part of what He made.\n\nSurah Al-Furqaan 25:54\n\nCall one relative today, even if it is only for five minutes.\n\n#family #marriage #kinship #surahfurqan\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "It is He Who created human beings from water, then made between them bonds of kinship and marriage, for your Lord is Most Capable (Surah Al-Furqaan 25:54)",
+  "theme": "family bonds / Allah made the ties of kinship and marriage",
+  "review": "Independent reviewer approved: Arabic checked word by word, English, reference, Reel frame and caption correct",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:25:54",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Your family ties were made by Allah",
+    "hook_lines": [
+      "Your family ties were made",
+      "by Allah"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "025054",
+        "lines": [
+          "وَهُوَ ٱلَّذِي خَلَقَ مِنَ ٱلۡمَآءِ بَشَرٗا",
+          "فَجَعَلَهُۥ نَسَبٗا وَصِهۡرٗاۗ وَكَانَ رَبُّكَ",
+          "قَدِيرٗا ٥٤"
+        ],
+        "y": 610.0,
+        "meal": [
+          "It is He Who created human beings from water,",
+          "then made between them bonds of kinship and",
+          "marriage, for your Lord is Most Capable."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1108.0,
+    "full": "It is He Who created human beings from water, then made between them bonds of kinship and marriage, for your Lord is Most Capable.",
+    "full_lines": [
+      "It is He Who created human beings from water,",
+      "then made between them bonds of kinship and",
+      "marriage, for your Lord is Most Capable."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Furqaan 25:54",
+    "ref_y": 1321.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Call one relative today, even if it is only for five minutes.",
+    "cta_lines": [
+      "Call one relative today, even if it is only for five",
+      "minutes."
+    ],
+    "cta_size": 48,
+    "line_y": 1379.0,
+    "handle_y": 1525.0,
+    "handle_size": 27
+  },
+  "layout_hash": "1539f78f6e5acce01630e605",
+  "created_at": "2026-12-19T05:43:59+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "025054"
+    ],
+    "done": false
+  }
+}

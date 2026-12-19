@@ -1,0 +1,99 @@
+{
+  "entry_id": "quran:36:76",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Yaseen 36:76",
+  "slot": "2026-12-20_reel-pk",
+  "publish_at": "2026-12-20T15:25:18Z",
+  "local_slot": "2026-12-20 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-20_reel-pk.jpg",
+  "video": "queue/2026-12-20_reel-pk.mp4",
+  "cover": "queue/2026-12-20_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "Did someone's words hurt you?\n\nAllah told His Prophet ﷺ not to let their words grieve him, because He knows what they conceal and what they reveal. If words have hurt you too, remember that nothing said openly or kept hidden escapes Him.\n\nSurah Yaseen 36:76\n\nSend this to someone who is carrying hurtful words today.\n\n#hurtfulwords #comfort #allahknows #surahyaseen\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Do not let their words grieve you. Surely We know what they conceal and what they reveal (Surah Yaseen 36:76)",
+  "theme": "hurtful words / do not let their words grieve you",
+  "review": "Independent reviewer approved: Arabic checked word by word, English, reference, Reel frame and caption correct",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:36:76",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Did someone's words hurt you?",
+    "hook_lines": [
+      "Did someone's words hurt",
+      "you?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "036076",
+        "lines": [
+          "فَلَا يَحۡزُنكَ قَوۡلُهُمۡۘ إِنَّا نَعۡلَمُ مَا يُسِرُّونَ",
+          "وَمَا يُعۡلِنُونَ ٧٦"
+        ],
+        "y": 697.6,
+        "meal": [
+          "Do not let their words grieve you. Surely We",
+          "know what they conceal and what they reveal."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1039.6,
+    "full": "Do not let their words grieve you. Surely We know what they conceal and what they reveal.",
+    "full_lines": [
+      "Do not let their words grieve you. Surely We",
+      "know what they conceal and what they reveal."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Yaseen 36:76",
+    "ref_y": 1189.6,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who is carrying hurtful words today.",
+    "cta_lines": [
+      "Send this to someone who is carrying hurtful",
+      "words today."
+    ],
+    "cta_size": 48,
+    "line_y": 1247.6,
+    "handle_y": 1393.6,
+    "handle_size": 27
+  },
+  "layout_hash": "f872137a0ff1d832300a124b",
+  "created_at": "2026-12-19T05:43:26+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "036076"
+    ],
+    "done": false
+  }
+}

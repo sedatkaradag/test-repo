@@ -1,0 +1,119 @@
+{
+  "entry_id": "quran:6:96",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-An'aam 6:96",
+  "slot": "2026-12-20_reel-eu-am",
+  "publish_at": "2026-12-20T07:13:46Z",
+  "local_slot": "2026-12-20 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-20_reel-eu-am.jpg",
+  "video": "queue/2026-12-20_reel-eu-am.mp4",
+  "cover": "queue/2026-12-20_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Allah brought the daybreak this morning\n\nHe cleaves the daybreak, made the night for rest, and set the sun and the moon with a precise measurement. This Sunday morning came by His design. Begin it by remembering Him.\n\nSurah Al-An'aam 6:96\n\nLook out of the window this morning and say Alhamdulillah.\n\n#daybreak #morningreminder #alhamdulillah #sundaymorning\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "It is He Who cleaves the daybreak, and made the night for rest, and the sun and the moon with a precise measurement; that is the design of the All-Mighty, the All-Knowing (Surah Al-An'aam 6:96)",
+  "theme": "new morning / Allah splits the daybreak (Sunday)",
+  "review": "Independent reviewer approved: Arabic checked word by word, English, reference, Reel frame and caption correct",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:6:96",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Allah brought the daybreak this morning",
+    "hook_lines": [
+      "Allah brought the daybreak",
+      "this morning"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "006096",
+        "lines": [
+          "فَالِقُ ٱلۡإِصۡبَاحِ وَجَعَلَ ٱلَّيۡلَ سَكَنٗا",
+          "وَٱلشَّمۡسَ وَٱلۡقَمَرَ حُسۡبَانٗاۚ ذَٰلِكَ تَقۡدِيرُ",
+          "ٱلۡعَزِيزِ ٱلۡعَلِيمِ ٩٦"
+        ],
+        "y": 594.4,
+        "meal": [
+          "It is He Who cleaves the daybreak, and made the",
+          "night for rest, and the sun and the moon with a",
+          "precise measurement; that is the design of the",
+          "All-Mighty, the All-Knowing."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "It is He Who cleaves the daybreak, and made the night for rest, and the sun and the moon with a precise measurement; that is the design of the All-Mighty, the All-Knowing.",
+    "full_lines": [
+      "It is He Who cleaves the daybreak, and made the",
+      "night for rest, and the sun and the moon with a",
+      "precise measurement; that is the design of the",
+      "All-Mighty, the All-Knowing."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-An'aam 6:96",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Look out of the window this morning and say Alhamdulillah.",
+    "cta_lines": [
+      "Look out of the window this morning and say",
+      "Alhamdulillah."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "9ceeb63ce67d165fe785b698",
+  "created_at": "2026-12-19T05:42:59+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "006096"
+    ],
+    "done": false
+  }
+}
