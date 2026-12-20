@@ -1,0 +1,85 @@
+{
+  "entry_id": "quran:90:4",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Balad 90:4",
+  "slot": "2026-12-21_reel-eu-am",
+  "publish_at": "2026-12-21T07:19:45Z",
+  "local_slot": "2026-12-21 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-21_reel-eu-am.jpg",
+  "video": "queue/2026-12-21_reel-eu-am.mp4",
+  "cover": "queue/2026-12-21_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "If life feels hard this Monday morning\n\nAllah says, “We have created man in hardship.” Struggle is part of this life, so a hard day is not a strange one. Begin this week with patience, and ask Him for help with what is in front of you.\n\nSurah Al-Balad 90:4\n\nName one hard thing you will face with patience this week.\n\n#hardship #mondayreminder #patience #surahbalad\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "We have created man in hardship (Surah Al-Balad 90:4)",
+  "theme": "life is hard / man was created in hardship (Monday)",
+  "review": "approve: integrity ok, no flags | Arabic checked word by word and mark by mark on card and reel frame | English, reference, hook and closing match | verse stands as a complete sentence, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:90:4",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "If life feels hard this Monday morning",
+    "hook_lines": [
+      "If life feels hard this Monday",
+      "morning"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "090004",
+        "lines": [
+          "لَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ فِي كَبَدٍ ٤"
+        ],
+        "y": 785.2,
+        "meal": [
+          "We have created man in hardship."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 971.2,
+    "full": "We have created man in hardship.",
+    "full_lines": [
+      "We have created man in hardship."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Balad 90:4",
+    "ref_y": 1058.2,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Name one hard thing you will face with patience this week.",
+    "cta_lines": [
+      "Name one hard thing you will face with",
+      "patience this week."
+    ],
+    "cta_size": 48,
+    "line_y": 1116.2,
+    "handle_y": 1262.2,
+    "handle_size": 27
+  },
+  "layout_hash": "0ceeb805a50be6bd6ce4d37b",
+  "created_at": "2026-12-20T05:43:28+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "090004"
+    ],
+    "done": false
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "entry_id": "quran:5:100",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Maaida 5:100",
+  "slot": "2026-12-21_reel-pk",
+  "publish_at": "2026-12-21T15:29:21Z",
+  "local_slot": "2026-12-21 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-21_reel-pk.jpg",
+  "video": "queue/2026-12-21_reel-pk.mp4",
+  "cover": "queue/2026-12-21_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "Just because everyone does it doesn't make it good\n\nAllah says that evil and good are not equal, even if the abundance of evil may impress you. The next time the crowd makes something wrong look normal, remember this verse.\n\nSurah Al-Maaida 5:100\n\nSend this to a friend who chooses right when it isn't popular.\n\n#peerpressure #rightandwrong #taqwa #surahmaidah\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Say, “Evil and good are not equal, even if the abundance of evil may impress you. So fear Allah, O people of understanding, so that you may be successful.” (Surah Al-Maaida 5:100)",
+  "theme": "peer pressure / evil and good are not equal, even if evil is abundant",
+  "review": "approve: integrity ok, no flags | Arabic checked word by word and mark by mark on card and reel frame | English, reference, hook and closing match | caption faithful, no ruling",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:5:100",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Just because everyone does it doesn't make it good",
+    "hook_lines": [
+      "Just because everyone does it",
+      "doesn't make it good"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "005100",
+        "lines": [
+          "قُل لَّا يَسۡتَوِي ٱلۡخَبِيثُ وَٱلطَّيِّبُ وَلَوۡ",
+          "أَعۡجَبَكَ كَثۡرَةُ ٱلۡخَبِيثِۚ فَٱتَّقُواْ ٱللَّهَ",
+          "يَٰٓأُوْلِي ٱلۡأَلۡبَٰبِ لَعَلَّكُمۡ تُفۡلِحُونَ ١٠٠"
+        ],
+        "y": 594.4,
+        "meal": [
+          "Say, “Evil and good are not equal, even if the",
+          "abundance of evil may impress you. So fear",
+          "Allah, O people of understanding, so that you",
+          "may be successful.”"
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "Say, “Evil and good are not equal, even if the abundance of evil may impress you. So fear Allah, O people of understanding, so that you may be successful.”",
+    "full_lines": [
+      "Say, “Evil and good are not equal, even if the",
+      "abundance of evil may impress you. So fear",
+      "Allah, O people of understanding, so that you",
+      "may be successful.”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Maaida 5:100",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to a friend who chooses right when it isn't popular.",
+    "cta_lines": [
+      "Send this to a friend who chooses right when it",
+      "isn't popular."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "45aa29a0db670343c32c0624",
+  "created_at": "2026-12-20T05:43:55+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "005100"
+    ],
+    "done": false
+  }
+}

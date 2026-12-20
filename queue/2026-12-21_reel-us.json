@@ -1,0 +1,97 @@
+{
+  "entry_id": "quran:23:78",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Muminoon 23:78",
+  "slot": "2026-12-21_reel-us",
+  "publish_at": "2026-12-22T01:31:56Z",
+  "local_slot": "2026-12-21 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-21_reel-us.jpg",
+  "video": "queue/2026-12-21_reel-us.mp4",
+  "cover": "queue/2026-12-21_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "You used these gifts all day without noticing\n\nAllah gave you hearing, sight and hearts, and this verse says how little we give thanks. Before you sleep tonight, thank Him for what you heard, what you saw and the heart He gave you.\n\nSurah Al-Muminoon 23:78\n\nWhich of these three gifts will you thank Allah for tonight?\n\n#gratitude #shukr #blessings #nightreflection\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "It is He Who gave you hearing, sight and hearts. How little you give thanks (Surah Al-Muminoon 23:78)",
+  "theme": "gratitude / hearing, sight and hearts, how little you give thanks",
+  "review": "approve: integrity ok, no flags | Arabic checked word by word and mark by mark on card and reel frame | English, reference, hook and closing match | caption faithful, fits the evening slot",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:23:78",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "You used these gifts all day without noticing",
+    "hook_lines": [
+      "You used these gifts all day",
+      "without noticing"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "023078",
+        "lines": [
+          "وَهُوَ ٱلَّذِيٓ أَنشَأَ لَكُمُ ٱلسَّمۡعَ وَٱلۡأَبۡصَٰرَ",
+          "وَٱلۡأَفۡـِٔدَةَۚ قَلِيلٗا مَّا تَشۡكُرُونَ ٧٨"
+        ],
+        "y": 697.6,
+        "meal": [
+          "It is He Who gave you hearing, sight and hearts.",
+          "How little you give thanks"
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1039.6,
+    "full": "It is He Who gave you hearing, sight and hearts. How little you give thanks",
+    "full_lines": [
+      "It is He Who gave you hearing, sight and hearts.",
+      "How little you give thanks"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Muminoon 23:78",
+    "ref_y": 1189.6,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Which of these three gifts will you thank Allah for tonight?",
+    "cta_lines": [
+      "Which of these three gifts will you thank Allah",
+      "for tonight?"
+    ],
+    "cta_size": 48,
+    "line_y": 1247.6,
+    "handle_y": 1393.6,
+    "handle_size": 27
+  },
+  "layout_hash": "a6bb25494cb613cd3e091e15",
+  "created_at": "2026-12-20T05:44:44+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "023078"
+    ],
+    "done": false
+  }
+}

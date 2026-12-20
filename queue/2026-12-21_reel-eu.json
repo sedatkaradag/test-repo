@@ -1,0 +1,124 @@
+{
+  "entry_id": "quran:4:114",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah An-Nisaa 4:114",
+  "slot": "2026-12-21_reel-eu",
+  "publish_at": "2026-12-21T18:04:03Z",
+  "local_slot": "2026-12-21 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-21_reel-eu.jpg",
+  "video": "queue/2026-12-21_reel-eu.mp4",
+  "cover": "queue/2026-12-21_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Two people you love aren't talking to each other\n\nThis verse says there is no good in much private talk, except for one who enjoins charity, kindness, or reconciliation between people. Whoever does that, seeking Allah's pleasure, is promised a great reward.\n\nSurah An-Nisaa 4:114\n\nSend one kind message today that helps two people make peace.\n\n#reconciliation #makepeace #kindwords #familyties\n\nRecitation: Abdul Rahman Al-Sudais",
+  "alt_text": "There is no good in much of their private talks, except for one who enjoins charity, kindness, or reconciliation between people. Anyone who does that, seeking Allah’s pleasure, We will give him a great reward (Surah An-Nisaa 4:114)",
+  "theme": "reconciliation / private talk is good when it brings people together",
+  "review": "approve: integrity ok, no flags | Arabic checked word by word and mark by mark on card and reel frame | English, reference, hook and closing match | caption a faithful paraphrase; minor: 'much private talk' vs 'much of their private talks'",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:4:114",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Two people you love aren't talking to each other",
+    "hook_lines": [
+      "Two people you love aren't",
+      "talking to each other"
+    ],
+    "hook_size": 82,
+    "arabic_size": 60,
+    "verses": [
+      {
+        "ayah": "004114",
+        "lines": [
+          "لَّا خَيۡرَ فِي كَثِيرٖ مِّن نَّجۡوَىٰهُمۡ إِلَّا مَنۡ أَمَرَ بِصَدَقَةٍ أَوۡ",
+          "مَعۡرُوفٍ أَوۡ إِصۡلَٰحِۭ بَيۡنَ ٱلنَّاسِۚ وَمَن يَفۡعَلۡ ذَٰلِكَ",
+          "ٱبۡتِغَآءَ مَرۡضَاتِ ٱللَّهِ فَسَوۡفَ نُؤۡتِيهِ أَجۡرًا عَظِيمٗا ١١٤"
+        ],
+        "y": 606.4,
+        "meal": [
+          "There is no good in much of their private talks,",
+          "except for one who enjoins charity, kindness, or",
+          "reconciliation between people. Anyone who does",
+          "that, seeking Allah’s pleasure, We will give him a",
+          "great reward."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 987.4,
+    "full": "There is no good in much of their private talks, except for one who enjoins charity, kindness, or reconciliation between people. Anyone who does that, seeking Allah’s pleasure, We will give him a great reward.",
+    "full_lines": [
+      "There is no good in much of their private talks,",
+      "except for one who enjoins charity, kindness, or",
+      "reconciliation between people. Anyone who does",
+      "that, seeking Allah’s pleasure, We will give him a",
+      "great reward."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah An-Nisaa 4:114",
+    "ref_y": 1326.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send one kind message today that helps two people make peace.",
+    "cta_lines": [
+      "Send one kind message today that helps two",
+      "people make peace."
+    ],
+    "cta_size": 48,
+    "line_y": 1384.4,
+    "handle_y": 1530.4,
+    "handle_size": 27
+  },
+  "layout_hash": "d811e9c6263af173dcceecae",
+  "created_at": "2026-12-20T05:44:25+00:00",
+  "audio": {
+    "reciter": "Abdurrahmaan_As-Sudais_192kbps",
+    "reciter_name": "Abdul Rahman Al-Sudais",
+    "ayahs": [
+      "004114"
+    ],
+    "done": false
+  }
+}
