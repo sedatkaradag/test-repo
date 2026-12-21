@@ -24,6 +24,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 - 23 Kas, Alafasy: Al-Isra 17:24 · Al-Ikhlas 112:3-4 · Al-Ankabut 29:69 · Al-Mu'minun 23:115
 - 2 Ara, Alafasy: Al-Baqarah 2:153 · Al-Falaq 113:4-5 · Ghafir 40:44 · At-Talaq 65:3
 - 3 Ara, Alafasy: Al-An'am 6:162 · Al-Kafirun 109:2-3 · Al-Anbiya 21:35 · Fatir 35:15
+- 21 Ara, Alafasy: Yunus 10:62 · An-Nasr 110:2 · Luqman 31:17 · An-Najm 53:39
 - Denenip kullanılmayan: Az-Zumar 39:53 (okuma uzun, video 111 sn oldu; yerine 54:17). Kullanılabilir.
 
 **Finish the Ayah**
@@ -115,6 +116,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 | 2026-12-05 16:50 | Animasyon · Chatterbox TTS anlatım + SILMA Arapça isimler · müzik (115,2 sn) | A to Z Islamic Quiz yeni tur Part 1 (13 harf) · ayet yok | A to Z Islamic Quiz, Part 1: a brand-new round. How many can you get? | — | — | — | — | — | — | — | — |
 | 2026-12-06 18:48 | Animasyon · Chatterbox TTS anlatım + SILMA Arapça isimler · müzik (116,3 sn) | A to Z Islamic Quiz yeni tur Part 2 (12 harf) · ayet yok | A to Z Islamic Quiz, Part 2: the other 12 letters of the new round. | — | — | — | — | — | — | — | — |
 | 2026-12-07 00:53 | Ayet videosu · tilavet + kapak Chatterbox TTS · müziksiz (161,4 sn) | Top 9 Rabbana duası: 2:127, 14:41, 14:40, 2:250, 2:201, 18:10, 7:23, 25:74, 3:8 (+ altyazıda Buhârî 6389) · Alafasy | Every Muslim must know these du'as from the Qur'an. Top 9 Rabbana du'as. | — | — | — | — | — | — | — | — |
+| 2026-12-21 11:52 | Guess the Surah (81,1 sn) | 10:62, 110:2, 31:17, 53:39 · Alafasy | Can you name all 4 Surahs? The last one is hard. | — | — | — | — | — | — | — | — |
 
 İlk iki quiz için uygulama içi ek istatistikler (tutma eğrisi, kaynak, takip) `notes/strategy.md` →
 "Elle yapılan testler" bölümünde.
@@ -574,6 +576,22 @@ Which one do you recite the most? Comment its number.
 Follow @thehalalalgorithm for more.
 
 #quran #dua #rabbana #islam #muslim #islamicreminder #quranverses #alafasy
+```
+
+**Guess the Surah, 21 Aralık** (sahibinin panelde onayladığı caption; 11:52 UTC'de paylaşıldı)
+```
+Can you name all 4 Surahs? The last one is hard.
+
+Listen to the verse, pick your answer before the timer ends, then see if you got it right.
+
+Comment your score below (?/4) and send this to a friend to compare.
+
+Verses: Yunus 10:62 · An-Nasr 110:2 · Luqman 31:17 · An-Najm 53:39
+Recitation: Mishary Rashid Alafasy
+
+Follow @thehalalalgorithm for more.
+
+#quran #guessthesurah #quranquiz #islamicquiz #quranverses #islam #muslim #alafasy
 ```
 
 - 2026-12-08 SubhanAllah x100 first-person cloud run (trial, samples/story_video/tasbih_run): owner posted as a trial Reel; did not take off ("tutmadı"). Owner: the same format works well on other channels, so do not draw conclusions from this one result.
