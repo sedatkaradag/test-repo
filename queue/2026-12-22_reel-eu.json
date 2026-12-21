@@ -17,7 +17,7 @@
   "review": "approve r1: integrity ok; Arabic word/mark checked on card and Reel; English, reference, layout ok; caption accurate",
   "flags": [],
   "integrity": "passed",
-  "status": "audio_pending",
+  "status": "ready",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -126,6 +126,17 @@
       "092006",
       "092007"
     ],
-    "done": false
+    "done": true,
+    "failed": false,
+    "tried": [],
+    "seconds": 11.4,
+    "video_seconds": 14.6,
+    "verse_seconds": [
+      4.73,
+      2.9,
+      3.73
+    ],
+    "timing": "verse by verse",
+    "added_at": "2026-12-21T05:50:54+00:00"
   }
 }
