@@ -1,0 +1,131 @@
+{
+  "entry_id": "quran:92:5-7",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Lail 92:5-7",
+  "slot": "2026-12-22_reel-eu",
+  "publish_at": "2026-12-22T18:00:10Z",
+  "local_slot": "2026-12-22 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-22_reel-eu.jpg",
+  "video": "queue/2026-12-22_reel-eu.mp4",
+  "cover": "queue/2026-12-22_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Want Allah to make your path easy?\n\nThis passage describes the one who gives in charity, fears Allah and truly believes in the best reward. Allah says, “We will make easy for him the way of salvation.” Give something today, even if it is small.\n\nSurah Al-Lail 92:5-7\n\nPick one person to give to before the day ends.\n\n#charity #sadaqah #ease #surahlayl\n\nRecitation: Mishary Alafasy",
+  "alt_text": "As for the one who gives in charity and fears Allah; and truly believes in the best reward. We will make easy for him the way of salvation (Surah Al-Lail 92:5-7)",
+  "theme": "charity / Allah makes the way easy for the one who gives",
+  "review": "approve r1: integrity ok; Arabic word/mark checked on card and Reel; English, reference, layout ok; caption accurate",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:92:5-7",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Want Allah to make your path easy?",
+    "hook_lines": [
+      "Want Allah to make your",
+      "path easy?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "092005",
+        "lines": [
+          "فَأَمَّا مَنۡ أَعۡطَىٰ وَٱتَّقَىٰ ٥"
+        ],
+        "y": 636.4,
+        "meal": [
+          "As for the one who gives in charity and fears",
+          "Allah;"
+        ]
+      },
+      {
+        "ayah": "092006",
+        "lines": [
+          "وَصَدَّقَ بِٱلۡحُسۡنَىٰ ٦"
+        ],
+        "y": 792.4,
+        "meal": [
+          "and truly believes in the best reward."
+        ]
+      },
+      {
+        "ayah": "092007",
+        "lines": [
+          "فَسَنُيَسِّرُهُۥ لِلۡيُسۡرَىٰ ٧"
+        ],
+        "y": 948.4,
+        "meal": [
+          "We will make easy for him the way of salvation."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1134.4,
+    "full": "As for the one who gives in charity and fears Allah; and truly believes in the best reward. We will make easy for him the way of salvation.",
+    "full_lines": [
+      "As for the one who gives in charity and fears",
+      "Allah; and truly believes in the best reward. We",
+      "will make easy for him the way of salvation."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "ref": "Surah Al-Lail 92:5-7",
+    "ref_y": 1347.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Pick one person to give to before the day ends.",
+    "cta_lines": [
+      "Pick one person to give to before the day ends."
+    ],
+    "cta_size": 48,
+    "line_y": 1405.4,
+    "handle_y": 1485.4,
+    "handle_size": 27
+  },
+  "layout_hash": "15a5d62b350201420368b33d",
+  "created_at": "2026-12-21T05:45:57+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "092005",
+      "092006",
+      "092007"
+    ],
+    "done": false
+  }
+}

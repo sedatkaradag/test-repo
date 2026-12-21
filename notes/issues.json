@@ -319,5 +319,15 @@
     "source": "Panel senkronu America/New_York, 2026-12-18",
     "status": "open",
     "opened_at": "2026-12-19T05:45:28Z"
+  },
+  {
+    "id": "S-031",
+    "kind": "code",
+    "title": "Kart ve Reels, soru olan ayet metnini nokta ile bitiriyor",
+    "detail": "94:1-4 ('Have We not reassured your heart ... raised high your fame for you') kaynakta son işaret yok; render.py/reels.py sonuna '?' yerine '.' ekliyor. Denetçi reddetti, slot 8:28 ile dolduruldu. 'Have We not ...' ile başlayan soruların algılanması düzeltilmeli; düzeltilene kadar bu tür sorular (ör. 67:13-14) seçilemez.",
+    "ref": "quran:94:1-4",
+    "source": "Günlük içerik, 2026-12-21",
+    "status": "open",
+    "opened_at": "2026-12-21T05:48:53Z"
   }
 ]

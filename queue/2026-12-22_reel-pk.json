@@ -1,0 +1,103 @@
+{
+  "entry_id": "quran:8:28",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Anfaal 8:28",
+  "slot": "2026-12-22_reel-pk",
+  "publish_at": "2026-12-22T15:28:40Z",
+  "local_slot": "2026-12-22 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-22_reel-pk.jpg",
+  "video": "queue/2026-12-22_reel-pk.mp4",
+  "cover": "queue/2026-12-22_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "What your wealth and children really are\n\nAllah says, “Know that your wealth and your children are only a trial and that with Allah is an immense reward.” Love them and care for them, and keep your eyes on the reward that is with Allah.\n\nSurah Al-Anfaal 8:28\n\nSend this to a parent working hard for their family tonight.\n\n#wealth #children #lifeisatest #surahanfal\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "Know that your wealth and your children are only a trial and that with Allah is an immense reward (Surah Al-Anfaal 8:28)",
+  "theme": "wealth and children / a trial, and with Allah is an immense reward",
+  "review": "approve r2 (new content after 94:1-4 rejected): integrity ok; Arabic word/mark checked; English, reference, layout ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:8:28",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "What your wealth and children really are",
+    "hook_lines": [
+      "What your wealth and",
+      "children really are"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "008028",
+        "lines": [
+          "وَٱعۡلَمُوٓاْ أَنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ",
+          "فِتۡنَةٞ وَأَنَّ ٱللَّهَ عِندَهُۥٓ أَجۡرٌ عَظِيمٞ ٢٨"
+        ],
+        "y": 672.4,
+        "meal": [
+          "Know that your wealth and your children are",
+          "only a trial and that with Allah is an immense",
+          "reward."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1014.4,
+    "full": "Know that your wealth and your children are only a trial and that with Allah is an immense reward.",
+    "full_lines": [
+      "Know that your wealth and your children are",
+      "only a trial and that with Allah is an immense",
+      "reward."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Anfaal 8:28",
+    "ref_y": 1227.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to a parent working hard for their family tonight.",
+    "cta_lines": [
+      "Send this to a parent working hard for their",
+      "family tonight."
+    ],
+    "cta_size": 48,
+    "line_y": 1285.4,
+    "handle_y": 1431.4,
+    "handle_size": 27
+  },
+  "layout_hash": "47343c9cbc6c1687cd9f9a32",
+  "created_at": "2026-12-21T05:48:14+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "008028"
+    ],
+    "done": false
+  }
+}

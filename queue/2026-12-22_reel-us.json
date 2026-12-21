@@ -1,0 +1,149 @@
+{
+  "entry_id": "quran:23:96-98",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Muminoon 23:96-98",
+  "slot": "2026-12-22_reel-us",
+  "publish_at": "2026-12-23T01:30:34Z",
+  "local_slot": "2026-12-22 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-22_reel-us.jpg",
+  "video": "queue/2026-12-22_reel-us.mp4",
+  "cover": "queue/2026-12-22_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "Answer the bad with what is best\n\nAllah says, “Repel evil with what is best,” and teaches us to say, “My Lord, I seek refuge with You from the temptations of the devils.” When you feel the urge to get even, say this dua.\n\nSurah Al-Muminoon 23:96-98\n\nSave this dua for the next time someone tests your patience.\n\n#repelevilwithgood #seekrefuge #dua #surahmuminun\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "Repel evil with what is best; We know well what they claim. And say, “My Lord, I seek refuge with You from the temptations of the devils. And I seek refuge with You, my Lord, that they even come near me.” (Surah Al-Muminoon 23:96-98)",
+  "theme": "responding to harm / repel evil with what is best, seek refuge (Tuesday night)",
+  "review": "approve r2: integrity ok; Arabic word/mark checked; English, reference, layout ok; caption fixed",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:23:96-98",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Answer the bad with what is best",
+    "hook_lines": [
+      "Answer the bad with what is",
+      "best"
+    ],
+    "hook_size": 82,
+    "arabic_size": 62,
+    "verses": [
+      {
+        "ayah": "023096",
+        "lines": [
+          "ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ ٱلسَّيِّئَةَۚ نَحۡنُ أَعۡلَمُ بِمَا",
+          "يَصِفُونَ ٩٦"
+        ],
+        "y": 594.4,
+        "meal": [
+          "Repel evil with what is best; We know well what they",
+          "claim."
+        ]
+      },
+      {
+        "ayah": "023097",
+        "lines": [
+          "وَقُل رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ ٩٧"
+        ],
+        "y": 834.4,
+        "meal": [
+          "And say, “My Lord, I seek refuge with You from the",
+          "temptations of the devils."
+        ]
+      },
+      {
+        "ayah": "023098",
+        "lines": [
+          "وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ ٩٨"
+        ],
+        "y": 954.4,
+        "meal": [
+          "And I seek refuge with You, my Lord, that they even",
+          "come near me.”"
+        ]
+      }
+    ],
+    "meal_size": 42,
+    "meal_y": 1104.4,
+    "full": "Repel evil with what is best; We know well what they claim. And say, “My Lord, I seek refuge with You from the temptations of the devils. And I seek refuge with You, my Lord, that they even come near me.”",
+    "full_lines": [
+      "Repel evil with what is best; We know well what they",
+      "claim. And say, “My Lord, I seek refuge with You",
+      "from the temptations of the devils. And I seek refuge",
+      "with You, my Lord, that they even come near me.”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "ref": "Surah Al-Muminoon 23:96-98",
+    "ref_y": 1356.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Save this dua for the next time someone tests your patience.",
+    "cta_lines": [
+      "Save this dua for the next time someone tests your",
+      "patience."
+    ],
+    "cta_size": 44,
+    "line_y": 1414.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "934f8fc87719a80a1d089602",
+  "created_at": "2026-12-21T05:48:45+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "023096",
+      "023097",
+      "023098"
+    ],
+    "done": false
+  }
+}

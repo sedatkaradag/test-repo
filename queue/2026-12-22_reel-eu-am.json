@@ -1,0 +1,114 @@
+{
+  "entry_id": "quran:31:13",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Luqman 31:13",
+  "slot": "2026-12-22_reel-eu-am",
+  "publish_at": "2026-12-22T07:10:17Z",
+  "local_slot": "2026-12-22 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-22_reel-eu-am.jpg",
+  "video": "queue/2026-12-22_reel-eu-am.mp4",
+  "cover": "queue/2026-12-22_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "The advice Luqman gave his son\n\nWhile advising his son, Luqman said, “O my dear son, do not associate partners with Allah. Indeed, associating partners with Allah is the worst wrongdoing.” Pass the same advice on to the young ones in your life.\n\nSurah Luqman 31:13\n\nSend this to a parent who wants to teach like Luqman.\n\n#luqman #parenting #tawhid #surahluqman\n\nRecitation: Mohamed Siddiq Al-Minshawi",
+  "alt_text": "When Luqmān said to his son, while advising him, “O my dear son, do not associate partners with Allah. Indeed, associating partners with Allah is the worst wrongdoing.” (Surah Luqman 31:13)",
+  "theme": "parenting / Luqman's advice to his son (Tuesday)",
+  "review": "approve r2: integrity ok; Arabic word/mark checked; English, reference, layout ok; caption accurate",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:31:13",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "The advice Luqman gave his son",
+    "hook_lines": [
+      "The advice Luqman gave his",
+      "son"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "031013",
+        "lines": [
+          "وَإِذۡ قَالَ لُقۡمَٰنُ لِٱبۡنِهِۦ وَهُوَ يَعِظُهُۥ يَٰبُنَيَّ",
+          "لَا تُشۡرِكۡ بِٱللَّهِۖ إِنَّ ٱلشِّرۡكَ لَظُلۡمٌ عَظِيمٞ ١٣"
+        ],
+        "y": 653.6,
+        "meal": [
+          "When Luqmān said to his son, while advising",
+          "him, “O my dear son, do not associate partners",
+          "with Allah. Indeed, associating partners with",
+          "Allah is the worst wrongdoing.”"
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 979.6,
+    "full": "When Luqmān said to his son, while advising him, “O my dear son, do not associate partners with Allah. Indeed, associating partners with Allah is the worst wrongdoing.”",
+    "full_lines": [
+      "When Luqmān said to his son, while advising",
+      "him, “O my dear son, do not associate partners",
+      "with Allah. Indeed, associating partners with",
+      "Allah is the worst wrongdoing.”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Luqman 31:13",
+    "ref_y": 1255.6,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to a parent who wants to teach like Luqman.",
+    "cta_lines": [
+      "Send this to a parent who wants to teach like",
+      "Luqman."
+    ],
+    "cta_size": 48,
+    "line_y": 1313.6,
+    "handle_y": 1459.6,
+    "handle_size": 27
+  },
+  "layout_hash": "13792c7cb31d2819c9c7470c",
+  "created_at": "2026-12-21T05:47:55+00:00",
+  "audio": {
+    "reciter": "Minshawy_Murattal_128kbps",
+    "reciter_name": "Mohamed Siddiq Al-Minshawi",
+    "ayahs": [
+      "031013"
+    ],
+    "done": false
+  }
+}
