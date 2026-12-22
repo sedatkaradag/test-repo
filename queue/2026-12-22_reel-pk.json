@@ -17,7 +17,7 @@
   "review": "approve r2 (new content after 94:1-4 rejected): integrity ok; Arabic word/mark checked; English, reference, layout ok",
   "flags": [],
   "integrity": "passed",
-  "status": "publishing",
+  "status": "published",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -108,5 +108,9 @@
     ],
     "timing": "verse by verse",
     "added_at": "2026-12-21T05:51:22+00:00"
-  }
+  },
+  "story_media_id": "17980623587939213",
+  "story_kind": "video",
+  "media_id": "17907626502376749",
+  "posted_at": "2026-12-22T15:29:48+00:00"
 }
