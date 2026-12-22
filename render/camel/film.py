@@ -10,6 +10,7 @@ CUT=dict(walk=0,sink=c(1),pads=c(2),hungry=c(3),fat=c(4),heat=c(5),hump=c(6),sto
 ORD=list(CUT); 
 def shot_at(t):
     n=[k for k in ORD if CUT[k]<=t+1e-6][-1]; i=ORD.index(n); return n,CUT[n],(CUT[ORD[i+1]] if i+1<len(ORD) else END)
+JOBS=json.load(open(os.environ["JOBS"])) if os.environ.get("JOBS") else None
 STRIDE,CYC=2.03,1.45
 class Film:
     def __init__(s,W,H,spp,draft=False): s.W,s.H,s.spp=W,H,spp; s.cur=None; s.draft=draft
@@ -22,10 +23,11 @@ class Film:
         nt=R.world.node_tree; bg=nt.nodes["Background"]; l=bg.inputs[0].links[0].from_socket; mx=N(nt,"ShaderNodeMix",data_type="RGBA"); mx.inputs[7].default_value=(.60*1.37,.34*1.37,.15*1.37,1); nt.links.new(l,mx.inputs[6]); nt.links.new(V_.node(nt,"storm"),mx.inputs[0]); nt.links.new(mx.outputs[2],bg.inputs[0])
         s.key=None; R.body=R.d; b=np.load("ecb.npz"); R.bodyq=b["q"]; R.bodyW=R.We; R.ebase=b['co'].astype(float); R.names=R.names; s.objs={}
         return R
-    def part(s,fn,sub=None,**k):
+    def part(s,fn,sub=None,lips=False,**k):
         """an ecorche mesh from an npz; sub: which vertices to keep"""
         R=s.R; b=np.load(fn); co=b["co"].astype(float); q=b["q"]; L=ec.laplace(b["ed"],len(co)); tri=np.r_[q[:,[0,1,2]],q[:,[0,2,3]]]; fine={'ecb_head.npz':9,'ecb_legs.npz':2}.get(fn,0); ec.FINE=fine; d=ec.paint(co,tri,L,b["W"],R.names); ec.FINE=0; w=np.where(b["W"]<.004,0,b["W"]); W=csr_matrix(w/w.sum(1,keepdims=True))
         if sub is not None: keep=sub(co); q=q[keep[q].any(1)]
+        if lips: q=lipcut(co,q); d["jw"]=jaww(co[:,1],co[:,2])
         o=mesh(fn[:-4],d["E"],q); ecmat.apply(o.data,d,co,L,1+fine//2); col=np.empty(len(co)*4,np.float32); o.data.attributes["ecol"].data.foreach_get("color",col); d["col"]=col.reshape(-1,4)[:,:3].astype(float)
         o.data.materials.append(flesh(s.V,**k)); d.update(o=o,W=W,q=q,co=co,L=L); return d
     def pads(s,d,p):
@@ -98,10 +100,10 @@ class Film:
         """the animal so far: muscles, pads, hump. head=True: with the detailed head mesh"""
         R=s.base(); hx=lambda c:~((c[:,1]<-.80)&(c[:,2]>1.52)); s.d=s.part("ecb.npz",sub=hx if head else None); s.padcol(s.d,1.); s.Ep=s.pads(s.d,1.15); s.fat=Fat(R,s.V)
         s.h=s.part("ecb_head.npz",**k) if head else None; h=s.h or s.d; s.eyeb=Eye(R,s.V,h["E"],h["N"])
-    def full(s,m,lid=0.,nos=1.,sink=None):
+    def full(s,m,lid=0.,nos=1.,sink=None,jaw=0.):
         Ep=s.Ep if sink is None else s.Ep-s.d["N"]*(.045*sink)[:,None]; s.show(s.d,Ep,m); fc=s.fat.co(1,1); fc=fc if sink is None else fc-s.R.body["N"]*(.05*sink)[:,None]; s.R.put(s.fat.o,s.R.deform(fc,s.d["W"],m))
         if s.h:
-            E,c_=nostril(s.h["E"],s.h["N"],s.h["col"],nos); attr(s.h["o"].data,"ecol",c_.astype(np.float32)); s.show(s.h,E,m)
+            E,c_=nostril(s.h["E"],s.h["N"],s.h["col"],nos); attr(s.h["o"].data,"ecol",c_.astype(np.float32)); s.show(s.h,jawopen(E,s.h["jw"],jaw) if jaw and "jw" in s.h else E,m)
         s.eyeb.put(m,lid)
     def build_storm(s): s.build_full()
     def storm(s,t,a,b):
@@ -116,7 +118,7 @@ class Film:
         u=t-a; s.V.set(hzd=5.5,storm=1.); s.R.sun.data.energy=2.6; m=s.headm(t,1.3); op=1-ease((u-.75)/.45)+.0; op=max(op,0)+.10*math.sin(u*8)*(u<.7); s.full(m,0,op); p=s.headpt(m,(-.07,-1.40,1.915)); k=u/(b-a); s.keylight(p,26.); look(s.R,p+V((-.50+.06*k,-.36,.035)),p+V((0,.012,-.004)),50,5.6)
     def build_lid(s): s.build_full(True)
     def lid(s,t,a,b):
-        u=t-a; s.V.set(hzd=5.5,storm=1.); s.R.sun.data.energy=2.6; m=s.headm(t,1.); w=lambda c0:max(0,1-abs(u-c0)/.34); l=ease(min(1,1.25*w(.95)))+ease(min(1,1.25*w(1.95))); s.full(m,min(l,1.),0.); p=s.headpt(m,s.eyeb.c); k=u/(b-a); s.keylight(p,26.); look(s.R,p+V((-.40+.05*k,-.17,.03)),p+V((0,.004,0)),50,5.6)
+        u=t-a; s.V.set(hzd=5.5,storm=1.); s.R.sun.data.energy=2.6; m=s.headm(t,1.); w=lambda c0:max(0,1-abs(u-c0)/.34); l=ease(min(1,1.25*w(.95)))+ease(min(1,1.25*w(1.95)))+ease(min(1,1.25*w(3.05))); s.full(m,min(l,1.),0.); p=s.headpt(m,s.eyeb.c); k=u/(b-a); s.keylight(p,26.); look(s.R,p+V((-.40+.05*k,-.17,.03)),p+V((0,.004,0)),50,5.6)
     def build_breath(s): s.build_full(True); s.dm=simple(s.V,"water",(.02,.20,.75),.08,1.,None,.45,(.03,.30,1.)); s.nb=70; s.bl=Balls(s.nb,s.dm); s.rg=np.random.default_rng(3); s.sd=s.rg.random((s.nb,6))
     def breath(s,t,a,b):
         u=t-a; m=s.headm(t,.8); s.full(m,0,.8+.2*math.sin(u*5)); P=[];r=[]
@@ -140,13 +142,22 @@ class Film:
             for k in (2,3,4,5):
                 aa=rng.uniform(0,6.28); e=np.array([math.cos(aa),math.sin(aa),.45]); out.append(([p[k],p[k]+e*.10,p[k]+e*.20+[0,0,.02],p[k]+e*.33],r*.5,r*.2))
         return out
-    def build_thorn(s): s.build_full(True); s.tw=Twigs(s.V,s.twigpaths(3,(-.02,-1.86,0),15,1.98,.13),3,.05,.055)
+    def thornm(s,u): return s.tr(s.bend(s.headm(u+30.,.6),{"neck1":4*seg(u,-.3,1.2)}),(0,.09-.22*seg(u,.05,1.05),0))
+    def build_thorn(s):
+        s.build_full(True,lips=True); s.sec=Section(s.R,s.V,s.h["E"],s.h["q"]); s.tw=Twigs(s.V,s.twigpaths(3,(-.02,-2.02,0),15,1.80,.13),3,.05,.055)
+        p=np.array(s.headpt(s.thornm(1.35),(-.034,-1.40,1.853))[:]); s.bt=Twigs(s.V,[([(-.03,-1.99,1.05),(-.035,-1.94,p[2]-.42),(-.036,-1.86,p[2]-.16),(-.036,p[1]-.13,p[2]-.035),(-.035,p[1]-.05,p[2]-.004),p],.0085,.0032),([(-.036,-1.88,p[2]-.20),(-.05,-1.95,p[2]-.06),(-.05,-1.97,p[2]+.05)],.005,.002)],9,.034,.040); s.btc=s.bt.co.copy(); s.bp=p
     def thorn(s,t,a,b):
-        u=t-a; m=s.headm(t,.7); k=seg(u,-.3,1.3); ch=math.sin(u*7.5); m=s.tr(s.bend(m,{"neck1":4*k,"jaw_01":5*max(0,ch)*(u>.9)}),(0,-.02-.09*k,0)); s.full(m,0,.55); p=s.headpt(m,(-.05,-1.47,1.87)); q=u/(b-a); s.keylight(p,16.); look(s.R,p+V((-1.35+.2*q,-.50-.05*q,.10)),p+V((0,.075,-.03)),50,5)
+        u=t-a; m=s.thornm(u); j=13*seg(u,.25,.95)*(1-seg(u,1.12,1.38)); 
+        if u>1.38: j+=6.5*(.5-.5*math.cos((u-1.38)*2*math.pi*1.55))
+        j+=1.6*seg(u,1.12,1.38); s.full(m,0,.6,jaw=j); s.sec.put(s.R,m,j); pull=np.array([0,.016,-.012])*math.sin(max(0,u-1.38)*2*math.pi*1.55)*seg(u,1.38,1.7); w=ease((s.btc[:,2]-s.bp[2]+.42)/.42)[:,None]; g_=seg(u,.95,1.15); pull=pull+np.array([0,0,-.052*(1-g_)-g_*.36*math.sin(math.radians(j))*.62]); s.R.put(s.bt.o,s.btc+pull*w)
+        p=s.headpt(m,(-.05,-1.45,1.85)); q=u/(b-a); s.keylight(p,16.); look(s.R,p+V((-1.12+.14*q,-.42-.05*q,.07)),p+V((0,.055,-.02)),50,5)
     def build_mouth(s):
-        s.build_full(True,cut=True); s.sec=Section(s.R,s.V,s.h["E"],s.h["q"]); s.tw=Twigs(s.V,[([(PLANE-.006,-2.05,1.840),(PLANE-.004,-1.8,1.855),(PLANE-.004,-1.6,1.853),(PLANE-.006,-1.45,1.854),(PLANE-.006,-1.36,1.853)],.0052,.0032),([(PLANE-.006,-1.70,1.862),(PLANE-.03,-1.76,1.90),(PLANE-.03,-1.82,1.96)],.0032,.0015)],6,.026,.021); s.tco=s.tw.co.copy()
+        s.build_full(True,cut=True,lips=True); s.sec=Section(s.R,s.V,s.h["E"],s.h["q"]); P=PLANE-.007; s.tw=Twigs(s.V,[([(P,-2.05,1.842),(P,-1.8,1.856),(P,-1.6,1.857),(P-.001,-1.45,1.8605),(P-.001,-1.33,1.8605)],.0052,.0032),([(P,-1.70,1.862),(P-.024,-1.76,1.90),(P-.024,-1.82,1.96)],.0032,.0015)],6,.026,.021); s.tco=s.tw.co.copy()
     def mouth(s,t,a,b):
-        u=t-a; m=s.headm(t,.3); s.full(m,0,.5); s.V.set(cut=.4); s.eyeb.o.hide_render=True; s.sec.put(s.R,m); T_=m["head"]; w=ease(u/2.7); dy=-.23*(1-w)+.004*math.sin(u*8)*w; c_=s.tco+np.array([0,dy,.0025*math.sin(u*6.)]); s.R.put(s.tw.o,c_@T_[:3,:3].T+T_[:3,3]); p=s.headpt(m,(-.02,-1.385,1.862)); s.keylight(p,16.); k=ease(u/(b-a)); look(s.R,p+V((-.62+.16*k,-.23+.05*k,.06)),p+V((0,-.045*(1-k)-.005,-.004)),50,8)
+        u=t-a; m=s.headm(t+33.,.3); T0=1.35; j=12*seg(u,-.15,.75)*(1-seg(u,1.0,T0)); 
+        if u>T0: j+=7*(.5-.5*math.cos((u-T0)*2*math.pi*1.10))
+        j+=1.2*seg(u,1.0,T0); s.full(m,0,.5,jaw=j); s.V.set(cut=.4); s.eyeb.o.hide_render=True; s.sec.put(s.R,m,j); T_=m["head"]; dy=-.25*(1-seg(u,.05,1.15))+.050*seg(u,T0,5.); c_=s.tco+np.array([0,dy,0]); c_=jawopen(c_,np.full(len(c_),.72),j); s.R.put(s.tw.o,c_@T_[:3,:3].T+T_[:3,3])
+        p=s.headpt(m,(-.02,-1.385,1.85)); s.keylight(p,16.); k=ease(u/(b-a)); look(s.R,p+V((-.74+.24*k,-.26+.07*k,.06)),p+V((0,-.045*(1-k)-.008,-.012+.006*k)),50,8)
     def build_pool(s):
         s.build_full(); R=s.R; g=R.ground; co=np.empty(len(g.data.vertices)*3,np.float32); g.data.vertices.foreach_get("co",co); co=co.reshape(-1,3); s.pc=(-.1,-1.15); x=np.linspace(-3.2,3.2,220); X,Y=np.meshgrid(x+s.pc[0],x+s.pc[1]); 
         shore=lambda X,Y:np.hypot((X-s.pc[0])/1.95,(Y-s.pc[1])/2.15)+.07*fbm(X*1.3,Y*1.3,6,3); hf=lambda X,Y:.35*dune_h(X,Y)-.03+.42*ease((shore(X,Y)-.74)/.42)*(1-ease((shore(X,Y)-1.12)/.36))+.02*fbm(X*4,Y*4,9,3)*ease((shore(X,Y)-.8)/.3)
@@ -226,12 +237,13 @@ class Film:
         u=t-a; m=s.tr(s.R.pose("alert",.30+u/11.),(0,0,-.018)); s.R.put(s.R.M,s.R.deform(s.R.skin,s.R.Ws,m)); k=ease(u/(b-a)); look(s.R,(-3.1+.75*k,-4.1+.35*k,1.0+.35*k),(-.16,-.50-.24*k,1.42+.26*k),50,4)
     def build_verse(s): s.build_real(); s.R.sun.data.energy=4.6
     def verse(s,t,a,b):
-        u=t-a; m=s.walkm(t,.1,a+3.5); s.R.put(s.R.M,s.R.deform(s.R.skin,s.R.Ws,m)); y=-STRIDE*(u-3.5)/CYC; k=u/(b-a); look(s.R,(-5.9+.3*k,y*.93-3.6,.85),(0,y*.97-.12,1.58),42,6)
+        u=t-a; m=s.walkm(t,.1,a+3.5); s.R.put(s.R.M,s.R.deform(s.R.skin,s.R.Ws,m)); y=-STRIDE*(u-3.5)/CYC; k=u/(b-a); look(s.R,(-6.1+.3*k,y-3.75+.5*k,.85),(0,y-.14,1.58),42,6)
     CALL=dict(pads="pads_",fat="fat_",nostril="nostril_")
     def frame(s,i,path):
-        t=i/FPS; n,a,b=shot_at(t)
+        if JOBS: n,t,a,b=JOBS[i]
+        else: t=i/FPS; n,a,b=shot_at(t)
         if n!=s.cur:
-            for k in ("d","h","leg","fat","eyeb","sec","bl","tw","wb","sh"): s.__dict__.pop(k,None)
+            for k in ("bt","d","h","leg","fat","eyeb","sec","bl","tw","wb","sh"): s.__dict__.pop(k,None)
             s.h=None; gc.collect(); getattr(s,"build_"+n)(); s.cur=n; print("shot",n,a,b,flush=True)
         getattr(s,s.CALL.get(n,n))(t,a,b); s.sc.cycles.seed=i%7 if s.spp>8 else 0; s.sc.render.image_settings.file_format="JPEG"; s.sc.render.image_settings.quality=95; s.sc.render.filepath=path; bpy.ops.render.render(write_still=True)
 _L={}
