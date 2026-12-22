@@ -1,6 +1,7 @@
 name: render-work
 # Temporary, branch render-work only: renders the Zamzam 3D plates with Blender (bpy, Cycles CPU), free on the public repo.
 # Model: release model-haram/kaaba.blend ("Masjid al-Haram" by Mostafa 1001, Fab, CC-BY).
+# Camel (22 Dec 2026): release model-camel (Grab3D dromedary, CC0), SCRIPT=camel.py.
 # Writes only branches render-out-<k> (one mp4 per chunk). Approved by the owner on 29 Nov 2026.
 on:
   push:
@@ -43,7 +44,11 @@ jobs:
       - name: extra model (EXTRA_ASSET=1 in job.env)
         if: env.EXTRA_ASSET == '1'
         run: curl -sSL -o lamps.glb https://github.com/${{ github.repository }}/releases/download/model-lamps/arabian_hanging_lamps.glb && ls -la lamps.glb
-      - run: curl -sSL -o kaaba.blend https://github.com/${{ github.repository }}/releases/download/model-haram/kaaba.blend && ls -la kaaba.blend
+      - name: camel model (SCRIPT=camel.py)
+        if: env.SCRIPT == 'camel.py'
+        run: pip install -q scipy opencv-python-headless && curl -sSL -o camel.glb https://github.com/${{ github.repository }}/releases/download/model-camel/dromedary-camel-rigged.glb && ls -la camel.glb
+      - if: env.SCRIPT != 'camel.py'
+        run: curl -sSL -o kaaba.blend https://github.com/${{ github.repository }}/releases/download/model-haram/kaaba.blend && ls -la kaaba.blend
       - name: render frames ${{ matrix.part.f0 }}-${{ matrix.part.f1 }}
         run: |
           set -a; . render/job.env; set +a
