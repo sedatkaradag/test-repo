@@ -119,6 +119,20 @@ class Twigs:
                     for k in range(5):
                         d=rng.normal(size=3); d/=np.linalg.norm(d); e=np.cross(d,rng.normal(size=3)); e/=np.linalg.norm(e); l=rng.uniform(.010,.018); z=np.array([c+d*.006,c+d*(.006+l*.5)+e*l*.24,c+d*(.006+l),c+d*(.006+l*.5)-e*l*.24]); add(z,np.array([[0,1,2,3]]),np.array([.10,.17,.045])*rng.uniform(.7,1.4))
         s.co=np.vstack(vs); s.o=mesh("twigs",s.co,np.vstack(qs)); attr(s.o.data,"ecol",np.vstack(cs)); s.o.data.materials.append(vcol(V_,"twigm",.55,.1,(300,.3,.001)))
+# ---------- jaw: the lower lip, tongue, teeth and jaw bone turn about the hinge; the lips are cut along the mouth line
+JH=np.array([-1.085,1.895]); CORNER=-1.345
+mline=lambda y:np.interp(y,[-1.50,-1.40,-1.30],[1.852,1.858,1.862])
+def jawfade(y): return ease((-1.085-y)/.085)
+def jaww(y,z,cut=True):
+    """how much a point follows the lower jaw (0..1)"""
+    band=np.interp(y,[CORNER,-1.30,-1.26,-1.12],[.008,.013,.024,.055]); w=ease((mline(y)-z)/band+.5)
+    if cut: w=np.where(y<CORNER,(z<mline(y)).astype(float),w)
+    return w*jawfade(y)
+def jawopen(E,w,deg):
+    a=math.radians(deg); y,z=E[:,1]-JH[0],E[:,2]-JH[1]; c,s_=math.cos(a),math.sin(a); o=E.copy(); o[:,1]+=w*(c*y-s_*z-y); o[:,2]+=w*(s_*y+c*z-z); return o
+def lipcut(E,q):
+    """quads that do not bridge the two lips"""
+    y,z=E[:,1][q],E[:,2][q]; up=z>mline(y); ym=y.mean(1); d=(z-mline(y)).mean(1); notch=(ym>=CORNER)&(np.abs(d)<.0045)&(ym<CORNER+.034*(1-(d/.0045)**2)); return q[~(((ym<CORNER)&up.any(1)&~up.all(1))|notch)]
 # ---------- section through the head (midline), drawn in side view and raised as a relief
 class Section:
     def __init__(s,R,V_,E,q,mouth=1.):
@@ -169,14 +183,16 @@ class Section:
         th=(F.id>0)&(F.h>.031)&(F.t==2); C[th]=(np.array([.80,.70,.50])*(1-.6*(np.abs(F.m)>.82)[:,None]))[th]; h[th]=-.020+.9*(F.h[th]-.03)*1.
         mu=~(bone|con|tong|brain|th)&(d1<.3)&(d2<.3); fb=np.sin((y*.8+z*1.2)*900+ns*5); C[mu]*=(1+.16*fb[mu,None]); fatl=mu&(s.dist.ravel()<.006); C[fatl]=(np.array([.66,.42,.22])*(1+.1*ns[:,None]))[fatl]
         h=cv2.GaussianBlur(h.reshape(H_,W_).astype(np.float32),(0,0),1.0).ravel(); idx=np.arange(n).reshape(H_,W_); qq=np.stack([idx[:-1,:-1],idx[1:,:-1],idx[1:,1:],idx[:-1,1:]],-1).reshape(-1,4); In=inside.ravel()&~((y>-1.0)&(z<1.9))&(y<-.955); qq=qq[In[qq].all(1)]
+        s.jw=np.where(mou,ease((1.874-z)/.021),np.where(tong|(z<mline(y)),1.,0.)); s.jw=np.where(tong,1.,s.jw); s.jw=np.where(th&(z>1.8565),0.,np.where(th,1.,s.jw)); s.jw*=jawfade(y); cav=mou&~tong&~th
+        s.jw=cv2.GaussianBlur(s.jw.reshape(H_,W_).astype(np.float32),(0,0),1.2).ravel().astype(float); zc=1.8595; sp=cav&(np.abs(z-zc)<.0068)&(y<CORNER+.045*(1-((z-zc)/.0068)**2)); fr=y<CORNER; lo=np.where(cav,z<zc,z<mline(y))|tong; lo=np.where(th,z<1.8565,lo); s.jw=np.where(fr,lo*jawfade(y),s.jw); lq=lo[qq]; qq=qq[~(sp[qq].any(1)|(fr[qq].all(1)&lq.any(1)&~lq.all(1)))]
         s.h=h; s.co=np.c_[P-h,y,z]; s.o=mesh("section",s.co,qq); attr(s.o.data,"ecol",np.clip(C,0,1)); s.o.data.materials.append(vcol(V_,"secm",.30,.6,(140,.35,.002)))
         # hard backward-pointing bumps lining the mouth
-        rng=np.random.default_rng(2); vs,qs=[],[]; nn=0; s.cone=[]
+        rng=np.random.default_rng(2); vs,qs=[],[]; nn=0; pw=[]
         for yy in np.arange(-1.452,-1.33,.0165):
             for r_,zz in enumerate(np.arange(1.8455,1.876,.0088)):
                 yb=yy+(r_%2)*.0082; 
                 if not mou.reshape(H_,W_)[min(H_-1,int((zz-z0)/g)),min(W_-1,int((yb-y0)/g))]: continue
-                l=.0175*rng.uniform(.85,1.12); w=np.linspace(0,1,8); b=np.array([P+.017,yb,zz]); dr=np.array([-.55,.80,.22*(-1 if zz>1.862 else 1)]); C_=b+dr*(w[:,None]*l)+np.array([0,.004,0])*(w[:,None]**2); v,qk=tube(C_,(.0043*(1-w**1.7)+.0003),10); vs.append(v); qs.append(qk+nn); nn+=len(v)
-        s.pap=np.vstack(vs); s.po=mesh("papillae",s.pap,np.vstack(qs)); s.po.data.materials.append(simple(V_,"papm",(.72,.40,.33),.28,.7,(200,.3,.001)))
-    def put(s,R,mats):
-        T=mats["head"]; f=lambda c:c@T[:3,:3].T+T[:3,3]; R.put(s.o,f(s.co)); R.put(s.po,f(s.pap))
+                l=.0175*rng.uniform(.85,1.12); w=np.linspace(0,1,8); b=np.array([P+.017,yb,zz]); dr=np.array([-.55,.80,.22*(-1 if zz>1.862 else 1)]); C_=b+dr*(w[:,None]*l)+np.array([0,.004,0])*(w[:,None]**2); v,qk=tube(C_,(.0043*(1-w**1.7)+.0003),10); vs.append(v); qs.append(qk+nn); nn+=len(v); pw.append(np.full(len(v),float(zz<1.858)*jawfade(yb)))
+        s.pap=np.vstack(vs); s.pjw=np.concatenate(pw); s.po=mesh("papillae",s.pap,np.vstack(qs)); s.po.data.materials.append(simple(V_,"papm",(.72,.40,.33),.28,.7,(200,.3,.001)))
+    def put(s,R,mats,jaw=0.):
+        T=mats["head"]; f=lambda c:c@T[:3,:3].T+T[:3,3]; R.put(s.o,f(jawopen(s.co,s.jw,jaw))); R.put(s.po,f(jawopen(s.pap,s.pjw,jaw)))

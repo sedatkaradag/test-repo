@@ -1,114 +1,114 @@
 {
  "lines": [
-  "Say you had to build an animal for the desert. Where would you start?",
-  "First step, and its hooves sink into the sand.",
-  "So you swap them for wide, soft pads.",
-  "Now it can walk, but there's no food for days.",
-  "So you pack on thirty-six kilos of fat.",
-  "Except fat traps heat.",
-  "So you take it off the body, and stack it in one place: on top.",
-  "Then a sandstorm hits.",
-  "So you build nostrils that shut tight,",
-  "and a third eyelid that wipes the eye clean.",
-  "But every breath leaks water.",
-  "So you fold the inside of the nose, to catch it on the way out.",
-  "The only plant left is all thorns.",
-  "So you give it tough lips, and a mouth lined with hard bumps.",
-  "Finally, water.",
-  "It drinks over a hundred litres in thirteen minutes.",
-  "That could burst ordinary blood cells.",
-  "So you make them oval, and they can swell to more than twice their size.",
-  "Cover it all in skin, and there it is. A camel.",
-  "Except you didn't build it.",
+  "Say your job is to make an animal for the desert.",
+  "It takes one step, and its feet sink into the sand.",
+  "So you make them big and soft, like snowshoes.",
+  "Now it walks fine, but there's no food for days.",
+  "So you pack it a lunch: thirty-six kilos of fat.",
+  "But fat is like a thick coat. It's way too hot.",
+  "So you take it off the body, and pile it all up on the back.",
+  "Then a big wind comes.",
+  "Sand flies in, so you make a nose that shuts like a door.",
+  "And an extra eyelid that cleans the eye, like a car wiper.",
+  "But with every breath, it loses water.",
+  "So you fill the nose with tiny folds that catch the water on its way out.",
+  "Now it's hungry again, and all it finds is thorns.",
+  "So you make the lips tough, and line the mouth with little spikes, so the thorns don't hurt.",
+  "At last, it finds water.",
+  "It drinks over a hundred litres in thirteen minutes. That's three hundred cans of soda.",
+  "Normal blood cells would pop like balloons.",
+  "So you make them oval, and now they can stretch to double their size.",
+  "Put the skin on, and look. It's a camel.",
+  "But you didn't make it.",
   "ALLAH did.",
   "Do they not reflect on the camel, how it is created?"
  ],
  "times": [
   [
    0.12,
-   3.494
+   2.716
   ],
   [
-   3.794,
-   6.168
+   2.916,
+   5.652
   ],
   [
-   6.388,
-   8.603
+   5.812,
+   8.229
   ],
   [
-   9.053,
-   11.578
+   8.549,
+   11.257
   ],
   [
-   11.798,
-   14.029
+   11.417,
+   14.138
   ],
   [
-   14.529,
-   15.935
+   14.498,
+   17.148
   ],
   [
-   16.185,
-   19.796
+   17.328,
+   20.454
   ],
   [
-   20.296,
-   21.587
+   20.814,
+   22.072
   ],
   [
-   21.807,
-   23.796
+   22.232,
+   25.415
   ],
   [
-   23.976,
-   26.344
+   25.575,
+   28.831
   ],
   [
-   26.844,
-   28.34
+   29.191,
+   31.126
   ],
   [
-   28.56,
-   31.902
+   31.286,
+   35.075
   ],
   [
-   32.402,
-   34.403
+   35.435,
+   38.225
   ],
   [
-   34.623,
-   37.889
+   38.385,
+   43.016
   ],
   [
-   38.389,
-   39.551
+   43.376,
+   44.757
   ],
   [
-   39.831,
-   42.475
+   44.937,
+   49.472
   ],
   [
-   42.925,
-   44.948
+   49.792,
+   51.992
   ],
   [
-   45.198,
-   48.908
+   52.172,
+   55.683
   ],
   [
-   49.458,
-   52.211
+   56.043,
+   58.033
   ],
   [
-   52.661,
-   53.961
+   58.433,
+   59.494
   ],
   [
-   54.361,
-   55.096
+   59.894,
+   60.588
   ]
  ],
- "meaning_dur": 2.7434166666666666,
- "narr_end": 55.096
+ "meaning_dur": 3.364125,
+ "narr_end": 60.588
 }

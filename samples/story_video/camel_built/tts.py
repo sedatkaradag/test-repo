@@ -2,24 +2,24 @@
 import sys,json,numpy as np,soundfile as sf; sys.path.insert(0,"/home/claude/test-repo/scripts")
 from kokoro_onnx import Kokoro; from content import get
 k=Kokoro("/tmp/kk/kokoro-v1.0.onnx","/tmp/kk/voices-v1.0.bin")
-L=["Say you had to build an animal for the desert. Where would you start?",
-"First step, and its hooves sink into the sand.","So you swap them for wide, soft pads.",
-"Now it can walk, but there's no food for days.","So you pack on thirty-six kilos of fat.",
-"Except fat traps heat.","So you take it off the body, and stack it in one place: on top.",
-"Then a sandstorm hits.","So you build nostrils that shut tight,","and a third eyelid that wipes the eye clean.",
-"But every breath leaks water.","So you fold the inside of the nose, to catch it on the way out.",
-"The only plant left is all thorns.","So you give it tough lips, and a mouth lined with hard bumps.",
-"Finally, water.","It drinks over a hundred litres in thirteen minutes.",
-"That could burst ordinary blood cells.","So you make them oval, and they can swell to more than twice their size.",
-"Cover it all in skin, and there it is. A camel.","Except you didn't build it.","ALLAH did.",
+L=["Say your job is to make an animal for the desert.",
+"It takes one step, and its feet sink into the sand.","So you make them big and soft, like snowshoes.",
+"Now it walks fine, but there's no food for days.","So you pack it a lunch: thirty-six kilos of fat.",
+"But fat is like a thick coat. It's way too hot.","So you take it off the body, and pile it all up on the back.",
+"Then a big wind comes.","Sand flies in, so you make a nose that shuts like a door.","And an extra eyelid that cleans the eye, like a car wiper.",
+"But with every breath, it loses water.","So you fill the nose with tiny folds that catch the water on its way out.",
+"Now it's hungry again, and all it finds is thorns.","So you make the lips tough, and line the mouth with little spikes, so the thorns don't hurt.",
+"At last, it finds water.","It drinks over a hundred litres in thirteen minutes. That's three hundred cans of soda.",
+"Normal blood cells would pop like balloons.","So you make them oval, and now they can stretch to double their size.",
+"Put the skin on, and look. It's a camel.","But you didn't make it.","ALLAH did.",
 get("quran:88:17")["english"]+"?"]
 # pauses after each line (s)
-P=[.30,.22,.45,.22,.5,.25,.5,.22,.18,.5,.22,.5,.22,.5,.28,.45,.25,.55,.45,.40,.0,0]
+P=[.20,.16,.32,.16,.36,.18,.36,.16,.16,.36,.16,.36,.16,.36,.18,.32,.18,.36,.40,.40,.0,0]
 D=[]
 for i,t in enumerate(L):
     ph=k.tokenizer.phonemize(t.replace("ALLAH","Allah"),"en-us")
     if "ALLAH" in t: ph=ph.replace(ph.split()[0],"ɐlˈɑː"); print(ph)
-    a,sr=k.create(ph,voice="af_heart",speed=1.0,is_phonemes=True,trim=True)
+    a,sr=k.create(ph,voice="af_heart",speed=.80 if i==len(L)-1 else 1.08,is_phonemes=True,trim=True)
     e=np.abs(a)>.012; j=np.where(e)[0]; a=a[max(0,j[0]-int(.03*sr)):j[-1]+int(.09*sr)]; sf.write(f"voice/{i:02d}.wav",a,sr); D.append(len(a)/sr)
 t=.12; T=[]
 for d,p in zip(D[:-1],P): T.append((round(t,3),round(t+d,3))); t+=d+p
