@@ -54,3 +54,6 @@ Except you didn't build it. Allah did.
 - Full plates (720x1280, 24 samples, frames 0-2039) rendering on render-work commit 78c6d6f -> render-out-0..18.
 - After it: re-render the last shot with the new camera (RANGES=1674-2039, CHUNKS e.g. 12; branches render-out-fix<i>) plus whatever the owner changes, then
   make.py OUT PLATES --final, check the mix with asr-work (commit 5c04e82 queued), manual/ folder, panel doc (trial Reel).
+
+## Final, 22 Dec 15:05
+Narration v2 (tts.py), thorn and mouth scenes with an opening jaw, logo ending. manual/2026-12-22-camel-88-17 and the panel hold the finished video. Build: make.py OUT PLATES (old/ = render-out-0..18, new/ = jobs.json frames), then two-pass 2900k.

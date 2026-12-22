@@ -507,3 +507,12 @@ Sahibi: "A" kısa, Arapça isimler yanlış (Musa, al-Fatihah, Safa, Hajar, Isma
 - Kokoro **af_heart**, hız 1.0, yerelde `kokoro-onnx` ile (samples/story_video/camel_built/tts.py). Deve videosu için seçildi. **Varsayılan ses değişmedi**
   (am_echo tabanlı); sahibi başka bir videoda kadın sesi isterse bu kullanılır.
 - "Allah" okunuşu af_heart için `ɐlˈɑː`; `ʌlˈɑːh` whisper'da "Well, I" diye duyuldu.
+
+## 3D deve filmi (88:17, 22 Ara, samples/story_video/camel_built)
+- Sahibi metni caption sandı, videoda beğenmedi. **Anlatım metnini gönderirken "videoda okunacak metin" diye açıkça yaz.** İstediği dil: çok basit İngilizce,
+  kısa cümle, günlük benzetmeler (snowshoes, lunch, thick coat, door, car wiper, balloons).
+- Meal okuması yavaş olsun (af_heart hız 0.80). Meal soru cümlesiyse sonunda soru işareti olsun (kaynakta yoktu, sahibi istedi). Sonda logolu kapanış.
+- Yemek yiyen hayvanda ağız gerçekten açılmalı (dudak hattını kes, çeneyi menteşeden döndür: parts.py `jaww`, `jawopen`, `lipcut`).
+- Hız: metin değişince her şeyi yeniden render etme. `timing.py` biten kareleri yeni sürelere eşler, yalnızca eksik kareleri jobs.json'a yazar (2176 kareden 779).
+- render-work: kare başı 60-90 s (720x1280). Parça küçük olsun (5-20 kare); apt-get adımı bazen takılıyor, takılan parçayı yeniden başlat. `render-out-fix*` dallarında
+  eski projelerin kareleri kalabilir, iş bitmeden çekme.
