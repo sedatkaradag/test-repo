@@ -1,13 +1,21 @@
 {
  "lines": [
   {
-   "id": "dua_en",
-   "text": "O God, bless us in Rajab and Shaabaan, and bring us to Ramadaan."
+   "id": "demo",
+   "text": "Imagine you had to build an animal for the desert. It walks fine, until its feet start to sink. So you give it wide, soft pads. But now there's nothing to eat, for days."
   }
  ],
  "configs": [
   {
-   "name": "cb_echo_e6_c5_s1_r100",
+   "name": "camel_a_echo_story",
+   "ref_voice": "am_echo",
+   "ref_speed": 0.88,
+   "exaggeration": 0.7,
+   "cfg": 0.35,
+   "seed": 1
+  },
+  {
+   "name": "camel_b_echo_punch",
    "ref_voice": "am_echo",
    "ref_speed": 1.0,
    "exaggeration": 0.6,
@@ -15,28 +23,20 @@
    "seed": 1
   },
   {
-   "name": "cb_echo_e6_c5_s2_r100",
-   "ref_voice": "am_echo",
-   "ref_speed": 1.0,
+   "name": "camel_c_george",
+   "ref_voice": "bm_george",
+   "ref_speed": 0.95,
    "exaggeration": 0.6,
-   "cfg": 0.5,
-   "seed": 2
+   "cfg": 0.4,
+   "seed": 1
   },
   {
-   "name": "cb_echo_e6_c5_s3_r100",
-   "ref_voice": "am_echo",
-   "ref_speed": 1.0,
+   "name": "camel_d_michael",
+   "ref_voice": "am_michael",
+   "ref_speed": 0.95,
    "exaggeration": 0.6,
-   "cfg": 0.5,
-   "seed": 3
-  },
-  {
-   "name": "cb_echo_e7_s2",
-   "ref_voice": "am_echo",
-   "ref_speed": 0.88,
-   "exaggeration": 0.7,
-   "cfg": 0.35,
-   "seed": 2
+   "cfg": 0.4,
+   "seed": 1
   }
  ]
 }
