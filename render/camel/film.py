@@ -52,7 +52,7 @@ class Film:
     def build_walk(s): R=s.base(); s.d=s.part("ecb.npz"); s.eyeb=Eye(R,s.V,s.d["E"],s.d["N"])
     def walk(s,t,a,b):
         m=s.walkm(t,.55,1.2); s.show(s.d,s.d["E"],m); s.eyeb.put(m,0); y=-STRIDE*(t-1.2)/CYC; k=seg(t,-.6,3.4)
-        loc=V((-2.0,-2.25+y*.95,1.95))*(1-k)+V((-4.7,-4.3+y*.6,1.0))*k; at=V((0,-1.05+y,1.66))*(1-k)+V((0,-.22+y,1.05))*k; look(s.R,loc,at,50,3.2 if k<.3 else 4.5)
+        loc=V((-2.05,-2.55+y*.95,1.92))*(1-k)+V((-4.7,-4.3+y*.6,1.0))*k; at=V((0,-1.13+y,1.70))*(1-k)+V((0,-.22+y,1.05))*k; look(s.R,loc,at,50,3.2 if k<.3 else 4.5)
     def dentpatch(s,cen):
         n=300; g=np.linspace(-.85,.85,n); X,Y=np.meshgrid(g+cen[0],g+cen[1]); s.pX,s.pY=X,Y; i=np.arange(n*n).reshape(n,n); q=np.stack([i[:-1,:-1],i[:-1,1:],i[1:,1:],i[1:,:-1]],-1).reshape(-1,4); s.pn=fbm(X*22,Y*22,4,4); s.pz=dune_h(X,Y)+.004; e=np.clip((.85-np.maximum(np.abs(X-cen[0]),np.abs(Y-cen[1])))/.12,0,1); s.pe=e; s.patch=mesh("patch",np.stack([X,Y,s.pz],-1).reshape(-1,3),q); s.patch.data.materials.append(s.R.sand)
     def dents(s,feet):
@@ -93,7 +93,7 @@ class Film:
         u=t-a; m=s.stand(u/3+.7); s.show(s.d,s.Ep,m); s.eyeb.put(m,0); s.fatput(1,0,m); s.V.set(heat=1.*seg(u,.1,.9)*(.86+.14*math.sin(u*9))); k=u/(b-a); look(s.R,(-3.7+.25*k,-2.2-.2*k,1.75),(0,.10,1.38),50,5)
     build_hump=build_fat
     def hump(s,t,a,b):
-        u=t-a; m=s.stand(u/3+.2); s.show(s.d,s.Ep,m); s.eyeb.put(m,0); h=np.clip((u-.45)/2.35,0,1); s.fatput(1,h,m); s.V.set(heat=1.*(1-seg(u,.3,1.7))); k=ease(u/(b-a)); look(s.R,(-4.3-.25*k,-2.6+1.5*k,1.6+.35*k),(0,.05,1.38),48,5)
+        u=t-a; m=s.stand(u/3+.2); s.show(s.d,s.Ep,m); s.eyeb.put(m,0); h=np.clip((u-.45)/2.95,0,1); s.fatput(1,h,m); s.V.set(heat=1.*(1-seg(u,.3,1.7))); k=ease(u/(b-a)); look(s.R,(-4.3-.25*k,-2.6+1.5*k,1.6+.35*k),(0,.05,1.38),48,5)
     def build_full(s,head=False,**k):
         """the animal so far: muscles, pads, hump. head=True: with the detailed head mesh"""
         R=s.base(); hx=lambda c:~((c[:,1]<-.80)&(c[:,2]>1.52)); s.d=s.part("ecb.npz",sub=hx if head else None); s.padcol(s.d,1.); s.Ep=s.pads(s.d,1.15); s.fat=Fat(R,s.V)
@@ -144,7 +144,7 @@ class Film:
     def thorn(s,t,a,b):
         u=t-a; m=s.headm(t,.7); k=seg(u,-.3,1.3); ch=math.sin(u*7.5); m=s.tr(s.bend(m,{"neck1":4*k,"jaw_01":5*max(0,ch)*(u>.9)}),(0,-.02-.09*k,0)); s.full(m,0,.55); p=s.headpt(m,(-.05,-1.47,1.87)); q=u/(b-a); s.keylight(p,16.); look(s.R,p+V((-1.35+.2*q,-.50-.05*q,.10)),p+V((0,.075,-.03)),50,5)
     def build_mouth(s):
-        s.build_full(True,cut=True); s.sec=Section(s.R,s.V,s.h["E"],s.h["q"]); s.tw=Twigs(s.V,[([(PLANE-.006,-2.05,1.845),(PLANE-.004,-1.8,1.862),(PLANE-.003,-1.6,1.858),(PLANE-.004,-1.45,1.862),(PLANE-.004,-1.34,1.863)],.0052,.0032),([(PLANE-.006,-1.70,1.862),(PLANE-.03,-1.76,1.90),(PLANE-.03,-1.82,1.96)],.0032,.0015)],6,.026,.021); s.tco=s.tw.co.copy()
+        s.build_full(True,cut=True); s.sec=Section(s.R,s.V,s.h["E"],s.h["q"]); s.tw=Twigs(s.V,[([(PLANE-.006,-2.05,1.840),(PLANE-.004,-1.8,1.855),(PLANE-.004,-1.6,1.853),(PLANE-.006,-1.45,1.854),(PLANE-.006,-1.36,1.853)],.0052,.0032),([(PLANE-.006,-1.70,1.862),(PLANE-.03,-1.76,1.90),(PLANE-.03,-1.82,1.96)],.0032,.0015)],6,.026,.021); s.tco=s.tw.co.copy()
     def mouth(s,t,a,b):
         u=t-a; m=s.headm(t,.3); s.full(m,0,.5); s.V.set(cut=.4); s.eyeb.o.hide_render=True; s.sec.put(s.R,m); T_=m["head"]; w=ease(u/2.7); dy=-.23*(1-w)+.004*math.sin(u*8)*w; c_=s.tco+np.array([0,dy,.0025*math.sin(u*6.)]); s.R.put(s.tw.o,c_@T_[:3,:3].T+T_[:3,3]); p=s.headpt(m,(-.02,-1.385,1.862)); s.keylight(p,16.); k=ease(u/(b-a)); look(s.R,p+V((-.62+.16*k,-.23+.05*k,.06)),p+V((0,-.045*(1-k)-.005,-.004)),50,8)
     def build_pool(s):
@@ -219,11 +219,11 @@ class Film:
         finish(s.V,m,b.outputs[0],hole)
     def build_skin(s): s.build_full(); s.R.M.hide_render=False; s.skinmat(True)
     def skin(s,t,a,b):
-        u=t-a; m=s.stand(u/3); sw=1.12*ease((u-.05)/1.55); s.full(m,0,.6,np.clip((sw-s.esw-.012)/.03,0,1)); s.R.put(s.R.M,s.R.deform(s.R.skin,s.R.Ws,m)); s.V.set(sweep=sw)
+        u=t-a; m=s.stand(u/3); sw=1.12*ease((u-.05)/1.95); s.full(m,0,.6,np.clip((sw-s.esw-.012)/.03,0,1)); s.R.put(s.R.M,s.R.deform(s.R.skin,s.R.Ws,m)); s.V.set(sweep=sw)
         done=bool(sw>1.1); [setattr(o,"hide_render",done) for o in (s.d["o"],s.fat.o,s.eyeb.o)]; k=ease(u/(b-a)); an=math.radians(-62+34*k); look(s.R,(5.9*math.sin(an),-5.9*math.cos(an),1.05),(0,-.1,1.12),46,5)
     def build_real(s): R=s.base(skin=True); s.skinmat(False)
     def real(s,t,a,b):
-        u=t-a; m=s.R.pose("alert",.30+u/11.); s.R.put(s.R.M,s.R.deform(s.R.skin,s.R.Ws,m)); k=ease(u/(b-a)); look(s.R,(-3.1+.75*k,-4.1+.35*k,1.0+.35*k),(-.16,-.50-.24*k,1.42+.26*k),50,4)
+        u=t-a; m=s.tr(s.R.pose("alert",.30+u/11.),(0,0,-.018)); s.R.put(s.R.M,s.R.deform(s.R.skin,s.R.Ws,m)); k=ease(u/(b-a)); look(s.R,(-3.1+.75*k,-4.1+.35*k,1.0+.35*k),(-.16,-.50-.24*k,1.42+.26*k),50,4)
     def build_verse(s): s.build_real(); s.R.sun.data.energy=4.6
     def verse(s,t,a,b):
         u=t-a; m=s.walkm(t,.1,a+3.5); s.R.put(s.R.M,s.R.deform(s.R.skin,s.R.Ws,m)); y=-STRIDE*(u-3.5)/CYC; k=u/(b-a); look(s.R,(-5.9+.3*k,y*.93-3.6,.85),(0,y*.97-.12,1.58),42,6)

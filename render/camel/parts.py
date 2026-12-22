@@ -132,7 +132,7 @@ class Section:
                     i,j=t_[a],t_[b]
                     if x[i]*x[j]<0: w=x[i]/(x[i]-x[j]); pts.append(E[i]*(1-w)+E[j]*w)
                 if len(pts)==2: segs.append((pts[0][1:],pts[1][1:]))
-        g=.0013; y0,z0=-1.53,1.46; W_,H_=int(.62/g),int(.66/g); im=np.zeros((H_,W_),np.uint8); f=lambda p:(int(round((p[0]-y0)/g)),int(round((p[1]-z0)/g)))
+        g=.0010; y0,z0=-1.53,1.46; W_,H_=int(.62/g),int(.66/g); im=np.zeros((H_,W_),np.uint8); f=lambda p:(int(round((p[0]-y0)/g)),int(round((p[1]-z0)/g)))
         for a,b in segs: cv2.line(im,f(a),f(b),255,2)
         im=cv2.morphologyEx(im,cv2.MORPH_CLOSE,np.ones((7,7),np.uint8)); ff=im.copy(); mk=np.zeros((H_+2,W_+2),np.uint8); cv2.floodFill(ff,mk,(W_//8,H_-3),128); cv2.floodFill(ff,mk,(2,2),128); cv2.floodFill(ff,mk,(2,H_-3),128); cv2.floodFill(ff,mk,(W_//2,H_-2),128); inside=cv2.erode((ff!=128).astype(np.uint8),np.ones((3,3)))>0
         s.dist=cv2.distanceTransform(inside.astype(np.uint8),cv2.DIST_L2,5)*g; Y,Z=np.meshgrid(y0+np.arange(W_)*g,z0+np.arange(H_)*g); s.Y,s.Z=Y,Z; P2=np.c_[Y.ravel(),Z.ravel()]; n=len(P2)
@@ -141,7 +141,7 @@ class Section:
         C=np.zeros((n,3)); C[:]=(.30,.045,.035); h=np.zeros(n); y,z=P2.T; ns=fbm(y*60,z*60,2,4); C*=(1+.28*ns)[:,None]
         # nose: air space between the nasal bone and the palate
         nose=poly([(-1.475,1.925),(-1.43,1.958),(-1.34,1.982),(-1.24,1.990),(-1.16,1.965),(-1.12,1.915),(-1.13,1.885),(-1.2,1.895),(-1.32,1.893),(-1.42,1.893),(-1.475,1.905)]); mou=poly([(-1.490,1.853),(-1.40,1.872),(-1.28,1.880),(-1.17,1.872),(-1.12,1.835),(-1.13,1.800),(-1.2,1.812),(-1.32,1.826),(-1.42,1.838),(-1.488,1.849)])
-        d1=cv2.GaussianBlur(nose.reshape(H_,W_).astype(np.float32),(0,0),2.2).ravel(); d2=cv2.GaussianBlur(mou.reshape(H_,W_).astype(np.float32),(0,0),2.2).ravel(); h-=.030*d1+.036*d2; C=C*(1-d1)[:,None]+np.array([.15,.016,.018])*d1[:,None]; C=C*(1-d2)[:,None]+np.array([.13,.018,.018])*d2[:,None]
+        d1=cv2.GaussianBlur(nose.reshape(H_,W_).astype(np.float32),(0,0),2.8).ravel(); d2=cv2.GaussianBlur(mou.reshape(H_,W_).astype(np.float32),(0,0),2.8).ravel(); h-=.030*d1+.036*d2; C=C*(1-d1)[:,None]+np.array([.15,.016,.018])*d1[:,None]; C=C*(1-d2)[:,None]+np.array([.13,.018,.018])*d2[:,None]
         s.nose,s.mou=nose,mou
         # skull parts, cut
         bones=[([(-1.40,1.972),(-1.30,1.998),(-1.20,2.018),(-1.10,2.045),(-1.02,2.035)],[.005,.0075,.010,.013,.010]),([(-1.455,1.882),(-1.36,1.886),(-1.24,1.888),(-1.15,1.880)],[.007,.0065,.006,.005]),([(-1.47,1.822),(-1.38,1.815),(-1.26,1.796),(-1.14,1.775),(-1.09,1.80),(-1.075,1.86)],[.008,.012,.012,.012,.012,.009]),([(-1.02,2.035),(-.985,1.99),(-.99,1.93),(-1.05,1.905),(-1.12,1.915)],[.009,.009,.010,.012,.008])]
@@ -168,7 +168,7 @@ class Section:
         for k in range(2): S([(-1.468+.012*k,1.838),(-1.474+.012*k,1.856)],.0052,.010,.03,"bone",taper=.3)
         th=(F.id>0)&(F.h>.031)&(F.t==2); C[th]=(np.array([.80,.70,.50])*(1-.6*(np.abs(F.m)>.82)[:,None]))[th]; h[th]=-.020+.9*(F.h[th]-.03)*1.
         mu=~(bone|con|tong|brain|th)&(d1<.3)&(d2<.3); fb=np.sin((y*.8+z*1.2)*900+ns*5); C[mu]*=(1+.16*fb[mu,None]); fatl=mu&(s.dist.ravel()<.006); C[fatl]=(np.array([.66,.42,.22])*(1+.1*ns[:,None]))[fatl]
-        h=cv2.GaussianBlur(h.reshape(H_,W_).astype(np.float32),(0,0),.8).ravel(); idx=np.arange(n).reshape(H_,W_); qq=np.stack([idx[:-1,:-1],idx[1:,:-1],idx[1:,1:],idx[:-1,1:]],-1).reshape(-1,4); In=inside.ravel()&~((y>-1.0)&(z<1.9))&(y<-.955); qq=qq[In[qq].all(1)]
+        h=cv2.GaussianBlur(h.reshape(H_,W_).astype(np.float32),(0,0),1.0).ravel(); idx=np.arange(n).reshape(H_,W_); qq=np.stack([idx[:-1,:-1],idx[1:,:-1],idx[1:,1:],idx[:-1,1:]],-1).reshape(-1,4); In=inside.ravel()&~((y>-1.0)&(z<1.9))&(y<-.955); qq=qq[In[qq].all(1)]
         s.h=h; s.co=np.c_[P-h,y,z]; s.o=mesh("section",s.co,qq); attr(s.o.data,"ecol",np.clip(C,0,1)); s.o.data.materials.append(vcol(V_,"secm",.30,.6,(140,.35,.002)))
         # hard backward-pointing bumps lining the mouth
         rng=np.random.default_rng(2); vs,qs=[],[]; nn=0; s.cone=[]
@@ -176,7 +176,7 @@ class Section:
             for r_,zz in enumerate(np.arange(1.8455,1.876,.0088)):
                 yb=yy+(r_%2)*.0082; 
                 if not mou.reshape(H_,W_)[min(H_-1,int((zz-z0)/g)),min(W_-1,int((yb-y0)/g))]: continue
-                l=.0150*rng.uniform(.85,1.12); w=np.linspace(0,1,8); b=np.array([P+.024,yb,zz]); dr=np.array([-.55,.80,.22*(-1 if zz>1.862 else 1)]); C_=b+dr*(w[:,None]*l)+np.array([0,.004,0])*(w[:,None]**2); v,qk=tube(C_,(.0038*(1-w**1.7)+.0003),10); vs.append(v); qs.append(qk+nn); nn+=len(v)
+                l=.0175*rng.uniform(.85,1.12); w=np.linspace(0,1,8); b=np.array([P+.017,yb,zz]); dr=np.array([-.55,.80,.22*(-1 if zz>1.862 else 1)]); C_=b+dr*(w[:,None]*l)+np.array([0,.004,0])*(w[:,None]**2); v,qk=tube(C_,(.0043*(1-w**1.7)+.0003),10); vs.append(v); qs.append(qk+nn); nn+=len(v)
         s.pap=np.vstack(vs); s.po=mesh("papillae",s.pap,np.vstack(qs)); s.po.data.materials.append(simple(V_,"papm",(.72,.40,.33),.28,.7,(200,.3,.001)))
     def put(s,R,mats):
         T=mats["head"]; f=lambda c:c@T[:3,:3].T+T[:3,3]; R.put(s.o,f(s.co)); R.put(s.po,f(s.pap))
