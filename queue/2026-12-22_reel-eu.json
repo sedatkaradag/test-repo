@@ -17,7 +17,7 @@
   "review": "approve r1: integrity ok; Arabic word/mark checked on card and Reel; English, reference, layout ok; caption accurate",
   "flags": [],
   "integrity": "passed",
-  "status": "ready",
+  "status": "publishing",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
