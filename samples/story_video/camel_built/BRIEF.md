@@ -24,3 +24,27 @@ Ours: recitation of 88:17 at the end, then the meaning read. Verse text only fro
 - Anatomy option: "Camel Anatomy" by SA Anatomy on Sketchfab (paid, about 60 USD, static muscles, no bones/rig).
 - Read: blender-procedural-animation-skill, claude-animation-skill, make-blender-education-video-skill (method only; installs nothing). zack-d-films skill = paid AI video (Veo), not used.
 - Video Creation Skills plugin voice = Kokoro, the source of our am_echo reference voice.
+
+## Decisions (owner, 22 Dec)
+Free own muscle layer; voice: samples A-E sent, waiting; reciter Alafasy (drafts-audio audio/088017.mp3, 6.03 s); trial Reel.
+Camel uploaded as release model-camel (dromedary-camel-rigged.glb).
+
+## Model pipeline (run in order, bpy 5.3.0)
+insp.py (glb -> camel.blend) -> weld.py (weld.blend, geo.npz) -> remesh.py (body without hair/hump, ecb.npz) -> ecorche.py paints muscles, tendons, ribs and bones
+as strips in side view (y,z) and leg view (z, angle) -> world.py (desert, sky, numpy skinning) -> still2.py (test_stills.jpg, about 90 s a still at 720x1280, 2 cores).
+Walk clip: 16 frames; play one cycle in about 1.5 s, forward speed about 2.03 m a cycle. Camel looks to -Y.
+Pads/snowshoe feet, fat kept in the hump so heat escapes, tough mouth with papillae: Natural History Museum page.
+
+## Script draft (sent to the owner, not approved yet)
+Say you had to build an animal for the desert. Where would you start?
+First step, and its hooves sink into the sand. So you swap them for wide, soft pads.
+Now it can walk, but there's no food for days. So you pack on thirty-six kilos of fat.
+Except fat traps heat. So you take it off the body, and stack it in one place: on top.
+Then a sandstorm hits. So you build nostrils that shut tight, and a third eyelid that wipes the eye clean.
+But every breath leaks water. So you fold the inside of the nose, to catch it on the way out.
+The only plant left is all thorns. So you give it tough lips, and a mouth lined with hard bumps.
+Finally, water. It drinks over a hundred litres in thirteen minutes.
+That could burst ordinary blood cells. So you make them oval, and they can swell to more than twice their size.
+Cover it all in skin, and there it is. A camel.
+Except you didn't build it. Allah did.
+[88:17 recitation, Alafasy] [meaning from content.get]
