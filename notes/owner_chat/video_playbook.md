@@ -502,3 +502,8 @@ Sahibi: "A" kısa, Arapça isimler yanlış (Musa, al-Fatihah, Safa, Hajar, Isma
 - "Allahümme bârik lenâ": bârik'ten sonra duraksama oldu. TTS girdisinde بَارِكْلَنَا tek kelime yazınca düzeldi (ekranda kaynak metin aynı).
 - Sahibin isteği: sondaki "Ramazan" cezmli (رَمَضَانْ) okunsun, uzatılmasın. Hız 0.66, whisper + boşluk taraması (80 ms üstü boşluklar) ile seçildi.
 - Dua ekranı sessiz kalınca boş duruyor: alçak drone (A2/E3/A3, yavaş dalga) + hafif hava sesi, sesin ~24 dB altında.
+
+## Ses: kadın sesi (sahibi, 22 Ara)
+- Kokoro **af_heart**, hız 1.0, yerelde `kokoro-onnx` ile (samples/story_video/camel_built/tts.py). Deve videosu için seçildi. **Varsayılan ses değişmedi**
+  (am_echo tabanlı); sahibi başka bir videoda kadın sesi isterse bu kullanılır.
+- "Allah" okunuşu af_heart için `ɐlˈɑː`; `ʌlˈɑːh` whisper'da "Well, I" diye duyuldu.

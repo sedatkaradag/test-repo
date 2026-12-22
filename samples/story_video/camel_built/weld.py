@@ -15,4 +15,4 @@ np.savez("geo.npz",co=co,W=W,names=[g.name for g in M.vertex_groups],ed=ed,f=f,m
 bm=bmesh.new(); bm.from_mesh(me); print("boundary edges",sum(e.is_boundary for e in bm.edges)); 
 b=[e for e in bm.edges if e.is_boundary]; print([tuple(round(c,2) for c in (M.matrix_world@e.verts[0].co)) for e in b[::max(1,len(b)//25)]])
 bpy.data.actions and [a.name for a in bpy.data.actions]
-bpy.ops.wm.save_as_mainfile(filepath="/home/claude/camel/weld.blend")
+bpy.ops.wm.save_as_mainfile(filepath="./weld.blend")

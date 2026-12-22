@@ -3,6 +3,7 @@
 import numpy as np, sys
 from scipy.sparse import coo_matrix, diags
 from scipy.spatial import cKDTree
+FINE=0
 T={"muscle":0,"tendon":1,"bone":2,"cart":3}
 def lerp(x,xs,ys): return np.interp(x,xs,ys)
 def smooth(co,L,n,lam=.6,mu=-.62,k=None):
@@ -163,9 +164,10 @@ def paint(E,f,L,Wt,names):
     for leg,wv,zmax in (("r",rear,1.12),("f",front,1.16)):
         for sd in (-1,1):
             v=(wv>.35)&(side==sd)&(E[:,2]<zmax); I=np.where(v)[0]; e=E[I]
+            if len(I)<200: continue
             zb=np.linspace(0,zmax,48); cx=[];cy=[];rr=[]
             for q in zb:
-                s_=e[np.abs(e[:,2]-q)<.03]; 
+                s_=e[np.abs(e[:,2]-min(q,e[:,2].max()-.02))<.03]; 
                 cxy=(s_[:,:2].min(0)+s_[:,:2].max(0))/2; cx.append(cxy[0]);cy.append(cxy[1]); rr.append(np.hypot(*(s_[:,:2]-cxy).T).mean())
             sm=lambda a:np.convolve(np.pad(a,2,mode="edge"),np.ones(5)/5,"valid"); cx,cy,rr=map(sm,(cx,cy,rr))
             X=e[:,0]-np.interp(e[:,2],zb,cx); Y=e[:,1]-np.interp(e[:,2],zb,cy); R=np.interp(e[:,2],zb,rr); th=np.degrees(np.arctan2(-Y,sd*X))
@@ -212,7 +214,7 @@ def paint(E,f,L,Wt,names):
     H([(-1.23,1.95),(-1.33,1.935),(-1.41,1.91)],[.012,.014,.009],.010,.008); H([(-1.24,1.925),(-1.34,1.905),(-1.42,1.885)],[.008,.011,.008],.009,.009)
     H([(-1.375,1.862),(-1.42,1.862),(-1.475,1.85)],[.014,.016,.014],.010,.007); H([(-1.37,1.835),(-1.42,1.825),(-1.465,1.822)],.013,.009,.006)
     H([(-1.41,1.95),(-1.45,1.92),(-1.48,1.89)],[.016,.018,.014],.009,.005,"cart")
-    ang=np.linspace(0,2*np.pi,15); H([(-1.187+.036*np.cos(a),1.968+.027*np.sin(a)) for a in ang],.0095,.009,.016,"muscle",taper=0)
+    ang=np.linspace(0,2*np.pi,15); H([(-1.187+.038*np.cos(a),1.970+.030*np.sin(a)) for a in ang],.0090,.009,.016,"muscle",taper=0)
     ear=np.isin(np.array(names)[Wt.argmax(1)],["head_01","head_02","head_03","head_04","head_05","head_06"])&(np.abs(E[:,0])>.085)&(E[:,2]>1.98)
     tl=tail>.5
     H2=lambda *a,**k: S(*a,mask=tl,**k)
@@ -220,6 +222,8 @@ def paint(E,f,L,Wt,names):
     hgt=np.where(F.h>-.5,F.h,0); 
     gap=np.clip((F.h-np.maximum(F.h2,0))/.006,0,1); 
     hs=.6*hgt+.4*(L@hgt)
+    if FINE:
+        for i in range(FINE): hs=.5*hs+.5*(L@hs)
     E2=E+N*hs[:,None]
     ft=wsum(["rearFoot","rearToe","frontFoot","frontToe"]); fz=np.clip((.085-E[:,2])/.05,0,1)*(lowleg>.5)
     pad=E2.copy(); 

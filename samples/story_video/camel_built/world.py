@@ -12,11 +12,14 @@ def fbm(x,y,seed=0,o=5):
         g=lambda p,q:G[p%64,q%64]; z+=a*((g(i,j)*(1-fu)+g(i+1,j)*fu)*(1-fv)+(g(i,j+1)*(1-fu)+g(i+1,j+1)*fu)*fv); x=x*2.03+7.1; y=y*2.03+3.7; a*=.5
     return z
 def dune_h(x,y):
+    # averaged over a few nearby points: soft crests, no saw teeth on the horizon
+    r=np.hypot(x,y); d=np.clip(r*.012,.0,1.3); return sum(_dune(x+a*d,y+b*d) for a,b in ((0,0),(1,0),(-1,0),(0,1),(0,-1),(.7,.7),(-.7,-.7),(.7,-.7),(-.7,.7)))/9
+def _dune(x,y):
     r=np.hypot(x,y); w=fbm(x/60+9,y/60+4,1,3)
     s=(x*.55+y*.83)/26+w*.55; t=s%1.; saw=np.where(t<.72,t/.72,(1-t)/.28); saw=saw**1.5     # sharp crests
     amp=np.clip((r-9)/40,0,1)**1.2; big=saw*(7.5+3*fbm(x/90,y/90,5,2))*amp
     far=np.clip((r-90)/150,0,1)*14*np.abs(fbm(x/120+3,y/120,8,3))
-    return big+far+.10*fbm(x/3.1,y/3.1,3,3)*np.clip(r/3,.15,1)
+    return big+far+.10*fbm(x/3.1,y/3.1,3,3)*np.clip((r-2.5)/6,.12,1)
 def grid(name,xs,ys,hf):
     X,Y=np.meshgrid(xs,ys); Z=hf(X,Y); co=np.stack([X,Y,Z],-1).reshape(-1,3); a,b=len(xs),len(ys); i=np.arange(a*b).reshape(b,a)
     q=np.stack([i[:-1,:-1],i[:-1,1:],i[1:,1:],i[1:,:-1]],-1).reshape(-1,4); return mesh(name,co,q)
@@ -78,7 +81,7 @@ class Rig:
 def setup(W=1080,H=1920,pct=100,samples=24):
     bpy.ops.wm.open_mainfile(filepath="weld.blend"); s=bpy.context.scene; R=Rig()
     xs=lambda a,n:np.sign(np.linspace(-1,1,n))*np.abs(np.linspace(-1,1,n))**2.6*a
-    G=grid("ground",xs(420,900),xs(420,900),dune_h); R.sand=sand_mat(); G.data.materials.append(R.sand); R.ground=G
+    na,nr=1300,390; A_=np.linspace(0,2*np.pi,na,endpoint=False); r_=np.r_[0.02,np.linspace(.12,1,nr-1)**2.7*380]; Rr,Aa=np.meshgrid(r_,A_,indexing="ij"); X,Y=Rr*np.cos(Aa),Rr*np.sin(Aa); i=np.arange(na*nr).reshape(nr,na); G=mesh("ground",np.stack([X,Y,dune_h(X,Y)],-1).reshape(-1,3),np.stack([i[:-1],i[1:],np.roll(i,-1,1)[1:],np.roll(i,-1,1)[:-1]],-1).reshape(-1,4)); R.sand=sand_mat(); G.data.materials.append(R.sand); R.ground=G
     w=bpy.data.worlds.new("sky"); s.world=w; sky(w); R.world=w
     l=bpy.data.lights.new("sun","SUN"); l.energy=5.2; l.color=(1,.80,.58); l.angle=math.radians(1.6); lo=bpy.data.objects.new("sun",l); s.collection.objects.link(lo); lo.rotation_euler=(-sun_dir()).to_track_quat("-Z","Y").to_euler(); R.sun=lo
     c=bpy.data.cameras.new("cam"); co=bpy.data.objects.new("cam",c); s.collection.objects.link(co); s.camera=co; R.cam=co; c.sensor_fit="VERTICAL"; c.sensor_height=36; c.dof.use_dof=True

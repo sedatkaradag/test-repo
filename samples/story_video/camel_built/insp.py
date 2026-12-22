@@ -1,6 +1,6 @@
 import bpy,sys
 bpy.ops.wm.read_factory_settings(use_empty=True)
-bpy.ops.import_scene.gltf(filepath="/home/claude/camel/src/camel.glb")
+bpy.ops.import_scene.gltf(filepath="./src/camel.glb")
 for o in bpy.data.objects:
     print(o.type,o.name,tuple(round(x,3) for x in o.dimensions),o.parent and o.parent.name, len(o.data.vertices) if o.type=="MESH" else "", len(o.data.polygons) if o.type=="MESH" else "")
 for i in bpy.data.images: print("IMG",i.name,tuple(i.size))
@@ -11,4 +11,4 @@ for b in A.data.bones: print("B",b.name,"<",b.parent.name if b.parent else None,
 M=max((o for o in bpy.data.objects if o.type=="MESH"),key=lambda o:len(o.data.vertices))
 import numpy as np
 co=np.array([M.matrix_world@v.co for v in M.data.vertices]); print(co.min(0),co.max(0))
-bpy.ops.wm.save_as_mainfile(filepath="/home/claude/camel/camel.blend")
+bpy.ops.wm.save_as_mainfile(filepath="./camel.blend")

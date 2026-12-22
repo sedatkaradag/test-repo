@@ -45,8 +45,8 @@ def make_mat(name="flesh"):
     bp=N(nt,"ShaderNodeBump"); bp.inputs["Strength"].default_value=.8; bp.inputs["Distance"].default_value=.004; L(add.outputs[0],bp.inputs["Height"]); L(bp.outputs[0],b.inputs["Normal"])
     L(rgh.outputs["Fac"],b.inputs["Roughness"]); b.inputs["Coat Weight"].default_value=.25; b.inputs["Coat Roughness"].default_value=.18
     return m
-def apply(me,d,E,L=None):
+def apply(me,d,E,L=None,soft=1):
     C,f,r=colors(d)
-    if L is not None: C=(.35*C+.65*(L@C)).astype(np.float32)
+    for _ in range(soft if L is not None else 0): C=(.35*C+.65*(L@C)).astype(np.float32)
     fr=d['t']==4; d['u']=np.where(fr,E[:,2]*.8+E[:,1]*.5,d['u']); d['m']=np.where(fr,(E[:,1]-E[:,2]*.6)*14,d['m']); attr(me,"ecol",C); attr(me,"efib",f); attr(me,"erough",r); attr(me,"eu",d["u"]*20); attr(me,"em",d["m"]); attr(me,"eid",d["id"]*3.7)
     a=me.attributes.get("erest") or me.attributes.new("erest","FLOAT_VECTOR","POINT"); a.data.foreach_set("vector",E.astype(np.float32).ravel())
