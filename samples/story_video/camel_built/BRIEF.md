@@ -48,3 +48,9 @@ That could burst ordinary blood cells. So you make them oval, and they can swell
 Cover it all in skin, and there it is. A camel.
 Except you didn't build it. Allah did.
 [88:17 recitation, Alafasy] [meaning from content.get]
+
+## State, 22 Dec 11:00
+- Owner approved look and script; voice E (Kokoro af_heart) for this video only. Draft (360x640 plates) sent as deve_taslak.mp4; waiting for his notes.
+- Full plates (720x1280, 24 samples, frames 0-2039) rendering on render-work commit 78c6d6f -> render-out-0..18.
+- After it: re-render the last shot with the new camera (RANGES=1674-2039, CHUNKS e.g. 12; branches render-out-fix<i>) plus whatever the owner changes, then
+  make.py OUT PLATES --final, check the mix with asr-work (commit 5c04e82 queued), manual/ folder, panel doc (trial Reel).
