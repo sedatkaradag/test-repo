@@ -1,0 +1,119 @@
+{
+  "entry_id": "quran:2:280",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Baqara 2:280",
+  "slot": "2026-12-23_reel-eu",
+  "publish_at": "2026-12-23T18:04:23Z",
+  "local_slot": "2026-12-23 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-23_reel-eu.jpg",
+  "video": "queue/2026-12-23_reel-eu.mp4",
+  "cover": "queue/2026-12-23_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "For the friend who still owes you money\n\nAllah says, “If the debtor is in hardship, give him respite until it is easy for him to pay back.” Waiting with patience is good, and letting the debt go as charity is even better.\n\nSurah Al-Baqara 2:280\n\nIs there a debt you could make easier for someone this week?\n\n#debt #money #mercy #surahbaqarah\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "If the debtor is in hardship, give him respite until it is easy for him to pay back. But if you waive it as charity, that is better for you, if only you knew (Surah Al-Baqara 2:280)",
+  "theme": "debt / give the debtor time, waiving it is better",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked word by word and mark by mark, English/reference match, caption fine",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:2:280",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "For the friend who still owes you money",
+    "hook_lines": [
+      "For the friend who still owes",
+      "you money"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "002280",
+        "lines": [
+          "وَإِن كَانَ ذُو عُسۡرَةٖ فَنَظِرَةٌ إِلَىٰ مَيۡسَرَةٖۚ",
+          "وَأَن تَصَدَّقُواْ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ",
+          "تَعۡلَمُونَ ٢٨٠"
+        ],
+        "y": 610.0,
+        "meal": [
+          "If the debtor is in hardship, give him respite until",
+          "it is easy for him to pay back. But if you waive it",
+          "as charity, that is better for you, if only you knew."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1108.0,
+    "full": "If the debtor is in hardship, give him respite until it is easy for him to pay back. But if you waive it as charity, that is better for you, if only you knew.",
+    "full_lines": [
+      "If the debtor is in hardship, give him respite until",
+      "it is easy for him to pay back. But if you waive it",
+      "as charity, that is better for you, if only you knew."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Baqara 2:280",
+    "ref_y": 1321.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Is there a debt you could make easier for someone this week?",
+    "cta_lines": [
+      "Is there a debt you could make easier for",
+      "someone this week?"
+    ],
+    "cta_size": 48,
+    "line_y": 1379.0,
+    "handle_y": 1525.0,
+    "handle_size": 27
+  },
+  "layout_hash": "e3f0054638546bb6b965df1a",
+  "created_at": "2026-12-22T05:56:06+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "002280"
+    ],
+    "done": false
+  }
+}

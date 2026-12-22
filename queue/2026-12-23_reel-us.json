@@ -1,0 +1,114 @@
+{
+  "entry_id": "quran:17:66",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Israa 17:66",
+  "slot": "2026-12-23_reel-us",
+  "publish_at": "2026-12-24T01:29:03Z",
+  "local_slot": "2026-12-23 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-23_reel-us.jpg",
+  "video": "queue/2026-12-23_reel-us.mp4",
+  "cover": "queue/2026-12-23_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "Before you travel this winter break\n\nAllah says it is your Lord Who makes the ships sail for you, and that He is ever Merciful to you. Whether you go by road, rail or air, begin your journey by remembering Him.\n\nSurah Al-Israa 17:66\n\nSend this to someone packing for a trip tonight.\n\n#travel #safejourney #allahsmercy #surahisra\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "It is your Lord Who makes the ships sail for you through the sea, so that you may seek of His bounty. Indeed, He is ever Merciful to you (Surah Al-Israa 17:66)",
+  "theme": "travel / your Lord makes the ships sail for you (Wednesday night)",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked word by word and mark by mark, English/reference match, caption fine",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:17:66",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Before you travel this winter break",
+    "hook_lines": [
+      "Before you travel this winter",
+      "break"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "017066",
+        "lines": [
+          "رَّبُّكُمُ ٱلَّذِي يُزۡجِي لَكُمُ ٱلۡفُلۡكَ فِي",
+          "ٱلۡبَحۡرِ لِتَبۡتَغُواْ مِن فَضۡلِهِۦٓۚ إِنَّهُۥ كَانَ",
+          "بِكُمۡ رَحِيمٗا ٦٦"
+        ],
+        "y": 610.0,
+        "meal": [
+          "It is your Lord Who makes the ships sail for you",
+          "through the sea, so that you may seek of His",
+          "bounty. Indeed, He is ever Merciful to you."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1108.0,
+    "full": "It is your Lord Who makes the ships sail for you through the sea, so that you may seek of His bounty. Indeed, He is ever Merciful to you.",
+    "full_lines": [
+      "It is your Lord Who makes the ships sail for you",
+      "through the sea, so that you may seek of His",
+      "bounty. Indeed, He is ever Merciful to you."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Israa 17:66",
+    "ref_y": 1321.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone packing for a trip tonight.",
+    "cta_lines": [
+      "Send this to someone packing for a trip",
+      "tonight."
+    ],
+    "cta_size": 48,
+    "line_y": 1379.0,
+    "handle_y": 1525.0,
+    "handle_size": 27
+  },
+  "layout_hash": "82dd68fc499f5c7886e27b45",
+  "created_at": "2026-12-22T05:56:30+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "017066"
+    ],
+    "done": false
+  }
+}
