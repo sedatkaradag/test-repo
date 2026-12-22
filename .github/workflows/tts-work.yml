@@ -14,7 +14,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
       - run: sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg
-      - run: pip install -q "kokoro>=0.9.4" soundfile
+      - run: pip install -q "kokoro>=0.9.4" soundfile "torch==2.9.1"
       - run: if [ -f tts/voice.txt ]; then python tts/kahf_tts.py $(cat tts/voice.txt); else python tts/kahf_tts.py bm_george 0.95; fi
         if: hashFiles('tts/demo.txt') == '' && hashFiles('tts/demo_bi.txt') == '' && hashFiles('tts/silma.txt') == '' && hashFiles('tts/separate.txt') == '' && hashFiles('tts/cb.txt') == ''
       - name: voice demo (tts/demo.txt) - Kokoro American male voices
@@ -83,7 +83,7 @@ jobs:
       - if: env.SKIP != '1'
         run: sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg
       - if: env.SKIP != '1'
-        run: pip install -q "kokoro>=0.9.4" soundfile && python tts/silma_lines.py ref
+        run: pip install -q "kokoro>=0.9.4" soundfile "torch==2.9.1" && python tts/silma_lines.py ref
       - if: env.SKIP != '1'
         run: python -m venv /tmp/sv && /tmp/sv/bin/pip install -q silma-tts soundfile && (/tmp/sv/bin/pip uninstall -y -q kernels || true) && /tmp/sv/bin/python tts/silma_lines.py run ${{ matrix.k }} 4
       - if: env.SKIP != '1'
@@ -109,7 +109,7 @@ jobs:
       - if: env.SKIP != '1'
         run: sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg
       - if: env.SKIP != '1'
-        run: pip install -q "kokoro>=0.9.4" soundfile && python tts/cb_lines.py ref
+        run: pip install -q "kokoro>=0.9.4" soundfile "torch==2.9.1" && python tts/cb_lines.py ref
       - if: env.SKIP != '1'
         run: python -m venv /tmp/cb && /tmp/cb/bin/pip install -q chatterbox-tts soundfile edge-tts && (/tmp/cb/bin/pip uninstall -y -q kernels || true) && /tmp/cb/bin/python tts/cb_lines.py run ${{ matrix.k }}
       - if: env.SKIP != '1'
