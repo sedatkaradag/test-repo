@@ -1,0 +1,141 @@
+{
+  "entry_id": "quran:70:19-22",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Ma'aarij 70:19-22",
+  "slot": "2026-12-24_reel-eu",
+  "publish_at": "2026-12-24T18:00:18Z",
+  "local_slot": "2026-12-24 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-24_reel-eu.jpg",
+  "video": "queue/2026-12-24_reel-eu.mp4",
+  "cover": "queue/2026-12-24_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Impatient when it is hard, stingy when it is good?\n\nAllah says, “Indeed, man was created impatient,” and then names the exception, “except those who pray.” Prayer keeps you steady on the hard days and the easy ones.\n\nSurah Al-Ma'aarij 70:19-22\n\nPray your next prayer on time, whatever kind of day it is.\n\n#patience #salah #impatience #surahmaarij\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "Indeed, man was created impatient; when evil befalls him, he bewails; but when good fortune comes his way, he becomes tight-fisted – except those who pray (Surah Al-Ma'aarij 70:19-22)",
+  "theme": "impatience / except those who pray",
+  "review": "Approved round 1: Arabic and English verified on card and Reel, caption ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:70:19-22",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Impatient when it is hard, stingy when it is good?",
+    "hook_lines": [
+      "Impatient when it is hard,",
+      "stingy when it is good?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 68,
+    "verses": [
+      {
+        "ayah": "070019",
+        "lines": [
+          "إِنَّ ٱلۡإِنسَٰنَ خُلِقَ هَلُوعًا ١٩"
+        ],
+        "y": 598.0,
+        "meal": [
+          "Indeed, man was created impatient;"
+        ]
+      },
+      {
+        "ayah": "070020",
+        "lines": [
+          "إِذَا مَسَّهُ ٱلشَّرُّ جَزُوعٗا ٢٠"
+        ],
+        "y": 730.0,
+        "meal": [
+          "when evil befalls him, he bewails;"
+        ]
+      },
+      {
+        "ayah": "070021",
+        "lines": [
+          "وَإِذَا مَسَّهُ ٱلۡخَيۡرُ مَنُوعًا ٢١"
+        ],
+        "y": 862.0,
+        "meal": [
+          "but when good fortune comes his way, he becomes",
+          "tight-fisted"
+        ]
+      },
+      {
+        "ayah": "070022",
+        "lines": [
+          "إِلَّا ٱلۡمُصَلِّينَ ٢٢"
+        ],
+        "y": 994.0,
+        "meal": [
+          "– except those who pray."
+        ]
+      }
+    ],
+    "meal_size": 42,
+    "meal_y": 1156.0,
+    "full": "Indeed, man was created impatient; when evil befalls him, he bewails; but when good fortune comes his way, he becomes tight-fisted – except those who pray.",
+    "full_lines": [
+      "Indeed, man was created impatient; when evil befalls",
+      "him, he bewails; but when good fortune comes his",
+      "way, he becomes tight-fisted – except those who pray."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "ref": "Surah Al-Ma'aarij 70:19-22",
+    "ref_y": 1351.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Pray your next prayer on time, whatever kind of day it is.",
+    "cta_lines": [
+      "Pray your next prayer on time, whatever kind of",
+      "day it is."
+    ],
+    "cta_size": 44,
+    "line_y": 1409.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "5a319fb6660f7332ea34de97",
+  "created_at": "2026-12-23T05:43:29+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "070019",
+      "070020",
+      "070021",
+      "070022"
+    ],
+    "done": false
+  }
+}

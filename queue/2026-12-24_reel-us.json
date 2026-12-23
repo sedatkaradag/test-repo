@@ -1,0 +1,127 @@
+{
+  "entry_id": "quran:16:125",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah An-Nahl 16:125",
+  "slot": "2026-12-24_reel-us",
+  "publish_at": "2026-12-25T01:26:52Z",
+  "local_slot": "2026-12-24 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-24_reel-us.jpg",
+  "video": "queue/2026-12-24_reel-us.mp4",
+  "cover": "queue/2026-12-24_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "How to remind someone you love about their deen\n\nAllah says, “Call to the way of your Lord with wisdom and goodly exhortation, and reason with them in the best manner.” Your part is wisdom and good words. Who is guided, your Lord knows best.\n\nSurah An-Nahl 16:125\n\nThink of one person and choose your kindest words for them.\n\n#dawah #wisdom #goodwords #surahnahl\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Call to the way of your Lord with wisdom and goodly exhortation, and reason with them in the best manner. Your Lord knows best who has strayed from His way and knows best those who are rightly guided (Surah An-Nahl 16:125)",
+  "theme": "advising others / call with wisdom and good words (Friday eve)",
+  "review": "Approved round 1: Arabic, pause signs and English verified on card and Reel, caption ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:16:125",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "How to remind someone you love about their deen",
+    "hook_lines": [
+      "How to remind someone",
+      "you love about their deen"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "016125",
+        "lines": [
+          "ٱدۡعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلۡحِكۡمَةِ وَٱلۡمَوۡعِظَةِ ٱلۡحَسَنَةِۖ",
+          "وَجَٰدِلۡهُم بِٱلَّتِي هِيَ أَحۡسَنُۚ إِنَّ رَبَّكَ هُوَ أَعۡلَمُ",
+          "بِمَن ضَلَّ عَن سَبِيلِهِۦ وَهُوَ أَعۡلَمُ بِٱلۡمُهۡتَدِينَ ١٢٥"
+        ],
+        "y": 598.0,
+        "meal": [
+          "Call to the way of your Lord with wisdom and",
+          "goodly exhortation, and reason with them in the",
+          "best manner. Your Lord knows best who has",
+          "strayed from His way and knows best those who",
+          "are rightly guided."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1000.0,
+    "full": "Call to the way of your Lord with wisdom and goodly exhortation, and reason with them in the best manner. Your Lord knows best who has strayed from His way and knows best those who are rightly guided.",
+    "full_lines": [
+      "Call to the way of your Lord with wisdom and",
+      "goodly exhortation, and reason with them in the",
+      "best manner. Your Lord knows best who has",
+      "strayed from His way and knows best those who",
+      "are rightly guided."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah An-Nahl 16:125",
+    "ref_y": 1339.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Think of one person and choose your kindest words for them.",
+    "cta_lines": [
+      "Think of one person and choose your kindest",
+      "words for them."
+    ],
+    "cta_size": 48,
+    "line_y": 1397.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "e20009d3e91c3ddced3f5a25",
+  "created_at": "2026-12-23T05:44:04+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "016125"
+    ],
+    "done": false
+  }
+}

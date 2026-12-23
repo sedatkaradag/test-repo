@@ -1,0 +1,125 @@
+{
+  "entry_id": "quran:10:26",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Yunus 10:26",
+  "slot": "2026-12-24_reel-eu-am",
+  "publish_at": "2026-12-24T07:11:35Z",
+  "local_slot": "2026-12-24 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-24_reel-eu-am.jpg",
+  "video": "queue/2026-12-24_reel-eu-am.mp4",
+  "cover": "queue/2026-12-24_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Allah promises the best reward, and more\n\nAllah says, “For those who do good there will be the best reward and more.” Begin this Thursday morning with whatever good is in front of you, and do it for Him.\n\nSurah Yunus 10:26\n\nPick one good deed for today and do it before noon.\n\n#dogood #gooddeeds #thursdayreminder #surahyunus\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "For those who do good there will be the best reward and more – neither gloom nor humiliation will cover their faces. It is they who are the people of Paradise, they will abide therein forever (Surah Yunus 10:26)",
+  "theme": "doing good / the best reward and more (Thursday)",
+  "review": "Approved round 2: Arabic, pause signs and English verified on card and Reel, caption ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:10:26",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Allah promises the best reward, and more",
+    "hook_lines": [
+      "Allah promises the best",
+      "reward, and more"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "010026",
+        "lines": [
+          "لِّلَّذِينَ أَحۡسَنُواْ ٱلۡحُسۡنَىٰ وَزِيَادَةٞۖ وَلَا يَرۡهَقُ",
+          "وُجُوهَهُمۡ قَتَرٞ وَلَا ذِلَّةٌۚ أُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلۡجَنَّةِۖ هُمۡ",
+          "فِيهَا خَٰلِدُونَ ٢٦"
+        ],
+        "y": 598.0,
+        "meal": [
+          "For those who do good there will be the best",
+          "reward and more – neither gloom nor",
+          "humiliation will cover their faces. It is they who",
+          "are the people of Paradise, they will abide therein",
+          "forever."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1000.0,
+    "full": "For those who do good there will be the best reward and more – neither gloom nor humiliation will cover their faces. It is they who are the people of Paradise, they will abide therein forever.",
+    "full_lines": [
+      "For those who do good there will be the best",
+      "reward and more – neither gloom nor",
+      "humiliation will cover their faces. It is they who",
+      "are the people of Paradise, they will abide therein",
+      "forever."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Yunus 10:26",
+    "ref_y": 1339.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Pick one good deed for today and do it before noon.",
+    "cta_lines": [
+      "Pick one good deed for today and do it before",
+      "noon."
+    ],
+    "cta_size": 48,
+    "line_y": 1397.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "3742c806379fe77122b12140",
+  "created_at": "2026-12-23T05:46:22+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "010026"
+    ],
+    "done": false
+  }
+}

@@ -329,5 +329,15 @@
     "source": "Günlük içerik, 2026-12-21",
     "status": "open",
     "opened_at": "2026-12-21T05:48:53Z"
+  },
+  {
+    "id": "S-032",
+    "kind": "code",
+    "title": "61:2-3 kartında soru cümlesi nokta ile bitiyor",
+    "detail": "Kaynak meal 'why do you say what you do not do.' diye noktayla bitiyor; kart ve Reels ayetler arasına nokta koyuyor, soru işareti değil. Denetçi reddetti, içerik kullanılmadı. Öneri: birleştirilen ayetlerde açık soru cümlesi için '?' kuralı ya da bu içerik kara listeye.",
+    "ref": "quran:61:2-3",
+    "source": "Günlük içerik, 2026-12-23",
+    "status": "open",
+    "opened_at": "2026-12-23T05:42:16Z"
   }
 ]

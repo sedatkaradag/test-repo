@@ -1,0 +1,159 @@
+{
+  "entry_id": "quran:96:1-5",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Alaq 96:1-5",
+  "slot": "2026-12-24_reel-pk",
+  "publish_at": "2026-12-24T15:25:56Z",
+  "local_slot": "2026-12-24 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-24_reel-pk.jpg",
+  "video": "queue/2026-12-24_reel-pk.mp4",
+  "cover": "queue/2026-12-24_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "For every student studying late tonight\n\nAllah is the Most Generous, “Who taught by the pen; taught man what he did not know.” Every lesson you learn is part of what He teaches. Begin your study in His name.\n\nSurah Al-Alaq 96:1-5\n\nSend this to a student who has exams coming up.\n\n#studentlife #seekingknowledge #studymotivation #surahalaq\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Read in the name of your Lord Who created; created man from a clinging clot. Read, and your Lord is the Most Generous. Who taught by the pen; taught man what he did not know (Surah Al-Alaq 96:1-5)",
+  "theme": "studying and exams / Allah taught by the pen",
+  "review": "Approved round 1: Arabic and English verified on card and Reel, caption ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:96:1-5",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "For every student studying late tonight",
+    "hook_lines": [
+      "For every student studying",
+      "late tonight"
+    ],
+    "hook_size": 82,
+    "arabic_size": 66,
+    "verses": [
+      {
+        "ayah": "096001",
+        "lines": [
+          "ٱقۡرَأۡ بِٱسۡمِ رَبِّكَ ٱلَّذِي خَلَقَ ١"
+        ],
+        "y": 594.8,
+        "meal": [
+          "Read in the name of your Lord Who created;"
+        ]
+      },
+      {
+        "ayah": "096002",
+        "lines": [
+          "خَلَقَ ٱلۡإِنسَٰنَ مِنۡ عَلَقٍ ٢"
+        ],
+        "y": 722.8,
+        "meal": [
+          "created man from a clinging clot."
+        ]
+      },
+      {
+        "ayah": "096003",
+        "lines": [
+          "ٱقۡرَأۡ وَرَبُّكَ ٱلۡأَكۡرَمُ ٣"
+        ],
+        "y": 850.8,
+        "meal": [
+          "Read, and your Lord is the Most Generous."
+        ]
+      },
+      {
+        "ayah": "096004",
+        "lines": [
+          "ٱلَّذِي عَلَّمَ بِٱلۡقَلَمِ ٤"
+        ],
+        "y": 978.8,
+        "meal": [
+          "Who taught by the pen;"
+        ]
+      },
+      {
+        "ayah": "096005",
+        "lines": [
+          "عَلَّمَ ٱلۡإِنسَٰنَ مَا لَمۡ يَعۡلَمۡ ٥"
+        ],
+        "y": 1106.8,
+        "meal": [
+          "taught man what he did not know."
+        ]
+      }
+    ],
+    "meal_size": 34,
+    "meal_y": 1264.8,
+    "full": "Read in the name of your Lord Who created; created man from a clinging clot. Read, and your Lord is the Most Generous. Who taught by the pen; taught man what he did not know.",
+    "full_lines": [
+      "Read in the name of your Lord Who created; created man from a",
+      "clinging clot. Read, and your Lord is the Most Generous. Who",
+      "taught by the pen; taught man what he did not know."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "ref": "Surah Al-Alaq 96:1-5",
+    "ref_y": 1426.8,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to a student who has exams coming up.",
+    "cta_lines": [
+      "Send this to a student who has exams coming up."
+    ],
+    "cta_size": 36,
+    "line_y": 1484.8,
+    "handle_y": 1547.8,
+    "handle_size": 27
+  },
+  "layout_hash": "b5646b45264554b5a777b86c",
+  "created_at": "2026-12-23T05:42:58+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "096001",
+      "096002",
+      "096003",
+      "096004",
+      "096005"
+    ],
+    "done": false
+  }
+}
