@@ -17,7 +17,7 @@
   "review": "approve r2: integrity ok; Arabic word/mark checked; English, reference, layout ok; caption fixed",
   "flags": [],
   "integrity": "passed",
-  "status": "ready",
+  "status": "publishing",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
