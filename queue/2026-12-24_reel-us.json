@@ -17,7 +17,7 @@
   "review": "Approved round 1: Arabic, pause signs and English verified on card and Reel, caption ok",
   "flags": [],
   "integrity": "passed",
-  "status": "audio_pending",
+  "status": "ready",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -122,6 +122,15 @@
     "ayahs": [
       "016125"
     ],
-    "done": false
+    "done": true,
+    "failed": false,
+    "tried": [],
+    "seconds": 24.3,
+    "video_seconds": 27.5,
+    "verse_seconds": [
+      24.26
+    ],
+    "timing": "verse by verse",
+    "added_at": "2026-12-23T05:50:39+00:00"
   }
 }
