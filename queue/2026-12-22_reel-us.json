@@ -17,7 +17,7 @@
   "review": "approve r2: integrity ok; Arabic word/mark checked; English, reference, layout ok; caption fixed",
   "flags": [],
   "integrity": "passed",
-  "status": "publishing",
+  "status": "published",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -156,5 +156,9 @@
     ],
     "timing": "verse by verse",
     "added_at": "2026-12-21T05:52:04+00:00"
-  }
+  },
+  "story_media_id": "18094288880280395",
+  "story_kind": "video",
+  "media_id": "18124817777099369",
+  "posted_at": "2026-12-23T01:31:46+00:00"
 }
