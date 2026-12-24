@@ -339,5 +339,15 @@
     "source": "Günlük içerik, 2026-12-23",
     "status": "open",
     "opened_at": "2026-12-23T05:42:16Z"
+  },
+  {
+    "id": "S-033",
+    "kind": "publish",
+    "title": "2026-12-07 reel-pk (31:22) failed durumunda kaldı",
+    "detail": "Kuyruk öğesi failed; hata: Instagram 'Application request limit reached' (code 4, geçici). Gönderi o slotta paylaşılmadı ve panelden kaldırılmadı (dismissed yok). Öneri: sahibi panelden kaldırsın ya da içerik ileride yeniden kullanılsın.",
+    "ref": "2026-12-07_reel-pk",
+    "source": "Günlük içerik, 2026-12-24",
+    "status": "open",
+    "opened_at": "2026-12-24T05:48:33Z"
   }
 ]
