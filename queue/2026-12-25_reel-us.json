@@ -17,7 +17,7 @@
   "review": "Approved round 1: Arabic, English, reference, frame and caption checked",
   "flags": [],
   "integrity": "passed",
-  "status": "audio_pending",
+  "status": "ready",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -90,6 +90,15 @@
     "ayahs": [
       "021107"
     ],
-    "done": false
+    "done": true,
+    "failed": false,
+    "tried": [],
+    "seconds": 7.1,
+    "video_seconds": 10.3,
+    "verse_seconds": [
+      7.08
+    ],
+    "timing": "verse by verse",
+    "added_at": "2026-12-24T05:50:48+00:00"
   }
 }
