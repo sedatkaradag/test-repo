@@ -1,0 +1,104 @@
+{
+  "entry_id": "quran:17:30",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Israa 17:30",
+  "slot": "2026-12-25_reel-eu",
+  "publish_at": "2026-12-25T17:56:39Z",
+  "local_slot": "2026-12-25 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-25_reel-eu.jpg",
+  "video": "queue/2026-12-25_reel-eu.mp4",
+  "cover": "queue/2026-12-25_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Comparing your income to everyone else's?\n\nAllah says, “Your Lord extends provision to whom He wills or restricts it. He is All-Aware and All-Seeing of His slaves.” Their portion and yours come from the same Lord, and He sees you.\n\nSurah Al-Israa 17:30\n\nSay Alhamdulillah for one thing you already have.\n\n#rizq #comparison #contentment #surahisra\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "Your Lord extends provision to whom He wills or restricts it. He is All-Aware and All-Seeing of His slaves (Surah Al-Israa 17:30)",
+  "theme": "comparing income / your Lord extends or restricts provision",
+  "review": "Approved round 1: Arabic, English, reference, frame and caption checked",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:17:30",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Comparing your income to everyone else's?",
+    "hook_lines": [
+      "Comparing your income to",
+      "everyone else's?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "017030",
+        "lines": [
+          "إِنَّ رَبَّكَ يَبۡسُطُ ٱلرِّزۡقَ لِمَن يَشَآءُ",
+          "وَيَقۡدِرُۚ إِنَّهُۥ كَانَ بِعِبَادِهِۦ خَبِيرَۢا",
+          "بَصِيرٗا ٣٠"
+        ],
+        "y": 610.0,
+        "meal": [
+          "Your Lord extends provision to whom He wills",
+          "or restricts it. He is All-Aware and All-Seeing of",
+          "His slaves."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1108.0,
+    "full": "Your Lord extends provision to whom He wills or restricts it. He is All-Aware and All-Seeing of His slaves.",
+    "full_lines": [
+      "Your Lord extends provision to whom He wills",
+      "or restricts it. He is All-Aware and All-Seeing of",
+      "His slaves."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Israa 17:30",
+    "ref_y": 1321.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Say Alhamdulillah for one thing you already have.",
+    "cta_lines": [
+      "Say Alhamdulillah for one thing you already",
+      "have."
+    ],
+    "cta_size": 48,
+    "line_y": 1379.0,
+    "handle_y": 1525.0,
+    "handle_size": 27
+  },
+  "layout_hash": "fe80aa3031734f43d14a7d0d",
+  "created_at": "2026-12-24T05:46:48+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "017030"
+    ],
+    "done": false
+  }
+}

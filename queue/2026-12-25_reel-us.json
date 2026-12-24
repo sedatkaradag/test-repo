@@ -1,0 +1,95 @@
+{
+  "entry_id": "quran:21:107",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Anbiyaa 21:107",
+  "slot": "2026-12-25_reel-us",
+  "publish_at": "2026-12-26T01:26:14Z",
+  "local_slot": "2026-12-25 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-25_reel-us.jpg",
+  "video": "queue/2026-12-25_reel-us.mp4",
+  "cover": "queue/2026-12-25_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "Sent as a mercy to the whole world\n\nAllah says to His Messenger, “We have not sent you [O Prophet] except as a mercy to the worlds.” Tonight, send blessings upon him and thank Allah for that mercy.\n\nSurah Al-Anbiyaa 21:107\n\nSend blessings upon the Prophet before you sleep tonight.\n\n#prophetmuhammad #mercytotheworlds #salawat #surahanbiya\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "We have not sent you [O Prophet] except as a mercy to the worlds (Surah Al-Anbiyaa 21:107)",
+  "theme": "the Prophet as mercy / sent as a mercy to the worlds (Friday night)",
+  "review": "Approved round 1: Arabic, English, reference, frame and caption checked",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:21:107",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Sent as a mercy to the whole world",
+    "hook_lines": [
+      "Sent as a mercy to the whole",
+      "world"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "021107",
+        "lines": [
+          "وَمَآ أَرۡسَلۡنَٰكَ إِلَّا رَحۡمَةٗ لِّلۡعَٰلَمِينَ ١٠٧"
+        ],
+        "y": 760.0,
+        "meal": [
+          "We have not sent you [O Prophet] except as a",
+          "mercy to the worlds."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 946.0,
+    "full": "We have not sent you [O Prophet] except as a mercy to the worlds.",
+    "full_lines": [
+      "We have not sent you [O Prophet] except as a",
+      "mercy to the worlds."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Anbiyaa 21:107",
+    "ref_y": 1096.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send blessings upon the Prophet before you sleep tonight.",
+    "cta_lines": [
+      "Send blessings upon the Prophet before you",
+      "sleep tonight."
+    ],
+    "cta_size": 48,
+    "line_y": 1154.0,
+    "handle_y": 1300.0,
+    "handle_size": 27
+  },
+  "layout_hash": "2a08c4837cabf7134ff9fd62",
+  "created_at": "2026-12-24T05:47:02+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "021107"
+    ],
+    "done": false
+  }
+}

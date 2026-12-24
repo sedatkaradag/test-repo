@@ -1,0 +1,114 @@
+{
+  "entry_id": "quran:35:5",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Faatir 35:5",
+  "slot": "2026-12-25_reel-pk",
+  "publish_at": "2026-12-25T15:31:13Z",
+  "local_slot": "2026-12-25 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-25_reel-pk.jpg",
+  "video": "queue/2026-12-25_reel-pk.mp4",
+  "cover": "queue/2026-12-25_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "An ayah for the endless scroll\n\nAllah says, “O mankind, indeed Allah’s promise is true, so do not let the life of this world deceive you, nor let the Deceiver [Satan] deceive you concerning Allah.” The feed will always have more. Give some of tonight to what lasts.\n\nSurah Faatir 35:5\n\nPut the phone down for ten minutes and spend them with Allah.\n\n#phonehabits #dunya #timemanagement #surahfatir\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "O mankind, indeed Allah’s promise is true, so do not let the life of this world deceive you, nor let the Deceiver [Satan] deceive you concerning Allah (Surah Faatir 35:5)",
+  "theme": "phone and time / do not let the life of this world deceive you",
+  "review": "Approved round 1: Arabic, English, reference, frame and caption checked",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:35:5",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "An ayah for the endless scroll",
+    "hook_lines": [
+      "An ayah for the endless",
+      "scroll"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "035005",
+        "lines": [
+          "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّ وَعۡدَ ٱللَّهِ حَقّٞۖ فَلَا",
+          "تَغُرَّنَّكُمُ ٱلۡحَيَوٰةُ ٱلدُّنۡيَا وَلَا يَغُرَّنَّكُم",
+          "بِٱللَّهِ ٱلۡغَرُورُ ٥"
+        ],
+        "y": 594.4,
+        "meal": [
+          "O mankind, indeed Allah’s promise is true, so do",
+          "not let the life of this world deceive you, nor let",
+          "the Deceiver [Satan] deceive you concerning",
+          "Allah."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "O mankind, indeed Allah’s promise is true, so do not let the life of this world deceive you, nor let the Deceiver [Satan] deceive you concerning Allah.",
+    "full_lines": [
+      "O mankind, indeed Allah’s promise is true, so do",
+      "not let the life of this world deceive you, nor let",
+      "the Deceiver [Satan] deceive you concerning",
+      "Allah."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Faatir 35:5",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Put the phone down for ten minutes and spend them with Allah.",
+    "cta_lines": [
+      "Put the phone down for ten minutes and",
+      "spend them with Allah."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "f9391d50fa27efeca9c3d374",
+  "created_at": "2026-12-24T05:46:22+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "035005"
+    ],
+    "done": false
+  }
+}
