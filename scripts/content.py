@@ -111,13 +111,30 @@ _Q_SUBJ = {"you", "they", "we", "he", "she", "it", "i", "people", "the", "those"
 _Q_WH = {"What", "Which", "Why", "How"}   # not "Who": the source writes "Who" for Allah in statements
 
 
+def _negative_question(sentence):
+    """"Have We not reassured your heart ...; and relieved you ...; and raised high your fame": one
+    question over several verses joined with semicolons. Every later part must lean on the first
+    ("and relieved", "that weighed", "and the sky, how ..."); a new statement ends the question."""
+    parts = [p.strip(" \"“‘'([") for p in sentence.split(";")]
+    head = re.findall(r"[A-Za-z’']+", parts[0])[:3]
+    if len(parts) < 2 or len(head) < 3 or not head[0][0].isupper() or head[0].lower() not in _Q_AUX \
+            or head[1].lower() not in _Q_SUBJ or head[2].lower() != "not":
+        return False
+    return all(re.match(r"(?:that|which) [a-z]+ed\b|and [a-z]+ed\b|and the \w+, how ", p) for p in parts[1:])
+
+
 def end_mark(text):
     """Punctuation for a text the source leaves without a final mark (punctuation only, never words).
     The source translation often drops the question mark at a verse end ("Do people think ... the
     test"), so: '?' when the last sentence is plainly a question (auxiliary + subject: "Do people",
     "Did He not", "Will you"), '' (leave it as the source has it) when it may be a question
     ("How can you ...", "What message ...", "Had I been near ..."), otherwise '.'."""
+    if _negative_question(re.split(r"(?<=[.!?:])[\"”’']*\s+", text.strip())[-1]):
+        return "?"
     last = re.split(r"(?<=[.!?;:])[\"”’']*\s+", text.strip())[-1].lstrip("\"“‘'([")
+    called = re.match(r"O\b[^,]*, (?=(?:why|do|does|did|will|are|have) )", last)   # "O you who believe, why do you ..."
+    if called:
+        last = last[called.end()].upper() + last[called.end() + 1:]
     words = re.findall(r"[A-Za-z’']+", last)
     if len(words) >= 2:
         w0, w1 = words[0].lower(), words[1].lower()
@@ -128,6 +145,8 @@ def end_mark(text):
                 # Often a condition ("Had they believed, We would have ...", "Were it not for ..."):
                 # a full stop when the main clause is plain, otherwise leave it as the source has it.
                 return "." if re.search(r",\s+(?:then|We|we|I|they|he|it|Allah|you)\b", last) else ""
+            return "?"
+        if w0 == "why" and words[0] == "Why" and w1 in _Q_AUX:
             return "?"
         if words[0] in _Q_WH and not (w0 == "what" and w1 in ("a", "an")):
             return ""

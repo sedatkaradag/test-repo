@@ -86,11 +86,14 @@ def fetch():
                       fields="id,timestamp,permalink,comments_count", limit=50).get("data", [])
     cutoff = now() - LOOKBACK
     new = []
+    counted = returned = 0   # what Instagram counts on the posts, and what the API hands over
     for m in media:
         if parse(m["timestamp"]) < cutoff or not m.get("comments_count"):
             continue
         rows = api._call("GET", f"{m['id']}/comments", limit=50,
                          fields="id,text,username,timestamp,replies{id,text,username,timestamp}").get("data", [])
+        counted += m["comments_count"]
+        returned += len(rows) + sum(len((c.get("replies") or {}).get("data", [])) for c in rows)
         for c in rows:
             if c.get("username") == me:
                 continue
@@ -115,6 +118,10 @@ def fetch():
     DIR.mkdir(exist_ok=True)
     INBOX.write_text(json.dumps(inbox, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     print(f"{len(new)} new comment(s), {len(inbox)} in inbox")
+    print(f"posts checked: {len(media)}; comments counted by Instagram: {counted}, returned by the API: {returned}")
+    if counted and not returned:
+        print("::warning::Instagram counts comments but returns none: the token is probably missing "
+              "instagram_business_manage_comments")
     commit(f"comments: {len(new)} new")
 
 
