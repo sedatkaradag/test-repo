@@ -18,6 +18,7 @@ import json
 import random
 import re
 import sys
+import tempfile
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -175,7 +176,9 @@ def taken_ids():
     """Entry ids that count as used by the queue (for the repeat check)."""
     ids = set()
     for i in queued():
-        if i.get("status") not in NOT_TAKEN:
+        # A failed post the owner has looked at and dismissed never reached the page either.
+        gone = i.get("status") == "failed" and i.get("dismissed") and not i.get("media_id")
+        if i.get("status") not in NOT_TAKEN and not gone:
             ids.add(i["entry_id"])
             ids |= set(i.get("entry_ids") or [])
     return ids
@@ -388,6 +391,24 @@ def reel_hooks(n=10, exclude_slot=None):
     return [i["caption"].strip().splitlines()[0] for i in reels[-n:] if i.get("caption")]
 
 
+CHECKED = Path(tempfile.gettempdir()) / "halal_checked_hooks.json"   # this run only, never committed
+
+
+def checked_hooks(exclude_slot, add=None):
+    """Hooks that already passed --check in the last 6 hours for other slots. A daily run prepares
+    several Reels before queueing any of them, so the queue alone cannot show a repeated opening."""
+    now_ = dt.datetime.now(dt.timezone.utc).timestamp()
+    try:
+        seen = json.loads(CHECKED.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        seen = {}
+    seen = {k: v for k, v in seen.items() if now_ - v["at"] < 6 * 3600}
+    if add:
+        seen[exclude_slot] = {"hook": add, "at": now_}
+        CHECKED.write_text(json.dumps(seen, ensure_ascii=False), encoding="utf-8")
+    return [v["hook"] for k, v in seen.items() if k != exclude_slot]
+
+
 def _opening(line, k=2):
     return " ".join(re.findall(r"[a-z0-9']+", line.lower())[:k])
 
@@ -443,6 +464,10 @@ def cmd_add_reel(a):
     hook = caption.splitlines()[0].strip()
     if _opening(hook) and _opening(hook) in {_opening(h) for h in reel_hooks(exclude_slot=a.slot)}:
         problems.append(f"hook starts like one of the last 10 Reels hooks (\"{_opening(hook)} ...\"); "
+                        "use another kind of opening")
+    elif getattr(a, "check", False) and _opening(hook) and \
+            _opening(hook) in {_opening(h) for h in checked_hooks(a.slot)}:
+        problems.append(f"another Reel checked in this run starts the same way (\"{_opening(hook)} ...\"); "
                         "use another kind of opening")
     if problems:
         sys.exit("REJECT caption: " + "; ".join(problems))
@@ -878,6 +903,8 @@ if __name__ == "__main__":
             for line in buf.getvalue().splitlines():
                 if not line.startswith(("QUEUED", "queued")):
                     print(line)
+        if a.cmd == "add-reel":
+            checked_hooks(a.slot, add=Path(a.caption_file).read_text(encoding="utf-8").strip().splitlines()[0])
         print("CHECK OK: every code check passed; nothing was queued. Now send exactly this text to the verifier.")
     else:
         run(a)

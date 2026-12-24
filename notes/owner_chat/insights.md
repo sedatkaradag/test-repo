@@ -69,3 +69,12 @@ Hazırlama betikleri `notes/owner_chat/dashboard/`: `series.py` (git geçmişind
 okumaları) → `build.py` (gönderi satırları, 24. saate enterpolasyon) → `analyze.py` (`res.json`: format,
 kategori, slot, kâri karşılaştırmaları). Artifact'ın sayfası ve veri kümesi tanımlarının son hali
 `dashboard/docs/` içinde (`files_index.html.json` = sayfa).
+
+## Trial Reels bizde erişimi kısıyor (24 Ara 2026)
+Dört trial Reels: SubhanAllah koşusu 114, Rajab 115, deve 137 görüntüleyen; kaş videosu ~1.480 (33 paylaşım, 26 kayıt). Hepsi %100 takipçi dışı.
+Aynı günlerin 45 normal ayet Reels'i: en düşük 1.088, ortanca 1.267, izleyicinin %97'si zaten takipçi dışı. Deveden bir saat sonra çıkan normal Reels (92:5-7) 1.512 kişi.
+- Fark takipçi izlenmesinden gelmiyor (normal Reels'te takipçi payı %3): normal Reels ~1.100 takipçi dışı kişiye ulaşıyor, trial ilk ~115-140 kişide kalıyor.
+- Trial'dan çıkan tek video paylaşılan videoydu. Deve: atlanma %48 (normal ortanca %71), 0 paylaşım, 1 kayıt.
+- Örnek sayısı az (4); normal olsaydı kesin tutardı denemez, ama tabanı ~1.100 olurdu. Güçlü videoyu trial paylaşma. Trial ile normali birbirine kıyaslama.
+- Örnek hesap @barakahraaz 87,8 bin takipçili; "Build a camel" 3,3 Mn, Urducası 8 Mn, ama öbür videolarının çoğu 35-115 bin.
+

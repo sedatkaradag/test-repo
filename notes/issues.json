@@ -257,8 +257,10 @@
     "detail": "94:1-4 (Have We not reassured your heart...) kaynakta son işaretsiz bir soru; render.py ve reels.py sonuna '?' yerine '.' koyuyor. Denetçi reddetti, slot 4:32 ile dolduruldu. Öneri: bitiş noktalaması için soru algılaması (Have We not / Did ... başlangıçları) eklensin.",
     "ref": "quran:94:1-4",
     "source": "Günlük içerik, 2026-12-02",
-    "status": "open",
-    "opened_at": "2026-12-02T05:48:03Z"
+    "status": "closed",
+    "opened_at": "2026-12-02T05:48:03Z",
+    "closed_at": "2026-12-24T07:36:39Z",
+    "resolution": "Düzeltildi (24 Ara): 'Have We not ...; and ...' gibi birkaç ayete yayılan sorular artık soru işaretiyle bitiyor. Bütün ayetler ve hadisler eski ve yeni kuralla karşılaştırıldı: yalnızca gerçek soru olan 5 ayet, bunların geçtiği aralıklar, 88:17-20, 94:1-4 ve 2 hadis değişti. Yalnızca noktalama. 94:1-4 kodun bütün kontrollerinden geçti, artık seçilebilir."
   },
   {
     "id": "S-023",
@@ -267,8 +269,10 @@
     "detail": "94:1-4 ('Have We not reassured your heart ...') kaynakta son işaretsiz; render.py ve reels.py sonuna soru işareti yerine nokta koyuyor. Denetçi reddetti, 2026-12-05_reel-us için 43:68-70 kullanıldı. Öneri: soru algılamasını 'Have We not' gibi kalıplara genişletmek.",
     "ref": "quran:94:1-4",
     "source": "Günlük içerik, 2026-12-04",
-    "status": "open",
-    "opened_at": "2026-12-04T05:46:11Z"
+    "status": "closed",
+    "opened_at": "2026-12-04T05:46:11Z",
+    "closed_at": "2026-12-24T07:36:39Z",
+    "resolution": "S-022 ile aynı sorun, orada düzeltildi (24 Ara): 94:1-4 artık soru işaretiyle bitiyor."
   },
   {
     "id": "S-026",
@@ -277,8 +281,10 @@
     "detail": "content.py end_mark, 'Have We not reassured your heart...; ...; and raised high your fame for you' metnini soru olarak tanımıyor (cümle noktalı virgüllerle bölünmüş, 'Have We not' ile başlıyor) ve sonuna nokta koyuyor. Denetçi reddetti, 2026-12-13_reel-eu-am için başka içerik seçildi. Öneri: end_mark noktalı virgülle bölünmüş soru cümlelerinde ilk parçaya da baksın.",
     "ref": "quran:94:1-4",
     "source": "Günlük içerik, 2026-12-12",
-    "status": "open",
-    "opened_at": "2026-12-12T05:42:44Z"
+    "status": "closed",
+    "opened_at": "2026-12-12T05:42:44Z",
+    "closed_at": "2026-12-24T07:36:39Z",
+    "resolution": "S-022 ile aynı sorun, orada düzeltildi (24 Ara): 94:1-4 artık soru işaretiyle bitiyor."
   },
   {
     "id": "S-027",
@@ -287,8 +293,10 @@
     "detail": "18:23-24 kancası ('Before you plan tomorrow, remember this') --check'ten geçti ve denetçi onayladı; ama aynı çalışmada önce kuyruğa giren 2026-12-13_reel-eu-am kancası da 'Before you' ile başladığı için add-reel REJECT verdi. AGENT.md 7. adıma göre içerikten vazgeçildi, slot başka içerikle dolduruldu. Öneri: aynı çalışmada birden fazla Reels hazırlanırken --check, aynı çalışmada hazırlanan diğer kancaları da hesaba katsın (ya da ajan kancaları birbirine karşı kontrol etsin).",
     "ref": "2026-12-13_reel-us",
     "source": "Günlük içerik, 2026-12-12",
-    "status": "open",
-    "opened_at": "2026-12-12T05:45:36Z"
+    "status": "closed",
+    "opened_at": "2026-12-12T05:45:36Z",
+    "closed_at": "2026-12-24T07:36:39Z",
+    "resolution": "Düzeltildi (24 Ara): add-reel --check, aynı çalışmada daha önce kontrolden geçen öbür Reels kancalarına da bakıyor. Aynı iki kelimeyle başlayan ikinci kanca denetçiye gitmeden reddediliyor. Gerçek komutla denendi."
   },
   {
     "id": "S-028",
@@ -297,8 +305,10 @@
     "detail": "10 Ara 18:00 UTC - 11 Ara 18:00 UTC arasında paylaşılan beş ayet Reels'i (12:56, 17:110, 8:2, 2:262, 6:160) 151-169 reach'te kaldı (hafta ortalaması ~1250); aynı aralıktaki elle paylaşım ('Rajab has begun', 22:09 UTC) da 114. Hepsi published, hata yok; 12 Aralık'tan itibaren erişim normale döndü. Tema, kâri ve süre olağan; sebep veride görünmüyor, Instagram'ın geçici dağıtım kısıtı olabilir. Öneri: sahibi Instagram uygulamasında Ayarlar > Hesap durumu'na baksın (önerilme uygunluğu); tekrarlarsa paylaşım sıklığı ve elle paylaşımların içeriği gözden geçirilsin.",
     "ref": "2026-12-10_reel-eu, 2026-12-10_reel-us, 2026-12-11_reel-eu-am, 2026-12-11_reel-pk, 2026-12-11_reel-eu",
     "source": "Analist, 2026-12-14",
-    "status": "open",
-    "opened_at": "2026-12-14T06:26:26Z"
+    "status": "closed",
+    "opened_at": "2026-12-14T06:26:26Z",
+    "closed_at": "2026-12-24T07:37:36Z",
+    "resolution": "Tekrarlamadı (24 Ara): 12 Aralık'tan beri 45 otomatik ayet Reels'inin en düşüğü 1.088 erişim, ortancası 1.267. O 24 saatte gönderiler ilk ~130 takipçi dışı izleyicide kalmış (10 Ara 12:56, 11 Ara 8:2: 162 kişi, %80'i takipçi değil), sonra dağıtım açılmamış. Sahibi hesap durumunda sorun görmedi. Sebebi kesin bilinmiyor; bizim tarafta yapılacak bir şey yok. Tekrarlarsa yeniden açılır."
   },
   {
     "id": "S-029",
@@ -307,14 +317,16 @@
     "detail": "94:1-4 (Have We not reassured your heart ... raised high your fame for you) kaynağında son işaret yok; render.py ve reels.py metni soru işareti yerine nokta ile bitiriyor. Denetçi bu yüzden reddetti, 2026-12-18_reel-us slotu 16:119 ile dolduruldu. Öneri: noktalama kuralı 'Have We not' gibi retorik soruları da soru olarak tanısın.",
     "ref": "quran:94:1-4",
     "source": "Günlük içerik, 2026-12-17",
-    "status": "open",
-    "opened_at": "2026-12-17T05:51:19Z"
+    "status": "closed",
+    "opened_at": "2026-12-17T05:51:19Z",
+    "closed_at": "2026-12-24T07:36:39Z",
+    "resolution": "S-022 ile aynı sorun, orada düzeltildi (24 Ara): 94:1-4 artık soru işaretiyle bitiyor."
   },
   {
     "id": "S-030",
     "kind": "code",
-    "title": "İstatistikler yorum gösteriyor ama yorum çekme işi hiç yorum bulmuyor",
-    "detail": "history/insights.json (19 Ara 01:41 UTC) 52 gönderide toplam 84 yorum gösteriyor (ör. 17 Ara 18:03 UTC Reels'inde 3). comments-fetch hatasız bitiyor ama 19 Ara 00:43 UTC çalışması '0 new comment(s), 0 in inbox' yazdı; inbox boş. Etkisi: takipçi yorumları varsa panele taslak düşmüyor. Sebep doğrulanmadı: yorum izni eksik olabilir ya da sayılanlar sayfanın kendi yorumlarıdır (kod bunları atlıyor). Öneri: ana ajan bu Reels'lerin yorumlarını Instagram'daki gerçek yorumlarla ve API yanıtıyla karşılaştırsın.",
+    "title": "Yorumlar panele düşmüyor: Instagram yorumları API'ye vermiyor (Meta ayarı gerekiyor)",
+    "detail": "Doğrulandı (24 Ara): Instagram son 50 gönderide 18 yorum sayıyor, API hata vermeden 0 yorum döndürüyor. 21 Aralık Guess the Surah'ta gerçek takipçi yorumları var, yani kod kendi yorumlarımızı atladığı için değil. Olası sebep: Meta uygulaması hâlâ 'Development' modunda ve/veya token'da instagram_business_manage_comments izni yok (README'deki izin listesinde bu izin yazmıyor). Sahibinin yapması gereken: developers.facebook.com'da uygulamayı 'Live' yapmak ve bu izinle yeni token alıp GitHub'da IG_ACCESS_TOKEN'a girmek. comments-fetch artık her çalışmada sayılan ve dönen yorum sayısını yazıyor; 'returned' sıfırdan büyük olunca kapatılır.",
     "ref": "comments-fetch / comments/inbox.json",
     "source": "Panel senkronu America/New_York, 2026-12-18",
     "status": "open",
@@ -327,8 +339,10 @@
     "detail": "94:1-4 ('Have We not reassured your heart ... raised high your fame for you') kaynakta son işaret yok; render.py/reels.py sonuna '?' yerine '.' ekliyor. Denetçi reddetti, slot 8:28 ile dolduruldu. 'Have We not ...' ile başlayan soruların algılanması düzeltilmeli; düzeltilene kadar bu tür sorular (ör. 67:13-14) seçilemez.",
     "ref": "quran:94:1-4",
     "source": "Günlük içerik, 2026-12-21",
-    "status": "open",
-    "opened_at": "2026-12-21T05:48:53Z"
+    "status": "closed",
+    "opened_at": "2026-12-21T05:48:53Z",
+    "closed_at": "2026-12-24T07:36:39Z",
+    "resolution": "S-022 ile aynı sorun, orada düzeltildi (24 Ara): 94:1-4 artık soru işaretiyle bitiyor."
   },
   {
     "id": "S-032",
@@ -337,8 +351,10 @@
     "detail": "Kaynak meal 'why do you say what you do not do.' diye noktayla bitiyor; kart ve Reels ayetler arasına nokta koyuyor, soru işareti değil. Denetçi reddetti, içerik kullanılmadı. Öneri: birleştirilen ayetlerde açık soru cümlesi için '?' kuralı ya da bu içerik kara listeye.",
     "ref": "quran:61:2-3",
     "source": "Günlük içerik, 2026-12-23",
-    "status": "open",
-    "opened_at": "2026-12-23T05:42:16Z"
+    "status": "closed",
+    "opened_at": "2026-12-23T05:42:16Z",
+    "closed_at": "2026-12-24T07:36:39Z",
+    "resolution": "Düzeltildi (24 Ara): 'O you who believe, why do you ...' gibi hitapla başlayan sorular da tanınıyor. 61:2-3 artık '... why do you say what you do not do? It is ...' diye çıkıyor."
   },
   {
     "id": "S-033",
@@ -347,7 +363,9 @@
     "detail": "Kuyruk öğesi failed; hata: Instagram 'Application request limit reached' (code 4, geçici). Gönderi o slotta paylaşılmadı ve panelden kaldırılmadı (dismissed yok). Öneri: sahibi panelden kaldırsın ya da içerik ileride yeniden kullanılsın.",
     "ref": "2026-12-07_reel-pk",
     "source": "Günlük içerik, 2026-12-24",
-    "status": "open",
-    "opened_at": "2026-12-24T05:48:33Z"
+    "status": "closed",
+    "opened_at": "2026-12-24T05:48:33Z",
+    "closed_at": "2026-12-24T07:36:39Z",
+    "resolution": "Kapatıldı (24 Ara): S-024 ile aynı gönderi. Sahibi 7 Aralık'ta bunu hiç yapılmamış saymıştı. Kayıt panelden kaldırıldı. Kod başarısız gönderinin ayetini kullanılmış sayıyordu; düzeltildi, 31:22 yeniden seçilebilir."
   }
 ]

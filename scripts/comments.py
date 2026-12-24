@@ -120,8 +120,8 @@ def fetch():
     print(f"{len(new)} new comment(s), {len(inbox)} in inbox")
     print(f"posts checked: {len(media)}; comments counted by Instagram: {counted}, returned by the API: {returned}")
     if counted and not returned:
-        print("::warning::Instagram counts comments but returns none: the token is probably missing "
-              "instagram_business_manage_comments")
+        print("::warning::Instagram counts comments but returns none: the Meta app is probably still in "
+              "Development mode, or the token lacks instagram_business_manage_comments")
     commit(f"comments: {len(new)} new")
 
 
