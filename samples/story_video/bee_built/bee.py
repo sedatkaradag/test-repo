@@ -55,7 +55,7 @@ def materials():
     for k,(c,s) in enumerate((("4","5"),("8","9"))):
         m=bpy.data.materials.new(f"wing{k}"); m.use_nodes=True; nt=m.node_tree; L=nt.links.new; b=nt.nodes["Principled BSDF"]
         tc=N(nt,"ShaderNodeTexImage",image=img(TX+c+".png")); hs=N(nt,"ShaderNodeSeparateColor",mode="HSV"); L(tc.outputs[0],hs.inputs[0])
-        al=N(nt,"ShaderNodeMapRange",i1=.16,i2=.55,i3=.16,i4=1.); L(hs.outputs[1],al.inputs[0]); dk=N(nt,"ShaderNodeMapRange",i1=.75,i2=.35,i3=.0,i4=.8); L(hs.outputs[2],dk.inputs[0]); mxx=N(nt,"ShaderNodeMath",operation="MAXIMUM"); L(al.outputs[0],mxx.inputs[0]); mxx.inputs[1].default_value=.0
+        al=N(nt,"ShaderNodeMapRange",i1=.16,i2=.55,i3=.27,i4=1.); L(hs.outputs[1],al.inputs[0]); dk=N(nt,"ShaderNodeMapRange",i1=.75,i2=.35,i3=.0,i4=.8); L(hs.outputs[2],dk.inputs[0]); mxx=N(nt,"ShaderNodeMath",operation="MAXIMUM"); L(al.outputs[0],mxx.inputs[0]); mxx.inputs[1].default_value=.0
         ve=N(nt,"ShaderNodeMix",data_type="RGBA"); L(mxx.outputs[0],ve.inputs[0]); ve.inputs[6].default_value=(.93,.95,.97,1); ve.inputs[7].default_value=(.20,.075,.02,1); L(ve.outputs[2],b.inputs["Base Color"]); L(mxx.outputs[0],b.inputs["Alpha"])
         b.inputs["Roughness"].default_value=.12; b.inputs["Thin Film Thickness"].default_value=420; b.inputs["Thin Film IOR"].default_value=1.5; out.append(m)
     m=bpy.data.materials.new("eye"); m.use_nodes=True; nt=m.node_tree; L=nt.links.new; b=nt.nodes["Principled BSDF"]; at=N(nt,"ShaderNodeAttribute",attribute_type="OBJECT",attribute_name="eye"); mx=N(nt,"ShaderNodeMix",data_type="RGBA"); L(at.outputs["Fac"],mx.inputs[0]); mx.inputs[6].default_value=(.86,.72,.50,1); mx.inputs[7].default_value=(.012,.008,.007,1); L(mx.outputs[2],b.inputs["Base Color"]); b.inputs["Roughness"].default_value=.16; b.inputs["Coat Weight"].default_value=.8
@@ -96,12 +96,14 @@ def build(col=None):
             n0={"1":1,"2":1,"3":2}[l]; segs=[d[:n0],d[n0:n0+1],d[n0+1:n0+2],d[n0+2:n0+3],d[n0+3:]]; prev="thorax"
             for k,ps in enumerate(segs): nm=f"leg{l}{s}{k}"; add(nm,S(ps),j[ps[0]],prev); prev=nm
     return B
-FURC={"thorax":(26000,.050,(.80,.48,.13),(.22,.11,.03)),"head":(7000,.024,(.82,.56,.22),(.22,.12,.04)),"abd0":(4200,.028,(.84,.56,.18),(.30,.16,.05)),"abd1":(3000,.013,(.88,.64,.28),(.45,.26,.08)),"abd2":(3000,.012,(.88,.64,.28),(.45,.26,.08)),"abd3":(2600,.011,(.88,.64,.28),(.45,.26,.08)),"abd4":(1800,.010,(.7,.5,.24),(.3,.18,.07))}
+FURC={"thorax":(26000,.050,(.80,.48,.13),(.22,.11,.03)),"head":(7000,.017,(.82,.56,.22),(.22,.12,.04)),"abd0":(4200,.028,(.84,.56,.18),(.30,.16,.05)),"abd1":(3000,.013,(.88,.64,.28),(.45,.26,.08)),"abd2":(3000,.012,(.88,.64,.28),(.45,.26,.08)),"abd3":(2600,.011,(.88,.64,.28),(.45,.26,.08)),"abd4":(1800,.010,(.7,.5,.24),(.3,.18,.07))}
 def fur(B,scale=1.,seed=2):
     """hair curves per bone; returns name -> (obj, roots, points) ; grow(F,name,g) sets the length 0..1"""
     r=np.random.default_rng(seed); F={}
     for n,(cnt,ln,c0,c1) in FURC.items():
         me=B[n]["obj"].data; me.calc_loop_triangles(); vc=np.array([v.co for v in me.vertices]); vn=np.array([v.normal for v in me.vertices]); tr=np.array([x.vertices for x in me.loop_triangles]); P=vc[tr]; ar=np.linalg.norm(np.cross(P[:,1]-P[:,0],P[:,2]-P[:,0]),axis=1); cnt=int(cnt*scale)
+        if n=="head":
+            cc=P.mean(1)+np.array(B[n]["pivot"]); ar=ar*(np.minimum(*[((cc[:,0]+.371)/.066)**2+((cc[:,1]-s*.097)/.052)**2+((cc[:,2]-.039)/.098)**2 for s in(1,-1)])>1)
         i=r.choice(len(tr),cnt,p=ar/ar.sum()); b=r.dirichlet((1,1,1),cnt); root=(P[i]*b[...,None]).sum(1); nn=(vn[tr[i]]*b[...,None]).sum(1); nn/=np.linalg.norm(nn,axis=1)[:,None]+1e-9
         back=np.array((1.,0,-.15)); d=nn+.55*back+r.normal(size=(cnt,3))*.22; d/=np.linalg.norm(d,axis=1)[:,None]; L_=ln*r.uniform(.6,1.15,cnt)[:,None]; q=np.stack([root,root+d*L_*.36,root+(d+.10*back)*L_*.70+np.array((0,0,-.02))*L_,root+(d+.28*back)*L_+np.array((0,0,-.08))*L_],1)
         hc=bpy.data.hair_curves.new("fur_"+n); hc.add_curves([4]*cnt); hc.position_data.foreach_set("vector",q.astype(np.float32).ravel()); ra=hc.attributes.get("radius") or hc.attributes.new("radius","FLOAT","POINT"); ra.data.foreach_set("value",np.tile(np.array((.0013,.0012,.0009,.0002),np.float32),cnt))
