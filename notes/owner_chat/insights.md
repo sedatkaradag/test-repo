@@ -78,3 +78,13 @@ Aynı günlerin 45 normal ayet Reels'i: en düşük 1.088, ortanca 1.267, izleyi
 - Örnek sayısı az (4); normal olsaydı kesin tutardı denemez, ama tabanı ~1.100 olurdu. Güçlü videoyu trial paylaşma. Trial ile normali birbirine kıyaslama.
 - Örnek hesap @barakahraaz 87,8 bin takipçili; "Build a camel" 3,3 Mn, Urducası 8 Mn, ama öbür videolarının çoğu 35-115 bin.
 
+## @senyapmadin incelemesi (25 Ara 2026)
+Aralık 2026'da açılmış Türkçe hayvan sayfası, 2 Reels, ~7.700 takipçi. Zürafa (23 Ara 17:12 UTC, 65 sn): 739 bin görüntülenme, 27,6 bin beğeni, 6.065 gönderme.
+Deve (24 Ara 16:01 UTC, 69 sn): 21 saatte 945 bin, 43,2 bin beğeni, 9.693 gönderme (%1,0). Kurgu bizim deveyle aynı; sonunda 88:17 meali var, tilavet görünmüyor.
+- Gelir: biyografide Shopier linki, 499 TL "Blender ve Claude ile film rehberi" (satıcı dijitalakcin). Araçları bizimkiyle aynı: Blender + Claude, ses ElevenLabs.
+- **Önceki tahminim yanlış çıktı:** "aynı konuyu günler sonra paylaşmak" engel değil; bu deve bizimkinden iki gün sonra çıktı ve patladı.
+- Bizden farkları: (1) profilde normal paylaşım, bizimki trial; (2) Türkçe (@barakahraaz'da da Urduca deve 8 Mn, İngilizcesi 3,3 Mn);
+  (3) ilk saniyede kemikler havadan düşüp birleşiyor ve cümle merakla başlıyor; (4) ~2 saniyede bir yeni görüntü, ekranda büyük sayı ve esprili nesneler
+  (50 derece, 35 KG, SU YOK, terlik, küvet); (5) sayfanın tek konusu hayvanlar; (6) caption "sıradaki hayvan hangisi olsun?" diye bitiyor.
+- Hangisinin belirleyici olduğu bilinmiyor. Denenecek: sıradaki hayvan videosu daha güçlü giriş ve bu yoğunlukla, normal Reels olarak.
+
