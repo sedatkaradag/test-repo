@@ -1,5 +1,5 @@
 # Bee video (An-Nahl 16:68) - brief, 25 Dec 2026. Normal Reel, not a trial (owner).
-Targets and lessons: notes/owner_chat/senyapmadin_analysis.md. Status 25 Dec evening: owner uploaded the model (release model-bee) and said go on; opening draft (6.6 s, 360x640 plates) sent, waiting for his notes. Rest not built yet.
+Targets and lessons: notes/owner_chat/senyapmadin_analysis.md. Status 25 Dec night: owner approved the opening look, voice and script; full draft (72.4 s, 360x640 plates) sent, waiting for his notes. Final render not started.
 
 ## Model
 Sketchfab "Apis Mellifera" by Nobilis the Palaeovespa (48fef512832c4c0185328b536ec96de3), CC Attribution (credit needed in the caption), 322k triangles, 3 materials, 9 textures,
@@ -35,3 +35,12 @@ opening.py OUT W H SAMPLES first last -> draft_open.py FRAMES VOICE OUT (caption
 Look: bee starts as an ivory shell (new bees are pale too), gets its colours and fur only at the end. Opening measured: motion 8.2, still frames 1 %, brightness 145 (targets 4.5 / 3 % / 140-150).
 Voice: Chatterbox am_echo, exaggeration .7, cfg .35, ref_speed .88, seed 1 (audio/tts, all 20 lines, about 56 s).
 To do in the full version: cut the abdomen rings with a clean plane (jagged edges in close-up), remove the faint lettering in the wing texture, show the paperclip a little longer, first render time about 175 s a frame at 1080x1920/48 samples on 2 cores.
+
+## Full film
+timing.py (voice takes + ASR words -> audio/lines.json, narr.flac; lines 17 and 19 from take seed 2) -> shots in opening.py (A), shots1.py (B-H), shots2.py (I-R4); film.py OUT W H SAMPLES first last renders global frames (shot table SH) ->
+render-work branch (SCRIPT=bee, prep.py builds the model from release model-bee) -> make.py OUT PLATES (captions, labels, verse, handle, logo from page.html; sound synthesised, no music). Plates: /tmp/bee/get.sh style unpack of render-out-0..19.
+Shots: A opening+fall | B wings 230/s | C straw | D x-ray, second stomach (blue shopping bag) | F lost in flowers | G compass | H teaspoon | I crowd | J dance map | K nectar | LA wax plates | LB comb | M watery, goes bad | N fans | O honey jar | P colours and fur | Q sunset, "No. / Allah did" | R1 bee, R2 mountains, R3 tree, R4 trellis with 16:68 | logo.
+Draft measured: motion 6.9, still 2 %, brightness 137. Render cost on runners is about the same as here: 360x640/10 samples 6-10 s a frame.
+Final setting tested: 720x1280, 8 samples, fast GI (use_fast_gi, ao_bounces 1, distance 6), adaptive .06, transparent bounces 8 = 16-29 s a frame, looks the same as 10 samples without it -> about 45 min in 20 parts (balance the parts by shot cost).
+To fix in the final: wings more visible in the sunset shots, sun tint less green, bee's face towards the camera when it gets its colours, handle 40 px (done).
+Caption must credit the model: "Apis Mellifera" by Nobilis the Palaeovespa (Sketchfab), CC BY.

@@ -54,7 +54,7 @@ def table():
 def ruler():
     """6 cm wooden ruler: centre at the origin, underside z=0; the scale is a drawn texture"""
     L_,Wd,Th=60*MM,17*MM,1.6*MM; S=60; im=Image.new("RGB",(int(L_*S*4),int(Wd*S*4)),(22,150,160)); a=np.array(im).astype(np.float32); r=np.random.default_rng(1); g=cv2.resize(r.normal(size=(90,8)).astype(np.float32),(a.shape[1],a.shape[0]),interpolation=cv2.INTER_CUBIC); a*=(1+.02*g[...,None]); im=Image.fromarray(np.clip(a,0,255).astype(np.uint8)); d=ImageDraw.Draw(im); px=S*4*MM
-    ft=ImageFont.truetype(os.path.join(os.path.dirname(os.path.abspath(__file__)),"../kahf_turning/fonts/Poppins-Medium.ttf"),int(px*3.4))
+    ft=ImageFont.truetype(os.path.join(os.path.dirname(os.path.abspath(__file__)),"fonts/Poppins-Medium.ttf"),int(px*3.4))
     for k in range(1,60):
         l=5.6 if k%10==0 else 4.2 if k%5==0 else 2.8; d.rectangle((k*px-px*.11,0,k*px+px*.11,l*px),fill=(245,250,248))
         if k%10==0: d.text((k*px,l*px+px*.5),str(k//10),font=ft,fill=(245,250,248),anchor="mt")
@@ -92,3 +92,24 @@ def daisy(loc,scale=1.,tilt=(0,0),seed=0,col=(.97,.96,.93)):
     for i in range(7): s.points[i].co=(.5*math.sin(i*.35),.25*math.sin(i*.5),-i*2.6,1)
     cu.materials.append(pbr("stem",(.22,.44,.08),.5)); st=bpy.data.objects.new("stem",cu); bpy.context.scene.collection.objects.link(st); st.parent=o
     o.location=loc; o.scale=(scale,)*3; o.rotation_euler=(tilt[0],tilt[1],r.uniform(0,6)); return o
+
+def pano_sun(fp="/tmp/bee/pano_sun.png",W=4096,H=2048):
+    """sunset over a meadow, sun at azimuth 0 (image centre), 9 degrees high"""
+    if os.path.exists(fp): return fp
+    r=np.random.default_rng(9); el=np.linspace(90,-90,H)[:,None]*np.ones((1,W)); az=np.linspace(-180,180,W)[None]*np.ones((H,1)); d=np.degrees(np.arccos(np.clip(np.sin(np.radians(el))*math.sin(math.radians(9))+np.cos(np.radians(el))*math.cos(math.radians(9))*np.cos(np.radians(az)),-1,1)))[...,None]
+    u=np.clip(el/90,0,1)[...,None]; C=lambda *c:np.array(c,np.float32); im=np.where(u<.12,C(1,.66,.30)+(C(.98,.52,.32)-C(1,.66,.30))*(u/.12),np.where(u<.38,C(.98,.52,.32)+(C(.62,.42,.58)-C(.98,.52,.32))*((u-.12)/.26),C(.62,.42,.58)+(C(.20,.24,.50)-C(.62,.42,.58))*np.clip((u-.38)/.62,0,1)))
+    im=im*(1-.35*np.exp(-d/22))+C(1,.50,.10)*np.exp(-d/15)*.55+C(1,.86,.45)*np.exp(-(d/3.2)**2)*1.2
+    def noise(sx,sy,o,sd):
+        rr=np.random.default_rng(sd); z=np.zeros((H,W),np.float32); a=1.
+        for k in range(o): g=rr.normal(size=(int(sy*2**k),int(sx*2**k))).astype(np.float32); g=np.concatenate([g,g[:,:1]],1); z+=a*cv2.resize(g,(W,H),interpolation=cv2.INTER_CUBIC); a*=.55
+        return z
+    m=np.clip((noise(6,22,5,3)-.2)/1.2,0,1)*np.clip((el-4)/10,0,1)*np.clip((70-el)/30,0,1); m=cv2.GaussianBlur(m.astype(np.float32),(0,0),8)[...,None]; im=im*(1-.6*m)+.6*m*(C(1,.62,.48)+C(.2,.25,.2)*np.exp(-d/40))
+    h=3.2+2.2*noise(14,2,4,5)[0]; h=np.clip(h,.8,9)[None]; tr=cv2.GaussianBlur((el<h).astype(np.float32),(0,0),8)[...,None]; im=im*(1-tr)+tr*(C(.30,.17,.12)+C(.5,.25,.08)*np.exp(-d/18)); g=cv2.GaussianBlur((el<-.5).astype(np.float32),(0,0),10)[...,None]; gn=noise(40,60,4,8)[...,None]; im=im*(1-g)+g*np.clip((C(.38,.30,.09)+C(.55,.33,.06)*np.exp(-d/26))*(1+.07*gn),0,1)
+    for k in range(420):
+        e=-r.uniform(.3,1)**2*38-.8; R_=int(r.uniform(.6,1.1)*(6+30*min(1,-e/30))); x=int(r.integers(R_+5,W-R_-6)); y=int((90-e)/180*H); q=np.zeros((2*R_+9,2*R_+9),np.float32); cv2.circle(q,(R_+4,R_+4),R_,float(r.uniform(.3,.75)),-1,cv2.LINE_AA); s=im[y-R_-4:y+R_+5,x-R_-4:x+R_+5]; c=[C(1,.72,.45),C(1,.62,.15),C(.95,.42,.38)][r.integers(3)]; s[:]=s*(1-q[...,None])+q[...,None]*c
+    im=cv2.GaussianBlur(im.astype(np.float32),(0,0),2.5); cv2.imwrite(fp,(np.clip(im,0,1)*255).astype(np.uint8)[...,::-1]); return fp
+def world_sun(rot=0.,strength=.95):
+    """rot = world azimuth of the sun in radians"""
+    w=bpy.data.worlds.new("sun"); bpy.context.scene.world=w; w.use_nodes=True; nt=w.node_tree; L=nt.links.new; bg=nt.nodes["Background"]; tc=N(nt,"ShaderNodeTexCoord"); mp=N(nt,"ShaderNodeMapping"); mp.inputs["Rotation"].default_value=(0,0,-rot); e=N(nt,"ShaderNodeTexEnvironment"); e.image=bpy.data.images.load(pano_sun()); L(tc.outputs["Generated"],mp.inputs[0]); L(mp.outputs[0],e.inputs[0]); L(e.outputs[0],bg.inputs[0]); bg.inputs[1].default_value=strength
+    bpy.context.scene["expo"]=.80
+    s=sun(az=math.degrees(rot),el=9,E=5.5); s.data.color=(1,.62,.30); s.data.angle=.02; return s
