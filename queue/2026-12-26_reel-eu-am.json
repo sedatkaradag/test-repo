@@ -1,0 +1,131 @@
+{
+  "entry_id": "quran:21:47",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Anbiyaa 21:47",
+  "slot": "2026-12-26_reel-eu-am",
+  "publish_at": "2026-12-26T07:18:10Z",
+  "local_slot": "2026-12-26 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-26_reel-eu-am.jpg",
+  "video": "queue/2026-12-26_reel-eu-am.mp4",
+  "cover": "queue/2026-12-26_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Small good deeds are never lost\n\nAllah says, “Even if a deed is the weight of a mustard seed, We will bring it forth.” Nothing good you do is too small to be counted. Start your Saturday with one small good deed.\n\nSurah Al-Anbiyaa 21:47\n\nWhich small deed will you do before lunch today?\n\n#smalldeeds #gooddeeds #islamicreminder #surahanbiyaa\n\nRecitation: Mishary Alafasy",
+  "alt_text": "We will place the scales of justice on the Day of Resurrection, and no soul will be wronged in the least. Even if a deed is the weight of a mustard seed, We will bring it forth. Sufficient are We as Reckoners (Surah Al-Anbiyaa 21:47)",
+  "theme": "small deeds / even a mustard seed's weight is brought forth (Saturday)",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked mark by mark, English/reference match, caption accurate",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:21:47",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Small good deeds are never lost",
+    "hook_lines": [
+      "Small good deeds are never",
+      "lost"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "021047",
+        "lines": [
+          "وَنَضَعُ ٱلۡمَوَٰزِينَ ٱلۡقِسۡطَ لِيَوۡمِ ٱلۡقِيَٰمَةِ فَلَا تُظۡلَمُ",
+          "نَفۡسٞ شَيۡـٔٗاۖ وَإِن كَانَ مِثۡقَالَ حَبَّةٖ مِّنۡ خَرۡدَلٍ أَتَيۡنَا",
+          "بِهَاۗ وَكَفَىٰ بِنَا حَٰسِبِينَ ٤٧"
+        ],
+        "y": 598.0,
+        "meal": [
+          "We will place the scales of justice on the Day of",
+          "Resurrection, and no soul will be wronged in the",
+          "least. Even if a deed is the weight of a mustard",
+          "seed, We will bring it forth. Sufficient are We as",
+          "Reckoners."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1000.0,
+    "full": "We will place the scales of justice on the Day of Resurrection, and no soul will be wronged in the least. Even if a deed is the weight of a mustard seed, We will bring it forth. Sufficient are We as Reckoners.",
+    "full_lines": [
+      "We will place the scales of justice on the Day of",
+      "Resurrection, and no soul will be wronged in the",
+      "least. Even if a deed is the weight of a mustard",
+      "seed, We will bring it forth. Sufficient are We as",
+      "Reckoners."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Anbiyaa 21:47",
+    "ref_y": 1339.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Which small deed will you do before lunch today?",
+    "cta_lines": [
+      "Which small deed will you do before lunch",
+      "today?"
+    ],
+    "cta_size": 48,
+    "line_y": 1397.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "df05a504ee5d069a1cfb6175",
+  "created_at": "2026-12-25T05:43:33+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "021047"
+    ],
+    "done": false
+  }
+}

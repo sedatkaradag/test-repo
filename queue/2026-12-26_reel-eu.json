@@ -1,0 +1,117 @@
+{
+  "entry_id": "quran:60:7",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Mumtahana 60:7",
+  "slot": "2026-12-26_reel-eu",
+  "publish_at": "2026-12-26T18:03:04Z",
+  "local_slot": "2026-12-26 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-26_reel-eu.jpg",
+  "video": "queue/2026-12-26_reel-eu.mp4",
+  "cover": "queue/2026-12-26_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "That friendship you think is over\n\nAllah says, “It may be that Allah will bring about friendship between you and those of them whom you hold as enemies.” The people you are at odds with today may become close again. Allah is Most Capable, All-Forgiving, Most Merciful.\n\nSurah Al-Mumtahana 60:7\n\nMake dua tonight for one person you are no longer close to.\n\n#friendship #mendingrelationships #duaforothers #surahmumtahanah\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "It may be that Allah will bring about friendship between you and those of them whom you hold as enemies. Allah is Most Capable, and Allah is All-Forgiving, Most Merciful (Surah Al-Mumtahana 60:7)",
+  "theme": "broken friendships / Allah may bring friendship between you and those you are at odds with",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked mark by mark, English/reference match, caption accurate",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:60:7",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "That friendship you think is over",
+    "hook_lines": [
+      "That friendship you think is",
+      "over"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "060007",
+        "lines": [
+          "عَسَى ٱللَّهُ أَن يَجۡعَلَ بَيۡنَكُمۡ وَبَيۡنَ ٱلَّذِينَ",
+          "عَادَيۡتُم مِّنۡهُم مَّوَدَّةٗۚ وَٱللَّهُ قَدِيرٞۚ وَٱللَّهُ",
+          "غَفُورٞ رَّحِيمٞ ٧"
+        ],
+        "y": 594.4,
+        "meal": [
+          "It may be that Allah will bring about friendship",
+          "between you and those of them whom you hold",
+          "as enemies. Allah is Most Capable, and Allah is",
+          "All-Forgiving, Most Merciful."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "It may be that Allah will bring about friendship between you and those of them whom you hold as enemies. Allah is Most Capable, and Allah is All-Forgiving, Most Merciful.",
+    "full_lines": [
+      "It may be that Allah will bring about friendship",
+      "between you and those of them whom you hold",
+      "as enemies. Allah is Most Capable, and Allah is",
+      "All-Forgiving, Most Merciful."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Mumtahana 60:7",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Make dua tonight for one person you are no longer close to.",
+    "cta_lines": [
+      "Make dua tonight for one person you are no",
+      "longer close to."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "7a60bea55e32d006c7bb346e",
+  "created_at": "2026-12-25T05:44:09+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "060007"
+    ],
+    "done": false
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "entry_id": "quran:27:86",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah An-Naml 27:86",
+  "slot": "2026-12-26_reel-us",
+  "publish_at": "2026-12-27T01:29:46Z",
+  "local_slot": "2026-12-26 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-26_reel-us.jpg",
+  "video": "queue/2026-12-26_reel-us.mp4",
+  "cover": "queue/2026-12-26_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "Can't sleep? The night was made for rest\n\nAllah says, “Do they not see that We made the night for them to rest in, and made the day bright?” Your night's rest is one of His signs. Put the day down and let the night do what it was made for.\n\nSurah An-Naml 27:86\n\nSave this for the nights your mind will not slow down.\n\n#sleep #nightroutine #restfulnight #surahnaml\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "Do they not see that We made the night for them to rest in, and made the day bright? Indeed, there are signs in this for people who believe (Surah An-Naml 27:86)",
+  "theme": "sleep / the night made for rest (Saturday night)",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked mark by mark, English/reference match, caption accurate",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:27:86",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Can't sleep? The night was made for rest",
+    "hook_lines": [
+      "Can't sleep? The night was",
+      "made for rest"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "027086",
+        "lines": [
+          "أَلَمۡ يَرَوۡاْ أَنَّا جَعَلۡنَا ٱلَّيۡلَ لِيَسۡكُنُواْ فِيهِ",
+          "وَٱلنَّهَارَ مُبۡصِرًاۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ لِّقَوۡمٖ",
+          "يُؤۡمِنُونَ ٨٦"
+        ],
+        "y": 610.0,
+        "meal": [
+          "Do they not see that We made the night for them",
+          "to rest in, and made the day bright? Indeed, there",
+          "are signs in this for people who believe."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1108.0,
+    "full": "Do they not see that We made the night for them to rest in, and made the day bright? Indeed, there are signs in this for people who believe.",
+    "full_lines": [
+      "Do they not see that We made the night for them",
+      "to rest in, and made the day bright? Indeed, there",
+      "are signs in this for people who believe."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah An-Naml 27:86",
+    "ref_y": 1321.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Save this for the nights your mind will not slow down.",
+    "cta_lines": [
+      "Save this for the nights your mind will not slow",
+      "down."
+    ],
+    "cta_size": 48,
+    "line_y": 1379.0,
+    "handle_y": 1525.0,
+    "handle_size": 27
+  },
+  "layout_hash": "63f0c48afd2a6932095d7fce",
+  "created_at": "2026-12-25T05:44:29+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "027086"
+    ],
+    "done": false
+  }
+}
