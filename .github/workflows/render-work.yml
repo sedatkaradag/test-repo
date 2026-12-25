@@ -2,6 +2,7 @@ name: render-work
 # Temporary, branch render-work only: renders the Zamzam 3D plates with Blender (bpy, Cycles CPU), free on the public repo.
 # Model: release model-haram/kaaba.blend ("Masjid al-Haram" by Mostafa 1001, Fab, CC-BY).
 # Camel (22 Dec 2026): release model-camel (Grab3D dromedary, CC0), SCRIPT=camel.py.
+# Bee (25 Dec 2026): release model-bee ("Apis Mellifera" by Nobilis the Palaeovespa, Sketchfab, CC BY), SCRIPT=bee, sizes in job.env.
 # Writes only branches render-out-<k> (one mp4 per chunk). Approved by the owner on 29 Nov 2026.
 on:
   push:
@@ -47,13 +48,17 @@ jobs:
       - name: camel model (SCRIPT=camel.py)
         if: env.SCRIPT == 'camel.py'
         run: pip install -q scipy opencv-python-headless && curl -sSL -o camel.glb https://github.com/${{ github.repository }}/releases/download/model-camel/dromedary-camel-rigged.glb && ls -la camel.glb
-      - if: env.SCRIPT != 'camel.py'
+      - name: bee model (SCRIPT=bee)
+        if: env.SCRIPT == 'bee'
+        run: pip install -q scipy opencv-python-headless pillow && curl -sSL -o bee.zip https://github.com/${{ github.repository }}/releases/download/model-bee/apis-mellifera.zip && python render/bee/prep.py bee.zip | tail -1
+      - if: env.SCRIPT != 'camel.py' && env.SCRIPT != 'bee'
         run: curl -sSL -o kaaba.blend https://github.com/${{ github.repository }}/releases/download/model-haram/kaaba.blend && ls -la kaaba.blend
       - name: render frames ${{ matrix.part.f0 }}-${{ matrix.part.f1 }}
         run: |
           set -a; . render/job.env; set +a
           start=$(date +%s)
-          python render/${SCRIPT:-zz3d.py} -- kaaba.blend frames ${{ matrix.part.f0 }} ${{ matrix.part.f1 }} $PCT $SAMPLES 2>&1 | grep -E "Saved|done|rror" | tail -400
+          if [ "$SCRIPT" = bee ]; then python render/bee/film.py frames $W $H $SAMPLES ${{ matrix.part.f0 }} ${{ matrix.part.f1 }} 2>&1 | grep -E "^shot|rror|Traceback|line "; else
+          python render/${SCRIPT:-zz3d.py} -- kaaba.blend frames ${{ matrix.part.f0 }} ${{ matrix.part.f1 }} $PCT $SAMPLES 2>&1 | grep -E "Saved|done|rror" | tail -400; fi
           echo "seconds $(( $(date +%s) - start ))"
           ls frames | wc -l
       - name: keep the frames if anything below fails
