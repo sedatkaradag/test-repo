@@ -84,7 +84,7 @@ Deve (24 Ara 16:01 UTC, 69 sn): 21 saatte 945 bin, 43,2 bin beğeni, 9.693 gönd
 - Gelir: biyografide Shopier linki, 499 TL "Blender ve Claude ile film rehberi" (satıcı dijitalakcin). Araçları bizimkiyle aynı: Blender + Claude, ses ElevenLabs.
 - **Önceki tahminim yanlış çıktı:** "aynı konuyu günler sonra paylaşmak" engel değil; bu deve bizimkinden iki gün sonra çıktı ve patladı.
 - Bizden farkları: (1) profilde normal paylaşım, bizimki trial; (2) Türkçe (@barakahraaz'da da Urduca deve 8 Mn, İngilizcesi 3,3 Mn);
-  (3) ilk saniyede kemikler havadan düşüp birleşiyor ve cümle merakla başlıyor; (4) ~2 saniyede bir yeni görüntü, ekranda büyük sayı ve esprili nesneler
+  (3) ilk saniyede kemikler havadan düşüp birleşiyor ve cümle merakla başlıyor; (4) sürekli hareket (sahne ortalaması 3,1 ve 4,6 sn, kesme sayısı bizden fazla değil; ayrıntı senyapmadin_analysis.md), ekranda büyük sayı ve esprili nesneler
   (50 derece, 35 KG, SU YOK, terlik, küvet); (5) sayfanın tek konusu hayvanlar; (6) caption "sıradaki hayvan hangisi olsun?" diye bitiyor.
 - Hangisinin belirleyici olduğu bilinmiyor. Denenecek: sıradaki hayvan videosu daha güçlü giriş ve bu yoğunlukla, normal Reels olarak.
 
