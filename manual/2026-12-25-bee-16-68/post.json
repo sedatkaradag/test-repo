@@ -8,7 +8,7 @@
   "seconds": 72.4,
   "video": "manual/2026-12-25-bee-16-68/video.mp4",
   "cover": "manual/2026-12-25-bee-16-68/cover.jpg",
-  "status": "pending",
+  "status": "queued",
   "created_at": "2026-12-25T19:21:56Z",
   "version": 1,
   "notes": [
@@ -16,5 +16,8 @@
     "Bee model: \"Apis Mellifera\" by Nobilis the Palaeovespa (Sketchfab), CC BY: the credit in the caption must stay. Voice: channel voice (Chatterbox am_echo). No music.",
     "16:68 opens a quotation that goes on in 16:69; the closing mark after \"put up.\" is added by content.display_text."
   ],
-  "trial": false
+  "trial": false,
+  "slot": "2026-12-25_handmade-1934",
+  "approved_caption": "Try building an animal lighter than a paperclip that turns flowers into food.\n\nYou give it wings that beat 230 times a second. You add a second stomach, just for carrying. A compass in its eyes. A dance that works like a map. And the same wings that lift it also dry its honey.\n\nOne worker bee makes about 1/12 of a teaspoon of honey in its whole life.\n\nوَأَوۡحَىٰ رَبُّكَ إِلَى ٱلنَّحۡلِ أَنِ ٱتَّخِذِي مِنَ ٱلۡجِبَالِ بُيُوتٗا وَمِنَ ٱلشَّجَرِ وَمِمَّا يَعۡرِشُونَ ٦٨\nYour Lord inspired the bees, “Make homes in the mountains, the trees, and in the trellises that people put up.”\nAn-Nahl 16:68\n\nWhich part amazed you the most? Send this to someone who loves honey.\n\nRecitation: Mishary Rashid Alafasy\n3D animation, narrated with an AI voice. Bee model: \"Apis Mellifera\" by Nobilis the Palaeovespa (Sketchfab), CC BY.\nFollow @thehalalalgorithm for more.\n\n#quran #bees #creation #islam #reflect",
+  "approved_at": "2026-12-25T19:32:04Z"
 }
