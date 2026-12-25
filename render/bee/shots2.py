@@ -202,7 +202,7 @@ def P_(sh,F):
     def body(t): return at((0,0,.34+FEET+.05*math.exp(-max(0,t-52.2)*6)*math.sin(max(0,t-52.2)*28)),yaw=-10+5*math.sin(t*2))
     def ps(t): fl=ss(51.9,52.1,t); return pose(t,fold=1-fl,beat=.5*fl*math.sin(t*40),head=(.30,.15*math.sin(t*5),0),ant=1.4)
     st=lambda n:50.62+1.25*min(1,max(0,(X(n)+.42)/.80))
-    K=path([(50.2,-14,9,2.3,.12,0,.76),(51.2,-38,10,2.15,.06,0,.76),(52.0,-62,11,2.25,-.02,0,.76),(52.9,-72,13,2.7,-.02,0,.80)])
+    K=path([(50.2,16,9,2.3,.12,0,.76),(51.2,-8,10,2.2,.10,0,.76),(52.0,-32,11,2.35,.04,0,.76),(52.9,-46,13,2.75,.0,0,.80)])
     for f in F:
         t=f/FPS; sh.bee(B,body(t),ps(t),f,fur={k:v for k,v in FU.items()})
         for n in B: sh.prop(B[n]["obj"],"skin",ss(st(n)-.05,st(n)+.35,t),f)
@@ -223,15 +223,15 @@ def full(FU):
 def Q_(sh,F):
     B,FU,C_=golden(); full(FU); T0=52.8
     def body(t): u=t-T0; return at((.55*u,.9*math.sin(u*.9)-.2,2.9+.45*u+.10*math.sin(t*5)),yaw=62-30*ss(1.4,3.,u)+8*math.sin(t*2),pitch=8+4*math.sin(t*3),roll=8*math.sin(t*2.3))
-    def ps(t): return pose(t,fold=0,hang=1.,head=(.0,.15*math.sin(t*3),0))
+    def ps(t): return pose(t,fold=0,beat=.15+.78*math.sin(t*36.),hang=1.,head=(.0,.15*math.sin(t*3),0))
     K=path([(52.75,-146,-8,1.75,0,0,.05),(53.8,-160,-6,2.1,0,0,.05),(54.7,-172,-3,3.6,.2,0,-.05),(56.1,-184,2,6.6,.8,0,-.25)])
-    for f in F: t=f/FPS; b=body(t); sh.bee(B,b,ps(t),f,fur=FU,hide=WING); sh.wings(B,body,ps,f,.95); swarm(sh,C_,t,f,V((2,0,1.2))); az,el,d,x,y,z=K(t); sh.camera(f,az,el,d,b.translation+V((x,y,z)),focus=b.translation,fst=1.4)
+    for f in F: t=f/FPS; b=body(t); sh.bee(B,b,ps(t),f,fur=FU); swarm(sh,C_,t,f,V((2,0,1.2))); az,el,d,x,y,z=K(t); sh.camera(f,az,el,d,b.translation+V((x,y,z)),focus=b.translation,fst=1.4)
 def R1_(sh,F):
     B,FU,C_=golden(14,34,230,8); full(FU); T0=56.05
     def body(t): u=t-T0; return at((1.0+.25*math.sin(u*.7),2.05*u-5.0,2.15+.28*math.sin(u*1.9)),yaw=90+12*math.cos(u*1.6),pitch=5*math.cos(u*1.9),roll=-9*math.sin(u*1.6))
-    def ps(t): return pose(t,fold=0,hang=1.,head=(.02,.12*math.sin(t*2.2),0))
+    def ps(t): return pose(t,fold=0,beat=.15+.78*math.sin(t*36.),hang=1.,head=(.02,.12*math.sin(t*2.2),0))
     K=path([(56,-158,-2,2.6,0,.25,.02),(58,-176,1,2.2,0,.1,.0),(60,-200,3,2.7,0,-.1,.0),(61.6,-216,8,3.6,.2,-.1,-.05)])
-    for f in F: t=f/FPS; b=body(t); sh.bee(B,b,ps(t),f,fur=FU,hide=WING); sh.wings(B,body,ps,f,.95); swarm(sh,C_,t,f,V((4,2.05*(t-T0)-5,0))); az,el,d,x,y,z=K(t); sh.camera(f,az,el,d,b.translation+V((x,y,z)),focus=b.translation,fst=1.4)
+    for f in F: t=f/FPS; b=body(t); sh.bee(B,b,ps(t),f,fur=FU); swarm(sh,C_,t,f,V((4,2.05*(t-T0)-5,0))); az,el,d,x,y,z=K(t); sh.camera(f,az,el,d,b.translation+V((x,y,z)),focus=b.translation,fst=1.4)
 def hangcomb(w=1.6,h=1.5,seed=0):
     """wild comb: a hanging half disc of cells, both sides, golden"""
     vs=[];fs=[]; m=wax("wild",(.92,.55,.13),.05); me=hexcell(.30,.03); r=rg(seed); V0=np.array([v.co for v in me.vertices])*np.array((.62,1,.62)); F0=[tuple(p.vertices) for p in me.polygons]
@@ -249,9 +249,9 @@ def fbm(x,y,sd,o=6,ridge=False):
         G=rg(sd+k).normal(size=(64,64)); u,v=x%64,y%64; i,j=u.astype(int),v.astype(int); fu,fv=u-i,v-j; fu=fu*fu*(3-2*fu); fv=fv*fv*(3-2*fv); q=(G[i,j]*(1-fu)+G[(i+1)%64,j]*fu)*(1-fv)+(G[i,(j+1)%64]*(1-fu)+G[(i+1)%64,(j+1)%64]*fu)*fv; z+=a*((1-np.abs(q))*1.1 if ridge else q); x=x*2.03+7; y=y*2.03+3; a*=.5
     return z
 def gridmesh(X,Y,Z,mat,name): a,b=X.shape; i=np.arange(a*b).reshape(a,b); q=np.stack([i[:-1,:-1],i[:-1,1:],i[1:,1:],i[1:,:-1]],-1).reshape(-1,4); me=bpy.data.meshes.new(name); me.from_pydata(np.stack([X,Y,Z],-1).reshape(-1,3).tolist(),[],q.tolist()); me.shade_smooth(); return link(name,me,mat)
-def main_and(sh,F,B,FU,body,C_,K,off,tgt,fst=1.8,A=.95):
-    def ps(t): return pose(t,fold=0,hang=1.,head=(.02,.12*math.sin(t*2.2),0))
-    for f in F: t=f/FPS; b=body(t); sh.bee(B,b,ps(t),f,fur=FU,hide=WING); sh.wings(B,body,ps,f,A); swarm(sh,C_,t,f,off); az,el,d,x,y,z=K(t); k=tgt(t); sh.camera(f,az,el,d,V((x,y,z)).lerp(b.translation,k),focus=b.translation,fst=fst)
+def main_and(sh,F,B,FU,body,C_,K,off,tgt,fst=1.8,A=.42):
+    def ps(t): return pose(t,fold=0,beat=.15+.78*math.sin(t*36.),hang=1.,head=(.02,.12*math.sin(t*2.2),0))
+    for f in F: t=f/FPS; b=body(t); sh.bee(B,b,ps(t),f,fur=FU); swarm(sh,C_,t,f,off); az,el,d,x,y,z=K(t); k=tgt(t); sh.camera(f,az,el,d,V((x,y,z)).lerp(b.translation,k),focus=b.translation,fst=fst)
 def cast(n,box_,seed):
     SN=crowd(3,.12,1.,0.,1.); B=bee.build(); real(B); FU=bee.fur(B); full(FU); r=rg(seed); (x0,x1),(y0,y1),(z0,z1)=box_; return B,FU,[(copy(SN[k%3]),V((r.uniform(x0,x1),r.uniform(y0,y1),r.uniform(z0,z1))),r.uniform(0,6.3),r.uniform(-180,180),r.uniform(.8,1.8)) for k in range(n)]
 def R2_(sh,F):

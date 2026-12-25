@@ -74,16 +74,16 @@ def local(t):
     for k in range(1,6): L[f"abd{k}"]=Q((0,1,0),(.035*math.sin(t*6-k*.5)+.05*f*math.sin(u*10-k*.6)))
     L["head"]=Q((0,1,0),.26+.06*math.sin(t*4.3)-.25*f)@Q((0,0,1),.10*math.sin(t*2.7)*ss(1.8,2.2,t)); return L
 def clip_m(t):
-    X=RL/2-.95; land=lambda t:ruler_m(t)@M4.Translation((X,0,RT+.05))@Q((0,0,1),R(82)).to_matrix().to_4x4()
+    X=RL/2-.95; land=lambda t:ruler_m(t)@M4.Translation((X,0,RT+.05))@Q((0,0,1),R(112)).to_matrix().to_4x4()
     if t>=T_CLIP: u=t-T_CLIP; return land(t)@M4.Translation((0,0,.10*math.exp(-u*6)*abs(math.sin(u*16))))
     m=land(T_CLIP); u=T_CLIP-t; return M4.Translation((.25*u,0,.5*62*u*u+1.5*u))@m@Q(V((.5,1,.1)).normalized(),-2.6*u*3.2).to_matrix().to_4x4()
 # ---- camera: (t, azimuth, elevation, distance, target x y z)
-KEY=[(0,-68,2,3.45,.14,0,.84),(.5,-60,5,3.25,.18,0,.76),(1.2,-46,9,2.85,.20,0,.64),(1.95,-34,11,2.45,.22,0,.60),(2.5,-24,12,2.05,.20,0,.58),(2.85,-27,13,2.15,.20,0,.58),(3.25,-30,15,3.9,.75,0,.62),(3.55,-33,15,4.4,.95,0,.74),(3.80,-34,13,4.4,.92,0,.95),(4.20,-40,-2,4.0,.45,0,2.7),(4.75,-52,-15,3.3,.0,0,3.6),(5.5,-68,-19,2.95,-.10,-.1,3.95),(6.45,-88,-20,2.9,-.2,-.2,3.95),(6.75,-86,-6,3.3,-.3,-1.2,2.6),(7.02,-80,9,3.0,-.3,-2.2,.50),(7.5,-72,11,2.65,-.3,-2.3,.38),(8.5,-52,13,2.35,-.3,-2.3,.34)]
+KEY=[(0,-68,2,3.45,.14,0,.84),(.5,-60,5,3.25,.18,0,.76),(1.2,-46,9,2.85,.20,0,.64),(1.95,-34,11,2.45,.22,0,.60),(2.5,-24,12,2.05,.20,0,.58),(2.80,-27,13,2.15,.20,0,.58),(3.14,-40,20,8.0,1.66,-.02,.34),(3.55,-44,20,8.5,1.76,.02,.36),(3.90,-45,18,8.3,1.70,.05,.60),(4.32,-46,-2,4.4,.45,0,2.9),(4.75,-52,-15,3.3,.0,0,3.6),(5.5,-68,-19,2.95,-.10,-.1,3.95),(6.45,-88,-20,2.9,-.2,-.2,3.95),(6.75,-86,-6,3.3,-.3,-1.2,2.6),(7.02,-80,9,3.0,-.3,-2.2,.50),(7.5,-72,11,2.65,-.3,-2.3,.38),(8.5,-52,13,2.35,-.3,-2.3,.34)]
 from scipy.interpolate import PchipInterpolator
 K=np.array(KEY); PI=PchipInterpolator(K[:,0],K[:,1:]); cd=bpy.data.cameras.new("cam"); cam=bpy.data.objects.new("cam",cd); bpy.context.scene.collection.objects.link(cam); cam.rotation_mode="QUATERNION"; cd.lens=58; cd.sensor_fit="VERTICAL"; cd.sensor_height=36; cd.clip_start=.02; cd.clip_end=500; cd.dof.use_dof=True; cd.dof.aperture_fstop=.9*1.0
 def camera(t):
     az,el,d,x,y,z=PI(t); tg=V((x,y,z))
-    if T_CLIP+.25<t<7.3: b=body(t).translation; k=ss(T_CLIP+.25,T_CLIP+.85,t)*(1-ss(6.7,7.05,t)); tg=tg.lerp(b+V((0,0,.25)),k*.9)
+    if T_CLIP+.36<t<7.3: b=body(t).translation; k=ss(T_CLIP+.36,T_CLIP+.90,t)*(1-ss(6.7,7.05,t)); tg=tg.lerp(b+V((0,0,.25)),k*.9)
     sh=0
     for t0,a in((.30,.010),(1.82,.008),(2.42,.008),(T_CLIP,.05),(T_L,.05)):
         if t>t0: sh+=a*math.exp(-(t-t0)*11)*math.sin((t-t0)*70)

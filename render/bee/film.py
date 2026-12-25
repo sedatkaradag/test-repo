@@ -13,7 +13,7 @@ if __name__=="__main__":
             import shots1; mod=shots1
             if not hasattr(mod,n+"_"): import shots2; mod=shots2
             common.settings(W,H,S); sh=common.Shot(); hook=getattr(mod,n+"_")(sh,ks)
-        s=bpy.context.scene; s.view_settings.exposure=s.get('expo',.48); t1=time.time()
+        s=bpy.context.scene; s.view_settings.exposure=s.get('expo',.48); s.world.light_settings.distance=6.; t1=time.time()
         for f in fr:
             s.frame_set(f)
             if hook: hook(f/30.)

@@ -20,7 +20,7 @@ jobs:
       - id: p
         run: |
           set -a; . render/job.env; set +a
-          if [ -n "$RANGES" ]; then m=$(python3 render/plan.py --ranges $RANGES $CHUNKS); else m=$(python3 render/plan.py $FIRST $LAST $CHUNKS "$ONLY"); fi; echo "matrix=$m" >> "$GITHUB_OUTPUT"
+          if [ "$SCRIPT" = bee ]; then m=$(python3 render/bee/plan_bee.py $CHUNKS); elif [ -n "$RANGES" ]; then m=$(python3 render/plan.py --ranges $RANGES $CHUNKS); else m=$(python3 render/plan.py $FIRST $LAST $CHUNKS "$ONLY"); fi; echo "matrix=$m" >> "$GITHUB_OUTPUT"
   render:
     needs: plan
     strategy:

@@ -98,7 +98,7 @@ def pano_sun(fp="/tmp/bee/pano_sun.png",W=4096,H=2048):
     if os.path.exists(fp): return fp
     r=np.random.default_rng(9); el=np.linspace(90,-90,H)[:,None]*np.ones((1,W)); az=np.linspace(-180,180,W)[None]*np.ones((H,1)); d=np.degrees(np.arccos(np.clip(np.sin(np.radians(el))*math.sin(math.radians(9))+np.cos(np.radians(el))*math.cos(math.radians(9))*np.cos(np.radians(az)),-1,1)))[...,None]
     u=np.clip(el/90,0,1)[...,None]; C=lambda *c:np.array(c,np.float32); im=np.where(u<.12,C(1,.66,.30)+(C(.98,.52,.32)-C(1,.66,.30))*(u/.12),np.where(u<.38,C(.98,.52,.32)+(C(.62,.42,.58)-C(.98,.52,.32))*((u-.12)/.26),C(.62,.42,.58)+(C(.20,.24,.50)-C(.62,.42,.58))*np.clip((u-.38)/.62,0,1)))
-    im=im*(1-.35*np.exp(-d/22))+C(1,.50,.10)*np.exp(-d/15)*.55+C(1,.86,.45)*np.exp(-(d/3.2)**2)*1.2
+    im=im*(1-.35*np.exp(-d/22))+C(1,.24,.03)*np.exp(-d/14)*.55; im=im/np.maximum(1,im.max(-1,keepdims=True)); kk=np.exp(-(d/3.4)**2)[...]; im=im*(1-kk)+C(1,.84,.66)*kk
     def noise(sx,sy,o,sd):
         rr=np.random.default_rng(sd); z=np.zeros((H,W),np.float32); a=1.
         for k in range(o): g=rr.normal(size=(int(sy*2**k),int(sx*2**k))).astype(np.float32); g=np.concatenate([g,g[:,:1]],1); z+=a*cv2.resize(g,(W,H),interpolation=cv2.INTER_CUBIC); a*=.55
