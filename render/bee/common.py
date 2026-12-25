@@ -60,7 +60,7 @@ class Shot:
 def path(K): K=np.array(K,float); P=PchipInterpolator(K[:,0],K[:,1:],extrapolate=True); return lambda t:P(min(max(t,K[0,0]),K[-1,0]))
 def shake(t,L): return sum(a*math.exp(-(t-t0)*11)*math.sin((t-t0)*70) for t0,a in L if t>t0)
 def settings(W,H,S):
-    s=bpy.context.scene; s.render.fps=FPS; s.render.engine="CYCLES"; c=s.cycles; c.samples=S; c.use_adaptive_sampling=True; c.adaptive_threshold=.05; c.use_denoising=True; c.max_bounces=5; c.transparent_max_bounces=9; c.use_fast_gi=True; c.ao_bounces_render=1; c.ao_bounces=1; c.diffuse_bounces=2; c.glossy_bounces=2; c.transmission_bounces=3; c.caustics_reflective=False; c.caustics_refractive=False
+    s=bpy.context.scene; s.render.fps=FPS; s.render.engine="CYCLES"; c=s.cycles; c.samples=S; c.use_adaptive_sampling=True; c.adaptive_threshold=.05; c.use_denoising=True; c.max_bounces=5; c.transparent_max_bounces=9;; c.diffuse_bounces=2; c.glossy_bounces=2; c.transmission_bounces=3; c.caustics_reflective=False; c.caustics_refractive=False
     r=s.render; r.use_motion_blur=True; r.motion_blur_shutter=.45; r.resolution_x=W; r.resolution_y=H; r.resolution_percentage=100; v=s.view_settings; v.view_transform="AgX"; v.look="AgX - Punchy"; v.exposure=.48; r.image_settings.file_format="JPEG"; r.image_settings.quality=95; r.use_persistent_data=True
 def tube(pts,r,mat,name="tube",res=4,cyclic=False,radii=None):
     cu=bpy.data.curves.new(name,"CURVE"); cu.dimensions="3D"; cu.bevel_depth=r; cu.bevel_resolution=res; sp=cu.splines.new("POLY"); sp.points.add(len(pts)-1); cu.use_fill_caps=True; sp.use_cyclic_u=cyclic; sp.use_smooth=True
