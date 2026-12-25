@@ -58,6 +58,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 - 20 Kas, kâri yok (TTS anlatım): A to Z Islamic Quiz Part 2 (diğer 12 harf, 12 soru; peygamberler, sahabe, Kur'an; ayet yok) — paylaşıldı.
 - 30 Kas, kâri yok (TTS anlatım, 3D kesit): Zemzem kuyusu neden kurumuyor (ayet/hadis yok) — paylaşıldı.
 - 1 Ara, Yasser Al-Dosari (tilavet) + TTS anlatım (3D tur): Aal-i-Imraan 3:96 · Sahih al-Bukhari 505 (Kâbe'nin içi) — paylaşıldı.
+- 25 Ara, Alafasy (tilavet) + kanal sesi anlatım (3D, müziksiz): An-Nahl 16:68 (bir arı inşa etmek) — paylaşıldı.
 - 5 Ara, kâri yok (Chatterbox TTS anlatım + SILMA Arapça isimler): A to Z Islamic Quiz yeni tur Part 1 (13 harf, 13 soru; peygamberler, sahabe, Kur'an; ayet yok) — paylaşıldı.
 - 6 Ara, kâri yok (Chatterbox TTS anlatım + SILMA Arapça isimler): A to Z Islamic Quiz yeni tur Part 2 (diğer 12 harf, 12 soru; peygamberler, sahabe, Kur'an; ayet yok) — paylaşıldı.
 
@@ -117,6 +118,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 | 2026-12-06 18:48 | Animasyon · Chatterbox TTS anlatım + SILMA Arapça isimler · müzik (116,3 sn) | A to Z Islamic Quiz yeni tur Part 2 (12 harf) · ayet yok | A to Z Islamic Quiz, Part 2: the other 12 letters of the new round. | — | — | — | — | — | — | — | — |
 | 2026-12-07 00:53 | Ayet videosu · tilavet + kapak Chatterbox TTS · müziksiz (161,4 sn) | Top 9 Rabbana duası: 2:127, 14:41, 14:40, 2:250, 2:201, 18:10, 7:23, 25:74, 3:8 (+ altyazıda Buhârî 6389) · Alafasy | Every Muslim must know these du'as from the Qur'an. Top 9 Rabbana du'as. | — | — | — | — | — | — | — | — |
 | 2026-12-21 11:52 | Guess the Surah (81,1 sn) | 10:62, 110:2, 31:17, 53:39 · Alafasy | Can you name all 4 Surahs? The last one is hard. | — | — | — | — | — | — | — | — |
+| 2026-12-25 19:35 | 3D arı videosu · kanal sesi · tilavet · müziksiz (72,4 sn) | An-Nahl 16:68 · Alafasy | Try building an animal lighter than a paperclip that turns flowers into food. | — | — | — | — | — | — | — | — |
 
 İlk iki quiz için uygulama içi ek istatistikler (tutma eğrisi, kaynak, takip) `notes/strategy.md` →
 "Elle yapılan testler" bölümünde.
@@ -592,6 +594,27 @@ Recitation: Mishary Rashid Alafasy
 Follow @thehalalalgorithm for more.
 
 #quran #guessthesurah #quranquiz #islamicquiz #quranverses #islam #muslim #alafasy
+```
+
+**Bir arı inşa etmek (An-Nahl 16:68), 25 Aralık** (sahibinin panelde onayladığı caption; 19:35 UTC'de paylaşıldı)
+```
+Try building an animal lighter than a paperclip that turns flowers into food.
+
+You give it wings that beat 230 times a second. You add a second stomach, just for carrying. A compass in its eyes. A dance that works like a map. And the same wings that lift it also dry its honey.
+
+One worker bee makes about 1/12 of a teaspoon of honey in its whole life.
+
+وَأَوۡحَىٰ رَبُّكَ إِلَى ٱلنَّحۡلِ أَنِ ٱتَّخِذِي مِنَ ٱلۡجِبَالِ بُيُوتٗا وَمِنَ ٱلشَّجَرِ وَمِمَّا يَعۡرِشُونَ ٦٨
+Your Lord inspired the bees, “Make homes in the mountains, the trees, and in the trellises that people put up.”
+An-Nahl 16:68
+
+Which part amazed you the most? Send this to someone who loves honey.
+
+Recitation: Mishary Rashid Alafasy
+3D animation, narrated with an AI voice. Bee model: "Apis Mellifera" by Nobilis the Palaeovespa (Sketchfab), CC BY.
+Follow @thehalalalgorithm for more.
+
+#quran #bees #creation #islam #reflect
 ```
 
 - 2026-12-08 SubhanAllah x100 first-person cloud run (trial, samples/story_video/tasbih_run): owner posted as a trial Reel; did not take off ("tutmadı"). Owner: the same format works well on other channels, so do not draw conclusions from this one result.
