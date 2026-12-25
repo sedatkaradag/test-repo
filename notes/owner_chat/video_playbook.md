@@ -516,3 +516,14 @@ Sahibi: "A" kısa, Arapça isimler yanlış (Musa, al-Fatihah, Safa, Hajar, Isma
 - Hız: metin değişince her şeyi yeniden render etme. `timing.py` biten kareleri yeni sürelere eşler, yalnızca eksik kareleri jobs.json'a yazar (2176 kareden 779).
 - render-work: kare başı 60-90 s (720x1280). Parça küçük olsun (5-20 kare); apt-get adımı bazen takılıyor, takılan parçayı yeniden başlat. `render-out-fix*` dallarında
   eski projelerin kareleri kalabilir, iş bitmeden çekme.
+
+## 3D arı filmi (16:68, 25 Ara, samples/story_video/bee_built)
+Sahibi açılışı, taslağı ve son hâli beğenerek ilerletti; tek kurgu notu: ataş daha geniş kadrajda görünsün. Normal Reels olarak hazırlandı.
+- **Model:** Sketchfab'dan CC BY model (sahibi GLB "original format" indirip release model-bee olarak yükledi). Parçaları ayrı modeller bu iş için ideal: eklemler, uçarak birleşme, şeffaf gövde koddan geliyor. İç organlar, tüy, nesneler bizim.
+- **Görünüm:** hayvan fildişi kabukla başlar, gerçek renk ve tüy en sonda gelir. Aydınlık bahçe, doygun nesneler. Deveden farkı ölçüldü: hareket 7,1 (deve 1,6), duran kare %2, parlaklık 136.
+- **Metin:** her çözüm bir sonraki sorunu doğurur; her benzetme sahnede nesne (ataş, pipet, alışveriş çantası, pusula, çay kaşığı, vantilatör).
+- **Sıra:** ilk 6 saniyenin taslağı + 3 tam kalite kare -> onay -> tüm videonun 360x640 taslağı -> onay -> son render. Sahibi render süresine duyarlı; süreyi ölçüp söyle.
+- **Render dersi:** Cycles "fast GI" sıcak yansıma ışığını öldürüyor (petek, kabuk grileşti), 20 dakika boşa gitti; sonra düzenlemede kalan ";;" yüzünden 20 dakika daha. Ayar değişince önce burada 2 gerçek kare al, taslakla ortalama rengi karşılaştır, `py_compile` çalıştır, sonra gönder; başladıktan 2-3 dk sonra gerçekten çizdiğini kontrol et.
+- Son render: 720x1280, 8 örnek, 40 dengeli parça, 65 dakika sürdü.
+- @thehalalalgorithm video boyunca (40 px) ve kapanışta dursun (sahibi sordu).
+

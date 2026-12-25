@@ -1,5 +1,5 @@
 # Bee video (An-Nahl 16:68) - brief, 25 Dec 2026. Normal Reel, not a trial (owner).
-Targets and lessons: notes/owner_chat/senyapmadin_analysis.md. Status 25 Dec night: owner approved the opening look, voice and script; full draft (72.4 s, 360x640 plates) sent, waiting for his notes. Final render not started.
+Targets and lessons: notes/owner_chat/senyapmadin_analysis.md. Status 25 Dec 22:25: FINISHED, sent to the owner; manual/2026-12-25-bee-16-68 and the panel hold it (normal Reel, waiting for his approval).
 
 ## Model
 Sketchfab "Apis Mellifera" by Nobilis the Palaeovespa (48fef512832c4c0185328b536ec96de3), CC Attribution (credit needed in the caption), 322k triangles, 3 materials, 9 textures,
