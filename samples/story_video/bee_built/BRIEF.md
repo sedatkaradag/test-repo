@@ -1,9 +1,9 @@
 # Bee video (An-Nahl 16:68) - brief, 25 Dec 2026. Normal Reel, not a trial (owner).
-Targets and lessons: notes/owner_chat/senyapmadin_analysis.md. Status: script sent to the owner, waiting for his OK and for the model upload. Nothing rendered.
+Targets and lessons: notes/owner_chat/senyapmadin_analysis.md. Status 25 Dec evening: owner uploaded the model (release model-bee) and said go on; opening draft (6.6 s, 360x640 plates) sent, waiting for his notes. Rest not built yet.
 
 ## Model
 Sketchfab "Apis Mellifera" by Nobilis the Palaeovespa (48fef512832c4c0185328b536ec96de3), CC Attribution (credit needed in the caption), 322k triangles, 3 materials, 9 textures,
-no rig, no hair. Separate-looking plates, 4 wings with veins, 3 ocelli, claws, sting. Owner downloads the GLB and uploads it as release model-bee.
+no rig, no hair. 127 loose parts, symmetric, every leg joint separate. Release model-bee/apis-mellifera.zip (source/Apis Mellifera.glb; use the textures inside the glb, the ones in the zip are flipped).
 We add: fur, wing/leg/antenna motion, transparent abdomen, honey stomach, compass, wax plates, flowers, comb, mountains/trees/trellis.
 Rejected: vinish.dev bee (CC BY, 7k triangles, too coarse for close-ups); nferre53 bee (looks melted, parts fused); rosytoonz (NC licence).
 
@@ -27,3 +27,11 @@ Congratulations. You just made a bee. No. You didn't. ALLAH did.
 - Waggle dance gives direction (angle to the sun) and distance: PMC3886325, PMC6835826.
 - Eight wax glands under the abdomen: Kentucky State University, University of Guelph. Hexagons need the least material: Bee Culture.
 - Nectar about 70 % water, honey about 18 %, bees fan it dry with their wings, honey stays stable: Washington State University (askdruniverse, Oct 2022), Smithsonian.
+
+## Build (run in order)
+unzip to /tmp/bee, glb as /tmp/bee/bee.glb, its images as /tmp/bee/tex/<n>.png -> insp.py (raw.blend) -> split.py (geo.npz: welded, body length 1 = 13 mm, head to -X) ->
+bee.py (47 bones; object property skin 0 = ivory shell, 1 = own colours; world() gives bone matrices with joint rotations and fly-in offsets) -> stage.py (meadow panorama, table, ruler, pencil, clip, daisies) ->
+opening.py OUT W H SAMPLES first last -> draft_open.py FRAMES VOICE OUT (captions, label, sound, colour grade).
+Look: bee starts as an ivory shell (new bees are pale too), gets its colours and fur only at the end. Opening measured: motion 8.2, still frames 1 %, brightness 145 (targets 4.5 / 3 % / 140-150).
+Voice: Chatterbox am_echo, exaggeration .7, cfg .35, ref_speed .88, seed 1 (audio/tts, all 20 lines, about 56 s).
+To do in the full version: cut the abdomen rings with a clean plane (jagged edges in close-up), remove the faint lettering in the wing texture, show the paperclip a little longer, first render time about 175 s a frame at 1080x1920/48 samples on 2 cores.
