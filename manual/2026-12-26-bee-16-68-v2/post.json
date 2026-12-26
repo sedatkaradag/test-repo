@@ -10,11 +10,13 @@
   "cover": "manual/2026-12-26-bee-16-68-v2/cover.jpg",
   "status": "pending",
   "created_at": "2026-12-26T10:57:55Z",
-  "version": 1,
+  "version": 2,
   "notes": [
     "Normal Reel, not a trial. Second version of 2026-12-25-bee-16-68, whose reach stayed at about 170 people in a low-reach window (owner approved the new opening, 26 Dec). Source: samples/story_video/bee_built, section Version 2.",
     "Bee model: \"Apis Mellifera\" by Nobilis the Palaeovespa (Sketchfab), CC BY: the credit in the caption must stay. Voice: channel voice (Chatterbox am_echo). No music. The owner adds the AI label by hand after posting.",
-    "16:68 opens a quotation that goes on in 16:69; the closing mark after \"put up.\" is added by content.display_text."
+    "16:68 opens a quotation that goes on in 16:69; the closing mark after \"put up.\" is added by content.display_text.",
+    "26 Dec, 15:30: sound mixed again; the honey pouring noise covered the voice in the first 1.75 s (owner noticed)."
   ],
+  "updated_at": "2026-12-26T12:29:33Z",
   "trial": false
 }

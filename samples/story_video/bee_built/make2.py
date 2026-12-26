@@ -31,16 +31,16 @@ if opt("--part"):
     for t,j in page_frames([k/FPS for k in range(a,b)]): p.stdin.write(j)
     p.stdin.close(); assert p.wait()==0; tmp.rename(OUT/f"part_{a:05d}.mp4"); sys.exit()
 if "--audio-only" in FL:
-    snd=src[i2:i3].replace("    b=fx if b is None else b;","    if t0<2.75 and b is None: return\n    b=fx if b is None else b;"); assert "t0<2.75" in snd; exec(compile(snd,"make.py","exec")); n1=n; n=int((END+D)*SR); f2=np.zeros((n,2)); k=int(D*SR); m=min(n1,n-k); f2[k:k+m]=fx[:m]; fx=f2
+    snd=src[i2:i3].replace("pour(.92),.28","LP(pour(.92),600),.09").replace("pour(.92)*","LP(pour(.92),600)*.3*").replace("    b=fx if b is None else b;","    if t0<2.75 and b is None: return\n    b=fx if b is None else b;"); assert "t0<2.75" in snd; exec(compile(snd,"make.py","exec")); n1=n; n=int((END+D)*SR); f2=np.zeros((n,2)); k=int(D*SR); m=min(n1,n-k); f2[k:k+m]=fx[:m]; fx=f2
     def hit(t0,x,g=1.,pan=0.): i=int(t0*SR); x=np.atleast_2d(x.T).T; x=np.repeat(x,2,1) if x.shape[1]==1 else x; m=min(len(x),n-i); fx[i:i+m]+=x[:m]*g*np.array([1-max(0,pan)*.7,1+min(0,pan)*.7])
     from scipy.interpolate import PchipInterpolator; JN=NF/30; t2=np.linspace(2.9,JN,400); G=PchipInterpolator([-1,0,3.0,3.52,4.12,JN-.22,JN,JN+.2],[-.75,-.55,-.03,.62,1.72,2.56,2.80,3.0])(t2); inv=lambda v:float(np.interp(v,G,t2))
-    d=1.95; x=np.arange(int(d*SR))/SR; hit(0,pour(d)*np.clip((d-x)/.35,0,1),.30); [hit(.05+i*.13,bub(rng.uniform(170,300)),.10,rng.uniform(-.3,.3)) for i in range(13)]; hit(0,LP(thump(110),700),.35)
-    hit(TA+1.10,click(1500),.35); hit(TA+1.10,tone(880,875,.5,.18,(1,.3,.2)),.05); hit(2.08,tone(1100,460,.42,.4,(1,.1)),.05); hit(2.50,drop(520),.55); hit(2.52,bub(240),.35); hit(2.50,tone(1760,1755,1.2,.42,(1,.35,.6)),.06)
-    hit(2.92,whoosh(.85,350,4200,.45),.62)
+    d=1.95; x=np.arange(int(d*SR))/SR; hit(0,LP(pour(d),420)*np.clip((d-x)/.5,0,1),.05); [hit(.10+i*.21,LP(bub(rng.uniform(150,230)),600),.05,rng.uniform(-.3,.3)) for i in range(8)]; hit(0,LP(thump(110),500),.10)
+    hit(TA+1.10,click(1500),.35); hit(TA+1.10,tone(880,875,.5,.18,(1,.3,.2)),.05); hit(2.08,tone(1100,460,.42,.4,(1,.1)),.05); hit(2.50,drop(520),.36); hit(2.52,bub(240),.22); hit(2.50,tone(1760,1755,1.2,.42,(1,.35,.6)),.06)
+    hit(2.92,whoosh(.85,350,4200,.45),.40)
     for q,a in enumerate([.34]+[.44+.085*i+.045*k for i in range(6) for k in (0,2,4)]+[.98+.115*k for k in range(6)]+[1.70,1.82,2.02,2.08,2.12,2.18,2.40,2.46,2.52,2.58]): hit(inv(a)-.02,click(rng.uniform(1300,2600),1. if q%4==0 else .4),.15 if a<2.3 else .20,rng.uniform(-.6,.6))
     for a,g in((.34,.45),(1.82,.5),(2.42,.32)): hit(inv(a),thump(150),g)
     v,s0=sf.read(HERE/"audio/narr.flac"); nv=np.zeros(int((END+D)*s0)); o=v[int(VT*s0):]; nv[int((VT+D)*s0):][:len(o)]+=o
-    for t0,f in((TA,"a"),(TB,"b")): z,s1=sf.read(HERE/f"audio/tts2/{f}.flac"); assert s1==s0; nv[int(t0*s0):int(t0*s0)+len(z)]+=z
-    sf.write(HERE/"audio/narr2.flac",nv,s0); mx=src[i3:src.index('if "--audio-only"')].replace("audio/narr.flac","audio/narr2.flac").replace("add(REC,R,","add(REC+D,R,"); assert "REC+D" in mx; exec(compile(mx,"make.py","exec")); print("n",N); sys.exit()
+    for t0,f in((TA,"a"),(TB,"b")): z,s1=sf.read(HERE/f"audio/tts2/{f}.flac"); assert s1==s0; nv[int(t0*s0):int(t0*s0)+len(z)]+=z*(1.3 if f=="a" else 1.)
+    sf.write(HERE/"audio/narr2.flac",nv,s0); mx=src[i3:src.index('if "--audio-only"')].replace("audio/narr.flac","audio/narr2.flac").replace("add(REC,R,","add(REC+D,R,"); mx=mx.replace("env=np.abs(V2)","V2[:int(3.05*SR)]*=1.25; env=np.abs(V2)"); assert "REC+D" in mx and "1.25; env" in mx; exec(compile(mx,"make.py","exec")); sf.write(OUT/"fx_stem.wav",fx[:n]*duck[:n,None]*.62,SR,subtype="FLOAT"); sf.write(OUT/"voice_stem.wav",V2[:n],SR,subtype="FLOAT"); print("n",N); sys.exit()
 if "--join" in FL:
     ps=sorted(OUT.glob("part_*.mp4")); (OUT/"l.txt").write_text("".join(f"file '{p.name}'\n" for p in ps)); subprocess.run(["ffmpeg","-v","error","-y","-f","concat","-safe","0","-i",str(OUT/"l.txt"),"-i",str(OUT/"mix.wav"),"-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","192k","-movflags","+faststart",str(OUT/"bee2.mp4")],check=True); print("ok")
