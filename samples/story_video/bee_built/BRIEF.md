@@ -44,3 +44,13 @@ Draft measured: motion 6.9, still 2 %, brightness 137. Render cost on runners is
 Final setting: 720x1280, 8 samples, full bounce light, adaptive .05, transparent bounces 9 = 13-40 s a frame. Do NOT use fast GI (use_fast_gi): it kills the warm bounce light (comb, ivory shell, petals turn grey); found after 11 of 40 parts on 25 Dec.
 To fix in the final: wings more visible in the sunset shots, sun tint less green, bee's face towards the camera when it gets its colours, handle 40 px (done).
 Caption must credit the model: "Apis Mellifera" by Nobilis the Palaeovespa (Sketchfab), CC BY.
+
+## Version 2 (26 Dec 2026): new opening, to be posted again once reach is normal (owner asked for it; not in the panel yet)
+Why: the first post fell into a low-reach window (notes/owner_chat/insights.md). Skip rate was 34 %, so everything after the opening stays.
+New lines (same voice, reference speed 1.0, seed 2; audio/tts2): "One animal spent its whole life making this." "Now try building that animal." then the old film from 2.80 s ("And it's lighter than a paperclip!").
+Fact: one worker makes about 1/12 teaspoon of honey in its life (sources above); the puddle is drawn at that volume (0.41 ml: radius 8.6 mm).
+Files: honey2.py (amber glass, rope, puddle, ceramic spoon) -> open2.py (frames 0-139, joins old frame 84 exactly) + hshot2.py (shot H again with the same spoonful) -> film2.py OUT W H SAMPLES first last (1000+f = old frame f) -> make2.py OUT NEWPLATES OLDPLATES --audio-only | --part=a-b | --join; cover2.py PLATE OUT.
+GitHub: job.env FILM=film2.py FRAMES2="0-139 1733-1809" CHUNKS=24 SAMPLES=16, about 9 min once runners start. Old plates: render-out-* are overwritten, they live only in /tmp/bee/fin (render again with film.py if lost).
+Lessons: factory scene has a default cube (read_factory_settings(use_empty=True) before building); recalc normals of generated liquid meshes or refraction looks grey; AgX turns orange honey salmon, so choose the colour more yellow; anything placed from baked frames must not depend on which frames a part renders.
+All cb_lines configs share one reference wav: the last ref_speed wins.
+Measured: 74.3 s, motion 7.1, still 2 %, brightness 138, -14.6 LUFS; first 3 s calmer than version 1 (2.2 against about 8).
