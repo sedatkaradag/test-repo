@@ -20,7 +20,7 @@ jobs:
       - id: p
         run: |
           set -a; . render/job.env; set +a
-          if [ "$SCRIPT" = bee ]; then m=$(python3 render/bee/plan_bee.py $CHUNKS); elif [ -n "$RANGES" ]; then m=$(python3 render/plan.py --ranges $RANGES $CHUNKS); else m=$(python3 render/plan.py $FIRST $LAST $CHUNKS "$ONLY"); fi; echo "matrix=$m" >> "$GITHUB_OUTPUT"
+          if [ -n "$FRAMES2" ]; then m=$(python3 render/bee/plan2.py $CHUNKS $FRAMES2); elif [ "$SCRIPT" = bee ]; then m=$(python3 render/bee/plan_bee.py $CHUNKS); elif [ -n "$RANGES" ]; then m=$(python3 render/plan.py --ranges $RANGES $CHUNKS); else m=$(python3 render/plan.py $FIRST $LAST $CHUNKS "$ONLY"); fi; echo "matrix=$m" >> "$GITHUB_OUTPUT"
   render:
     needs: plan
     strategy:
@@ -57,7 +57,7 @@ jobs:
         run: |
           set -a; . render/job.env; set +a
           start=$(date +%s)
-          if [ "$SCRIPT" = bee ]; then python render/bee/film.py frames $W $H $SAMPLES ${{ matrix.part.f0 }} ${{ matrix.part.f1 }} 2>&1 | grep -E "^shot|rror|Traceback|line "; else
+          if [ "$SCRIPT" = bee ]; then python render/bee/${FILM:-film.py} frames $W $H $SAMPLES ${{ matrix.part.f0 }} ${{ matrix.part.f1 }} 2>&1 | grep -E "^shot|^opening|rror|Traceback|line "; else
           python render/${SCRIPT:-zz3d.py} -- kaaba.blend frames ${{ matrix.part.f0 }} ${{ matrix.part.f1 }} $PCT $SAMPLES 2>&1 | grep -E "Saved|done|rror" | tail -400; fi
           echo "seconds $(( $(date +%s) - start ))"
           ls frames | wc -l
