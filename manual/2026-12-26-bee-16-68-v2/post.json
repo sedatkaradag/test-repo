@@ -8,7 +8,7 @@
   "seconds": 74.3,
   "video": "manual/2026-12-26-bee-16-68-v2/video.mp4",
   "cover": "manual/2026-12-26-bee-16-68-v2/cover.jpg",
-  "status": "pending",
+  "status": "queued",
   "created_at": "2026-12-26T10:57:55Z",
   "version": 2,
   "notes": [
@@ -18,5 +18,8 @@
     "26 Dec, 15:30: sound mixed again; the honey pouring noise covered the voice in the first 1.75 s (owner noticed)."
   ],
   "updated_at": "2026-12-26T12:29:33Z",
-  "trial": false
+  "trial": false,
+  "slot": "2026-12-26_handmade-1234",
+  "approved_caption": "It took one animal its whole life to make this much honey.\n\nAbout 1/12 of a teaspoon. That is everything one worker bee makes.\n\nNow try building that animal. You give it wings that beat 230 times a second. You add a second stomach, just for carrying. A compass in its eyes. A dance that works like a map. And the same wings that lift it also dry its honey.\n\nوَأَوۡحَىٰ رَبُّكَ إِلَى ٱلنَّحۡلِ أَنِ ٱتَّخِذِي مِنَ ٱلۡجِبَالِ بُيُوتٗا وَمِنَ ٱلشَّجَرِ وَمِمَّا يَعۡرِشُونَ ٦٨\nYour Lord inspired the bees, “Make homes in the mountains, the trees, and in the trellises that people put up.”\nAn-Nahl 16:68\n\nWhich part amazed you the most? Send this to someone who loves honey.\n\nRecitation: Mishary Rashid Alafasy\n3D animation, narrated with an AI voice. Bee model: \"Apis Mellifera\" by Nobilis the Palaeovespa (Sketchfab), CC BY.\nFollow @thehalalalgorithm for more.\n\n#quran #bees #creation #islam #reflect",
+  "approved_at": "2026-12-26T12:32:51Z"
 }
