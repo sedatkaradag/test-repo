@@ -1,0 +1,27 @@
+{
+"text": "The Victory.",
+"tokens": [
+{
+"text": "The",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 0.275,
+"end": 0.425
+},
+{
+"text": "Victory",
+"ws": "",
+"ph": "v\u02c8\u026akt\u0259\u0279i",
+"start": 0.425,
+"end": 1.275
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 1.275,
+"end": 1.425
+}
+],
+"duration": 1.525
+}

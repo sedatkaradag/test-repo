@@ -1,0 +1,76 @@
+{
+"text": "Abu Bakr, may [Allah](/\u028cl\u02c8\u0251\u02d0/) be pleased with him.",
+"tokens": [
+{
+"text": "Abu",
+"ws": " ",
+"ph": "\u02c8\u00e6bu",
+"start": 0.275,
+"end": 0.525
+},
+{
+"text": "Bakr",
+"ws": "",
+"ph": "b\u02c8\u00e6k\u0259\u0279",
+"start": 0.525,
+"end": 1.0
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 1.0,
+"end": 1.087
+},
+{
+"text": "may",
+"ws": " ",
+"ph": "m\u02c8A",
+"start": 1.087,
+"end": 1.363
+},
+{
+"text": "Allah",
+"ws": " ",
+"ph": "\u028cl\u02c8\u0251\u02d0",
+"start": 1.363,
+"end": 1.8
+},
+{
+"text": "be",
+"ws": " ",
+"ph": "bi",
+"start": 1.8,
+"end": 2.0
+},
+{
+"text": "pleased",
+"ws": " ",
+"ph": "pl\u02c8izd",
+"start": 2.0,
+"end": 2.5
+},
+{
+"text": "with",
+"ws": " ",
+"ph": "w\u026a\u00f0",
+"start": 2.5,
+"end": 2.663
+},
+{
+"text": "him",
+"ws": "",
+"ph": "h\u02cc\u026am",
+"start": 2.663,
+"end": 3.35
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 3.35,
+"end": 3.525
+}
+],
+"duration": 3.625
+}

@@ -1,0 +1,132 @@
+{
+"text": "What is the river in Paradise given to the Prophet, peace be upon him, called?",
+"tokens": [
+{
+"text": "What",
+"ws": " ",
+"ph": "w\u02cc\u028ct",
+"start": 0.275,
+"end": 0.425
+},
+{
+"text": "is",
+"ws": " ",
+"ph": "\u026az",
+"start": 0.425,
+"end": 0.575
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 0.575,
+"end": 0.713
+},
+{
+"text": "river",
+"ws": " ",
+"ph": "\u0279\u02c8\u026av\u0259\u0279",
+"start": 0.713,
+"end": 1.075
+},
+{
+"text": "in",
+"ws": " ",
+"ph": "\u026an",
+"start": 1.075,
+"end": 1.225
+},
+{
+"text": "Paradise",
+"ws": " ",
+"ph": "p\u02c8\u025b\u0279\u0259d\u02ccIs",
+"start": 1.225,
+"end": 1.812
+},
+{
+"text": "given",
+"ws": " ",
+"ph": "\u0261\u02c8\u026av\u0259n",
+"start": 1.812,
+"end": 2.125
+},
+{
+"text": "to",
+"ws": " ",
+"ph": "t\u0259",
+"start": 2.125,
+"end": 2.212
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 2.212,
+"end": 2.325
+},
+{
+"text": "Prophet",
+"ws": "",
+"ph": "p\u0279\u02c8\u0251f\u0259t",
+"start": 2.325,
+"end": 2.975
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 2.975,
+"end": 3.087
+},
+{
+"text": "peace",
+"ws": " ",
+"ph": "p\u02c8is",
+"start": 3.087,
+"end": 3.425
+},
+{
+"text": "be",
+"ws": " ",
+"ph": "bi",
+"start": 3.425,
+"end": 3.575
+},
+{
+"text": "upon",
+"ws": " ",
+"ph": "\u0259p\u02c8\u0251n",
+"start": 3.575,
+"end": 3.975
+},
+{
+"text": "him",
+"ws": "",
+"ph": "h\u02cc\u026am",
+"start": 3.975,
+"end": 4.25
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 4.25,
+"end": 4.362
+},
+{
+"text": "called",
+"ws": "",
+"ph": "k\u02c8\u0254ld",
+"start": 4.362,
+"end": 5.3
+},
+{
+"text": "?",
+"ws": "",
+"ph": "?",
+"start": 5.3,
+"end": 5.525
+}
+],
+"duration": 5.625
+}

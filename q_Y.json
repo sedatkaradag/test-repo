@@ -1,0 +1,69 @@
+{
+"text": "Which prophet was swallowed by a big fish?",
+"tokens": [
+{
+"text": "Which",
+"ws": " ",
+"ph": "w\u02cc\u026a\u02a7",
+"start": 0.25,
+"end": 0.463
+},
+{
+"text": "prophet",
+"ws": " ",
+"ph": "p\u0279\u02c8\u0251f\u0259t",
+"start": 0.463,
+"end": 0.95
+},
+{
+"text": "was",
+"ws": " ",
+"ph": "w\u028cz",
+"start": 0.95,
+"end": 1.15
+},
+{
+"text": "swallowed",
+"ws": " ",
+"ph": "sw\u02c8\u0251lOd",
+"start": 1.15,
+"end": 1.75
+},
+{
+"text": "by",
+"ws": " ",
+"ph": "bI",
+"start": 1.75,
+"end": 1.925
+},
+{
+"text": "a",
+"ws": " ",
+"ph": "\u0250",
+"start": 1.925,
+"end": 2.038
+},
+{
+"text": "big",
+"ws": " ",
+"ph": "b\u02c8\u026a\u0261",
+"start": 2.038,
+"end": 2.35
+},
+{
+"text": "fish",
+"ws": "",
+"ph": "f\u02c8\u026a\u0283",
+"start": 2.35,
+"end": 3.2
+},
+{
+"text": "?",
+"ws": "",
+"ph": "?",
+"start": 3.2,
+"end": 3.4
+}
+],
+"duration": 3.5
+}

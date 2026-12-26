@@ -1,0 +1,27 @@
+{
+"text": "Surah [At-Tawbah](/\u028ct \u02c8ta\u028ab\u0251\u02d0/).",
+"tokens": [
+{
+"text": "Surah",
+"ws": " ",
+"ph": "s\u02c8u\u0279\u0259",
+"start": 0.325,
+"end": 0.713
+},
+{
+"text": "At-Tawbah",
+"ws": "",
+"ph": "\u028ct \u02c8ta\u028ab\u0251\u02d0",
+"start": 0.713,
+"end": 2.1
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 2.1,
+"end": 2.275
+}
+],
+"duration": 2.375
+}

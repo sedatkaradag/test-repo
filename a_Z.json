@@ -1,0 +1,34 @@
+{
+"text": "[Zayd](/ze\u026ad/) ibn [Harithah](/\u02c8h\u0251\u02d0\u0279i\u03b8\u0251\u02d0/).",
+"tokens": [
+{
+"text": "Zayd",
+"ws": " ",
+"ph": "ze\u026ad",
+"start": 0.3,
+"end": 0.675
+},
+{
+"text": "ibn",
+"ws": " ",
+"ph": "\u02c8\u026ab\u0259n",
+"start": 0.675,
+"end": 1.175
+},
+{
+"text": "Harithah",
+"ws": "",
+"ph": "\u02c8h\u0251\u02d0\u0279i\u03b8\u0251\u02d0",
+"start": 1.175,
+"end": 2.525
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 2.525,
+"end": 2.7
+}
+],
+"duration": 2.8
+}

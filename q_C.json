@@ -1,0 +1,90 @@
+{
+"text": "What did the people of [Musa](/\u02c8mu\u02d0s\u0251\u02d0/) worship while he was away?",
+"tokens": [
+{
+"text": "What",
+"ws": " ",
+"ph": "w\u02cc\u028ct",
+"start": 0.275,
+"end": 0.45
+},
+{
+"text": "did",
+"ws": " ",
+"ph": "d\u02c8\u026ad",
+"start": 0.45,
+"end": 0.588
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 0.588,
+"end": 0.675
+},
+{
+"text": "people",
+"ws": " ",
+"ph": "p\u02c8ip\u1d4al",
+"start": 0.675,
+"end": 1.05
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u028cv",
+"start": 1.05,
+"end": 1.225
+},
+{
+"text": "Musa",
+"ws": " ",
+"ph": "\u02c8mu\u02d0s\u0251\u02d0",
+"start": 1.225,
+"end": 1.837
+},
+{
+"text": "worship",
+"ws": " ",
+"ph": "w\u02c8\u025c\u0279\u0283\u0259p",
+"start": 1.837,
+"end": 2.513
+},
+{
+"text": "while",
+"ws": " ",
+"ph": "w\u02ccIl",
+"start": 2.513,
+"end": 2.775
+},
+{
+"text": "he",
+"ws": " ",
+"ph": "hi",
+"start": 2.775,
+"end": 2.925
+},
+{
+"text": "was",
+"ws": " ",
+"ph": "w\u028cz",
+"start": 2.925,
+"end": 3.1
+},
+{
+"text": "away",
+"ws": "",
+"ph": "\u0259w\u02c8A",
+"start": 3.1,
+"end": 4.025
+},
+{
+"text": "?",
+"ws": "",
+"ph": "?",
+"start": 4.025,
+"end": 4.225
+}
+],
+"duration": 4.325
+}

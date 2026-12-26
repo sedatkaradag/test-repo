@@ -1,0 +1,97 @@
+{
+"text": "Which surah is the only one that does not begin with [Bismillah](/b\u026asm\u026a\u02c8l\u0251\u02d0/)?",
+"tokens": [
+{
+"text": "Which",
+"ws": " ",
+"ph": "w\u02cc\u026a\u02a7",
+"start": 0.275,
+"end": 0.512
+},
+{
+"text": "surah",
+"ws": " ",
+"ph": "s\u02c8u\u0279\u0259",
+"start": 0.512,
+"end": 0.963
+},
+{
+"text": "is",
+"ws": " ",
+"ph": "\u026az",
+"start": 0.963,
+"end": 1.113
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0i",
+"start": 1.113,
+"end": 1.275
+},
+{
+"text": "only",
+"ws": " ",
+"ph": "\u02c8Onli",
+"start": 1.275,
+"end": 1.65
+},
+{
+"text": "one",
+"ws": " ",
+"ph": "w\u02c8\u028cn",
+"start": 1.65,
+"end": 2.062
+},
+{
+"text": "that",
+"ws": " ",
+"ph": "\u00f0\u00e6t",
+"start": 2.062,
+"end": 2.25
+},
+{
+"text": "does",
+"ws": " ",
+"ph": "d\u02c8\u028cz",
+"start": 2.25,
+"end": 2.45
+},
+{
+"text": "not",
+"ws": " ",
+"ph": "n\u02cc\u0251t",
+"start": 2.45,
+"end": 2.725
+},
+{
+"text": "begin",
+"ws": " ",
+"ph": "b\u0259\u0261\u02c8\u026an",
+"start": 2.725,
+"end": 3.15
+},
+{
+"text": "with",
+"ws": " ",
+"ph": "w\u026a\u00f0",
+"start": 3.15,
+"end": 3.362
+},
+{
+"text": "Bismillah",
+"ws": "",
+"ph": "b\u026asm\u026a\u02c8l\u0251\u02d0",
+"start": 3.362,
+"end": 4.6
+},
+{
+"text": "?",
+"ws": "",
+"ph": "?",
+"start": 4.6,
+"end": 4.8
+}
+],
+"duration": 4.9
+}

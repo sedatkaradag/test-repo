@@ -1,0 +1,97 @@
+{
+"text": "Which hill, with [Marwah](/\u02c8m\u0251\u0279w\u0251\u02d0/), is among the symbols of [Allah](/\u028cl\u02c8\u0251\u02d0/)?",
+"tokens": [
+{
+"text": "Which",
+"ws": " ",
+"ph": "w\u02cc\u026a\u02a7",
+"start": 0.275,
+"end": 0.537
+},
+{
+"text": "hill",
+"ws": "",
+"ph": "h\u02c8\u026al",
+"start": 0.537,
+"end": 0.9
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 0.9,
+"end": 0.938
+},
+{
+"text": "with",
+"ws": " ",
+"ph": "w\u026a\u00f0",
+"start": 0.938,
+"end": 1.125
+},
+{
+"text": "Marwah",
+"ws": "",
+"ph": "\u02c8m\u0251\u0279w\u0251\u02d0",
+"start": 1.125,
+"end": 1.775
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 1.775,
+"end": 1.887
+},
+{
+"text": "is",
+"ws": " ",
+"ph": "\u026az",
+"start": 1.887,
+"end": 2.05
+},
+{
+"text": "among",
+"ws": " ",
+"ph": "\u0259m\u02c8\u028c\u014b",
+"start": 2.05,
+"end": 2.375
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 2.375,
+"end": 2.538
+},
+{
+"text": "symbols",
+"ws": " ",
+"ph": "s\u02c8\u026amb\u1d4alz",
+"start": 2.538,
+"end": 3.05
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u028cv",
+"start": 3.05,
+"end": 3.212
+},
+{
+"text": "Allah",
+"ws": "",
+"ph": "\u028cl\u02c8\u0251\u02d0",
+"start": 3.212,
+"end": 4.15
+},
+{
+"text": "?",
+"ws": "",
+"ph": "?",
+"start": 4.15,
+"end": 4.35
+}
+],
+"duration": 4.45
+}

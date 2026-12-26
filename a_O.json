@@ -1,0 +1,27 @@
+{
+"text": "An orphan.",
+"tokens": [
+{
+"text": "An",
+"ws": " ",
+"ph": "\u0250n",
+"start": 0.3,
+"end": 0.562
+},
+{
+"text": "orphan",
+"ws": "",
+"ph": "\u02c8\u0254\u0279f\u1d4an",
+"start": 0.562,
+"end": 1.525
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 1.525,
+"end": 1.725
+}
+],
+"duration": 1.825
+}
