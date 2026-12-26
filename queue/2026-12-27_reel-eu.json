@@ -1,0 +1,119 @@
+{
+  "entry_id": "quran:58:10",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Mujaadila 58:10",
+  "slot": "2026-12-27_reel-eu",
+  "publish_at": "2026-12-27T18:04:21Z",
+  "local_slot": "2026-12-27 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-27_reel-eu.jpg",
+  "video": "queue/2026-12-27_reel-eu.mp4",
+  "cover": "queue/2026-12-27_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "When people talk about you behind your back\n\nAllah says, “Secret talks are only prompted by Satan to grieve the believers, but he cannot harm them in the least except with Allah’s permission. So let the believers put their trust in Allah.” Hand the whispers to Him and carry on with your day.\n\nSurah Al-Mujaadila 58:10\n\nSend this to someone who keeps worrying about what people say.\n\n#gossip #overthinking #trustinallah #surahmujadila\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Secret talks are only prompted by Satan to grieve the believers, but he cannot harm them in the least except with Allah’s permission. So let the believers put their trust in Allah (Surah Al-Mujaadila 58:10)",
+  "theme": "people talking about you / secret talks cannot harm except with Allah's permission",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked word by word, English/reference/caption correct",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:58:10",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "When people talk about you behind your back",
+    "hook_lines": [
+      "When people talk about you",
+      "behind your back"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "058010",
+        "lines": [
+          "إِنَّمَا ٱلنَّجۡوَىٰ مِنَ ٱلشَّيۡطَٰنِ لِيَحۡزُنَ ٱلَّذِينَ",
+          "ءَامَنُواْ وَلَيۡسَ بِضَآرِّهِمۡ شَيۡـًٔا إِلَّا بِإِذۡنِ",
+          "ٱللَّهِۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ ١٠"
+        ],
+        "y": 594.4,
+        "meal": [
+          "Secret talks are only prompted by Satan to grieve",
+          "the believers, but he cannot harm them in the",
+          "least except with Allah’s permission. So let the",
+          "believers put their trust in Allah."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "Secret talks are only prompted by Satan to grieve the believers, but he cannot harm them in the least except with Allah’s permission. So let the believers put their trust in Allah.",
+    "full_lines": [
+      "Secret talks are only prompted by Satan to grieve",
+      "the believers, but he cannot harm them in the",
+      "least except with Allah’s permission. So let the",
+      "believers put their trust in Allah."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Mujaadila 58:10",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who keeps worrying about what people say.",
+    "cta_lines": [
+      "Send this to someone who keeps worrying",
+      "about what people say."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "40c458e5b3332a72bf43cda2",
+  "created_at": "2026-12-26T05:44:14+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "058010"
+    ],
+    "done": false
+  }
+}

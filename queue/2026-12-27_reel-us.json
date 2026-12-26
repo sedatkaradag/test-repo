@@ -1,0 +1,96 @@
+{
+  "entry_id": "quran:42:43",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Ash-Shura 42:43",
+  "slot": "2026-12-27_reel-us",
+  "publish_at": "2026-12-28T01:29:12Z",
+  "local_slot": "2026-12-27 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-27_reel-us.jpg",
+  "video": "queue/2026-12-27_reel-us.mp4",
+  "cover": "queue/2026-12-27_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "Still holding a grudge? Read this before you sleep\n\nAllah says, “But whoever observes patience and forgives, it is indeed a matter of great resolve.” Forgiving is not a small thing. Allah calls it a matter of great resolve.\n\nSurah Ash-Shura 42:43\n\nForgive one person in your heart before you sleep tonight.\n\n#forgiveness #patience #lettinggo #surahshura\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "But whoever observes patience and forgives, it is indeed a matter of great resolve (Surah Ash-Shura 42:43)",
+  "theme": "letting go of a grudge / patience and forgiveness are a matter of great resolve (Sunday night)",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked word by word, English/reference/caption correct",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:42:43",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Still holding a grudge? Read this before you sleep",
+    "hook_lines": [
+      "Still holding a grudge? Read",
+      "this before you sleep"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "042043",
+        "lines": [
+          "وَلَمَن صَبَرَ وَغَفَرَ إِنَّ ذَٰلِكَ لَمِنۡ عَزۡمِ",
+          "ٱلۡأُمُورِ ٤٣"
+        ],
+        "y": 697.6,
+        "meal": [
+          "But whoever observes patience and forgives, it is",
+          "indeed a matter of great resolve."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1039.6,
+    "full": "But whoever observes patience and forgives, it is indeed a matter of great resolve.",
+    "full_lines": [
+      "But whoever observes patience and forgives, it is",
+      "indeed a matter of great resolve."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Ash-Shura 42:43",
+    "ref_y": 1189.6,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Forgive one person in your heart before you sleep tonight.",
+    "cta_lines": [
+      "Forgive one person in your heart before you",
+      "sleep tonight."
+    ],
+    "cta_size": 48,
+    "line_y": 1247.6,
+    "handle_y": 1393.6,
+    "handle_size": 27
+  },
+  "layout_hash": "c02de36f65914c7908249d7e",
+  "created_at": "2026-12-26T05:44:26+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "042043"
+    ],
+    "done": false
+  }
+}
