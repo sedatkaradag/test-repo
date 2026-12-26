@@ -88,3 +88,14 @@ Deve (24 Ara 16:01 UTC, 69 sn): 21 saatte 945 bin, 43,2 bin beğeni, 9.693 gönd
   (50 derece, 35 KG, SU YOK, terlik, küvet); (5) sayfanın tek konusu hayvanlar; (6) caption "sıradaki hayvan hangisi olsun?" diye bitiyor.
 - Hangisinin belirleyici olduğu bilinmiyor. Denenecek: sıradaki hayvan videosu daha güçlü giriş ve bu yoğunlukla, normal Reels olarak.
 
+
+## Arı Reels'i ve ikinci "kapı kapalı" penceresi (26 Ara 2026)
+Arı (25 Ara 19:34 UTC, normal Reels): 12,6 saatte 215 görüntülenme, 170 kişi (%76 takipçi dışı), 4 beğeni, 2 kayıt, 1 gönderme.
+Atlanma %34,4: elimizdeki 251 Reels'in en düşüğü (normal ortanca ~%72). Ortalama izleme 15,8 sn.
+- **Yalnız arı değil:** ondan sonraki 21:107 (26 Ara 01:27) 6,8 saatte 164 görüntülenme / 130 kişi. Arıdan 1,5 saat önceki 17:30 ise 8,7 saatte 1.128 kişi.
+- **Aynısı 10-11 Aralık'ta oldu (S-028):** 10 Ara 17:58 - 11 Ara 17:58 arası 5 ayet Reels'i 163-181 kişide kaldı, 12 Ara 01:26'da kendiliğinden düzeldi. O gönderiler sonradan toparlanmadı.
+- **"Kur'an olduğu için önerilmiyor" veriye uymuyor:** 12-25 Ara arası 55 otomatik ayet Reels'inin en düşüğü 1.076, ortancası 1.235 kişi, ~%97 takipçi dışı.
+- Hesap Durumu (web, 26 Ara): üç başlık da yeşil. Tetikleyen bulunamadı (paylaşım sayısı, atlanma, konu iki pencerede de olağan).
+- @senyapmadin'in 3. videosu (gökdoğan, 25 Ara 16:01 UTC) 16 saatte 18,1 B; aynı saatte çıkan devesi 21 saatte 945 B idi. Genel dağıtım sorunu mu bilinmiyor; @haramain_info'da belirgin düşüş yok.
+- **AI etiketi:** arı ve devede "AI içeriği" var (hesap eklemiş; script eklemiyor). Instagram 2 Ara 2026'dan beri etiketsiz gerçekçi AI görüntü/ses içeren gönderiyi önermiyor, tekrarında bütün profil etkilenebiliyor; etiketli olan cezalandırılmıyor (Instagram'ın beyanı). Yapay seslendirmeli videolarda etiket açık kalsın. Rajab, evlilik ve seyyidü'l-istiğfar videolarında etiket yok.
+- Plan (sahibinin onayıyla): kapı açılınca (iki otomatik Reels 1.000'i geçince) arıyı yeni giriş ve kapakla yeniden paylaşmak.
