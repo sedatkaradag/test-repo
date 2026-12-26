@@ -1,105 +1,49 @@
 {
  "lines": [
   {
-   "id": "00",
-   "text": "You're making an animal that turns flowers into food."
+   "id": "a1",
+   "text": "One animal spent its whole life making this."
   },
   {
-   "id": "01",
-   "text": "And it's lighter than a paperclip!"
+   "id": "a2",
+   "text": "One animal spent its whole life, making this!"
   },
   {
-   "id": "02",
-   "text": "But its wings are tiny. It can't take off."
+   "id": "b1",
+   "text": "Now try building that animal."
   },
   {
-   "id": "03",
-   "text": "So you make them beat two hundred and thirty times a second."
-  },
-  {
-   "id": "04",
-   "text": "That burns sugar fast. So you give it a straw."
-  },
-  {
-   "id": "05",
-   "text": "But if it digests everything, nothing gets home."
-  },
-  {
-   "id": "06",
-   "text": "So you add a second stomach. A shopping bag."
-  },
-  {
-   "id": "07",
-   "text": "Now it's full, and lost."
-  },
-  {
-   "id": "08",
-   "text": "So you put a compass in its eyes."
-  },
-  {
-   "id": "09",
-   "text": "But its whole life's work won't fill a teaspoon!"
-  },
-  {
-   "id": "10",
-   "text": "It needs thousands of friends. And it can't talk."
-  },
-  {
-   "id": "11",
-   "text": "So you teach it to dance. The dance is a map."
-  },
-  {
-   "id": "12",
-   "text": "Now there's nectar everywhere, and nowhere to put it."
-  },
-  {
-   "id": "13",
-   "text": "So you make wax come out of its belly, and it builds six-sided rooms."
-  },
-  {
-   "id": "14",
-   "text": "But nectar is watery. It'll go bad."
-  },
-  {
-   "id": "15",
-   "text": "So those same wings become fans, until it's thick and golden."
-  },
-  {
-   "id": "16",
-   "text": "Honey! It can last for years."
-  },
-  {
-   "id": "17",
-   "text": "Congratulations. You just made a bee."
-  },
-  {
-   "id": "18",
-   "text": "No. You didn't."
-  },
-  {
-   "id": "19",
-   "text": "Allah did."
+   "id": "b2",
+   "text": "Now, you try building that animal."
   }
  ],
  "configs": [
   {
-   "name": "bee_e7_s1",
+   "name": "b2_e7_s1",
    "ref_voice": "am_echo",
-   "ref_speed": 0.88,
+   "ref_speed": 1.0,
    "exaggeration": 0.7,
    "cfg": 0.35,
    "seed": 1
   },
   {
-   "name": "bee_e7_s2",
+   "name": "b2_e7_s2",
    "ref_voice": "am_echo",
-   "ref_speed": 0.95,
+   "ref_speed": 1.0,
    "exaggeration": 0.7,
-   "cfg": 0.4,
+   "cfg": 0.35,
    "seed": 2
   },
   {
-   "name": "bee_p6_s1",
+   "name": "b2_e7_s3",
+   "ref_voice": "am_echo",
+   "ref_speed": 1.0,
+   "exaggeration": 0.7,
+   "cfg": 0.35,
+   "seed": 3
+  },
+  {
+   "name": "b2_e6_s1",
    "ref_voice": "am_echo",
    "ref_speed": 1.0,
    "exaggeration": 0.6,
