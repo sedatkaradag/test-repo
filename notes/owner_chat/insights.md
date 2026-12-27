@@ -114,5 +114,8 @@ Atlanma %34,4: elimizdeki 251 Reels'in en düşüğü (normal ortanca ~%72). Ort
 - Hesap Durumu temiz, "takip etmeyenlere önerilebilir" yazıyor.
 - **En güçlü şüphe (kanıt değil): AI etiketi.** publish.py etiketi göndermiyor; sahibi yayından sonra elle ekliyor, video bir süre etiketsiz yapay sesle yayında kalıyor. API'de `is_ai_generated` (22 Haz 2026) var, yalnız kapsayıcı oluşturulurken verilebiliyor, sonradan eklenemiyor. Etiketli üç videomuz da ~150'de kaldı (biri trial).
 - Format değil: @senyapmadin'in 26 Ara videosu 14 saatte 641 B, gökdoğan 52,8 B.
-- Önerilen sınama (onay bekliyor): publish.py'ye elle gönderiler için etiketi yayın anında verme; sonra deveyi normal Reels olarak böyle paylaşıp ardından gelen 2-3 Reels'e bakmak. Yine olursa yapay sessiz (etiket gerektirmeyen) bir sürüm.
+- **Etiket zamanlaması şüphesi zayıfladı (27 Ara, sahibi):** etiketi iki arıda da paylaşır paylaşmaz, 0 görüntülenmedeyken ekledi. Geriye etiketin kendisi, yapay ses/içerik ya da ilk izleyicinin zayıf tepkisi (beğeni ~%3) kalıyor; hangisi olduğu bilinmiyor.
+- **Panelde "AI etiketi ekle" anahtarı var (27 Ara, sahibi istedi):** elle gönderilerde, varsayılan kapalı; belgeye `ai_label` yazar -> `manual_post.py enqueue --ai-label` -> publish.py `is_ai_generated=true`. API'nin parametreyi tanıdığı kapsayıcıyla sınandı (hiçbir şey paylaşılmadı).
+- **Deve yeniden paylaşılmasın:** kendi ölçümümüzde zayıf (hareket 1,56'ya karşı 4,84; duran kare %16'ya karşı %3; parlaklık 107'ye karşı 148; kuyruk 13,6 sn; bkz. senyapmadin_analysis.md). Zayıf videoyla yapılan sınamanın sonucu yorumlanamaz.
+- Yeni öneri yaparken önce ilgili analiz dosyasına bak; öneriyi ona dayandır.
 - Arı üçüncü kez paylaşılmasın.
