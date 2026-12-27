@@ -105,3 +105,14 @@ Atlanma %34,4: elimizdeki 251 Reels'in en düşüğü (normal ortanca ~%72). Ort
 - **Kısıtlama 26 Ara sabahı kalktı:** 21:47 (07:19 UTC) 2 saatte 1.369, 3,6 saatte 1.391 görüntülenme. Arının yeni girişli hâli panele kondu (2026-12-26-bee-16-68-v2).
 - **Saat dilimi şüphesi (düzeltilmedi, sahibinin onayı gerekir):** `online_followers_by_utc_hour` büyük olasılıkla UTC değil Pasifik saati. Takipçi ülkelerinin uyanık olduğu saatlerle uyumu UTC sayılınca 0,08, Pasifik sayılınca 0,69. Öyleyse zirve 05-11 UTC değil 13-19 UTC'dir (686'ya karşı 11 UTC'de 604); strategy.md'deki "takipçi en az 14-20 UTC'de çevrimiçi" yorumu tersine döner.
 - Elle paylaşım için 13-17 İstanbul (en uzun boşluk 10.20-18.30 arası) iyi: 16 örnekten sonraki otomatik Reels'lerin hiçbiri düşmedi.
+
+## Arı 2 de takıldı: tesadüf değil (27 Ara 2026)
+**Düzeltme:** 26 Ara'daki "arı kısıtlı zamana denk geldi, saat/sıklık/etiket açıklamıyor" yorumu yanlış çıktı. İki seferde de sıra aynı: arı takılıyor, ardından gelen ayet Reels'leri takılıyor, 6-13 saat içinde kendiliğinden açılıyor.
+- 25 Ara 19:34 arı 1: 219 görüntülenme -> 26 Ara 01:27: 185 -> 07:20: 1.434 (açık).
+- 26 Ara 12:34 arı 2: 211 (171 kişi, 5 beğeni, atlanma %40,4) -> 15:27: 169 -> 18:04: 220 -> 27 Ara 01:30: 1.272 (açık).
+- 256 Reels içinde 250'nin altında kalan 13: üç deneme (trial) Reels'i (114, 115, 136), 10-11 Ara'daki 5 ayet, iki arı ve onları izleyen 3 ayet. 10-11 Ara'da arı ya da bilinen etiketli gönderi yoktu, o pencere hâlâ açıklanmadı.
+- Hesap Durumu temiz, "takip etmeyenlere önerilebilir" yazıyor.
+- **En güçlü şüphe (kanıt değil): AI etiketi.** publish.py etiketi göndermiyor; sahibi yayından sonra elle ekliyor, video bir süre etiketsiz yapay sesle yayında kalıyor. API'de `is_ai_generated` (22 Haz 2026) var, yalnız kapsayıcı oluşturulurken verilebiliyor, sonradan eklenemiyor. Etiketli üç videomuz da ~150'de kaldı (biri trial).
+- Format değil: @senyapmadin'in 26 Ara videosu 14 saatte 641 B, gökdoğan 52,8 B.
+- Önerilen sınama (onay bekliyor): publish.py'ye elle gönderiler için etiketi yayın anında verme; sonra deveyi normal Reels olarak böyle paylaşıp ardından gelen 2-3 Reels'e bakmak. Yine olursa yapay sessiz (etiket gerektirmeyen) bir sürüm.
+- Arı üçüncü kez paylaşılmasın.
