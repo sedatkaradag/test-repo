@@ -1,0 +1,115 @@
+{
+  "entry_id": "quran:2:277",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Baqara 2:277",
+  "slot": "2026-12-28_reel-eu",
+  "publish_at": "2026-12-28T18:01:52Z",
+  "local_slot": "2026-12-28 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-28_reel-eu.jpg",
+  "video": "queue/2026-12-28_reel-eu.mp4",
+  "cover": "queue/2026-12-28_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Not sure what next year will bring?\n\nFaith, good deeds, prayer and zakah: this ayah names four things to hold on to as the year turns.\n\nSurah Al-Baqara 2:277\n\nWhich of the four will you strengthen first in 2027?\n\n#newyear #muslimgoals #salah #surahbaqarah\n\nRecitation: Abdul Rahman Al-Sudais",
+  "alt_text": "Those who believe, do righteous deeds, establish prayer, and give zakah, will have their reward with their Lord; and they will have no fear, nor will they grieve (Surah Al-Baqara 2:277)",
+  "theme": "new year goals / faith, good deeds, prayer and zakah, no fear nor grief",
+  "review": "Independent reviewer approved: Arabic word by word, English, reference, frame, caption",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:2:277",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Not sure what next year will bring?",
+    "hook_lines": [
+      "Not sure what next year will",
+      "bring?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 72,
+    "verses": [
+      {
+        "ayah": "002277",
+        "lines": [
+          "إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ وَأَقَامُواْ",
+          "ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ لَهُمۡ أَجۡرُهُمۡ عِندَ",
+          "رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ ٢٧٧"
+        ],
+        "y": 604.0,
+        "meal": [
+          "Those who believe, do righteous deeds, establish",
+          "prayer, and give zakah, will have their reward",
+          "with their Lord; and they will have no fear, nor",
+          "will they grieve."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1054.0,
+    "full": "Those who believe, do righteous deeds, establish prayer, and give zakah, will have their reward with their Lord; and they will have no fear, nor will they grieve.",
+    "full_lines": [
+      "Those who believe, do righteous deeds, establish",
+      "prayer, and give zakah, will have their reward",
+      "with their Lord; and they will have no fear, nor",
+      "will they grieve."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Baqara 2:277",
+    "ref_y": 1330.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Which of the four will you strengthen first in 2027?",
+    "cta_lines": [
+      "Which of the four will you strengthen first in",
+      "2027?"
+    ],
+    "cta_size": 48,
+    "line_y": 1388.0,
+    "handle_y": 1534.0,
+    "handle_size": 27
+  },
+  "layout_hash": "70fe5b06052a862c78b7395c",
+  "created_at": "2026-12-27T05:46:17+00:00",
+  "audio": {
+    "reciter": "Abdurrahmaan_As-Sudais_192kbps",
+    "reciter_name": "Abdul Rahman Al-Sudais",
+    "ayahs": [
+      "002277"
+    ],
+    "done": false
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "entry_id": "quran:4:175",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah An-Nisaa 4:175",
+  "slot": "2026-12-28_reel-us",
+  "publish_at": "2026-12-29T01:31:28Z",
+  "local_slot": "2026-12-28 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-28_reel-us.jpg",
+  "video": "queue/2026-12-28_reel-us.mp4",
+  "cover": "queue/2026-12-28_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "When your faith feels weak, hold on to this\n\nThis ayah speaks of those who believe and hold fast to Allah, and what He gives them. Hold on tonight, even if it is with one small prayer.\n\nSurah An-Nisaa 4:175\n\nName one thing that helps you hold on when your faith feels weak.\n\n#faith #imanboost #mercy #surahnisa\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "As for those who believe in Allah and hold fast to Him, He will admit them into His mercy and grace, and guide them to Himself through a straight path (Surah An-Nisaa 4:175)",
+  "theme": "weak faith / hold fast to Allah, His mercy and grace (Monday night)",
+  "review": "Independent reviewer approved: Arabic word by word, English, reference, frame, caption",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:4:175",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "When your faith feels weak, hold on to this",
+    "hook_lines": [
+      "When your faith feels weak,",
+      "hold on to this"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "004175",
+        "lines": [
+          "فَأَمَّا ٱلَّذِينَ ءَامَنُواْ بِٱللَّهِ وَٱعۡتَصَمُواْ بِهِۦ",
+          "فَسَيُدۡخِلُهُمۡ فِي رَحۡمَةٖ مِّنۡهُ وَفَضۡلٖ",
+          "وَيَهۡدِيهِمۡ إِلَيۡهِ صِرَٰطٗا مُّسۡتَقِيمٗا ١٧٥"
+        ],
+        "y": 594.4,
+        "meal": [
+          "As for those who believe in Allah and hold fast to",
+          "Him, He will admit them into His mercy and",
+          "grace, and guide them to Himself through a",
+          "straight path."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "As for those who believe in Allah and hold fast to Him, He will admit them into His mercy and grace, and guide them to Himself through a straight path.",
+    "full_lines": [
+      "As for those who believe in Allah and hold fast to",
+      "Him, He will admit them into His mercy and",
+      "grace, and guide them to Himself through a",
+      "straight path."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah An-Nisaa 4:175",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Name one thing that helps you hold on when your faith feels weak.",
+    "cta_lines": [
+      "Name one thing that helps you hold on when",
+      "your faith feels weak."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "8bd40e8b6ac758550c573c02",
+  "created_at": "2026-12-27T05:46:45+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "004175"
+    ],
+    "done": false
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "entry_id": "quran:51:56-58",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Adh-Dhaariyat 51:56-58",
+  "slot": "2026-12-28_reel-pk",
+  "publish_at": "2026-12-28T15:29:53Z",
+  "local_slot": "2026-12-28 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-28_reel-pk.jpg",
+  "video": "queue/2026-12-28_reel-pk.mp4",
+  "cover": "queue/2026-12-28_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "The real Provider is not your job\n\nIn these ayat Allah tells us why He created us, and who the Provider is. Do your work, keep your prayers, and leave the worry about provision with Him.\n\nSurah Adh-Dhaariyat 51:56-58\n\nSend this to someone who is anxious about their job right now.\n\n#rizq #provision #jobstress #surahadhariyat\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "I have not created the jinn and mankind except to worship Me. I seek no provision from them, nor do I want them to feed Me. Indeed, it is Allah Who is the All-Provider, Lord of Power, the Mighty (Surah Adh-Dhaariyat 51:56-58)",
+  "theme": "job worry and provision / Allah is the All-Provider",
+  "review": "Independent reviewer approved: Arabic word by word, English, reference, frame, caption",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:51:56-58",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "The real Provider is not your job",
+    "hook_lines": [
+      "The real Provider is not your",
+      "job"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "051056",
+        "lines": [
+          "وَمَا خَلَقۡتُ ٱلۡجِنَّ وَٱلۡإِنسَ إِلَّا لِيَعۡبُدُونِ ٥٦"
+        ],
+        "y": 598.0,
+        "meal": [
+          "I have not created the jinn and mankind except",
+          "to worship Me."
+        ]
+      },
+      {
+        "ayah": "051057",
+        "lines": [
+          "مَآ أُرِيدُ مِنۡهُم مِّن رِّزۡقٖ وَمَآ أُرِيدُ أَن يُطۡعِمُونِ ٥٧"
+        ],
+        "y": 722.0,
+        "meal": [
+          "I seek no provision from them, nor do I want",
+          "them to feed Me."
+        ]
+      },
+      {
+        "ayah": "051058",
+        "lines": [
+          "إِنَّ ٱللَّهَ هُوَ ٱلرَّزَّاقُ ذُو ٱلۡقُوَّةِ ٱلۡمَتِينُ ٥٨"
+        ],
+        "y": 846.0,
+        "meal": [
+          "Indeed, it is Allah Who is the All-Provider, Lord",
+          "of Power, the Mighty."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1000.0,
+    "full": "I have not created the jinn and mankind except to worship Me. I seek no provision from them, nor do I want them to feed Me. Indeed, it is Allah Who is the All-Provider, Lord of Power, the Mighty.",
+    "full_lines": [
+      "I have not created the jinn and mankind except",
+      "to worship Me. I seek no provision from them,",
+      "nor do I want them to feed Me. Indeed, it is",
+      "Allah Who is the All-Provider, Lord of Power,",
+      "the Mighty."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "ref": "Surah Adh-Dhaariyat 51:56-58",
+    "ref_y": 1339.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who is anxious about their job right now.",
+    "cta_lines": [
+      "Send this to someone who is anxious about",
+      "their job right now."
+    ],
+    "cta_size": 48,
+    "line_y": 1397.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "679255670b01652c861546f6",
+  "created_at": "2026-12-27T05:45:45+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "051056",
+      "051057",
+      "051058"
+    ],
+    "done": false
+  }
+}

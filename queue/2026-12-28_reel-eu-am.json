@@ -1,0 +1,105 @@
+{
+  "entry_id": "quran:3:200",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Aal-i-Imraan 3:200",
+  "slot": "2026-12-28_reel-eu-am",
+  "publish_at": "2026-12-28T07:14:52Z",
+  "local_slot": "2026-12-28 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-28_reel-eu-am.jpg",
+  "video": "queue/2026-12-28_reel-eu-am.mp4",
+  "cover": "queue/2026-12-28_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Monday again? Patience is your first task today\n\nThis short ayah is a whole plan for a hard week. Read it slowly, then start your Monday steady, one prayer and one task at a time.\n\nSurah Aal-i-Imraan 3:200\n\nWhich part of this ayah do you need most this week?\n\n#sabr #perseverance #mondaymotivation #surahaliimran\n\nRecitation: Mishary Alafasy",
+  "alt_text": "O you who believe, be patient and endure, stand on guard and fear Allah, so that you may be successful (Surah Aal-i-Imraan 3:200)",
+  "theme": "perseverance / be patient and endure (Monday)",
+  "review": "Independent reviewer approved: Arabic word by word, English, reference, frame, caption",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:3:200",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Monday again? Patience is your first task today",
+    "hook_lines": [
+      "Monday again? Patience is",
+      "your first task today"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "003200",
+        "lines": [
+          "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱصۡبِرُواْ وَصَابِرُواْ",
+          "وَرَابِطُواْ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمۡ",
+          "تُفۡلِحُونَ ٢٠٠"
+        ],
+        "y": 610.0,
+        "meal": [
+          "O you who believe, be patient and endure, stand",
+          "on guard and fear Allah, so that you may be",
+          "successful."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1108.0,
+    "full": "O you who believe, be patient and endure, stand on guard and fear Allah, so that you may be successful.",
+    "full_lines": [
+      "O you who believe, be patient and endure, stand",
+      "on guard and fear Allah, so that you may be",
+      "successful."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Aal-i-Imraan 3:200",
+    "ref_y": 1321.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Which part of this ayah do you need most this week?",
+    "cta_lines": [
+      "Which part of this ayah do you need most this",
+      "week?"
+    ],
+    "cta_size": 48,
+    "line_y": 1379.0,
+    "handle_y": 1525.0,
+    "handle_size": 27
+  },
+  "layout_hash": "86c0b3c2d751704ca00fa6db",
+  "created_at": "2026-12-27T05:45:13+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "003200"
+    ],
+    "done": false
+  }
+}
