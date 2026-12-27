@@ -1,25 +1,81 @@
 {
  "lines": [
   {
-   "id": "a1",
-   "text": "One animal spent its whole life making this."
+   "id": "00",
+   "text": "You're making an animal that runs on four toes."
   },
   {
-   "id": "a2",
-   "text": "One animal spent its whole life, making this!"
+   "id": "01",
+   "text": "At seventy kilometers an hour!"
   },
   {
-   "id": "b1",
-   "text": "Now try building that animal."
+   "id": "02",
+   "text": "But it's as heavy as six people. Those toes will break."
   },
   {
-   "id": "b2",
-   "text": "Now, you try building that animal."
+   "id": "03",
+   "text": "So you wrap each one in a giant toenail. That's a hoof."
+  },
+  {
+   "id": "04",
+   "text": "Now every step lands like a hammer."
+  },
+  {
+   "id": "05",
+   "text": "So you put springs in its legs."
+  },
+  {
+   "id": "06",
+   "text": "Now it's fast. But its muscles are running out of air."
+  },
+  {
+   "id": "07",
+   "text": "So you hide a spare tank of blood inside. It opens when it runs."
+  },
+  {
+   "id": "08",
+   "text": "Now it's too hot. You make it sweat."
+  },
+  {
+   "id": "09",
+   "text": "But the sweat gets stuck in its fur."
+  },
+  {
+   "id": "10",
+   "text": "So you mix in something like soap!"
+  },
+  {
+   "id": "11",
+   "text": "But something is coming from behind."
+  },
+  {
+   "id": "12",
+   "text": "So you move its eyes to the sides. Now it sees almost all around."
+  },
+  {
+   "id": "13",
+   "text": "And lying down to sleep is risky."
+  },
+  {
+   "id": "14",
+   "text": "So you lock its knees. Now it can sleep standing up."
+  },
+  {
+   "id": "15",
+   "text": "Congratulations. You just made a horse."
+  },
+  {
+   "id": "16",
+   "text": "No. You didn't."
+  },
+  {
+   "id": "17",
+   "text": "Allah did."
   }
  ],
  "configs": [
   {
-   "name": "b2_e7_s1",
+   "name": "h1_s1",
    "ref_voice": "am_echo",
    "ref_speed": 1.0,
    "exaggeration": 0.7,
@@ -27,7 +83,7 @@
    "seed": 1
   },
   {
-   "name": "b2_e7_s2",
+   "name": "h1_s2",
    "ref_voice": "am_echo",
    "ref_speed": 1.0,
    "exaggeration": 0.7,
@@ -35,7 +91,7 @@
    "seed": 2
   },
   {
-   "name": "b2_e7_s3",
+   "name": "h1_s3",
    "ref_voice": "am_echo",
    "ref_speed": 1.0,
    "exaggeration": 0.7,
@@ -43,12 +99,12 @@
    "seed": 3
   },
   {
-   "name": "b2_e6_s1",
+   "name": "h1_s4",
    "ref_voice": "am_echo",
    "ref_speed": 1.0,
-   "exaggeration": 0.6,
-   "cfg": 0.5,
-   "seed": 1
+   "exaggeration": 0.7,
+   "cfg": 0.35,
+   "seed": 4
   }
  ]
 }
