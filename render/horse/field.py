@@ -20,10 +20,10 @@ def ground(size=1400):
 class Grass:
     """1 m patches only around the piece of track that is on screen; the same cell always gets the same patch"""
     def __init__(s,kinds=6,reach=(9,34,12),n=1500): s.m=grass_mat(); s.P=[patch(k,s.m,n) for k in range(kinds)]; s.pool=[]; s.reach=reach; s.last=None
-    def frame(s,cx,y):
+    def frame(s,cx,y,skip=None):
         """cells x in +-reach, from 12 m in front of the horse (-Y) to reach m behind"""
         yy=int(round(y)); 
         if s.last==yy: return
-        s.last=yy; C=[(i,j) for i in range(-s.reach[0],s.reach[0]+1) for j in range(yy-s.reach[2],yy+s.reach[1])]
+        s.last=yy; C=[(i,j) for i in range(-s.reach[0],s.reach[0]+1) for j in range(yy-s.reach[2],yy+s.reach[1]) if skip is None or not skip(i+cx,j)]
         while len(s.pool)<len(C): o=bpy.data.objects.new("g",s.P[0]); bpy.context.scene.collection.objects.link(o); s.pool.append(o)
         for o,(i,j) in zip(s.pool,C): h=(i*73856093^j*19349663)&0xffffff; o.data=s.P[h%len(s.P)]; o.location=(i+cx,j,0); o.rotation_euler=(0,0,(h>>4)%4*math.pi/2); o.scale=(1,1,.8+.5*((h>>7)%100)/100)

@@ -21,7 +21,7 @@ q=[content.get("quran:100:1"),content.get("quran:100:2")]; al=json.load(open(HER
 for x,k,o in zip(q,("100001","100002"),(0.,D1)):
     w=rr._arabic_words(x["arabic_display"]); assert len(w)==len(al[k]),(len(w),len(al[k])); words+=w; times+=[[o+a[2]/1000,o+a[3]/1000] for a in al[k]]
 en=[content.display_text(x["english"]).split() for x in q]
-data=dict(caps=caps,labels=LABELS,rec=REC,verse=dict(words=words,times=times,end=VEND,en=en[0]+en[1],map=[0]*len(en[0])+[1]*len(en[1]),grp=GRP(words),ref="AL-'ADIYAT 100:1-2"),logo=LOGO,logod=(REPO/"samples/logo_draw/frames_800").as_uri()+"/")
+data=dict(zoom=ZOOM,caps=caps,labels=LABELS,rec=REC,verse=dict(words=words,times=times,end=VEND,en=en[0]+en[1],br=len(en[0]),map=[0]*len(en[0])+[1]*len(en[1]),grp=GRP(words),ref="AL-'ADIYAT 100:1-2"),logo=LOGO,logod=(REPO/"samples/logo_draw/frames_800").as_uri()+"/")
 def plate(k): return PL/f"f_{k:05d}.jpg"
 def page_frames(ts):
     from playwright.sync_api import sync_playwright
