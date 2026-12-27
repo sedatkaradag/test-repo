@@ -1,5 +1,5 @@
 """Finished horse: Grab3D Arabian Horse (CC0), skinned in numpy so it shares gait and motion blur with the skeleton."""
-from kit import *
+from kit import *; import os
 import bones as B
 _d=np.load(B.W+"body.npz"); U=_d["u"].astype(np.float64); FF=_d["inv"].ravel()[_d["f"]]; UV=_d["uv"]; _i=np.zeros(len(U),int); _i[_d["inv"].ravel()]=np.arange(len(_d["v"])); _w=_d["W"][_i]
 _perm=[B.I(n) for n in _d["names"]]; TOP=np.argsort(-_w,1)[:,:4]; WT=np.take_along_axis(_w,TOP,1); WT/=WT.sum(1,keepdims=True); TOP=np.array(_perm)[TOP]; UH=np.c_[U,np.ones(len(U))].astype(np.float32); WT=WT.astype(np.float32)
@@ -39,3 +39,20 @@ class Attached:
 def glass_mat(name="glasshorse",tint=(.80,.92,1.),lo=.05,hi=.85,p=2.2):
     """see-through skin: clear in the middle, bright at the rim"""
     m=bpy.data.materials.new(name); m.use_nodes=True; nt=m.node_tree; L=nt.links.new; tr=N(nt,"ShaderNodeBsdfTransparent"); tr.inputs[0].default_value=(*[.5+.5*x for x in tint],1); d=N(nt,"ShaderNodeBsdfPrincipled") if 0 else N(nt,"ShaderNodeBsdfDiffuse"); d.inputs[0].default_value=(*tint,1); g=N(nt,"ShaderNodeBsdfGlossy"); g.inputs["Roughness"].default_value=.12; m1=N(nt,"ShaderNodeMixShader",i0=.35); L(d.outputs[0],m1.inputs[1]); L(g.outputs[0],m1.inputs[2]); lw=N(nt,"ShaderNodeLayerWeight",i0=.5); pw=N(nt,"ShaderNodeMath",operation="POWER",i1=p); L(lw.outputs["Facing"],pw.inputs[0]); mr=N(nt,"ShaderNodeMapRange",i3=lo,i4=hi); L(pw.outputs[0],mr.inputs[0]); gm=N(nt,"ShaderNodeNewGeometry"); bf=N(nt,"ShaderNodeMath",operation="SUBTRACT",i0=1.); L(gm.outputs["Backfacing"],bf.inputs[1]); mu=N(nt,"ShaderNodeMath",operation="MULTIPLY"); L(bf.outputs[0],mu.inputs[0]); L(mr.outputs[0],mu.inputs[1]); mx=N(nt,"ShaderNodeMixShader"); L(mu.outputs[0],mx.inputs[0]); L(tr.outputs[0],mx.inputs[1]); L(m1.outputs[0],mx.inputs[2]); L(mx.outputs[0],nt.nodes["Material Output"].inputs[0]); return m
+
+_lod=None
+def lod(ratio=.14):
+    """lighter body for horses that are not close: decimated once, weights from the nearest full point"""
+    global _lod; fp=B.W+"lod.npz"
+    if _lod is None:
+        if not os.path.exists(fp):
+            o=mesh("lodtmp",U,FF); u=o.data.uv_layers.new(name="UVMap"); u.data.foreach_set("uv",UV.astype(np.float32).ravel()); m=o.modifiers.new("d","DECIMATE"); m.ratio=ratio; e=o.evaluated_get(bpy.context.evaluated_depsgraph_get()).to_mesh(); e.calc_loop_triangles(); v=np.array([x.co[:] for x in e.vertices]); f=np.array([t.vertices[:] for t in e.loop_triangles]); l=np.array([t.loops[:] for t in e.loop_triangles]); uv=np.array([x.uv[:] for x in e.uv_layers[0].data])[l].reshape(-1,2); bpy.data.objects.remove(o)
+            from scipy.spatial import cKDTree; d,i=cKDTree(U).query(v); np.savez_compressed(fp,v=v.astype(np.float32),f=f.astype(np.int32),uv=uv.astype(np.float32),top=TOP[i].astype(np.int16),w=WT[i].astype(np.float32))
+        _lod={k:x for k,x in np.load(fp).items()}
+    return _lod
+class Lod:
+    def __init__(s,state,mat=None,name="horse"):
+        d=lod(); s.state=state; s.H=np.c_[d["v"],np.ones(len(d["v"]))].astype(np.float32); s.T,s.W=d["top"].astype(int),d["w"]; o=s.o=mesh(name,d["v"],d["f"],mat or coat_mat()); u=o.data.uv_layers.new(name="UVMap"); u.data.foreach_set("uv",d["uv"].ravel()); a=o.data.attributes.new("rest","FLOAT_VECTOR","POINT"); a.data.foreach_set("vector",d["v"].ravel()); s.m=Moving(o,s.v)
+    def v(s,t):
+        st=s.state(t); G=(st[1]@st[0])[:,:3,:].astype(np.float32); return sum(s.W[:,k:k+1]*np.einsum("vij,vj->vi",G[s.T[:,k]],s.H) for k in range(4))
+    def frame(s,f): s.m.frame(f)
