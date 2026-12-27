@@ -1,6 +1,7 @@
 """python3 film.py OUT W H SAMPLES first last [step] | a,b,c   renders the film frames f_00000.jpg ...  shots are in SHOTS (first frame, module)"""
 import sys,os,time; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import bpy,importlib
-SHOTS=[(0,"shot_a"),(130,"shot_b")]
+from cues import SH
+SHOTS=[(SH["a"],"shot_a"),(SH["b"],"shot_b")]
 def run(out,W,H,S,FR,shots=None):
     os.makedirs(out,exist_ok=True); FR=[f for f in FR if not os.path.exists(f"{out}/f_{f:05d}.jpg")]; X=shots or SHOTS
     for k,(a,m) in enumerate(X):

@@ -1,7 +1,7 @@
 """B: six people land on the skeleton one after another, then down to one toe: the bone breaks.  local time from 0"""
 from kit import *; import field,horse,people; import bones as B; from horse import *
-DROP=[.05,.27,.49,.74,.96,1.22]      # landing times
-TOE=1.62; CR=2.42; END=3.7
+from cues import DROP,BREAK,T0
+TOE=1.72; CR=BREAK-T0['b']; END=T0['c']-T0['b']+.2
 SEAT=[(-.33,1.45,"astride"),(.05,1.415,"astride"),(.43,1.44,"astride"),(-.14,2.03,"shoulders"),(.25,2.02,"shoulders"),(.05,2.60,"shoulders")]
 WZ={"root":1,"hips":1,"spine2":1,"spine_03":1,"spine_04":1,"spine_05":1,"chest":1,"neck_01":1,"neck_02":1,"neck1":1,"neck_04":1,"neck2":1,"neck_06":1,"head":1}
 def sag(t):

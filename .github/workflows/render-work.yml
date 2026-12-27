@@ -54,7 +54,7 @@ jobs:
         run: pip install -q scipy opencv-python-headless pillow && curl -sSL -o bee.zip https://github.com/${{ github.repository }}/releases/download/model-bee/apis-mellifera.zip && python render/bee/prep.py bee.zip | tail -1
       - name: horse model (SCRIPT=horse)
         if: env.SCRIPT == 'horse'
-        run: pip install -q scipy opencv-python-headless pillow && curl -sSL -o horse.zip https://raw.githubusercontent.com/${{ github.repository }}/horse-data/horse_work.zip && mkdir -p /tmp/horse/w && unzip -q horse.zip -d /tmp/horse/w && ls /tmp/horse/w
+        run: pip install -q scipy opencv-python-headless pillow && curl -sSL --fail --retry 6 --retry-all-errors --retry-delay 5 -o horse.zip https://raw.githubusercontent.com/${{ github.repository }}/horse-data/horse_work.zip && mkdir -p /tmp/horse/w && unzip -q horse.zip -d /tmp/horse/w && ls /tmp/horse/w
       - if: env.SCRIPT != 'camel.py' && env.SCRIPT != 'bee' && env.SCRIPT != 'horse'
         run: curl -sSL -o kaaba.blend https://github.com/${{ github.repository }}/releases/download/model-haram/kaaba.blend && ls -la kaaba.blend
       - name: render frames ${{ matrix.part.f0 }}-${{ matrix.part.f1 }}

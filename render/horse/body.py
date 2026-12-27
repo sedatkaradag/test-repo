@@ -22,3 +22,20 @@ class Body:
     def v(s,t):
         st=s.state(t); v=skin(st[0],st[1],None if s.mod is None else s.mod(t)); return v
     def frame(s,f): s.m.frame(f)
+_hair=None
+def weights(P,k=6):
+    """rig weights for any rest-pose point, taken from the nearest skin (mane and tail hair left out)"""
+    from scipy.spatial import cKDTree; global _hair
+    if _hair is None: t=np.array([B.NAMES[i].startswith("tail") for i in range(len(B.NAMES))]); _hair=np.where((WT*t[TOP]).sum(1)<.05)[0]
+    d,i=cKDTree(U[_hair]).query(P,k); w=1/(d+.02); w/=w.sum(1,keepdims=True); A=np.zeros((len(P),len(B.NAMES)),np.float32)
+    for a in range(k):
+        for b in range(4): np.add.at(A,(np.arange(len(P)),TOP[_hair[i[:,a]],b]),w[:,a]*WT[_hair[i[:,a]],b])
+    return A
+class Attached:
+    """any rest-pose mesh that moves with the horse"""
+    def __init__(s,o,state,P,A=None,mod=None): s.P,s.state,s.mod=np.c_[P,np.ones(len(P))],state,mod; s.A=weights(P) if A is None else A; s.o=o; s.m=Moving(o,s.v)
+    def v(s,t): st=s.state(t); G=(st[1]@st[0])[:,:3,:]; P=s.P if s.mod is None else np.c_[s.mod(t),np.ones(len(s.P))]; return np.einsum("vb,bij,vj->vi",s.A,G,P,optimize=True)
+    def frame(s,f): s.m.frame(f)
+def glass_mat(name="glasshorse",tint=(.80,.92,1.),lo=.05,hi=.85,p=2.2):
+    """see-through skin: clear in the middle, bright at the rim"""
+    m=bpy.data.materials.new(name); m.use_nodes=True; nt=m.node_tree; L=nt.links.new; tr=N(nt,"ShaderNodeBsdfTransparent"); tr.inputs[0].default_value=(*[.5+.5*x for x in tint],1); d=N(nt,"ShaderNodeBsdfPrincipled") if 0 else N(nt,"ShaderNodeBsdfDiffuse"); d.inputs[0].default_value=(*tint,1); g=N(nt,"ShaderNodeBsdfGlossy"); g.inputs["Roughness"].default_value=.12; m1=N(nt,"ShaderNodeMixShader",i0=.35); L(d.outputs[0],m1.inputs[1]); L(g.outputs[0],m1.inputs[2]); lw=N(nt,"ShaderNodeLayerWeight",i0=.5); pw=N(nt,"ShaderNodeMath",operation="POWER",i1=p); L(lw.outputs["Facing"],pw.inputs[0]); mr=N(nt,"ShaderNodeMapRange",i3=lo,i4=hi); L(pw.outputs[0],mr.inputs[0]); gm=N(nt,"ShaderNodeNewGeometry"); bf=N(nt,"ShaderNodeMath",operation="SUBTRACT",i0=1.); L(gm.outputs["Backfacing"],bf.inputs[1]); mu=N(nt,"ShaderNodeMath",operation="MULTIPLY"); L(bf.outputs[0],mu.inputs[0]); L(mr.outputs[0],mu.inputs[1]); mx=N(nt,"ShaderNodeMixShader"); L(mu.outputs[0],mx.inputs[0]); L(tr.outputs[0],mx.inputs[1]); L(m1.outputs[0],mx.inputs[2]); L(mx.outputs[0],nt.nodes["Material Output"].inputs[0]); return m
