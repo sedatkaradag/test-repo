@@ -1,5 +1,5 @@
 # Horse video (Al-'Adiyat 100:1-2) - brief, 27 Dec 2026
-Owner: "atla baslayalim, her seyi dikkate alarak". Rules: notes/owner_chat/animal_videos/README.md. Status 27 Dec 11:05: narration recorded (audio/narr.flac, 45.6 s), opening A+B rendered (7.8 s draft sent to the owner with 3 stills), scenes A, B, E, F built; C, D, G, H, I, J, K, L still to build after his OK.
+Owner: "atla baslayalim, her seyi dikkate alarak". Rules: notes/owner_chat/animal_videos/README.md. Status 27 Dec 13:05: full film rendered (54.2 s, 720x1280 plates, 16 samples) and sent to the owner in chat; panel only after his OK. Loudness -11 LUFS because he found -14.5 too quiet. Measured: motion 6.6 (first 3 s 8.2), still 2 %, brightness 135; calmest part 25-35 s (2.2-3.0). Render: 1367 frames in 40 parts took about 65 min (20 machines at a time), scenes C-N were built in about 35 min.
 
 ## Why these choices
 - Horse: its skeleton alone reads as a horse; big in frame, white bones on plain blue sky (what the camel and giraffe references do in the first 3 s). Bones in the air at frame 0, body complete by 2-2.5 s, real skin saved for the end.
@@ -40,6 +40,7 @@ Cover: finished horse, clean sky, no text.
 
 ## How it is built (files in this folder)
 - bones.py: 201 loose bones bound to the body's rig (pose(M)), gait interpolation; body.py: real horse skinned in numpy (Body, Attached, glass_mat); muscle.py + strips.py + ecmat.py + flesh.py: muscle horse; horse.py: Skeleton, ground contact, Clods; field.py: grass, sky; people.py: six toy figures; kit.py: helpers (NOBLUR=1 for sharp stills).
+- Scenes: shot_a bones, _b six people, _c toe nail to hoof, _d hammer, _s springs, _e muscles, _f blood tank, _g heat and sweat, _h coat and soap, _i cat behind, _j eyes and 350 view, _k night and padlocks, _l real coat, _m mare and foal, _n dawn with 100:1-2. grade.py lifts the dark scenes, ZOOM in cues.py adds slow push-ins. parts.py (hooves, springs, eyes, padlock, hammer, sprites) and beast.py (black cat) can be reused.
 - cues.py holds every time of the film (word times in audio/words.json come from forced alignment on asr-work, English model). film.py renders frames, stills.py single pictures, make.py captions + sound, sound.py effects.
 - Data for the render machines: branch horse-data (horse_work.zip: skel.npz, clips.npz, body.npz, textures). render-work: SCRIPT=horse.
 - Measured: 720x1280, 16 samples 20-27 s a frame on 2 cores. Opening: motion 7.3 (first 3 s 8.2), still 2 %, brightness 147, voice 8-20 dB above effects.

@@ -12,4 +12,6 @@ BREAK=6.98; REC=46.05; D1=3.29; VEND=6.52; LOGO=round(REC+6.62,3); FULL=round(LO
 DROP=[.05,.27,.49,.74,.96,1.22]
 LABELS=[dict(t="#",sub="KM/H",n=[0,70,2.62,3.35],s=2.62,e=4.30,fs=230)]+[dict(t=str(k+1),sub="PEOPLE" if k else "PERSON",s=T0["b"]+a,e=(T0["b"]+DROP[k+1]) if k<5 else 6.12,x=20,y=300,w=470,fs=230) for k,a in enumerate(DROP)]
 LABELS+=[dict(t="1.2",sub="TON$ ON ONE LEG",s=11.64,e=12.56,fs=210),dict(t="#%",sub="AIR",n=[100,3,15.75,17.0],s=15.60,e=17.32,bad=16.45,fs=210),dict(t="+40%",sub="RED BLOOD CELL$",s=19.95,e=20.92,fs=200),dict(t="350°",sub="VIEW",s=32.25,e=33.46,fs=200,y=200)]
+# slow push-in on the calmer scenes: start, full, release from, back to normal (or cut), amount, origin y %
+ZOOM=[(T0['h'],25.95,25.95,26.45,.20,62),(T0['i'],T0['j'],T0['j'],T0['j'],.17,48),(T0['j'],30.68,30.75,31.40,.13,42),(32.70,T0['k'],T0['k'],T0['k'],.10,60),(T0['k'],35.45,35.95,36.45,.16,40),(37.95,T0['l'],T0['l'],T0['l'],.10,6)]
 def GRP(words): assert len(words)==4; return [0,0,1,1]
