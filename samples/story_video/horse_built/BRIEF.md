@@ -44,3 +44,18 @@ Cover: finished horse, clean sky, no text.
 - cues.py holds every time of the film (word times in audio/words.json come from forced alignment on asr-work, English model). film.py renders frames, stills.py single pictures, make.py captions + sound, sound.py effects.
 - Data for the render machines: branch horse-data (horse_work.zip: skel.npz, clips.npz, body.npz, textures). render-work: SCRIPT=horse.
 - Measured: 720x1280, 16 samples 20-27 s a frame on 2 cores. Opening: motion 7.3 (first 3 s 8.2), still 2 %, brightness 147, voice 8-20 dB above effects.
+
+## New last part: Al-'Adiyat 100:1-6 (27 Dec, owner's request, draft)
+A different scene for every verse; the horse turns into a war horse with a Muslim horseman. Film grows from 54 s to about 71 s.
+Files: film6.py (frames 1338-2104), v1.py ... v6.py, tack.py, rider.py, land.py; verse texts from content.get, words lit from quran-align.
+| verse | time | scene | basis |
+|---|---|---|---|
+| "Allah did." + 1 | 44.6 | saddle, girth and bridle sweep onto the running horse, the rider appears, breath in the cold air | galloping, panting (dabh) horses; Ibn Kathir |
+| 2 | 49.3 | close on the hooves before sunrise, sparks from the stones | sparks from hooves on rock; Ibn Kathir |
+| 3 | 52.6 | riders come over a ridge out of the rising sun | raid at dawn; Ibn Kathir |
+| 4 | 55.7 | riders thunder past, a wall of dust swallows the lens | dust raised at the battlefield |
+| 5 | 58.8 | wedge rides into dark ranks, they open, camera rises | into the midst of the enemy (Ibn Abbas, Ata, Ikrimah, Qatadah, Dahhak) |
+| 6 | 62.1 | a man bent over gold, the loyal horse beside him, camera rises: river, palms, green valley he does not look at | kanud = ungrateful; Al-Hasan: counts calamities, forgets favours |
+Limits kept: generic horsemen (no named Companion, never the Prophet), no writing on pennants, no blood, no killing, faceless enemy, no screams in the sound. TDV: most mufassirs read war horses, a minority the camels of Hajj.
+Models: "Warrior" (rider) and "Arabic warrior in T-pose" (soldiers), both by MAROUANE, Sketchfab, CC BY; "Horse Skeleton" by Diego Lujan Garcia, CC BY (credits go into the caption). The curved sword of the warrior was removed.
+Sound: effects stay about 7-10 dB under the recitation (gain table GN in sound.py).

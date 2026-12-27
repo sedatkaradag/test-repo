@@ -72,6 +72,29 @@ def more(add):
     # L coat, M silence, N dawn
     wind(add,l,m,.08); gallop(add,l,m,.72,ph0=.35); add(l+.1,whoosh(1.35,250,3000,.75),.30); [add(l+.2+.085*q,tone(700*2**(((q*2)%7)/7),710*2**(((q*2)%7)/7),.28,.10,(1,.2)),.022,-.6+.09*q) for q in range(14)]; add(l+1.50,thump(110),.45)
     wind(add,m,n,.10); [add(m+.15+.36*q,hoof(),.12,-.2+.1*(q%4)) for q in range(5)]
-    wind(add,n,LOGO+.2,.10); gallop(add,n,LOGO,.50,sp=10.6,ph0=.1); [add(n+.18+.555*q,breath(.40,250,1300),.11 if n+.18+.555*q<REC-.2 else .055) for q in range(14)]; cut=REC+D1-.1; b=6.5/10.6
-    for q in range(6):
-        for o in(0.,.12,.36,.50): z=cut+(q+o)*b; z<LOGO-.2 and (add(z,clack(2300+300*o),.030,rng.uniform(-.4,.4)),add(z,BP(noise(.18),3000,9000)*ev(.18,.001,.05),.030))
+    last(add,n)
+def many(add,a,b,g,riders,sp,seed=1):
+    """thunder of several horses: every rider with his own gait and place"""
+    r=np.random.default_rng(seed)
+    for k in range(riders): gallop(add,a,b,g*r.uniform(.35,.75),sp=sp,ph0=r.uniform())
+def rumble(d,f=95): x=np.stack([LP(noise(d),f),LP(noise(d),f)],1); return x
+def coin(f=3200): d=.32; t=np.arange(int(d*SR))/SR; return sum(a*np.sin(2*np.pi*f*k*t)*np.exp(-t/r) for k,a,r in((1,1,.09),(1.52,.6,.06),(2.31,.35,.035)))*np.clip(t/.0008,0,1)
+def snort(d=.55): x=BP(noise(d),180,1500); t=np.linspace(0,1,len(x)); return x*(np.exp(-((t-.25)/.16)**2)+.8*np.exp(-((t-.62)/.18)**2))*(.7+.3*np.sin(np.arange(len(x))/SR*2*np.pi*27))
+def last(add,n):
+    v1,v2,v3,v4,v5,v6=V0; E=LOGO; add0=add; GN=((v6-.02,3.6),(v5-.02,.27),(v4-.02,.25),(v3-.02,.46),(v2-.02,.40),(REC-.3,.55),(0,1.))   # the recitation stays about 9 dB above
+    def add(at,x,g=1.,*k): add0(at,x,g*next(q for z,q in GN if at>=z),*k)
+    wind(add,n,v2,.10); gallop(add,n,v2,.62,sp=10.6,ph0=.1); [add(n+.12+.555*q,breath(.42,250,1400),.13 if n+.12+.555*q<REC-.2 else .070) for q in range(8)]
+    add(REC+.12,whoosh(1.0,300,2600,.7),.10); [add(REC+.30+.09*q,clack(1700+140*(q%4)),.018,rng.uniform(-.5,.5)) for q in range(9)]; add(REC+.90,whoosh(.9,200,1800,.75),.12); add(REC+1.70,thump(92),.40); many(add,REC+2.0,v2,.34,2,10.6,3)
+    # sparks: iron on stone, slowed down
+    wind(add,v2,v3,.12); add(v2,rumble(v3-v2)*np.linspace(.4,1,int((v3-v2)*SR))[:,None],.55); b=6.5/(11*.62)
+    for q in range(5):
+        for o in(0.,.12,.36,.50,.22,.72): z=v2+(q+o)*b*.98-.1; v2<=z<v3-.05 and (add(z,hoof(),.75,rng.uniform(-.4,.4)),add(z,clang(1450+500*o),.030,rng.uniform(-.5,.5)),add(z,BP(noise(.35),3000,10000)*ev(.35,.001,.10),.040))
+    # dawn ridge, dust
+    wind(add,v3,v4,.08); d=v4-v3; add(v3,rumble(d,80)*np.linspace(.3,1.,int(d*SR))[:,None],.8); many(add,v3+.25,v4,.55,6,8.6,5); [add(v3+.9+.62*q,snort(.4),.045,rng.uniform(-.6,.6)) for q in range(3)]
+    d=v5-v4; add(v4,rumble(d,90),1.0); many(add,v4,v5-.35,.70,7,12.,7); x=np.stack([BP(noise(d),150,900),BP(noise(d),150,900)],1)*np.linspace(.1,1,int(d*SR))[:,None]**1.5; add(v4,x,.20); [add(v4+1.35+.34*q,whoosh(.42,200,1500,.5),.16,(-.7,.7)[q%2]) for q in range(4)]
+    # into the midst: thunder, shields that knock together, no voices
+    d=v6-v5; add(v5,rumble(d,85)*np.r_[np.linspace(.8,1,int(d*SR)-int(.8*SR)),np.linspace(1,.15,int(.8*SR))][:,None],1.0); many(add,v5,v6-.25,.62,7,9.2,9); add(v5+.62,thump(66),1.0); [add(v5+.62+2.1*rng.uniform()**.9,clack(rng.uniform(260,620)),rng.uniform(.03,.075),rng.uniform(-.9,.9)) for _ in range(46)]; [add(v5+.7+2.*rng.uniform(),clang(rng.uniform(420,900)),.010,rng.uniform(-.9,.9)) for _ in range(12)]
+    # the valley: water, birds, coins, the horse breathes
+    d=E+.2-v6; t=np.arange(int(d*SR))/SR; fade=(np.clip(t/.5,0,1)*np.clip((t[-1]-t)/.4,0,1))[:,None]; w=np.stack([BP(noise(d),500,2600),BP(noise(d),500,2600)],1)*(.7+.3*LP(noise(d),6)[:,None]*30).clip(.2,1.6); add(v6,w*fade*np.linspace(.35,1,len(t))[:,None],.030); add(v6,LP(noise(d),350)[:,None]*np.ones(2)*fade,.05)
+    [add(v6+.05+2.5*rng.uniform()**1.1,coin(rng.uniform(2600,4300)),rng.uniform(.012,.030),rng.uniform(-.3,.3)) for _ in range(24)]; add(v6+1.65,snort(.6),.075,.5); add(v6+4.3,snort(.5),.04,.2)
+    for z in(.9,1.25,2.6,2.85,3.1,4.4,5.0,5.25,6.3,6.6): f=rng.uniform(2900,4100); add(v6+z,tone(f,f*rng.uniform(1.10,1.35),.13,.06,(1,.1)),.012,rng.uniform(-.8,.8)); add(v6+z+.14,tone(f*1.2,f*.95,.12,.05,(1,.1)),.010,rng.uniform(-.8,.8))
