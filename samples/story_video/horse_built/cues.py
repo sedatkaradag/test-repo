@@ -1,0 +1,14 @@
+"""all times of the horse film in one place (seconds, film clock)"""
+import json; from pathlib import Path
+_d=json.load(open(Path(__file__).resolve().parent/"audio/words.json")); W=[(w,a,b) for w,(a,b) in zip(_d["words"],_d["times"])]
+CAPS="""You're making | an *animal* | that runs on | *four* *toes.* | At *seventy* | kilometers an hour! | But it's as heavy | as *six* *people.* | Those toes | will *break.* | So you wrap | each one | in a giant | *toenail.* | That's a *hoof.* | Now every step | lands like | a *hammer.* | So you put | *springs* | in its legs. |
+Now it's *fast.* | But its muscles | are running out | of *air.* | So you hide | a spare tank | of *blood* inside. | It *opens* | when it runs. | Now it's | too *hot.* | You make it | *sweat.* | But the sweat | gets stuck | in its *fur.* | So you mix in | something | like *soap!* |
+But something | is coming | from *behind.* | So you move | its *eyes* | to the *sides.* | Now it sees | almost *all* | *around.* | And lying down | to sleep | is *risky.* | So you *lock* | its *knees.* | Now it can | *sleep* | *standing* *up.* |
+*Congratulations.* | You just made | a *horse.* | *No.* | You didn't. | *Allah* did."""
+# shot starts (frames)
+SH=dict(a=0,b=130,c=224,d=313,s=377,e=432,f=521,g=628,h=701,i=833,j=885,k=1005,l=1188,m=1289,n=1338)
+T0={k:v/30 for k,v in SH.items()}
+BREAK=6.98; REC=46.05; D1=3.29; VEND=6.52; LOGO=round(REC+6.62,3); FULL=round(LOGO+1.55,3)
+DROP=[.05,.27,.49,.74,.96,1.22]
+LABELS=[dict(t="#",sub="KM/H",n=[0,70,2.62,3.35],s=2.62,e=4.30,fs=230)]+[dict(t=str(k+1),sub="PEOPLE" if k else "PERSON",s=T0["b"]+a,e=(T0["b"]+DROP[k+1]) if k<5 else 6.12,x=20,y=300,w=470,fs=230) for k,a in enumerate(DROP)]
+def GRP(words): assert len(words)==4; return [0,0,1,1]

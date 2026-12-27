@@ -1,0 +1,9 @@
+"""narration: chosen takes on one line -> audio/narr.flac + audio/lines.json (start, end, text of every line)"""
+import soundfile as sf,numpy as np,json,sys
+from scipy.signal import resample_poly
+L=["You're making an animal that runs on four toes.","At seventy kilometers an hour!","But it's as heavy as six people. Those toes will break.","So you wrap each one in a giant toenail. That's a hoof.","Now every step lands like a hammer.","So you put springs in its legs.","Now it's fast. But its muscles are running out of air.","So you hide a spare tank of blood inside. It opens when it runs.","Now it's too hot. You make it sweat.","But the sweat gets stuck in its fur.","So you mix in something like soap!","But something is coming from behind.","So you move its eyes to the sides. Now it sees almost all around.","And lying down to sleep is risky.","So you lock its knees. Now it can sleep standing up.","Congratulations. You just made a horse.","No. You didn't.","Allah did."]
+TAKE=[1,4,1,2,4,4,2,4,1,1,2,4,1,4,4,2,1,2]; GAP=[.05,.14,.16,.12,.14,.10,.16,.12,.18,.12,.12,.18,.12,.18,.12,.22,.30,.24]
+A=[];t=0;o=[]
+for i,(x,k,g) in enumerate(zip(L,TAKE,GAP)):
+    a,sr=sf.read(f"/tmp/horse/tts/h1_s{k}/{i:02d}.wav"); a=a if a.ndim==1 else a.mean(1); e=np.abs(a)>.012; i0,i1=int(np.argmax(e)),len(a)-int(np.argmax(e[::-1])); a=a[max(0,i0-int(.02*sr)):i1+int(.06*sr)].copy(); f=int(.012*sr); a[:f]*=np.linspace(0,1,f); a[-3*f:]*=np.linspace(1,0,3*f); act=a[np.abs(a)>.02]; a*=.095/np.sqrt((act**2).mean()); A+=[np.zeros(int(g*sr)),a]; t+=int(g*sr)/sr; o.append(dict(t0=round(t,3),t1=round(t+len(a)/sr,3),text=x)); t+=len(a)/sr
+n=np.concatenate(A+[np.zeros(sr//2)]); sf.write("audio/narr.flac",n,sr); json.dump(dict(lines=o),open("audio/lines.json","w"),indent=1); [print(x["t0"],x["t1"],x["text"]) for x in o]
