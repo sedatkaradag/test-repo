@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-27-horse-100-1",
+  "title": "Building a horse: Al-'Adiyat 100:1-6 (3D)",
+  "format": "story_video",
+  "caption": "One toe on each foot. Up to 70 km/h.\n\nNow try building that animal. You wrap each toe in a giant toenail. You put springs in its legs. You hide a spare tank of blood inside for when it runs. You mix something like soap into its sweat. You move its eyes to the sides, so it sees almost all around. And you lock its knees, so it can sleep standing up.\n\nFive verses about the horse that gives everything for its rider. Then one about us.\n\nوَٱلۡعَٰدِيَٰتِ ضَبۡحٗا ١\nفَٱلۡمُورِيَٰتِ قَدۡحٗا ٢\nفَٱلۡمُغِيرَٰتِ صُبۡحٗا ٣\nفَأَثَرۡنَ بِهِۦ نَقۡعٗا ٤\nفَوَسَطۡنَ بِهِۦ جَمۡعًا ٥\nإِنَّ ٱلۡإِنسَٰنَ لِرَبِّهِۦ لَكَنُودٞ ٦\nBy the galloping, panting horses.\nstriking sparks of fire [with their hooves].\nlaunching raids at dawn.\nstirring up thereby clouds of dust.\nplunging thereby into the midst of the enemy.\nindeed, man is very ungrateful to his Lord –\nAl-'Adiyat 100:1-6\n\nWhich part surprised you the most? Send this to someone who loves horses.\n\nRecitation: Mishary Rashid Alafasy\n3D animation, narrated with an AI voice. 3D models from Sketchfab, CC BY: \"Horse Skeleton\" by Diego Luján García, \"Warrior\" and \"Arabic warrior in T-pose\" by MAROUANE.\nFollow @thehalalalgorithm for more.\n\n#quran #horses #creation #islam #reflect",
+  "verses": "100:1-6",
+  "reciter": "Mishary Alafasy",
+  "seconds": 71.4,
+  "video": "manual/2026-12-27-horse-100-1/video.mp4",
+  "cover": "manual/2026-12-27-horse-100-1/cover.jpg",
+  "status": "pending",
+  "created_at": "2026-12-27T13:01:18Z",
+  "version": 1,
+  "notes": [
+    "Normal Reel, not a trial. Owner approved the last part (100:1-6, a scene for each verse) on 27 Dec, 15:30. Source: samples/story_video/horse_built (BRIEF.md).",
+    "Credits in the caption must stay (Sketchfab, CC BY): \"Horse Skeleton\" by Diego Luján García; \"Warrior\" and \"Arabic warrior in T-pose\" by MAROUANE. Horse body: Grab3D Arabian Horse, CC0.",
+    "Voice: channel voice (Chatterbox am_echo). No music. Mastered to -11 LUFS (owner asked for a louder film).",
+    "AI label: the owner decides with the switch in the panel (default off); record label and reach in notes/owner_chat/animal_videos/README.md, section 6."
+  ],
+  "trial": false
+}
