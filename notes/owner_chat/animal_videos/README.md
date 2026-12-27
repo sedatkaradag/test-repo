@@ -19,7 +19,7 @@ Arıda izleyen kalıyor (ortalama 16 sn) ama tepki vermiyor: 170 kişiden 3-5 be
 1. **0-2 sn:** parçalar havadan birleşir. İlk kare neye baktığını hemen anlatmalı (arı 1'de beyaz parçalar anlaşılmıyordu).
 2. **İlk cümle:** imkânsız görünen tek bir özellik, 3 sn'den kısa. Özellik *gösterilsin*: balinada 2,5. saniyede yağan filler.
 3. **İlk büyük sayı 2,5-5 sn arasında**, üstte, sarı, sayarak artan.
-4. **5. saniyeye kadar gerçek hayvan görünsün** (deri, renk). Balinada 4. sn; gökdoğanda 10. sn ve küçük iskelet, o zayıf gitti. Arıda gerçek renk 48. saniyedeydi: sıradakinde bunu öne al.
+4. **5. saniyeye kadar gerçek hayvan görünsün** (deri, renk). Balinada 4. sn; gökdoğanda 10. sn ve küçük iskelet, o zayıf gitti. Arıda gerçek renk ~50. saniyedeydi: sıradakinde bunu öne al.
 5. **6-7 halka:** sorun -> çözüm -> yeni sorun. Sorun çocuğun anlayacağı türden (ezilir, boğulur, üşür, acıkır, yalnız kalır); teknik anlatım değil.
 6. **Her benzetme sahnede nesne** (ataş, pipet, alışveriş çantası, dalgıç, filler). Yalnız sözle söylenen benzetme olmaz.
 7. **Final:** tebrik ("You just made a ...") -> tek kelime ret ("No.") -> "Allah did." Işık gün batımına döner, hayvan doğal ortamında.
