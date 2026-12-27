@@ -18,8 +18,8 @@ def state(t):
 ZG=0.
 class Break:
     """the long pastern bone of the near front foot in two pieces, with a jagged edge"""
-    def __init__(s,part,mat):
-        s.p=part; idx=np.where(B.LAB==part)[0]; mp=-np.ones(len(B.SV),int); mp[idx]=np.arange(len(idx)); f=B.SF[(B.LAB[B.SF]==part).all(1)]; v,f=B.SV[idx],mp[f]
+    def __init__(s,part,mat,state=None,u=None):
+        s.p=part; s.st=state or globals()['state']; s.u=u or (lambda t:t-CR); idx=np.where(B.LAB==part)[0]; mp=-np.ones(len(B.SV),int); mp[idx]=np.arange(len(idx)); f=B.SF[(B.LAB[B.SF]==part).all(1)]; v,f=B.SV[idx],mp[f]
         for _ in range(3):
             e=np.sort(np.r_[f[:,[0,1]],f[:,[1,2]],f[:,[2,0]]],1); u,inv=np.unique(e,axis=0,return_inverse=True); inv=inv.ravel(); n=len(v); m=len(f); a,b,c=n+inv[:m],n+inv[m:2*m],n+inv[2*m:]; v=np.r_[v,(v[u[:,0]]+v[u[:,1]])/2]; f=np.r_[np.c_[f[:,0],a,c],np.c_[a,f[:,1],b],np.c_[c,b,f[:,2]],np.c_[a,b,c]]
         import scipy.sparse as sp
@@ -30,7 +30,7 @@ class Break:
             g=f[sel]; e=np.sort(np.r_[g[:,[0,1]],g[:,[1,2]],g[:,[2,0]]],1); u,cn=np.unique(e,axis=0,return_counts=True); bd=u[cn==1]; used=np.unique(g); mp=-np.ones(len(v),int); mp[used]=np.arange(len(used)); w=v[used]; cc=w[mp[np.unique(bd)]].mean(0); cc[2]+=.02*(1 if k==0 else -1)*L; w2=np.r_[w,w[mp[bd[:,0]]],w[mp[bd[:,1]]],[cc]]; n=len(w); m=len(bd); g2=np.r_[mp[g],np.c_[n+np.arange(m),n+m+np.arange(m),np.full(m,n+2*m)]]
             o=mesh(f"brk{k}",w2*.3,g2,mat); o.data.materials.append(inner); mi=np.zeros(len(g2),np.int32); mi[len(g):]=1; o.data.polygons.foreach_set("material_index",mi); a=o.data.attributes.new("rest","FLOAT_VECTOR","POINT"); a.data.foreach_set("vector",(w2*.314).astype(np.float32).ravel()); a=o.data.attributes.new("cav","FLOAT","POINT"); a.data.foreach_set("value",np.full(len(w2),.55,np.float32)); s.obj.append((o,w2,Moving(o,lambda t,k=k,w2=w2:s.v(k,w2,t))))
     def v(s,k,w,t):
-        M,r,j=state(t); O=r@B.pose(M,j)[s.p]; u=t-CR; v=w-s.c
+        M,r,j=s.st(t); O=r@B.pose(M,j)[s.p]; u=s.u(t); v=w-s.c
         if u>0: a=(.05+.20*(1-math.exp(-u*9)))*(1 if k==0 else -1.25); g=(.012+.05*(1-math.exp(-u*12)))*(1 if k==0 else -1); c_,s_=math.cos(a),math.sin(a); v=np.c_[v[:,0]*c_-v[:,2]*s_,v[:,1],v[:,0]*s_+v[:,2]*c_]+np.array([.03*(1 if k==0 else -1)*min(1,u*8),0,g])
         w=v+s.c; return w@O[:3,:3].T+O[:3,3]
     def frame(s,f): [m.frame(f) for o,w,m in s.obj]

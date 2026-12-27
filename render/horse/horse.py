@@ -43,14 +43,15 @@ def run_state(D,y0=0.,clip="run",stride=STR,ph0=0.,x=0.):
     return st
 class Clods:
     """earth thrown up by every hoof that leaves the ground"""
-    def __init__(s,D,y0=0.,clip="run",ph0=0.,n=16,t1=12.,seed=3,x=0.):
+    def __init__(s,D,y0=0.,clip="run",ph0=0.,n=16,t1=12.,seed=3,x=0.,events=None,power=1.):
         zoff(clip,0); Z,P=_z[clip]; k=len(Z); r=np.random.default_rng(seed); E=[]; ts=np.arange(-1.2,t1,1/240); d=np.array([D(t) for t in ts]); ph=ph0+d/STR
         for j in range(4):
             h=np.array([P[i,j,2]+Z[i] for i in range(k)]); i0=[i for i in range(k) if h[i]<.05 and h[(i+1)%k]>=.05] or [int(h.argmin())]
             for i in i0:
                 q=(ph-i/k); c=np.where(np.diff(np.floor(q))>0)[0]
                 for a in c: E+=[(ts[a],x+P[i,j,0],y0-d[a]+P[i,j,1])]*n
-        s.E=np.array(E); m=len(E); s.vel=np.c_[r.normal(0,.55,m),r.uniform(-.8,2.2,m),r.uniform(1.0,3.6,m)]; s.sz=r.uniform(.006,.022,m)*r.uniform(.6,1.3,m); s.ax=r.normal(size=(m,3)); s.ax/=np.linalg.norm(s.ax,axis=1,keepdims=True); s.w=r.uniform(-14,14,m); s.off=r.normal(0,.05,(m,2)); s.cap=n*14
+        if events is not None: E=[tuple(e) for e in events for _ in range(n)]
+        s.E=np.array(E); m=len(E); s.vel=np.c_[r.normal(0,.55,m),r.uniform(-.8,2.2,m),r.uniform(1.0,3.6,m)]; s.vel*=power; s.sz=r.uniform(.006,.022,m)*r.uniform(.6,1.3,m); s.ax=r.normal(size=(m,3)); s.ax/=np.linalg.norm(s.ax,axis=1,keepdims=True); s.w=r.uniform(-14,14,m); s.off=r.normal(0,.05,(m,2)); s.cap=n*14
         s.base=np.array([[1,0,0],[-.9,.1,0],[0,1.1,.1],[0,-.8,0],[.1,0,.8],[0,.1,-.9]],float); F=np.array([[0,2,4],[2,1,4],[1,3,4],[3,0,4],[2,0,5],[1,2,5],[3,1,5],[0,3,5]]); f=(np.arange(s.cap)[:,None,None]*6+F[None]).reshape(-1,3); m=pbr("clod",(.10,.055,.025),.95); s.o=mesh("clods",np.zeros((s.cap*6,3)),f,m,False); s.mv=Moving(s.o,s.v); s.f0=0
     def v(s,t):
         a=np.where((s.E[:,0]<s.f0/FPS+.03)&(s.E[:,0]>s.f0/FPS-1.0))[0][-s.cap:]; v=np.full((s.cap,6,3),-5.); 

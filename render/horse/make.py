@@ -46,7 +46,12 @@ V2=ff(OUT/"v0.wav","highpass=f=75,equalizer=f=280:t=q:w=1.2:g=-1.5,equalizer=f=3
 env=np.abs(V2).max(1); k=int(.02*SR); e=np.convolve(env,np.ones(k)/k,"same"); e=np.maximum.reduce([np.roll(e,s*k) for s in range(-4,8)]); duck=np.ones(n); duck[:len(e)]=1-.45*np.clip(e/.10,0,1); fx=np.tanh(fx*.9); F=fx*duck[:,None]*.62; mix+=F
 if END>REC:
     for f,o in(("100001",0.),("100002",D1)): R=ff(HERE/f"audio/{f}.mp3","loudnorm=I=-14.5:TP=-1.5:LRA=9",OUT/f"r{f}.wav"); a=int((REC+o)*SR); m=min(len(R),n-a); mix[a:a+m]+=R[:m]
-mix[-int(.5*SR):]*=np.linspace(1,0,int(.5*SR))[:,None]; sf.write(OUT/"m0.wav",mix,SR,subtype="FLOAT"); sf.write(OUT/"fx_stem.wav",F,SR,subtype="FLOAT"); sf.write(OUT/"voice_stem.wav",mix-F,SR,subtype="FLOAT"); ff(OUT/"m0.wav","alimiter=limit=0.86:level=false,loudnorm=I=-14.5:TP=-1.2:LRA=11",OUT/"mix.wav"); print("sound",round(n/SR,2),"s")
+mix[-int(.5*SR):]*=np.linspace(1,0,int(.5*SR))[:,None]; sf.write(OUT/"m0.wav",mix,SR,subtype="FLOAT"); sf.write(OUT/"fx_stem.wav",F,SR,subtype="FLOAT"); sf.write(OUT/"voice_stem.wav",mix-F,SR,subtype="FLOAT")
+# loudness: the owner asked for a louder film (27 Dec): -11 LUFS instead of -14.5; gentle compression, one fixed gain, limiter
+LUFS=-11.0; meas=lambda p:float(re.findall(r"I:\s+(-?[\d.]+) LUFS",subprocess.run(["ffmpeg","-hide_banner","-nostats","-i",str(p),"-af","ebur128","-f","null","-"],capture_output=True,text=True).stderr)[-1])
+comp="acompressor=threshold=-20dB:ratio=2:attack=12:release=180:makeup=1"; ff(OUT/"m0.wav",comp,OUT/"m1.wav"); g=LUFS-meas(OUT/"m1.wav")
+for _ in range(4): ff(OUT/"m1.wav",f"volume={g:.2f}dB,alimiter=limit=0.80:level=false:attack=4:release=70",OUT/"mix.wav"); e_=LUFS-meas(OUT/"mix.wav"); g+=e_
+print("loudness",meas(OUT/"mix.wav"),"gain",round(g,1)); print("sound",round(n/SR,2),"s")
 if "--audio-only" in sys.argv: sys.exit()
 N=int(round(END*FPS)); P=2; cu=[round(N*i/P) for i in range(P+1)]; ps=[subprocess.Popen([sys.executable,__file__,str(OUT),str(PL),f"--end={END}",f"--part={cu[i]}-{cu[i+1]}"]) for i in range(P)]; assert all(p.wait()==0 for p in ps)
 (OUT/"l.txt").write_text("".join(f"file 'part_{cu[i]}.mp4'\n" for i in range(P))); subprocess.run(["ffmpeg","-v","error","-y","-f","concat","-safe","0","-i",str(OUT/"l.txt"),"-i",str(OUT/"mix.wav"),"-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","192k","-shortest","-movflags","+faststart",str(OUT/"horse.mp4")],check=True); print("video",OUT/"horse.mp4")
