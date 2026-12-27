@@ -3,6 +3,7 @@ name: render-work
 # Model: release model-haram/kaaba.blend ("Masjid al-Haram" by Mostafa 1001, Fab, CC-BY).
 # Camel (22 Dec 2026): release model-camel (Grab3D dromedary, CC0), SCRIPT=camel.py.
 # Bee (25 Dec 2026): release model-bee ("Apis Mellifera" by Nobilis the Palaeovespa, Sketchfab, CC BY), SCRIPT=bee, sizes in job.env.
+# Horse (27 Dec 2026): branch horse-data/horse_work.zip (skeleton by Diego Lujan Garcia, CC BY; Grab3D Arabian, CC0), SCRIPT=horse.
 # Writes only branches render-out-<k> (one mp4 per chunk). Approved by the owner on 29 Nov 2026.
 on:
   push:
@@ -51,13 +52,17 @@ jobs:
       - name: bee model (SCRIPT=bee)
         if: env.SCRIPT == 'bee'
         run: pip install -q scipy opencv-python-headless pillow && curl -sSL -o bee.zip https://github.com/${{ github.repository }}/releases/download/model-bee/apis-mellifera.zip && python render/bee/prep.py bee.zip | tail -1
-      - if: env.SCRIPT != 'camel.py' && env.SCRIPT != 'bee'
+      - name: horse model (SCRIPT=horse)
+        if: env.SCRIPT == 'horse'
+        run: pip install -q scipy opencv-python-headless pillow && curl -sSL -o horse.zip https://raw.githubusercontent.com/${{ github.repository }}/horse-data/horse_work.zip && mkdir -p /tmp/horse/w && unzip -q horse.zip -d /tmp/horse/w && ls /tmp/horse/w
+      - if: env.SCRIPT != 'camel.py' && env.SCRIPT != 'bee' && env.SCRIPT != 'horse'
         run: curl -sSL -o kaaba.blend https://github.com/${{ github.repository }}/releases/download/model-haram/kaaba.blend && ls -la kaaba.blend
       - name: render frames ${{ matrix.part.f0 }}-${{ matrix.part.f1 }}
         run: |
           set -a; . render/job.env; set +a
           start=$(date +%s)
-          if [ "$SCRIPT" = bee ]; then python render/bee/${FILM:-film.py} frames $W $H $SAMPLES ${{ matrix.part.f0 }} ${{ matrix.part.f1 }} 2>&1 | grep -E "^shot|^opening|rror|Traceback|line "; else
+          if [ "$SCRIPT" = horse ]; then python render/horse/${FILM:-film.py} frames $W $H $SAMPLES ${{ matrix.part.f0 }} ${{ matrix.part.f1 }} 2>&1 | grep -E "^shot|rror|Traceback|line ";
+          elif [ "$SCRIPT" = bee ]; then python render/bee/${FILM:-film.py} frames $W $H $SAMPLES ${{ matrix.part.f0 }} ${{ matrix.part.f1 }} 2>&1 | grep -E "^shot|^opening|rror|Traceback|line "; else
           python render/${SCRIPT:-zz3d.py} -- kaaba.blend frames ${{ matrix.part.f0 }} ${{ matrix.part.f1 }} $PCT $SAMPLES 2>&1 | grep -E "Saved|done|rror" | tail -400; fi
           echo "seconds $(( $(date +%s) - start ))"
           ls frames | wc -l
