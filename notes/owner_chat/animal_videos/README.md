@@ -71,7 +71,7 @@ Yeniden kullanılacaklar: `stage.py` (çayır, masa, çiçek), `common.py` (kame
 | Örümcek | 29:41 | 20 | boş; ayet bir benzetme, bağlamı doğru anlatılmalı |
 | Karınca | 27:18 | 20 | boş |
 | İnek / süt | 16:66 | 18 | boş |
-| At | 16:8 (at, katır, eşek) · 100:1 | bkz. find.py · 3 | boş |
+| At | **100:1-2** (tilavet 6,5 sn) · 16:8 (12,7 sn) | 2+2 · 9 | hazırlanıyor (27 Ara), `samples/story_video/horse_built` |
 | Fil | 105:1 | 8 | boş; ayet Fil Vakası'nı anlatıyor, yaratılışı değil |
 | Genel (her hayvan) | 24:45 | 32 | boş, uzun |
 | Balina | 37:142 | 5 | kullanıldı; Yunus (a.s.) kıssası |
