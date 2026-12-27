@@ -60,6 +60,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 - 1 Ara, Yasser Al-Dosari (tilavet) + TTS anlatım (3D tur): Aal-i-Imraan 3:96 · Sahih al-Bukhari 505 (Kâbe'nin içi) — paylaşıldı.
 - 25 Ara, Alafasy (tilavet) + kanal sesi anlatım (3D, müziksiz): An-Nahl 16:68 (bir arı inşa etmek) — paylaşıldı.
 - 26 Ara, Alafasy (tilavet) + kanal sesi anlatım (3D, müziksiz, yeni bal girişi): An-Nahl 16:68 (bir arı inşa etmek, 2. sürüm) — paylaşıldı.
+- 27 Ara, Alafasy (tilavet) + kanal sesi anlatım (3D, müziksiz, her ayete bir sahne): Al-'Adiyat 100:1-6 (bir at inşa etmek) — paylaşıldı.
 - 5 Ara, kâri yok (Chatterbox TTS anlatım + SILMA Arapça isimler): A to Z Islamic Quiz yeni tur Part 1 (13 harf, 13 soru; peygamberler, sahabe, Kur'an; ayet yok) — paylaşıldı.
 - 6 Ara, kâri yok (Chatterbox TTS anlatım + SILMA Arapça isimler): A to Z Islamic Quiz yeni tur Part 2 (diğer 12 harf, 12 soru; peygamberler, sahabe, Kur'an; ayet yok) — paylaşıldı.
 
@@ -121,6 +122,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 | 2026-12-21 11:52 | Guess the Surah (81,1 sn) | 10:62, 110:2, 31:17, 53:39 · Alafasy | Can you name all 4 Surahs? The last one is hard. | — | — | — | — | — | — | — | — |
 | 2026-12-25 19:35 | 3D arı videosu · kanal sesi · tilavet · müziksiz (72,4 sn) | An-Nahl 16:68 · Alafasy | Try building an animal lighter than a paperclip that turns flowers into food. | — | — | — | — | — | — | — | — |
 | 2026-12-26 12:35 | 3D arı videosu, yeni bal girişi · kanal sesi · tilavet · müziksiz (74,3 sn) | An-Nahl 16:68 · Alafasy | It took one animal its whole life to make this much honey. | — | — | — | — | — | — | — | — |
+| 2026-12-27 13:34 | 3D at videosu, her ayete bir sahne · kanal sesi · tilavet · müziksiz (71,4 sn) | Al-'Adiyat 100:1-6 · Alafasy | One toe on each foot. Up to 70 km/h. | — | — | — | — | — | — | — | — |
 
 İlk iki quiz için uygulama içi ek istatistikler (tutma eğrisi, kaynak, takip) `notes/strategy.md` →
 "Elle yapılan testler" bölümünde.
@@ -638,6 +640,37 @@ Recitation: Mishary Rashid Alafasy
 Follow @thehalalalgorithm for more.
 
 #quran #bees #creation #islam #reflect
+```
+
+**Bir at inşa etmek (Al-'Adiyat 100:1-6), 27 Aralık** (sahibinin panelde onayladığı caption; 13:34 UTC'de paylaşıldı)
+```
+One toe on each foot. Up to 70 km/h.
+
+Now try building that animal. You wrap each toe in a giant toenail. You put springs in its legs. You hide a spare tank of blood inside for when it runs. You mix something like soap into its sweat. You move its eyes to the sides, so it sees almost all around. And you lock its knees, so it can sleep standing up.
+
+Five verses about the horse that gives everything for its rider. Then one about us.
+
+وَٱلۡعَٰدِيَٰتِ ضَبۡحٗا ١
+فَٱلۡمُورِيَٰتِ قَدۡحٗا ٢
+فَٱلۡمُغِيرَٰتِ صُبۡحٗا ٣
+فَأَثَرۡنَ بِهِۦ نَقۡعٗا ٤
+فَوَسَطۡنَ بِهِۦ جَمۡعًا ٥
+إِنَّ ٱلۡإِنسَٰنَ لِرَبِّهِۦ لَكَنُودٞ ٦
+By the galloping, panting horses.
+striking sparks of fire [with their hooves].
+launching raids at dawn.
+stirring up thereby clouds of dust.
+plunging thereby into the midst of the enemy.
+indeed, man is very ungrateful to his Lord –
+Al-'Adiyat 100:1-6
+
+Which part surprised you the most? Send this to someone who loves horses.
+
+Recitation: Mishary Rashid Alafasy
+3D animation, narrated with an AI voice. 3D models from Sketchfab, CC BY: "Horse Skeleton" by Diego Luján García, "Warrior" and "Arabic warrior in T-pose" by MAROUANE.
+Follow @thehalalalgorithm for more.
+
+#quran #horses #creation #islam #reflect
 ```
 
 - 2026-12-08 SubhanAllah x100 first-person cloud run (trial, samples/story_video/tasbih_run): owner posted as a trial Reel; did not take off ("tutmadı"). Owner: the same format works well on other channels, so do not draw conclusions from this one result.
