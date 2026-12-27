@@ -105,7 +105,7 @@ class Instagram:
         c = self._call("POST", f"{self.user_id}/media", video_url=video_url, media_type="STORIES")["id"]
         return self._finish(c, tries=120)
 
-    def publish_reel(self, video_url, caption, trial=True, cover_url=None):
+    def publish_reel(self, video_url, caption, trial=True, cover_url=None, ai_label=False):
         params = dict(media_type="REELS", video_url=video_url, caption=caption)
         if cover_url:
             params["cover_url"] = cover_url   # 9:16 JPEG shown on the profile grid and Reels tab
@@ -113,6 +113,10 @@ class Instagram:
             # Trial reels are shown to non-followers first; Instagram shares them
             # with followers automatically if they perform well.
             params["trial_params"] = json.dumps({"graduation_strategy": "SS_PERFORMANCE"})
+        if ai_label:
+            # Instagram's "AI info" label. It can only be set here, on the container; the API cannot
+            # add it after publishing. Only for hand-made posts the owner switched on in the panel.
+            params["is_ai_generated"] = "true"
         c = self._call("POST", f"{self.user_id}/media", **params)["id"]
         return self._finish(c, tries=120)
 
@@ -226,7 +230,8 @@ def main():
                         elif item.get("video"):
                             vurl = f"https://raw.githubusercontent.com/{repo}/main/{item['video']}"
                             curl = f"https://raw.githubusercontent.com/{repo}/main/{item['cover']}" if item.get("cover") else None
-                            media_id = ig.publish_reel(vurl, item["caption"], item.get("trial", True), curl)
+                            media_id = ig.publish_reel(vurl, item["caption"], item.get("trial", True), curl,
+                                                       ai_label=item.get("ai_label") is True)
                         else:
                             media_id = ig.publish(url, item["caption"], item["alt_text"])
                         break

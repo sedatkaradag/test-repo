@@ -4,7 +4,8 @@ regular publisher (publish.yml) sends at its next check, after the owner pressed
 
     python3 scripts/manual_post.py add --id <id> --title "<title>" --format "<format>" \
         --video <mp4> [--cover <jpg>] --caption <txt> [--verses "20:25-28, 99:7-8"] [--reciter "..."]
-    python3 scripts/manual_post.py enqueue <id> --caption <txt>     # the caption the owner approved
+    python3 scripts/manual_post.py enqueue <id> --caption <txt> [--ai-label]   # the caption the owner approved;
+                                    # --ai-label only when the panel document has ai_label: true
     python3 scripts/manual_post.py mark <id> <rejected|revision> [--note "..."]
     python3 scripts/manual_post.py status                            # repo state of every item, JSON
 
@@ -133,6 +134,7 @@ def cmd_enqueue(a):
         "video": post["video"],
         "trial": False,          # hand-made posts go to followers like the owner's own posts did
         "story": False,          # no automatic Story for hand-made posts
+        "ai_label": bool(a.ai_label),   # Instagram's AI label, set by the owner's switch in the panel
         "caption": caption,
         "theme": post.get("format", ""),
         "verses": post.get("verses", ""),
@@ -145,9 +147,9 @@ def cmd_enqueue(a):
     if not post["cover"]:
         sys.exit("REJECT: no cover image (add --cover); the publisher needs one")
     (QUEUE / f"{slot}.json").write_text(json.dumps(item, ensure_ascii=False, indent=2), encoding="utf-8")
-    post.update(status="queued", slot=slot, approved_caption=caption, approved_at=iso(now()))
+    post.update(status="queued", slot=slot, approved_caption=caption, approved_at=iso(now()), ai_label=bool(a.ai_label))
     save(p, post)
-    print(json.dumps({"ok": True, "id": a.id, "slot": slot, "publish_at": item["publish_at"]}))
+    print(json.dumps({"ok": True, "id": a.id, "slot": slot, "publish_at": item["publish_at"], "ai_label": item["ai_label"]}))
 
 
 def cmd_mark(a):
@@ -192,6 +194,7 @@ def main():
     s = sub.add_parser("enqueue")
     s.add_argument("id")
     s.add_argument("--caption", required=True)
+    s.add_argument("--ai-label", action="store_true")
     s.set_defaults(f=cmd_enqueue)
     s = sub.add_parser("mark")
     s.add_argument("id")

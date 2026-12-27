@@ -413,7 +413,8 @@ doğrulayıcı alt ajan).
 Repo: `manual/<id>/` (`video.mp4`, `cover.jpg`, `post.json`), script `scripts/manual_post.py`.
 Panel belgesi `manual/<id>`: `title`, `format`, `caption`, `verses`, `reciter`, `seconds`, `status`,
 `video_url`, `image_url`, `created_at`, `version`, `note` (revize notu), `notes` (eski notlar),
-`decided_at`, `slot`, `media_id`, `posted_at`, `error`.
+`decided_at`, `slot`, `media_id`, `posted_at`, `error`, `ai_label` (sahibinin paneldeki "AI etiketi ekle"
+anahtarı; yoksa `false`).
 Durumlar: `pending` → (sahibi) `approved` | `revision` | `rejected` → (paylaşım görevi) `queued` →
 `published` | `failed`.
 
@@ -441,7 +442,9 @@ Takvimi yoktur; sahibi panelde Paylaş'a basınca panel bu görevi çalıştır�
 1. Kurulum'daki gibi `git pull`.
 2. `ArtifactData list` → `manual`. `status: "approved"` olan her belge için sırayla:
    a. Belgedeki `caption`'ı **harfi harfine** bir dosyaya yaz (düzeltme, kısaltma, ekleme yok).
-      `python3 scripts/manual_post.py enqueue <id> --caption <dosya>`. `REJECT` dönerse belgeye
+      `python3 scripts/manual_post.py enqueue <id> --caption <dosya>`; belgede `ai_label` tam olarak `true` ise
+      sonuna `--ai-label` ekle (Instagram'ın AI etiketi yalnızca yayın anında eklenebilir), değilse ekleme;
+      kendin karar verme. Çıktıdaki `ai_label` belgedekiyle aynı olmalı. `REJECT` dönerse belgeye
       `status: "failed"`, `error: "<sebep>"` yaz ve sonrakine geç.
    b. `python3 scripts/panel_rows.py /tmp/panel` → panelde `queue/<slot>` satırını `set` ile yaz
       (`/tmp/panel/queue/<slot>.json` + belgedeki `image_url` ve `video_url`).
