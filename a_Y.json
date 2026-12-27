@@ -1,0 +1,55 @@
+{
+"text": "[Yunus](/\u02c8ju\u02d0n\u028as/), peace be upon him.",
+"tokens": [
+{
+"text": "Yunus",
+"ws": "",
+"ph": "\u02c8ju\u02d0n\u028as",
+"start": 0.3,
+"end": 0.775
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 0.775,
+"end": 0.838
+},
+{
+"text": "peace",
+"ws": " ",
+"ph": "p\u02c8is",
+"start": 0.838,
+"end": 1.2
+},
+{
+"text": "be",
+"ws": " ",
+"ph": "bi",
+"start": 1.2,
+"end": 1.375
+},
+{
+"text": "upon",
+"ws": " ",
+"ph": "\u0259p\u02c8\u0251n",
+"start": 1.375,
+"end": 1.775
+},
+{
+"text": "him",
+"ws": "",
+"ph": "h\u02cc\u026am",
+"start": 1.775,
+"end": 2.45
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 2.45,
+"end": 2.625
+}
+],
+"duration": 2.725
+}

@@ -1,0 +1,76 @@
+{
+"text": "Which prophet was given the [Zabur](/z\u0251\u02c8bu\u02d0\u0279/), the Psalms?",
+"tokens": [
+{
+"text": "Which",
+"ws": " ",
+"ph": "w\u02cc\u026a\u02a7",
+"start": 0.275,
+"end": 0.487
+},
+{
+"text": "prophet",
+"ws": " ",
+"ph": "p\u0279\u02c8\u0251f\u0259t",
+"start": 0.487,
+"end": 1.0
+},
+{
+"text": "was",
+"ws": " ",
+"ph": "w\u028cz",
+"start": 1.0,
+"end": 1.188
+},
+{
+"text": "given",
+"ws": " ",
+"ph": "\u0261\u02c8\u026av\u0259n",
+"start": 1.188,
+"end": 1.488
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 1.488,
+"end": 1.613
+},
+{
+"text": "Zabur",
+"ws": "",
+"ph": "z\u0251\u02c8bu\u02d0\u0279",
+"start": 1.613,
+"end": 2.325
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 2.325,
+"end": 2.4
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 2.4,
+"end": 2.55
+},
+{
+"text": "Psalms",
+"ws": "",
+"ph": "s\u02c8\u0251lmz",
+"start": 2.55,
+"end": 3.6
+},
+{
+"text": "?",
+"ws": "",
+"ph": "?",
+"start": 3.6,
+"end": 3.8
+}
+],
+"duration": 3.9
+}

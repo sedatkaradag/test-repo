@@ -1,0 +1,76 @@
+{
+"text": "Who is the only woman named in the Quran?",
+"tokens": [
+{
+"text": "Who",
+"ws": " ",
+"ph": "h\u02ccu",
+"start": 0.275,
+"end": 0.575
+},
+{
+"text": "is",
+"ws": " ",
+"ph": "\u026az",
+"start": 0.575,
+"end": 0.75
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0i",
+"start": 0.75,
+"end": 0.95
+},
+{
+"text": "only",
+"ws": " ",
+"ph": "\u02c8Onli",
+"start": 0.95,
+"end": 1.363
+},
+{
+"text": "woman",
+"ws": " ",
+"ph": "w\u02c8\u028am\u0259n",
+"start": 1.363,
+"end": 1.812
+},
+{
+"text": "named",
+"ws": " ",
+"ph": "n\u02c8Amd",
+"start": 1.812,
+"end": 2.25
+},
+{
+"text": "in",
+"ws": " ",
+"ph": "\u026an",
+"start": 2.25,
+"end": 2.362
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 2.362,
+"end": 2.45
+},
+{
+"text": "Quran",
+"ws": "",
+"ph": "kw\u0259\u0279\u0279\u02c8\u00e6n",
+"start": 2.45,
+"end": 3.5
+},
+{
+"text": "?",
+"ws": "",
+"ph": "?",
+"start": 3.5,
+"end": 3.7
+}
+],
+"duration": 3.8
+}

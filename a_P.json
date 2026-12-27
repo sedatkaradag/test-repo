@@ -1,0 +1,55 @@
+{
+"text": "The trunk of a palm tree.",
+"tokens": [
+{
+"text": "The",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 0.275,
+"end": 0.425
+},
+{
+"text": "trunk",
+"ws": " ",
+"ph": "t\u0279\u02c8\u028c\u014bk",
+"start": 0.425,
+"end": 0.988
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u028cv",
+"start": 0.988,
+"end": 1.113
+},
+{
+"text": "a",
+"ws": " ",
+"ph": "\u0250",
+"start": 1.113,
+"end": 1.225
+},
+{
+"text": "palm",
+"ws": " ",
+"ph": "p\u02c8\u0251lm",
+"start": 1.225,
+"end": 1.8
+},
+{
+"text": "tree",
+"ws": "",
+"ph": "t\u0279\u02c8i",
+"start": 1.8,
+"end": 2.675
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 2.675,
+"end": 2.875
+}
+],
+"duration": 2.975
+}

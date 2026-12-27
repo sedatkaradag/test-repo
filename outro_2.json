@@ -1,0 +1,160 @@
+{
+"text": "How many did you get out of twelve? Tell us in the comments, and send this to a friend.",
+"tokens": [
+{
+"text": "How",
+"ws": " ",
+"ph": "h\u02ccW",
+"start": 0.275,
+"end": 0.475
+},
+{
+"text": "many",
+"ws": " ",
+"ph": "m\u02c8\u025bni",
+"start": 0.475,
+"end": 0.775
+},
+{
+"text": "did",
+"ws": " ",
+"ph": "d\u02c8\u026ad",
+"start": 0.775,
+"end": 0.925
+},
+{
+"text": "you",
+"ws": " ",
+"ph": "ju",
+"start": 0.925,
+"end": 1.05
+},
+{
+"text": "get",
+"ws": " ",
+"ph": "\u0261\u025bt",
+"start": 1.05,
+"end": 1.225
+},
+{
+"text": "out",
+"ws": " ",
+"ph": "\u02c8Wt",
+"start": 1.225,
+"end": 1.413
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u028cv",
+"start": 1.413,
+"end": 1.538
+},
+{
+"text": "twelve",
+"ws": "",
+"ph": "tw\u02c8\u025blv",
+"start": 1.538,
+"end": 2.15
+},
+{
+"text": "?",
+"ws": " ",
+"ph": "?",
+"start": 2.15,
+"end": 2.288
+},
+{
+"text": "Tell",
+"ws": " ",
+"ph": "t\u02c8\u025bl",
+"start": 2.288,
+"end": 2.513
+},
+{
+"text": "us",
+"ws": " ",
+"ph": "\u02cc\u028cs",
+"start": 2.513,
+"end": 2.663
+},
+{
+"text": "in",
+"ws": " ",
+"ph": "\u026an",
+"start": 2.663,
+"end": 2.737
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 2.737,
+"end": 2.837
+},
+{
+"text": "comments",
+"ws": "",
+"ph": "k\u02c8\u0251m\u02cc\u025bnts",
+"start": 2.837,
+"end": 3.5
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 3.5,
+"end": 3.575
+},
+{
+"text": "and",
+"ws": " ",
+"ph": "\u00e6nd",
+"start": 3.575,
+"end": 3.75
+},
+{
+"text": "send",
+"ws": " ",
+"ph": "s\u02c8\u025bnd",
+"start": 3.75,
+"end": 4.05
+},
+{
+"text": "this",
+"ws": " ",
+"ph": "\u00f0\u026as",
+"start": 4.05,
+"end": 4.275
+},
+{
+"text": "to",
+"ws": " ",
+"ph": "t\u0259",
+"start": 4.275,
+"end": 4.4
+},
+{
+"text": "a",
+"ws": " ",
+"ph": "\u0250",
+"start": 4.4,
+"end": 4.513
+},
+{
+"text": "friend",
+"ws": "",
+"ph": "f\u0279\u02c8\u025bnd",
+"start": 4.513,
+"end": 5.475
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 5.475,
+"end": 5.7
+}
+],
+"duration": 5.8
+}

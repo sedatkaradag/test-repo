@@ -1,0 +1,76 @@
+{
+"text": "What did [Maryam](/\u02c8m\u0251\u0279j\u00e6m/) shake to make fresh dates fall?",
+"tokens": [
+{
+"text": "What",
+"ws": " ",
+"ph": "w\u02cc\u028ct",
+"start": 0.275,
+"end": 0.45
+},
+{
+"text": "did",
+"ws": " ",
+"ph": "d\u02c8\u026ad",
+"start": 0.45,
+"end": 0.625
+},
+{
+"text": "Maryam",
+"ws": " ",
+"ph": "\u02c8m\u0251\u0279j\u00e6m",
+"start": 0.625,
+"end": 1.087
+},
+{
+"text": "shake",
+"ws": " ",
+"ph": "\u0283\u02c8Ak",
+"start": 1.087,
+"end": 1.512
+},
+{
+"text": "to",
+"ws": " ",
+"ph": "t\u0259",
+"start": 1.512,
+"end": 1.625
+},
+{
+"text": "make",
+"ws": " ",
+"ph": "m\u02ccAk",
+"start": 1.625,
+"end": 1.875
+},
+{
+"text": "fresh",
+"ws": " ",
+"ph": "f\u0279\u02c8\u025b\u0283",
+"start": 1.875,
+"end": 2.288
+},
+{
+"text": "dates",
+"ws": " ",
+"ph": "d\u02c8Ats",
+"start": 2.288,
+"end": 2.663
+},
+{
+"text": "fall",
+"ws": "",
+"ph": "f\u02c8\u0254l",
+"start": 2.663,
+"end": 3.475
+},
+{
+"text": "?",
+"ws": "",
+"ph": "?",
+"start": 3.475,
+"end": 3.675
+}
+],
+"duration": 3.775
+}

@@ -1,0 +1,20 @@
+{
+"text": "Ramadan.",
+"tokens": [
+{
+"text": "Ramadan",
+"ws": "",
+"ph": "\u0279\u02cc\u0251m\u0259d\u02c8\u0251n",
+"start": 0.3,
+"end": 1.475
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 1.475,
+"end": 1.65
+}
+],
+"duration": 1.775
+}

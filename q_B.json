@@ -1,0 +1,132 @@
+{
+"text": "Whose footsteps did the Prophet, peace be upon him, hear ahead of him in Paradise?",
+"tokens": [
+{
+"text": "Whose",
+"ws": " ",
+"ph": "h\u02ccuz",
+"start": 0.25,
+"end": 0.487
+},
+{
+"text": "footsteps",
+"ws": " ",
+"ph": "f\u02c8\u028atst\u02cc\u025bps",
+"start": 0.487,
+"end": 1.025
+},
+{
+"text": "did",
+"ws": " ",
+"ph": "d\u02c8\u026ad",
+"start": 1.025,
+"end": 1.188
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 1.188,
+"end": 1.275
+},
+{
+"text": "Prophet",
+"ws": "",
+"ph": "p\u0279\u02c8\u0251f\u0259t",
+"start": 1.275,
+"end": 1.925
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 1.925,
+"end": 2.038
+},
+{
+"text": "peace",
+"ws": " ",
+"ph": "p\u02c8is",
+"start": 2.038,
+"end": 2.375
+},
+{
+"text": "be",
+"ws": " ",
+"ph": "bi",
+"start": 2.375,
+"end": 2.525
+},
+{
+"text": "upon",
+"ws": " ",
+"ph": "\u0259p\u02c8\u0251n",
+"start": 2.525,
+"end": 2.925
+},
+{
+"text": "him",
+"ws": "",
+"ph": "h\u02cc\u026am",
+"start": 2.925,
+"end": 3.275
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 3.275,
+"end": 3.388
+},
+{
+"text": "hear",
+"ws": " ",
+"ph": "h\u02c8\u026a\u0279",
+"start": 3.388,
+"end": 3.675
+},
+{
+"text": "ahead",
+"ws": " ",
+"ph": "\u0259h\u02c8\u025bd",
+"start": 3.675,
+"end": 3.962
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u028cv",
+"start": 3.962,
+"end": 4.037
+},
+{
+"text": "him",
+"ws": " ",
+"ph": "h\u02cc\u026am",
+"start": 4.037,
+"end": 4.25
+},
+{
+"text": "in",
+"ws": " ",
+"ph": "\u026an",
+"start": 4.25,
+"end": 4.412
+},
+{
+"text": "Paradise",
+"ws": "",
+"ph": "p\u02c8\u025b\u0279\u0259d\u02ccIs",
+"start": 4.412,
+"end": 5.5
+},
+{
+"text": "?",
+"ws": "",
+"ph": "?",
+"start": 5.5,
+"end": 5.7
+}
+],
+"duration": 5.8
+}

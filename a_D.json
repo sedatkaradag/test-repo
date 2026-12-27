@@ -1,0 +1,55 @@
+{
+"text": "[Dawud](/d\u0251\u02c8wu\u02d0d/), peace be upon him.",
+"tokens": [
+{
+"text": "Dawud",
+"ws": "",
+"ph": "d\u0251\u02c8wu\u02d0d",
+"start": 0.275,
+"end": 0.85
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 0.85,
+"end": 0.912
+},
+{
+"text": "peace",
+"ws": " ",
+"ph": "p\u02c8is",
+"start": 0.912,
+"end": 1.275
+},
+{
+"text": "be",
+"ws": " ",
+"ph": "bi",
+"start": 1.275,
+"end": 1.425
+},
+{
+"text": "upon",
+"ws": " ",
+"ph": "\u0259p\u02c8\u0251n",
+"start": 1.425,
+"end": 1.825
+},
+{
+"text": "him",
+"ws": "",
+"ph": "h\u02cc\u026am",
+"start": 1.825,
+"end": 2.5
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 2.5,
+"end": 2.675
+}
+],
+"duration": 2.775
+}

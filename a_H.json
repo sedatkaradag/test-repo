@@ -1,0 +1,55 @@
+{
+"text": "[Hajar](/\u02c8h\u0251\u02d0d\u0292\u0251\u0279/), the mother of [Ismail](/\u026asm\u0251\u02c8i\u02d0l/).",
+"tokens": [
+{
+"text": "Hajar",
+"ws": "",
+"ph": "\u02c8h\u0251\u02d0d\u0292\u0251\u0279",
+"start": 0.275,
+"end": 0.9
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 0.9,
+"end": 0.938
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 0.938,
+"end": 1.062
+},
+{
+"text": "mother",
+"ws": " ",
+"ph": "m\u02c8\u028c\u00f0\u0259\u0279",
+"start": 1.062,
+"end": 1.45
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u028cv",
+"start": 1.45,
+"end": 1.613
+},
+{
+"text": "Ismail",
+"ws": "",
+"ph": "\u026asm\u0251\u02c8i\u02d0l",
+"start": 1.613,
+"end": 2.825
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 2.825,
+"end": 3.025
+}
+],
+"duration": 3.125
+}

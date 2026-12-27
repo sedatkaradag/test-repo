@@ -1,0 +1,27 @@
+{
+"text": "Eid al-Fitr.",
+"tokens": [
+{
+"text": "Eid",
+"ws": " ",
+"ph": "\u02c8id",
+"start": 0.3,
+"end": 0.7
+},
+{
+"text": "al-Fitr",
+"ws": "",
+"ph": "\u02c8\u00e6lf\u02c8\u026aT\u0259\u0279",
+"start": 0.7,
+"end": 1.825
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 1.825,
+"end": 2.025
+}
+],
+"duration": 2.125
+}

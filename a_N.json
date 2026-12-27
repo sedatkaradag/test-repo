@@ -1,0 +1,55 @@
+{
+"text": "[Nuh](/nu\u02d0h/), peace be upon him.",
+"tokens": [
+{
+"text": "Nuh",
+"ws": "",
+"ph": "nu\u02d0h",
+"start": 0.3,
+"end": 0.625
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 0.625,
+"end": 0.688
+},
+{
+"text": "peace",
+"ws": " ",
+"ph": "p\u02c8is",
+"start": 0.688,
+"end": 1.113
+},
+{
+"text": "be",
+"ws": " ",
+"ph": "bi",
+"start": 1.113,
+"end": 1.3
+},
+{
+"text": "upon",
+"ws": " ",
+"ph": "\u0259p\u02c8\u0251n",
+"start": 1.3,
+"end": 1.7
+},
+{
+"text": "him",
+"ws": "",
+"ph": "h\u02cc\u026am",
+"start": 1.7,
+"end": 2.375
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 2.375,
+"end": 2.55
+}
+],
+"duration": 2.65
+}

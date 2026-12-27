@@ -1,0 +1,62 @@
+{
+"text": "What is the washing before prayer called?",
+"tokens": [
+{
+"text": "What",
+"ws": " ",
+"ph": "w\u02cc\u028ct",
+"start": 0.275,
+"end": 0.45
+},
+{
+"text": "is",
+"ws": " ",
+"ph": "\u026az",
+"start": 0.45,
+"end": 0.625
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 0.625,
+"end": 0.775
+},
+{
+"text": "washing",
+"ws": " ",
+"ph": "w\u02c8\u0254\u0283\u026a\u014b",
+"start": 0.775,
+"end": 1.4
+},
+{
+"text": "before",
+"ws": " ",
+"ph": "b\u0259f\u02c8\u0254\u0279",
+"start": 1.4,
+"end": 1.875
+},
+{
+"text": "prayer",
+"ws": " ",
+"ph": "p\u0279\u02c8A\u0259\u0279",
+"start": 1.875,
+"end": 2.362
+},
+{
+"text": "called",
+"ws": "",
+"ph": "k\u02c8\u0254ld",
+"start": 2.362,
+"end": 3.2
+},
+{
+"text": "?",
+"ws": "",
+"ph": "?",
+"start": 3.2,
+"end": 3.4
+}
+],
+"duration": 3.5
+}

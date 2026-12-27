@@ -1,0 +1,90 @@
+{
+"text": "On which mountain did the ark of [Nuh](/nu\u02d0h/) come to rest?",
+"tokens": [
+{
+"text": "On",
+"ws": " ",
+"ph": "\u02cc\u0254n",
+"start": 0.275,
+"end": 0.45
+},
+{
+"text": "which",
+"ws": " ",
+"ph": "w\u02cc\u026a\u02a7",
+"start": 0.45,
+"end": 0.75
+},
+{
+"text": "mountain",
+"ws": " ",
+"ph": "m\u02c8Wnt\u1d4an",
+"start": 0.75,
+"end": 1.275
+},
+{
+"text": "did",
+"ws": " ",
+"ph": "d\u02c8\u026ad",
+"start": 1.275,
+"end": 1.413
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0i",
+"start": 1.413,
+"end": 1.55
+},
+{
+"text": "ark",
+"ws": " ",
+"ph": "\u02c8\u0251\u0279k",
+"start": 1.55,
+"end": 1.875
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u028cv",
+"start": 1.875,
+"end": 2.025
+},
+{
+"text": "Nuh",
+"ws": " ",
+"ph": "nu\u02d0h",
+"start": 2.025,
+"end": 2.275
+},
+{
+"text": "come",
+"ws": " ",
+"ph": "k\u02c8\u028cm",
+"start": 2.275,
+"end": 2.525
+},
+{
+"text": "to",
+"ws": " ",
+"ph": "t\u0259",
+"start": 2.525,
+"end": 2.65
+},
+{
+"text": "rest",
+"ws": "",
+"ph": "\u0279\u02c8\u025bst",
+"start": 2.65,
+"end": 3.5
+},
+{
+"text": "?",
+"ws": "",
+"ph": "?",
+"start": 3.5,
+"end": 3.7
+}
+],
+"duration": 3.8
+}

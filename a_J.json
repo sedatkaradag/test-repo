@@ -1,0 +1,27 @@
+{
+"text": "Mount [Judi](/\u02c8d\u0292u\u02d0di/).",
+"tokens": [
+{
+"text": "Mount",
+"ws": " ",
+"ph": "m\u02c8Wnt",
+"start": 0.3,
+"end": 0.725
+},
+{
+"text": "Judi",
+"ws": "",
+"ph": "\u02c8d\u0292u\u02d0di",
+"start": 0.725,
+"end": 1.7
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 1.7,
+"end": 1.9
+}
+],
+"duration": 2.0
+}

@@ -1,0 +1,97 @@
+{
+"text": "Who ran between [Safa](/s\u0251\u02c8f\u0251\u02d0/) and [Marwah](/\u02c8m\u0251\u0279w\u0251\u02d0/) looking for water for her baby?",
+"tokens": [
+{
+"text": "Who",
+"ws": " ",
+"ph": "h\u02ccu",
+"start": 0.25,
+"end": 0.375
+},
+{
+"text": "ran",
+"ws": " ",
+"ph": "\u0279\u02c8\u00e6n",
+"start": 0.375,
+"end": 0.675
+},
+{
+"text": "between",
+"ws": " ",
+"ph": "b\u0259tw\u02c8in",
+"start": 0.675,
+"end": 1.075
+},
+{
+"text": "Safa",
+"ws": " ",
+"ph": "s\u0251\u02c8f\u0251\u02d0",
+"start": 1.075,
+"end": 1.825
+},
+{
+"text": "and",
+"ws": " ",
+"ph": "\u00e6nd",
+"start": 1.825,
+"end": 1.95
+},
+{
+"text": "Marwah",
+"ws": " ",
+"ph": "\u02c8m\u0251\u0279w\u0251\u02d0",
+"start": 1.95,
+"end": 2.725
+},
+{
+"text": "looking",
+"ws": " ",
+"ph": "l\u02c8\u028ak\u026a\u014b",
+"start": 2.725,
+"end": 3.075
+},
+{
+"text": "for",
+"ws": " ",
+"ph": "f\u0254\u0279",
+"start": 3.075,
+"end": 3.25
+},
+{
+"text": "water",
+"ws": " ",
+"ph": "w\u02c8\u0254T\u0259\u0279",
+"start": 3.25,
+"end": 3.675
+},
+{
+"text": "for",
+"ws": " ",
+"ph": "f\u0254\u0279",
+"start": 3.675,
+"end": 3.788
+},
+{
+"text": "her",
+"ws": " ",
+"ph": "h\u025c\u0279",
+"start": 3.788,
+"end": 3.925
+},
+{
+"text": "baby",
+"ws": "",
+"ph": "b\u02c8Abi",
+"start": 3.925,
+"end": 4.825
+},
+{
+"text": "?",
+"ws": "",
+"ph": "?",
+"start": 4.825,
+"end": 5.025
+}
+],
+"duration": 5.125
+}

@@ -1,0 +1,69 @@
+{
+"text": "What does the name of Surah [Al-Fath](/\u028cl \u02c8f\u0251th/) mean?",
+"tokens": [
+{
+"text": "What",
+"ws": " ",
+"ph": "w\u02cc\u028ct",
+"start": 0.275,
+"end": 0.412
+},
+{
+"text": "does",
+"ws": " ",
+"ph": "d\u02c8\u028cz",
+"start": 0.412,
+"end": 0.588
+},
+{
+"text": "the",
+"ws": " ",
+"ph": "\u00f0\u0259",
+"start": 0.588,
+"end": 0.7
+},
+{
+"text": "name",
+"ws": " ",
+"ph": "n\u02c8Am",
+"start": 0.7,
+"end": 0.963
+},
+{
+"text": "of",
+"ws": " ",
+"ph": "\u028cv",
+"start": 0.963,
+"end": 1.137
+},
+{
+"text": "Surah",
+"ws": " ",
+"ph": "s\u02c8u\u0279\u0259",
+"start": 1.137,
+"end": 1.788
+},
+{
+"text": "Al-Fath",
+"ws": " ",
+"ph": "\u028cl \u02c8f\u0251th",
+"start": 1.788,
+"end": 2.663
+},
+{
+"text": "mean",
+"ws": "",
+"ph": "m\u02c8in",
+"start": 2.663,
+"end": 3.525
+},
+{
+"text": "?",
+"ws": "",
+"ph": "?",
+"start": 3.525,
+"end": 3.725
+}
+],
+"duration": 3.825
+}

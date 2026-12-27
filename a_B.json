@@ -1,0 +1,69 @@
+{
+"text": "[Bilal](/b\u026a\u02c8l\u0251\u02d0l/), may [Allah](/\u028cl\u02c8\u0251\u02d0/) be pleased with him.",
+"tokens": [
+{
+"text": "Bilal",
+"ws": "",
+"ph": "b\u026a\u02c8l\u0251\u02d0l",
+"start": 0.275,
+"end": 0.825
+},
+{
+"text": ",",
+"ws": " ",
+"ph": ",",
+"start": 0.825,
+"end": 0.912
+},
+{
+"text": "may",
+"ws": " ",
+"ph": "m\u02c8A",
+"start": 0.912,
+"end": 1.188
+},
+{
+"text": "Allah",
+"ws": " ",
+"ph": "\u028cl\u02c8\u0251\u02d0",
+"start": 1.188,
+"end": 1.625
+},
+{
+"text": "be",
+"ws": " ",
+"ph": "bi",
+"start": 1.625,
+"end": 1.825
+},
+{
+"text": "pleased",
+"ws": " ",
+"ph": "pl\u02c8izd",
+"start": 1.825,
+"end": 2.325
+},
+{
+"text": "with",
+"ws": " ",
+"ph": "w\u026a\u00f0",
+"start": 2.325,
+"end": 2.487
+},
+{
+"text": "him",
+"ws": "",
+"ph": "h\u02cc\u026am",
+"start": 2.487,
+"end": 3.15
+},
+{
+"text": ".",
+"ws": "",
+"ph": ".",
+"start": 3.15,
+"end": 3.325
+}
+],
+"duration": 3.425
+}
