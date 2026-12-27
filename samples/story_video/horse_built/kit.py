@@ -1,5 +1,5 @@
 """small helpers shared by all horse shots: nodes, materials, meshes, camera keys, moving meshes with motion blur, render settings"""
-import bpy,math,numpy as np,mathutils
+import bpy,math,os,numpy as np,mathutils
 V=mathutils.Vector; Q=mathutils.Quaternion; M4=mathutils.Matrix; R=math.radians; FPS=30
 def ss(a,b,x): u=min(1,max(0,(x-a)/(b-a))); return u*u*(3-2*u)
 def lin(a,b,x): return min(1,max(0,(x-a)/(b-a)))
@@ -58,7 +58,7 @@ def camera(lens=35,fst=2.8):
     c=bpy.data.cameras.new("cam"); o=bpy.data.objects.new("cam",c); bpy.context.scene.collection.objects.link(o); c.sensor_fit="VERTICAL"; c.sensor_height=36; c.lens=lens; c.clip_start=.03; c.clip_end=3000; c.dof.use_dof=True; c.dof.aperture_fstop=fst; bpy.context.scene.camera=o; return o
 def settings(W,H,S,expo=.75):
     s=bpy.context.scene; s.render.fps=FPS; s.render.engine="CYCLES"; c=s.cycles; c.samples=S; c.use_adaptive_sampling=True; c.adaptive_threshold=.05; c.use_denoising=True; c.max_bounces=5; c.transparent_max_bounces=12; c.diffuse_bounces=2; c.glossy_bounces=2; c.transmission_bounces=3; c.caustics_reflective=False; c.caustics_refractive=False
-    r=s.render; r.use_motion_blur=True; r.motion_blur_shutter=.26; r.resolution_x=W; r.resolution_y=H; r.resolution_percentage=100; v=s.view_settings; v.view_transform="AgX"; v.look="AgX - Punchy"; v.exposure=expo; r.image_settings.file_format="JPEG"; r.image_settings.quality=95; r.use_persistent_data=False
+    r=s.render; r.use_motion_blur=not os.environ.get('NOBLUR'); r.motion_blur_shutter=.26; r.resolution_x=W; r.resolution_y=H; r.resolution_percentage=100; v=s.view_settings; v.view_transform="AgX"; v.look="AgX - Punchy"; v.exposure=expo; r.image_settings.file_format="JPEG"; r.image_settings.quality=95; r.use_persistent_data=False
 def sun(az,el,E,ang=.01,c=(1,.95,.86)):
     d=bpy.data.lights.new("sun","SUN"); d.energy=E; d.angle=ang; d.color=c; o=bpy.data.objects.new("sun",d); bpy.context.scene.collection.objects.link(o); a,e=R(az),R(el); o.rotation_euler=V((math.cos(e)*math.cos(a),math.cos(e)*math.sin(a),math.sin(e))).to_track_quat("Z","Y").to_euler(); return o
 def tube(pts,r,mat,name="tube",res=4,cyclic=False,radii=None):

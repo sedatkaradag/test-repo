@@ -1,4 +1,4 @@
-"""test: finished horse at a gallop"""
+"""finished horse at a gallop (still and cover)"""
 from kit import *; import field,horse,body; from horse import *
 D=lambda t:11.6*t
 def cam(t): a=R(-126-20*t); y=-D(t); return look((3.55*math.cos(a),y+3.55*math.sin(a),.62),(0,y-.35,1.12),1.)
