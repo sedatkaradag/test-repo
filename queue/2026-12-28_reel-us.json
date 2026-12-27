@@ -17,7 +17,7 @@
   "review": "Independent reviewer approved: Arabic word by word, English, reference, frame, caption",
   "flags": [],
   "integrity": "passed",
-  "status": "audio_pending",
+  "status": "ready",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -112,6 +112,15 @@
     "ayahs": [
       "004175"
     ],
-    "done": false
+    "done": true,
+    "failed": false,
+    "tried": [],
+    "seconds": 16.2,
+    "video_seconds": 19.4,
+    "verse_seconds": [
+      16.22
+    ],
+    "timing": "verse by verse",
+    "added_at": "2026-12-27T05:50:41+00:00"
   }
 }
