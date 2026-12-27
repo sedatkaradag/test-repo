@@ -10,7 +10,7 @@ def side(x,y1,t1):
     return lambda t:(x*(1+.5*(1-ss(t1-1.3,t1,t))),y1+7.5*(1-ss(t1-1.6,t1,t))-D(t),0.,0.)
 class Shot:
     def __init__(s,W,H,S):
-        settings(W,H,S,1.0); bpy.context.scene.cycles.transparent_max_bounces=40; field.sky(top=(.018,.045,.17),mid=(.16,.17,.36),hor=(1.9,.78,.26),E=1.05); sun(68,8,4.6,.02,(1.,.58,.30)); sun(-130,36,1.35,.4,(.60,.72,1.)); land.ground((.075,.060,.048),(.24,.185,.13),haze=(.42,.28,.24),h=lambda X,Y:land.hills(X,Y,60,16),hz=(30.,400.,0.,.75)); s.K=Keys(); land.stones(1500,(-8,8,-60,16),(.010,.07),3,(.26,.21,.17),.45)
+        settings(W,H,S,1.0); bpy.context.scene.cycles.transparent_max_bounces=40; field.sky(top=(.018,.045,.17),mid=(.16,.17,.36),hor=(1.9,.78,.26),E=1.05,soft=True); sun(68,8,4.6,.02,(1.,.58,.30)); sun(-130,36,1.35,.4,(.60,.72,1.)); land.ground((.075,.060,.048),(.24,.185,.13),haze=(.42,.28,.24),h=lambda X,Y:land.hills(X,Y,60,16),hz=(30.,400.,0.,.75)); s.K=Keys(); land.stones(1500,(-8,8,-60,16),(.010,.07),3,(.26,.21,.17),.45)
         s.h=[rider.Mounted(s.K,lambda t:PH+D(t)/STR,lambda t:(0,-D(t),0,0),on=TK,ron=RI,seed=.1),rider.Mounted(s.K,lambda t:PH+.36+D(t)/STR,side(-1.75,1.9,END-.35),coat=(.42,.22,.12),cloak=((.34,.29,.20),(.40,.10,.04)),tint=(.95,.85,.75),seed=.4,lod=True),rider.Mounted(s.K,lambda t:PH+.66+D(t)/STR,side(1.85,2.5,END-.1),coat=(.17,.13,.11),cloak=((.17,.02,.02),(.70,.43,.10)),tint=(.8,.85,.95),seed=.7,lod=True)]
         bm=parts.sprite_mat("breath",(1.,.80,.66),1.05); q0=np.array([.005,-1.175,1.62,1.]); rig=s.h[0].rig
         for k in range(20):
