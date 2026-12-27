@@ -39,17 +39,18 @@ def contacts(D,y0=0.,x=0.,ph0=0.,clip="run",t0=-1.5,t1=6.):
     c=horse.Clods(D,y0=y0,clip=clip,ph0=ph0,n=1,t1=t1,x=x); e=[tuple(q) for q in c.E]; bpy.data.objects.remove(c.o); return e
 class Sparks:
     """glowing streaks; time runs slow by factor sl. Each strike also throws a short warm light"""
-    def __init__(s,ev,K=None,n=70,seed=5,sl=1.,power=1.,E=11.,light=0.,dirn=1.,wd=1.):
-        r=np.random.default_rng(seed); s.E=np.repeat(np.array(ev,float),n,0); m=len(s.E); s.sl=sl; s.vel=np.c_[r.normal(0,1.5,m),dirn*r.uniform(-1.0,6.5,m),r.uniform(.3,4.6,m)**1.05]*power; s.li=r.uniform(.16,.60,m)/sl; s.w=wd*r.uniform(.0012,.0030,m); s.cap=min(m,n*16); s.f0=0; q=np.array([[0,1,2,3],[4,5,6,7]]); f=(np.arange(s.cap)[:,None,None]*8+q[None]).reshape(-1,4); mt=bpy.data.materials.new("spark"); mt.use_nodes=True; nt=mt.node_tree; em=N(nt,"ShaderNodeEmission",i1=E); em.inputs[0].default_value=(1.,.32,.035,1); nt.links.new(em.outputs[0],nt.nodes["Material Output"].inputs[0]); s.o=mesh("sparks",np.zeros((s.cap*8,3)),f,mt,False); s.m=Moving(s.o,s.v)
+    def __init__(s,ev,K=None,n=70,seed=5,sl=1.,power=1.,E=11.,light=0.,dirn=1.,wd=1.,fol=None,ln=1.):
+        r=np.random.default_rng(seed); s.E=np.repeat(np.array(ev,float),n,0); m=len(s.E); s.sl=sl; s.fol=fol; s.ln=ln; s.vel=np.c_[r.normal(0,1.5,m),dirn*r.uniform(-1.0,6.5,m),r.uniform(.3,4.6,m)**1.05]*power; s.li=r.uniform(.16,.60,m)/sl; s.w=wd*r.uniform(.0012,.0030,m); s.cap=min(m,n*16); s.f0=0; q=np.array([[0,1,2,3],[4,5,6,7]]); f=(np.arange(s.cap)[:,None,None]*8+q[None]).reshape(-1,4); mt=bpy.data.materials.new("spark"); mt.use_nodes=True; nt=mt.node_tree; em=N(nt,"ShaderNodeEmission",i1=E); em.inputs[0].default_value=(1.,.32,.035,1); nt.links.new(em.outputs[0],nt.nodes["Material Output"].inputs[0]); s.o=mesh("sparks",np.zeros((s.cap*8,3)),f,mt,False); s.m=Moving(s.o,s.v); fol and K.add(s.o,lambda t:M4.Translation((0,fol(t),0)))
         if light:
             for k in range(6):
                 d=bpy.data.lights.new("sp","POINT"); d.color=(1,.42,.12); d.shadow_soft_size=.05; o=bpy.data.objects.new("sp",d); bpy.context.scene.collection.objects.link(o); evk=[e for i,e in enumerate(ev) if i%6==k]
                 def last(t,evk=evk): c=[e for e in evk if e[0]<=t+.02]; return c[-1] if c else (-9,0,0)
                 K.add(o,lambda t,last=last:M4.Translation((last(t)[1],last(t)[2]+.05,.07))); K.val(d,"energy",lambda t,last=last:light*math.exp(-max(0,t-last(t)[0])*sl*11))
     def v(s,t):
-        f0=s.f0/FPS; a=np.where((s.E[:,0]<f0+.02)&(s.E[:,0]+s.li>f0-.02))[0][-s.cap:]; o=np.full((s.cap,8,3),-9.)
+        f0=s.f0/FPS; t1=t; t=f0 if s.fol else t; a=np.where((s.E[:,0]<f0+.02)&(s.E[:,0]+s.li>f0-.02))[0][-s.cap:]; o=np.full((s.cap,8,3),-9.)
         if len(a):
-            u=np.maximum(0,t-s.E[a,0])*s.sl; fade=np.clip(1-u/(s.li[a]*s.sl),0,1); v0=s.vel[a]; p=np.c_[s.E[a,1],s.E[a,2],np.full(len(a),.03)]+v0*u[:,None]; z=p[:,2]-4.9*u*u; vz=v0[:,2]-9.8*u; hit=z<.012; p[:,2]=np.where(hit,.012+np.abs(z)*.35,z); vz=np.where(hit,-vz*.3,vz); vv=np.c_[v0[:,:2],vz]; d=vv/(np.linalg.norm(vv,axis=1,keepdims=True)+1e-6); L=(.018+.015*np.linalg.norm(vv,axis=1))*(.35+.65*fade); x=np.cross(d,[0,0,1.]); x/=np.linalg.norm(x,axis=1,keepdims=True)+1e-9; y=np.cross(d,x); w=(s.w[a]*fade)[:,None]; q=p-d*L[:,None]
+            u=np.maximum(0,t-s.E[a,0])*s.sl; fade=np.clip(1-u/(s.li[a]*s.sl),0,1); v0=s.vel[a]; p=np.c_[s.E[a,1],s.E[a,2],np.full(len(a),.03)]+v0*u[:,None]; z=p[:,2]-4.9*u*u; vz=v0[:,2]-9.8*u; hit=z<.012; p[:,2]=np.where(hit,.012+np.abs(z)*.35,z); vz=np.where(hit,-vz*.3,vz); vv=np.c_[v0[:,:2],vz]; rv=vv+(0,2.5 if s.fol else 0,0); d=rv/(np.linalg.norm(rv,axis=1,keepdims=True)+1e-6); L=s.ln*(.018+.015*np.linalg.norm(vv,axis=1))*(.35+.65*fade); x=np.cross(d,[0,0,1.]); x/=np.linalg.norm(x,axis=1,keepdims=True)+1e-9; y=np.cross(d,x); w=(s.w[a]*fade)[:,None]; q=p-d*L[:,None]
             for k,e in enumerate((x,y)): o[:len(a),4*k]=p+e*w; o[:len(a),4*k+1]=p-e*w; o[:len(a),4*k+2]=q-e*w*.2; o[:len(a),4*k+3]=q+e*w*.2
+        if s.fol: o[...,1]-=s.fol(t)      # keeps pace with the camera: thin streaks instead of smeared chips
         return o.reshape(-1,3)
     def frame(s,f): s.f0=f; s.m.frame(f)
