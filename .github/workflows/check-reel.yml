@@ -1,45 +1,26 @@
 name: check-reel
 
-# Manual test: creates a trial-Reel container from assets/test/reel_test.mp4 and
-# reports whether Instagram accepted the video. Nothing is published.
+# Branch-only test (27 Dec 2026): does Instagram accept is_ai_generated? Containers only, nothing is published.
 on:
   workflow_dispatch:
-    inputs:
-      trial:
-        description: "Test as a trial Reel"
-        default: "false"
-      cover:
-        description: "Optional cover image path in the repo (tests cover_url)"
-        default: ""
 
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - name: Create container only (no publish)
+      - name: Create containers only (no publish)
         env:
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          U: ${{ secrets.IG_USER_ID }}
+          T: ${{ secrets.IG_ACCESS_TOKEN }}
         run: |
+          B="https://graph.instagram.com/v26.0"
           url="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/assets/test/reel_test.mp4"
-          extra=()
-          if [ -n "${{ github.event.inputs.cover }}" ]; then
-            extra+=(--data-urlencode "cover_url=https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/${{ github.event.inputs.cover }}")
-          fi
-          if [ "${{ github.event.inputs.trial }}" = "true" ]; then
-            extra+=(--data-urlencode 'trial_params={"graduation_strategy":"SS_PERFORMANCE"}')
-          fi
-          resp=$(curl -s -X POST "https://graph.instagram.com/v26.0/${IG_USER_ID}/media" \
-            --data-urlencode "media_type=REELS" --data-urlencode "video_url=${url}" \
-            --data-urlencode "caption=test (not published)" "${extra[@]}" \
-            --data-urlencode "access_token=${IG_ACCESS_TOKEN}")
-          id=$(echo "$resp" | python3 -c "import sys,json; print(json.load(sys.stdin).get('id',''))")
-          if [ -z "$id" ]; then echo "::error::create failed: $(echo "$resp" | head -c 300)"; exit 1; fi
-          for i in $(seq 1 60); do
-            st=$(curl -s "https://graph.instagram.com/v26.0/${id}?fields=status_code,status&access_token=${IG_ACCESS_TOKEN}")
-            code=$(echo "$st" | python3 -c "import sys,json; print(json.load(sys.stdin).get('status_code',''))")
-            if [ "$code" = "FINISHED" ]; then echo "::notice::reel container FINISHED (video accepted, not published)"; exit 0; fi
-            if [ "$code" = "ERROR" ] || [ "$code" = "EXPIRED" ]; then echo "::error::container $code: $(echo "$st" | head -c 300)"; exit 1; fi
-            sleep 10
-          done
-          echo "::error::container still processing after 10 minutes"; exit 1
+          mk() { curl -s -X POST "$B/$U/media" --data-urlencode "media_type=REELS" --data-urlencode "video_url=$url" --data-urlencode "caption=test (not published)" --data-urlencode "$1" --data-urlencode "access_token=$T"; }
+          echo "::notice::wrong value: $(mk 'is_ai_generated=banana' | head -c 300)"
+          echo "::notice::unknown name: $(mk 'is_ai_zzz=banana' | head -c 200)"
+          r=$(mk 'is_ai_generated=true'); id=$(echo "$r" | python3 -c "import sys,json; print(json.load(sys.stdin).get('id',''))")
+          echo "::notice::true: id ${#id} chars $( [ -z "$id" ] && echo "$r" | head -c 300)"
+          [ -z "$id" ] && exit 1
+          for i in $(seq 1 40); do st=$(curl -s "$B/$id?fields=status_code&access_token=$T" | python3 -c "import sys,json; print(json.load(sys.stdin).get('status_code',''))"); [ "$st" = IN_PROGRESS ] || break; sleep 6; done
+          echo "::notice::container status: $st (not published)"
+          for m in 4060660695074398404 4060097869454388760; do echo "::notice::posted $m: $(curl -s "$B/$m?fields=is_ai_generated&access_token=$T" | head -c 200)"; done
