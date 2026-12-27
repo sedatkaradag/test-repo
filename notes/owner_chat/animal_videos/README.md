@@ -46,7 +46,7 @@ Arıda izleyen kalıyor (ortalama 16 sn) ama tepki vermiyor: 170 kişiden 3-5 be
 1. Hayvan + ayet + 6-7 halka + kaynaklar -> sahibine kısa plan.
 2. Model: Sketchfab'da **CC BY**, parçaları ayrı model en hızlısı (eklemler ve uçuşan parçalar bedavaya gelir). NC lisans olmaz. Model sahibi caption'da yazılır. İndirmeyi sahibi yapar (GLB, "original format"), release olarak yüklenir.
 3. İlk 6 saniyenin taslağı + 3 tam kalite kare -> onay.
-4. Bütün videonun 360x640 taslağı, ölçümlerle -> onay.
+4. Küçük boy (360x640) film taslağı YOK (sahibin kararı, 27 Aralık: son render kadar oyalıyor). Her sahneden 5-8 kareyi 360x640'ta kendin kontrol et, sonra doğrudan tam kalitede render al. Beğenilmeyen sahne tek başına yeniden render edilir (sahne = ayrı kare aralığı).
 5. Son render GitHub'da (`render-work` dalı, `render/job.env`): 720x1280, 8-16 örnek, 24-40 dengeli parça. Arının tamamı 65 dk, 217 karelik ek 9 dk sürdü.
 6. Birleştirme, ses, altyazı, logo (`make.py` / `make2.py`), ölçümler, konuşma tanıma, 1 sn aralıklı kare sayfası.
 7. Sohbete gönder; onaydan sonra panele koy. Sahibine sesi dinlemesini hatırlat (ben duyamıyorum).
