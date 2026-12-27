@@ -1,5 +1,5 @@
 # Horse video (Al-'Adiyat 100:1-2) - brief, 27 Dec 2026
-Owner: "atla baslayalim, her seyi dikkate alarak". Rules: notes/owner_chat/animal_videos/README.md. Status: text and models wait for the owner; nothing rendered.
+Owner: "atla baslayalim, her seyi dikkate alarak". Rules: notes/owner_chat/animal_videos/README.md. Status 27 Dec 11:05: narration recorded (audio/narr.flac, 45.6 s), opening A+B rendered (7.8 s draft sent to the owner with 3 stills), scenes A, B, E, F built; C, D, G, H, I, J, K, L still to build after his OK.
 
 ## Why these choices
 - Horse: its skeleton alone reads as a horse; big in frame, white bones on plain blue sky (what the camel and giraffe references do in the first 3 s). Bones in the air at frame 0, body complete by 2-2.5 s, real skin saved for the end.
@@ -37,3 +37,9 @@ Cover: finished horse, clean sky, no text.
 - Skeleton: "Horse Skeleton" by Diego Lujan Garcia, Sketchfab eaca504567604e879b8ab2cf2763025e, CC BY (credit in the caption), 135.5k triangles, modelled from a real skeleton. The owner downloads it and uploads it as release model-horse.
 - Body: "Arabian Horse" by Grab3D, CC0, rigged GLB, 300k triangles, 53 bones, clips canter/idle/jump/run/walk, 14.7 MB (grab3d.com/models/animals/arabian-horse; copy in github.com/ghylansy3-crypto/media release models-v1).
 - Not used: salmasalma1/vetomy (91 separate bones, but no source or licence given for the skeleton).
+
+## How it is built (files in this folder)
+- bones.py: 201 loose bones bound to the body's rig (pose(M)), gait interpolation; body.py: real horse skinned in numpy (Body, Attached, glass_mat); muscle.py + strips.py + ecmat.py + flesh.py: muscle horse; horse.py: Skeleton, ground contact, Clods; field.py: grass, sky; people.py: six toy figures; kit.py: helpers (NOBLUR=1 for sharp stills).
+- cues.py holds every time of the film (word times in audio/words.json come from forced alignment on asr-work, English model). film.py renders frames, stills.py single pictures, make.py captions + sound, sound.py effects.
+- Data for the render machines: branch horse-data (horse_work.zip: skel.npz, clips.npz, body.npz, textures). render-work: SCRIPT=horse.
+- Measured: 720x1280, 16 samples 20-27 s a frame on 2 cores. Opening: motion 7.3 (first 3 s 8.2), still 2 %, brightness 147, voice 8-20 dB above effects.
