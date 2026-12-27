@@ -7,6 +7,8 @@ from transformers import Wav2Vec2ForCTC, Wav2Vec2Processor
 M = "jonatasgrosman/wav2vec2-large-xlsr-53-arabic"
 audio, wj, out = sys.argv[1:4]
 words = json.load(open(wj))
+EN = all(c.isascii() for w in words for c in w)
+if EN: M = "facebook/wav2vec2-base-960h"
 proc = Wav2Vec2Processor.from_pretrained(M); model = Wav2Vec2ForCTC.from_pretrained(M).eval()
 x, sr = sf.read(audio, dtype='float32'); x = x.mean(1) if x.ndim > 1 else x
 wav = torchaudio.functional.resample(torch.from_numpy(np.ascontiguousarray(x))[None], sr, 16000)[0]
@@ -14,6 +16,7 @@ with torch.inference_mode():
     em = torch.log_softmax(model(proc(wav.numpy(), sampling_rate=16000, return_tensors="pt").input_values).logits, -1)
 vocab = proc.tokenizer.get_vocab(); blank = proc.tokenizer.pad_token_id; sep = vocab.get("|")
 def norm(w):
+    if EN: return [vocab[c] for c in w.upper() if c in vocab]
     w = w.replace("ٰ", "ا").replace("ٱ", "ا")                       # dagger alif is a spoken long a
     w = re.sub(r"[ؐ-ًؚ-ٟۖ-ۭـ]", "", w)
     return [vocab[c] for c in w if c in vocab]
