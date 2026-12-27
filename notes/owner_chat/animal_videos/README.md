@@ -71,7 +71,7 @@ Yeniden kullanılacaklar: `stage.py` (çayır, masa, çiçek), `common.py` (kame
 | Örümcek | 29:41 | 20 | boş; ayet bir benzetme, bağlamı doğru anlatılmalı |
 | Karınca | 27:18 | 20 | boş |
 | İnek / süt | 16:66 | 18 | boş |
-| At | **100:1-2** (tilavet 6,5 sn) · 16:8 (12,7 sn) | 2+2 · 9 | hazırlanıyor (27 Ara), `samples/story_video/horse_built` |
+| At | **100:1-6** (tilavet 23,7 sn) | 2+2+2+3+3+4 | panelde (27 Ara), `manual/2026-12-27-horse-100-1`, kaynak `samples/story_video/horse_built` |
 | Fil | 105:1 | 8 | boş; ayet Fil Vakası'nı anlatıyor, yaratılışı değil |
 | Genel (her hayvan) | 24:45 | 32 | boş, uzun |
 | Balina | 37:142 | 5 | kullanıldı; Yunus (a.s.) kıssası |
@@ -85,3 +85,10 @@ Seçim ölçütü: **iskeleti bile siluetinden tanınacak iri bir hayvan** (kü�
 - [ ] Ayet, meal, caption kaynakla birebir; model ve kâri yazılı
 - [ ] Kapak sade; hesap adı görünüyor
 - [ ] Hesap normal gidiyor (son 2 otomatik Reels >= 1.000)
+
+## 9. At videosu (27 Ara 2026, sahibi onayladı)
+- 71,4 sn; hareket 9,0 (ilk 3 sn 8,9), duran kare %1,7, parlaklık 131, -11,0 LUFS. "Allah did"den sonra 24 sn: 10 sn hedefinin üstünde, sahibi bilerek uzattı (her ayete ayrı sahne). Atlanma ve ortalama izlenmeyi arıyla karşılaştırırken bunu hesaba kat.
+- Ayet sahneleri tefsire göre kuruldu (tablo: horse_built/BRIEF.md). Sınırlar: isimsiz süvari, bayrakta yazı yok, kan/ölüm/çığlık yok, düşman yüzsüz.
+- Sahibinin geri bildirimi: ses genel olarak kısıktı (artık -11 LUFS); bütün filmin küçük taslağı gereksiz (kareleri ben kontrol ederim, doğrudan tam kalite render).
+- Öğrenilen: hızlı kamerada kıvılcım gibi ince parçalar hareket bulanıklığıyla kalınlaşır, kamerayla birlikte taşı (`land.Sparks fol=`). Üç renkli gökyüzü geçişi sert çizgi yapar, `field.sky(soft=True)`.
+- Panel sınırı 32 MiB: 71 sn için iki geçişli 3450k (iki geçişte `-g` aynı olmalı).
