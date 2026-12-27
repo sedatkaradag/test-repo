@@ -13,7 +13,7 @@ def state(t):
 _M=state(-1); HC=(_M[1]@_M[0][B.I("frontFoot.L")]@np.array([.218,-.569,.02,1]))[:3]; AZ=-58; RGT=V((math.sin(R(-AZ)),math.cos(R(-AZ)),0)); HP=V(HC)+RGT*.245+V((0,0,-.0))
 def shk(t): return sum(a*math.exp(-(t-s)*11)*math.sin((t-s)*68) for s,a in zip(ST,(.014,.018,.03)) if t>s)
 def cam(t):
-    k=ss(0,END,t); a=R(AZ+5*k); d=1.62-.20*k; g=V(HC)+RGT*.115+V((0,0,.16+shk(t))); return look(g+V((d*math.cos(a),d*math.sin(a),.06)),g,40*shk(t))
+    k=ss(0,END,t); a=R(AZ+5*k); d=1.76-.18*k; g=V(HC)+RGT*.045+V((0,0,.16+shk(t))); return look(g+V((d*math.cos(a),d*math.sin(a),.06)),g,40*shk(t))
 class Shot:
     def __init__(s,W,H,S):
         settings(W,H,S); bpy.context.scene.cycles.transparent_max_bounces=60; field.sky(); sun(-20,44,4.6); field.ground(); s.g=field.Grass(reach=(9,26,10)); s.K=Keys(); p3=B.FL["p3"]; toes={B.FL["p3"],B.FR["p3"],B.HL["p3"],B.HR["p3"]}
