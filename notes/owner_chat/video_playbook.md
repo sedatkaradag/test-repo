@@ -518,6 +518,7 @@ Sahibi: "A" kısa, Arapça isimler yanlış (Musa, al-Fatihah, Safa, Hajar, Isma
   eski projelerin kareleri kalabilir, iş bitmeden çekme.
 
 ## 3D arı filmi (16:68, 25 Ara, samples/story_video/bee_built)
+**Yeni 3D hayvan videosu için önce `animal_videos/README.md`'yi oku; oradaki rehber günceldir.**
 Sahibi açılışı, taslağı ve son hâli beğenerek ilerletti; tek kurgu notu: ataş daha geniş kadrajda görünsün. Normal Reels olarak hazırlandı.
 - **Model:** Sketchfab'dan CC BY model (sahibi GLB "original format" indirip release model-bee olarak yükledi). Parçaları ayrı modeller bu iş için ideal: eklemler, uçarak birleşme, şeffaf gövde koddan geliyor. İç organlar, tüy, nesneler bizim.
 - **Görünüm:** hayvan fildişi kabukla başlar, gerçek renk ve tüy en sonda gelir. Aydınlık bahçe, doygun nesneler. Deveden farkı ölçüldü: hareket 7,1 (deve 1,6), duran kare %2, parlaklık 136.

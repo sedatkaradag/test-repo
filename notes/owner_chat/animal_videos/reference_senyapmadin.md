@@ -1,4 +1,5 @@
-# @senyapmadin: iki videonun ayrıntılı analizi (25 Ara 2026)
+# Referans: @senyapmadin videoları (ilk analiz 25 Ara 2026, son ekleme 27 Ara 2026)
+Bizim rehber: [README.md](README.md). Yeni bir videosu çıkınca bu dosyaya eklenir.
 Kaynak: Instagram'da kare kare ölçüm (zürafa DhTIpMLzakb, deve DhVlUbUsXLX), yorumlar ve Shopier ürün görselleri. Metinleri buraya kopyalamadık; bizimki kendi cümlemiz olacak.
 
 ## Ölçümler (aynı yöntem: 36x64 kare farkı, `samples/story_video/motion_stats.py VIDEO`)
@@ -46,3 +47,31 @@ Daha olası: 20 film stokta, günde bir paylaşılıyor (23 ve 24 Aralık).
 6. Zemin sesi müzik yerine kanat vızıltısı; en büyük andan önce ~0,5 sn sessizlik.
 7. Son: tebrik -> ret -> "Allah" cümlesi, sonra ayet; toplam kuyruk <= 10-12 sn.
 8. Arı zeminle zıt renkte: sarı-siyah arı, açık mavi/yeşil zemin; vinyet ve koyu filtre yok.
+
+## Dört videonun durumu (27 Ara 2026, 07:10 UTC)
+| Video | Yayın (UTC) | İzlenme | Süre | İlk büyük sayı | Gerçek hayvan ilk ne zaman tam görünüyor |
+|---|---|---|---|---|---|
+| Zürafa DhTIpMLzakb | 23 Ara 17:11 | 890 B | 65,0 sn | 4,5-5 sn | çok sonda (deri en son) |
+| Deve DhVlUbUsXLX | 24 Ara 16:00 | 1,8 Mn | 69,1 sn | 4,5-5 sn | deri fırtınada, ~38 sn |
+| Gökdoğan DhYKJVxAGZL | 25 Ara 16:01 | 53,7 B (39 saatte) | 70,5 sn | ~3,5 sn (hız) | ~10 sn |
+| Mavi balina DhavA6dqNNH | 26 Ara 16:02 | 661 B (15 saatte) | 62,6 sn | 2,5 sn (3 -> 13 -> 23 fil) | 4 sn |
+Hesap 10,8 B -> 15,7 B takipçi (26 -> 27 Ara). Dördü de her gün 16:00-17:10 UTC arasında çıktı. Zürafa dışında hepsine webden bakıldı: AI etiketi görünmüyor.
+
+## Balina: neden iyi gitmiş olabilir (yorum, kanıt değil)
+- Ağırlık sayıyla söylenmiyor, gösteriliyor: kumsalda kemikler birleşiyor (0-2 sn), 2,5. saniyede üstüne filler yağıyor, sayaç sayıyor. İlk 4 saniyede hem birleşme, hem sayı, hem şok var.
+- 4. saniyeden sonra hayvan gerçek derisiyle ve kadrajın yarısından büyük. İskelet aşaması yalnız giriş.
+- Tek renk zemin (su mavisi), hayvan her karede net seçiliyor. Uzaktan bile tanınıyor.
+- Sorunlar herkesin hemen anlayacağı türden: kendi ağırlığı eziyor, burnu suyun altında kalıyor, üşüyor, çok yiyor ama lokması parmak kadar, nefesi yetmiyor, okyanusta yalnız.
+- İnsanla ölçek: dalgıç balinanın yanında (~49-51 sn).
+## Gökdoğan: neden geride kalmış olabilir (yorum)
+- İlk 7 saniye küçük bir iskelet, karışık dağ-bulut zemininde. Fildişi kemik açık gri zeminde kayboluyor.
+- Konu hız; duran karede hız görünmüyor, yazıyla anlatılıyor. Orta bölüm teknik (hava akımı çizgileri, saniyede kare sayısı, kemik karşılaştırması).
+- Hayvan çoğu sahnede kadrajın küçük bir parçası.
+## Dördünde ortak
+- Giriş kalıbı: "öyle bir hayvan yapıyorsun ki" + imkânsız özellik. Bizde kendi cümlemizle.
+- Son: tebrik -> "sen yapmadın" -> "Allah yarattı", gün batımı silueti. Bu cümleden sonra balinada ~5 sn, gökdoğanda ~6 sn kaldı (bizim arıda 17 sn). Ayet okunmuyor, meali 3-4 sn ekranda.
+- Kapak: bitmiş gerçek hayvan, düz mavi/temiz zemin, **yazısız**. Profil ızgarası tek seri gibi duruyor.
+- İlk yorumlar hayvan istiyor (baykuş istenmiş) ve ayet yazıyor; caption "sıradaki hayvan hangisi olsun?" diye bitiyor.
+
+## Kare kare bakma yöntemi
+Chrome'da videonun sayfasında `video` öğesini durdur, 48 zamana sar, küçük bir `canvas`'a çizip tek ekran görüntüsü al (0-5 sn sık, gerisi eşit aralık). Ekran görüntülerini repoya koyma (repo herkese açık, içerik onların).

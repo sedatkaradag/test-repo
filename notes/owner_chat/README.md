@@ -11,6 +11,8 @@ Bu klasör, sahibinin (Sedat) Claude ile yaptığı sohbetin hafızasıdır. Yen
    **Yeni quiz / video hazırlarken buradaki ayet ve hadisler tekrar kullanılmaz.**
 4. [`video_playbook.md`](video_playbook.md): video yaparken dikkat edilenler, sahibinin bütün geri bildirimleri,
    teknik boru hattı (render, TTS, kelime zamanlaması, doğrulama).
+   **3D hayvan videosu ("hayvanı sen yap", arı/deve gibi) hazırlanacaksa önce
+   [`animal_videos/README.md`](animal_videos/README.md):** ayrı üretim rehberi, referans ölçümler, bizim sonuçlar.
 5. [`insights.md`](insights.md): istatistik altyapısı, bilinen sınırlar, şu ana kadarki bulgular.
 6. [`../../samples/README.md`](../../samples/README.md): elle yapılan formatların komutları ve set dosyaları.
 7. [`../strategy.md`](../strategy.md): haftalık analistin notları (her pazartesi güncellenir).

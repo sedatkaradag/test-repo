@@ -116,6 +116,7 @@ Atlanma %34,4: elimizdeki 251 Reels'in en düşüğü (normal ortanca ~%72). Ort
 - Format değil: @senyapmadin'in 26 Ara videosu 14 saatte 641 B, gökdoğan 52,8 B.
 - **Etiket zamanlaması şüphesi zayıfladı (27 Ara, sahibi):** etiketi iki arıda da paylaşır paylaşmaz, 0 görüntülenmedeyken ekledi. Geriye etiketin kendisi, yapay ses/içerik ya da ilk izleyicinin zayıf tepkisi (beğeni ~%3) kalıyor; hangisi olduğu bilinmiyor.
 - **Panelde "AI etiketi ekle" anahtarı var (27 Ara, sahibi istedi):** elle gönderilerde, varsayılan kapalı; belgeye `ai_label` yazar -> `manual_post.py enqueue --ai-label` -> publish.py `is_ai_generated=true`. API'nin parametreyi tanıdığı kapsayıcıyla sınandı (hiçbir şey paylaşılmadı).
-- **Deve yeniden paylaşılmasın:** kendi ölçümümüzde zayıf (hareket 1,56'ya karşı 4,84; duran kare %16'ya karşı %3; parlaklık 107'ye karşı 148; kuyruk 13,6 sn; bkz. senyapmadin_analysis.md). Zayıf videoyla yapılan sınamanın sonucu yorumlanamaz.
+- **Deve yeniden paylaşılmasın:** kendi ölçümümüzde zayıf (hareket 1,56'ya karşı 4,84; duran kare %16'ya karşı %3; parlaklık 107'ye karşı 148; kuyruk 13,6 sn; bkz. animal_videos/reference_senyapmadin.md). Zayıf videoyla yapılan sınamanın sonucu yorumlanamaz.
 - Yeni öneri yaparken önce ilgili analiz dosyasına bak; öneriyi ona dayandır.
 - Arı üçüncü kez paylaşılmasın.
+- **Yapay ses sorun değil (sahibi haklı, 27 Ara):** 2 Aralık kuralından sonraki beş yapay sesli, etiketsiz videomuz 1.196-3.680 kişiye ulaştı; etiketli üçü 136-174. Sessiz sürüm önerisi geri çekildi. Ayrıntı: `animal_videos/README.md` bölüm 6.
