@@ -51,11 +51,14 @@ Daha olası: 20 film stokta, günde bir paylaşılıyor (23 ve 24 Aralık).
 ## Dört videonun durumu (27 Ara 2026, 07:10 UTC)
 | Video | Yayın (UTC) | İzlenme | Süre | İlk büyük sayı | Gerçek hayvan ilk ne zaman tam görünüyor |
 |---|---|---|---|---|---|
-| Zürafa DhTIpMLzakb | 23 Ara 17:11 | 890 B | 65,0 sn | 4,5-5 sn | çok sonda (deri en son) |
-| Deve DhVlUbUsXLX | 24 Ara 16:00 | 1,8 Mn | 69,1 sn | 4,5-5 sn | deri fırtınada, ~38 sn |
+| Zürafa DhTIpMLzakb | 23 Ara 17:11 | 890 B | 65,0 sn | 4,5 sn | baş-boyun 50. sn, tamamı 58. sn |
+| Deve DhVlUbUsXLX | 24 Ara 16:00 | 1,8 Mn | 69,1 sn | 4,5 sn | burun-göz yakın plan 39. sn, tamamı 46. sn |
 | Gökdoğan DhYKJVxAGZL | 25 Ara 16:01 | 53,7 B (39 saatte) | 70,5 sn | ~3,5 sn (hız) | ~10 sn |
 | Mavi balina DhavA6dqNNH | 26 Ara 16:02 | 661 B (15 saatte) | 62,6 sn | 2,5 sn (3 -> 13 -> 23 fil) | 4 sn |
 Hesap 10,8 B -> 15,7 B takipçi (26 -> 27 Ara). Dördü de her gün 16:00-17:10 UTC arasında çıktı. Zürafa dışında hepsine webden bakıldı: AI etiketi görünmüyor.
+
+**Dikkat (27 Ara, sahibinin sorusuyla düzeltildi):** en çok izlenen ikisinde (deve, zürafa) gerçek hayvan ancak 46-58. saniyede geliyor. "Gerçek hayvan ilk 5 saniyede görünsün" kuralı yalnız balinaya bakılarak yazılmıştı, yanlıştı.
+**İlk 3 saniyede ortak olan (deve ve zürafa):** 0. karede iri kemikler havada; gövde 0,4-0,8 sn'de seçiliyor, boyun ve baş 2-3 sn'de yerine oturuyor. İskelet tek başına bile "deve" ya da "zürafa" diye tanınıyor, kadrajın büyük kısmını kaplıyor ve düz mavi gökyüzü önünde beyaz duruyor. Deri ödül gibi sona saklanıyor.
 
 ## Balina: neden iyi gitmiş olabilir (yorum, kanıt değil)
 - Ağırlık sayıyla söylenmiyor, gösteriliyor: kumsalda kemikler birleşiyor (0-2 sn), 2,5. saniyede üstüne filler yağıyor, sayaç sayıyor. İlk 4 saniyede hem birleşme, hem sayı, hem şok var.

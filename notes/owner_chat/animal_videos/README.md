@@ -19,11 +19,12 @@ Arıda izleyen kalıyor (ortalama 16 sn) ama tepki vermiyor: 170 kişiden 3-5 be
 1. **0-2 sn:** parçalar havadan birleşir. İlk kare neye baktığını hemen anlatmalı (arı 1'de beyaz parçalar anlaşılmıyordu).
 2. **İlk cümle:** imkânsız görünen tek bir özellik, 3 sn'den kısa. Özellik *gösterilsin*: balinada 2,5. saniyede yağan filler.
 3. **İlk büyük sayı 2,5-5 sn arasında**, üstte, sarı, sayarak artan.
-4. **5. saniyeye kadar gerçek hayvan görünsün** (deri, renk). Balinada 4. sn; gökdoğanda 10. sn ve küçük iskelet, o zayıf gitti. Arıda gerçek renk ~50. saniyedeydi: sıradakinde bunu öne al.
+4. **2-3. saniyede gövde tamamlanmış ve siluetinden tanınıyor olsun:** kadrajın büyük kısmında, düz ve zıt renkli zeminde. Deve ve zürafada iskelet bile hemen tanınıyor; gökdoğanda küçük ve karışık zeminde kayboluyor. **Gerçek deri sona saklanabilir:** en çok izlenen ikisinde 46-58. sn'de geliyor, bizim arıda ~50. sn, yani sorun bu değil (27 Ara'da düzeltildi).
+   Hayvan 0. kareden itibaren sahnede olsun: arı 2'de bal girişi yüzünden arı 3,5. saniyede geldi, atlanma %34'ten %40'a çıktı.
 5. **6-7 halka:** sorun -> çözüm -> yeni sorun. Sorun çocuğun anlayacağı türden (ezilir, boğulur, üşür, acıkır, yalnız kalır); teknik anlatım değil.
 6. **Her benzetme sahnede nesne** (ataş, pipet, alışveriş çantası, dalgıç, filler). Yalnız sözle söylenen benzetme olmaz.
 7. **Final:** tebrik ("You just made a ...") -> tek kelime ret ("No.") -> "Allah did." Işık gün batımına döner, hayvan doğal ortamında.
-8. **Kuyruk kısa:** onlarda bu cümleden sonra 5-6 sn, bizim arıda 17 sn. Tilaveti kısa ayet seç (<= 7-8 sn), logo 1-1,5 sn.
+8. **Kuyruk kısa:** onlarda bu cümleden sonra 3,5-6 sn, bizim arıda 17 sn. Tilaveti kısa ayet seç (<= 7-8 sn), logo 1-1,5 sn.
 9. Toplam 60-70 sn, sahne ortalaması 3-4,5 sn.
 
 ## 3. Metin ve ses
@@ -70,14 +71,14 @@ Yeniden kullanılacaklar: `stage.py` (çayır, masa, çiçek), `common.py` (kame
 | Örümcek | 29:41 | 20 | boş; ayet bir benzetme, bağlamı doğru anlatılmalı |
 | Karınca | 27:18 | 20 | boş |
 | İnek / süt | 16:66 | 18 | boş |
-| At | 100:1 | 3 | boş, çok kısa |
+| At | 16:8 (at, katır, eşek) · 100:1 | bkz. find.py · 3 | boş |
 | Fil | 105:1 | 8 | boş; ayet Fil Vakası'nı anlatıyor, yaratılışı değil |
 | Genel (her hayvan) | 24:45 | 32 | boş, uzun |
 | Balina | 37:142 | 5 | kullanıldı; Yunus (a.s.) kıssası |
-Seçim ölçütü: çocuk bile tanıyacak, tek bir inanılmaz sayısı olacak, ayet kısa olacak, uygun CC BY model bulunacak.
+Seçim ölçütü: **iskeleti bile siluetinden tanınacak iri bir hayvan** (küçük ve kuş/böcek gibi benzeşen gövdeler riskli), çocuk bile tanıyacak, tek bir inanılmaz sayısı olacak, ayet kısa olacak, uygun CC BY model bulunacak.
 
 ## 8. Yayından önce son kontrol
-- [ ] İlk karede ne olduğu belli, 3 sn'de cümle bitti, 5 sn'den önce sayı ve gerçek hayvan
+- [ ] İlk karede ne olduğu belli, 3 sn'de cümle bitti, 2-3 sn'de hayvan siluetinden tanınıyor, 5 sn'den önce sayı
 - [ ] Hareket / duran kare / parlaklık hedefte (ilk 3 sn ayrıca)
 - [ ] Konuşma-efekt farkı her yerde >= 10 dB
 - [ ] "Allah did"den sonra <= 10 sn
