@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 45
     strategy:
       fail-fast: false
-      matrix: {e: [yazgi, seslen, ema, voxcpm, trendyol, chatterbox, omnivoice, edge]}
+      matrix: {e: [seslen, voxcpm, trendyol]}
     env: {Y: "yazgi-tts[hub] @ https://huggingface.co/erkamk/yazgi-tts-1/resolve/main/dist/yazgi_tts-0.1.0-py3-none-any.whl", T: "--extra-index-url https://download.pytorch.org/whl/cpu"}
     steps:
       - uses: actions/checkout@v4
@@ -26,9 +26,9 @@ jobs:
       - run: |
           case "${{ matrix.e }}" in
             yazgi) pip install -q $T "$Y" soundfile;;
-            seslen) pip install -q "seslen-tts[duygu]==0.3.16" soundfile;;
+            seslen) pip install -q "seslen-tts[duygu]==0.3.16" "tokenizers<0.23" soundfile;;
             ema) pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q ema-lightning==1.3.0 soundfile;;
-            voxcpm|trendyol) pip install -q $T voxcpm==2.0.3 soundfile;;
+            voxcpm|trendyol) pip install -q $T "torch==2.9.1" "torchaudio==2.9.1" "transformers<5" voxcpm==2.0.3 soundfile;;
             chatterbox) pip install -q chatterbox-tts==0.1.7 soundfile; pip uninstall -y -q kernels || true;;
             omnivoice) pip install -q $T omnivoice==0.2.1 soundfile;;
             edge) pip install -q edge-tts soundfile numpy;;
@@ -53,4 +53,4 @@ jobs:
       - run: pip install -q faster-whisper && python tts/tr/asr.py
       - run: |
           mkdir o && find in -maxdepth 2 \( -name '*.wav' -o -name 'asr.json' \) -exec cp {} o/ \; && cd o && git init -q -b o && git config user.name tts && git config user.email tts@users.noreply.github.com
-          git add -A && git commit -qm "Turkish voice samples" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:tts-out-tr
+          git add -A && git commit -qm "Turkish voice samples" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:tts-out-tr2
