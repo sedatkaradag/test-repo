@@ -1,0 +1,123 @@
+{
+  "entry_id": "quran:18:109",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Kahf 18:109",
+  "slot": "2026-12-29_reel-us",
+  "publish_at": "2026-12-30T01:25:13Z",
+  "local_slot": "2026-12-29 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-29_reel-us.jpg",
+  "video": "queue/2026-12-29_reel-us.mp4",
+  "cover": "queue/2026-12-29_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "If the ocean were ink, it would still run dry\n\nAllah's Words never run out, even if the ocean were ink and another like it were added. Let that greatness settle your heart before you sleep.\n\nSurah Al-Kahf 18:109\n\nWhich ayah has stayed with you the longest? Share it below.\n\n#quranreflection #greatnessofallah #nightreminder #surahkahf\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "Say, “If the ocean were ink for [writing] the Words of my Lord, the ocean would surely run dry before the Words of my Lord are finished, even if We brought its like to resupply it.” (Surah Al-Kahf 18:109)",
+  "theme": "greatness of Allah / the ocean as ink for His Words (Tuesday night)",
+  "review": "approve r1: Arabic checked word by word and mark by mark on card and Reel, English and reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:18:109",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "If the ocean were ink, it would still run dry",
+    "hook_lines": [
+      "If the ocean were ink, it",
+      "would still run dry"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "018109",
+        "lines": [
+          "قُل لَّوۡ كَانَ ٱلۡبَحۡرُ مِدَادٗا لِّكَلِمَٰتِ رَبِّي",
+          "لَنَفِدَ ٱلۡبَحۡرُ قَبۡلَ أَن تَنفَدَ كَلِمَٰتُ رَبِّي وَلَوۡ",
+          "جِئۡنَا بِمِثۡلِهِۦ مَدَدٗا ١٠٩"
+        ],
+        "y": 594.4,
+        "meal": [
+          "Say, “If the ocean were ink for [writing] the",
+          "Words of my Lord, the ocean would surely run",
+          "dry before the Words of my Lord are finished,",
+          "even if We brought its like to resupply it.”"
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "Say, “If the ocean were ink for [writing] the Words of my Lord, the ocean would surely run dry before the Words of my Lord are finished, even if We brought its like to resupply it.”",
+    "full_lines": [
+      "Say, “If the ocean were ink for [writing] the",
+      "Words of my Lord, the ocean would surely run",
+      "dry before the Words of my Lord are finished,",
+      "even if We brought its like to resupply it.”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Kahf 18:109",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Which ayah has stayed with you the longest? Share it below.",
+    "cta_lines": [
+      "Which ayah has stayed with you the longest?",
+      "Share it below."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "0570fe04b9935cf367e59652",
+  "created_at": "2026-12-28T05:44:31+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "018109"
+    ],
+    "done": false
+  }
+}

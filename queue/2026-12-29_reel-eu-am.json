@@ -1,0 +1,129 @@
+{
+  "entry_id": "quran:17:44",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Israa 17:44",
+  "slot": "2026-12-29_reel-eu-am",
+  "publish_at": "2026-12-29T07:17:16Z",
+  "local_slot": "2026-12-29 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-29_reel-eu-am.jpg",
+  "video": "queue/2026-12-29_reel-eu-am.mp4",
+  "cover": "queue/2026-12-29_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Everything around you is glorifying Allah right now\n\nThe heavens, the earth and everything in them glorify Him, even if we do not understand how. Let your own SubhanAllah join them as you start your day.\n\nSurah Al-Israa 17:44\n\nName one moment today when you will stop and say SubhanAllah.\n\n#dhikr #subhanallah #tasbih #surahisraa\n\nRecitation: Mohamed Siddiq Al-Minshawi",
+  "alt_text": "The seven heavens and the earth, and all those in them glorify Him. There is not a single thing that does not glorify Him with His praise, but you do not understand their glorification. Indeed, He is Most Forbearing, All-Forgiving (Surah Al-Israa 17:44)",
+  "theme": "glorifying Allah / all creation glorifies Him (Tuesday morning)",
+  "review": "approve r2: Arabic checked word by word and mark by mark on card and Reel, English and reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:17:44",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Everything around you is glorifying Allah right now",
+    "hook_lines": [
+      "Everything around you is",
+      "glorifying Allah right now"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "017044",
+        "lines": [
+          "تُسَبِّحُ لَهُ ٱلسَّمَٰوَٰتُ ٱلسَّبۡعُ وَٱلۡأَرۡضُ وَمَن فِيهِنَّۚ",
+          "وَإِن مِّن شَيۡءٍ إِلَّا يُسَبِّحُ بِحَمۡدِهِۦ وَلَٰكِن لَّا",
+          "تَفۡقَهُونَ تَسۡبِيحَهُمۡۚ إِنَّهُۥ كَانَ حَلِيمًا غَفُورٗا ٤٤"
+        ],
+        "y": 598.0,
+        "meal": [
+          "The seven heavens and the earth, and all those in",
+          "them glorify Him. There is not a single thing",
+          "that does not glorify Him with His praise, but",
+          "you do not understand their glorification.",
+          "Indeed, He is Most Forbearing, All-Forgiving."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1000.0,
+    "full": "The seven heavens and the earth, and all those in them glorify Him. There is not a single thing that does not glorify Him with His praise, but you do not understand their glorification. Indeed, He is Most Forbearing, All-Forgiving.",
+    "full_lines": [
+      "The seven heavens and the earth, and all those in",
+      "them glorify Him. There is not a single thing",
+      "that does not glorify Him with His praise, but",
+      "you do not understand their glorification.",
+      "Indeed, He is Most Forbearing, All-Forgiving."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Israa 17:44",
+    "ref_y": 1339.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Name one moment today when you will stop and say SubhanAllah.",
+    "cta_lines": [
+      "Name one moment today when you will stop",
+      "and say SubhanAllah."
+    ],
+    "cta_size": 48,
+    "line_y": 1397.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "7824bde780d0c6ff6c34efe1",
+  "created_at": "2026-12-28T05:45:08+00:00",
+  "audio": {
+    "reciter": "Minshawy_Murattal_128kbps",
+    "reciter_name": "Mohamed Siddiq Al-Minshawi",
+    "ayahs": [
+      "017044"
+    ],
+    "done": false
+  }
+}

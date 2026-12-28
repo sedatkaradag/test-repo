@@ -1,0 +1,113 @@
+{
+  "entry_id": "quran:2:269",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Baqara 2:269",
+  "slot": "2026-12-29_reel-eu",
+  "publish_at": "2026-12-29T18:00:51Z",
+  "local_slot": "2026-12-29 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-29_reel-eu.jpg",
+  "video": "queue/2026-12-29_reel-eu.mp4",
+  "cover": "queue/2026-12-29_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Want wisdom? This ayah calls it abundant good\n\nAllah gives wisdom to whom He wills, and whoever is given it is given abundant good. Ask Him for it today, and take heed of what you learn.\n\nSurah Al-Baqara 2:269\n\nSave this for the next time you need to make a wise choice.\n\n#wisdom #hikmah #duaforguidance #surahbaqarah\n\nRecitation: Abdul Rahman Al-Sudais",
+  "alt_text": "He gives wisdom to whom He wills; and whoever is given wisdom is surely given abundant good, but none will take heed except people of understanding (Surah Al-Baqara 2:269)",
+  "theme": "wisdom / whoever is given wisdom is given abundant good",
+  "review": "approve r1: Arabic checked word by word and mark by mark on card and Reel, English and reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:2:269",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Want wisdom? This ayah calls it abundant good",
+    "hook_lines": [
+      "Want wisdom? This ayah",
+      "calls it abundant good"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "002269",
+        "lines": [
+          "يُؤۡتِي ٱلۡحِكۡمَةَ مَن يَشَآءُۚ وَمَن يُؤۡتَ",
+          "ٱلۡحِكۡمَةَ فَقَدۡ أُوتِيَ خَيۡرٗا كَثِيرٗاۗ وَمَا يَذَّكَّرُ",
+          "إِلَّآ أُوْلُواْ ٱلۡأَلۡبَٰبِ ٢٦٩"
+        ],
+        "y": 594.4,
+        "meal": [
+          "He gives wisdom to whom He wills; and",
+          "whoever is given wisdom is surely given",
+          "abundant good, but none will take heed except",
+          "people of understanding."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "He gives wisdom to whom He wills; and whoever is given wisdom is surely given abundant good, but none will take heed except people of understanding.",
+    "full_lines": [
+      "He gives wisdom to whom He wills; and",
+      "whoever is given wisdom is surely given",
+      "abundant good, but none will take heed except",
+      "people of understanding."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Baqara 2:269",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Save this for the next time you need to make a wise choice.",
+    "cta_lines": [
+      "Save this for the next time you need to make a",
+      "wise choice."
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "bec2ac0d74af63de17aeebdb",
+  "created_at": "2026-12-28T05:44:03+00:00",
+  "audio": {
+    "reciter": "Abdurrahmaan_As-Sudais_192kbps",
+    "reciter_name": "Abdul Rahman Al-Sudais",
+    "ayahs": [
+      "002269"
+    ],
+    "done": false
+  }
+}
