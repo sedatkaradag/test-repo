@@ -3,6 +3,7 @@ name: tts-work
 on:
   push:
     branches: [tts-work]
+    paths-ignore: ["tts/tr/**", ".github/**"]
 permissions:
   contents: write
 jobs:

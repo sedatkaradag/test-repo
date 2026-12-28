@@ -1,0 +1,56 @@
+name: tts-tr
+# Temporary, branch tts-work only: Turkish voice samples. The model jobs hold no write token; only the last job pushes branch tts-out-tr.
+on:
+  push:
+    branches: [tts-work]
+    paths: ["tts/tr/**", ".github/workflows/tts-tr.yml"]
+permissions: {contents: read}
+jobs:
+  say:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix: {e: [yazgi, seslen, ema, voxcpm, trendyol, chatterbox, omnivoice, edge]}
+    env: {Y: "yazgi-tts[hub] @ https://huggingface.co/erkamk/yazgi-tts-1/resolve/main/dist/yazgi_tts-0.1.0-py3-none-any.whl", T: "--extra-index-url https://download.pytorch.org/whl/cpu"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg libsndfile1
+      - if: matrix.e == 'chatterbox' || matrix.e == 'omnivoice'
+        run: python -m venv /tmp/r && /tmp/r/bin/pip install -q $T "$Y" soundfile && /tmp/r/bin/python tts/tr/run.py ref_tr
+      - if: matrix.e == 'chatterbox'
+        run: python -m venv /tmp/k && /tmp/k/bin/pip install -q $T "kokoro>=0.9.4" soundfile "torch==2.9.1" && /tmp/k/bin/python tts/tr/run.py ref_en
+      - run: |
+          case "${{ matrix.e }}" in
+            yazgi) pip install -q $T "$Y" soundfile;;
+            seslen) pip install -q "seslen-tts[duygu]==0.3.16" soundfile;;
+            ema) pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q ema-lightning==1.3.0 soundfile;;
+            voxcpm|trendyol) pip install -q $T voxcpm==2.0.3 soundfile;;
+            chatterbox) pip install -q chatterbox-tts==0.1.7 soundfile; pip uninstall -y -q kernels || true;;
+            omnivoice) pip install -q $T omnivoice==0.2.1 soundfile;;
+            edge) pip install -q edge-tts soundfile numpy;;
+          esac
+          python tts/tr/run.py ${{ matrix.e }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "s-${{ matrix.e }}", path: out/, if-no-files-found: ignore}
+  collect:
+    needs: say
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "s-*", path: in, merge-multiple: true}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q faster-whisper && python tts/tr/asr.py
+      - run: |
+          mkdir o && find in -maxdepth 2 \( -name '*.wav' -o -name 'asr.json' \) -exec cp {} o/ \; && cd o && git init -q -b o && git config user.name tts && git config user.email tts@users.noreply.github.com
+          git add -A && git commit -qm "Turkish voice samples" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:tts-out-tr
