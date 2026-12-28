@@ -2,87 +2,90 @@
 
 Analist her pazartesi bu dosyayı günceller.
 
-## Güncel durum (2026-12-21, veri: insights.json 2026-12-21 01:34 UTC)
+## Güncel durum (2026-12-28, veri: insights.json 2026-12-28 02:24 UTC)
 
-Kapsam: 14-20 Aralık slotlarında paylaşılan 27 ayet Reels'i; ortalamalara yalnızca en az 24 saatlik paylaşımlar katıldı
-(yaş = `fetched_at` − `posted_at`); grup karşılaştırmalarında iki taraf da 48 sa+. Hesap: **1193 takipçi** (14 Ara: 1064).
-`followers_check.ok: true` (fark yok). 19 Aralık reel-us'tan sonraki dört Reels 24 saatten genç, ortalamaya katılmadı
-(en yaşlısı 18 sa; hepsi 1108-1187, olağan başlangıç). Eski üç Reels'in (49:12, 89:27-30, 7:199) istatistiği yine yok.
+Kapsam: 21-27 Aralık slotlarında paylaşılan 28 ayet Reels'i; ortalamalara yalnızca en az 24 saatlik paylaşımlar katıldı
+(yaş = `fetched_at` − `posted_at`); grup karşılaştırmalarında iki taraf da 48 sa+. Hesap: **1258 takipçi** (21 Ara: 1193).
+`followers_check.ok: true` (fark yok). 27 Aralık'ın dört Reels'i 24 saatten genç, ortalamaya katılmadı (3:159 19 sa'te 1182,
+16:72 11 sa'te 1339, 58:10 8 sa'te 1201; olağan başlangıç).
 
 | Tür | n | Yaş | Ort. reach | Medyan | Ort. kayıt | Ort. paylaşım | Kayıt/reach | Paylaşım/reach | Ort. izlenme | İzlenme/süre | Atlanma |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Reels, ayet (14-19 Ara, 24 sa+) | 23 | 32-162 sa | 1745 | 1221 | 56.4 | 21.0 | %3.23 | %1.20 | 5.1 sn | %22 | %71.5 |
-| · aynı hafta, 48 sa+ | 19 | 56-162 sa | 1821 | 1205 | 62.7 | 23.2 | %3.45 | %1.27 | 5.1 sn | %22 | %71.8 |
-| · 48 sa+, 65:7 hariç | 18 | 56-162 sa | 1219 | 1190 | 17.8 | 5.8 | %1.46 | %0.47 | 5.0 sn | %22 | %72.3 |
-| Önceki hafta ayet (7-13 Ara, bugünkü yaşla) | 27 | 168-330 sa | 1396 | 1243 | 30.3 | 33.4 | %2.17 | %2.39 | 5.7 sn | %25 | %70.0 |
-| · önceki hafta, 8:63 ve 10-11 Ara boşluğu hariç | 21 | 168-330 sa | 1381 | 1260 | 27.0 | 10.6 | %1.96 | %0.77 | 5.7 sn | %25 | %69.6 |
+| Reels, ayet (21-26 Ara, 24 sa+) | 24 | 25-163 sa | 1134 | 1214 | 16.5 | 6.4 | %1.46 | %0.56 | 4.6 sn | %24 | %73.9 |
+| · aynı hafta, 48 sa+ | 20 | 49-163 sa | 1223 | 1237 | 17.9 | 7.2 | %1.46 | %0.59 | 4.7 sn | %24 | %73.9 |
+| · 48 sa+, erişim boşluğu (21:107) hariç | 19 | 56-163 sa | 1280 | 1240 | 18.8 | 7.6 | %1.47 | %0.60 | 4.8 sn | %24 | %73.7 |
+| Önceki hafta ayet (14-20 Ara, bugünkü yaşla) | 28 | 169-331 sa | 1708 | 1230 | 52.7 | 19.1 | %3.09 | %1.12 | 5.0 sn | %24 | %71.1 |
+| · önceki hafta, 65:7 hariç | 27 | 169-331 sa | 1262 | 1229 | 19.7 | 6.4 | %1.56 | %0.51 | 4.9 sn | %24 | %71.4 |
 
-- **Haftanın olayı: 65:7 ("When money is tight this month", reel-eu 17 Ara, Dosari): 12652 reach, 871 kayıt, 337 paylaşım.**
-  Hesabın şimdiye kadarki en büyük Reels'i (önceki rekor 30:21, 7866). Bu kez patlama **kayıttan** geldi (kayıt/reach %6.9;
-  önceki patlamalarda paylaşım öndeydi). İzlenme 8.6 sn (haftanın en uzunu, videonun %29'u), atlanma %63.1 (haftanın en iyisi).
-  Konu yine somut bir gündelik dert (para sıkıntısı, ay sonu) ve kapanış "Send this to someone who is counting every coin".
-  Hesap düzeyinde etkisi açık: 17-18 Aralık günde 43 yeni takip (haftanın diğer günleri 8-19), günlük erişim 10.5 ve 9.6 bin.
-- **65:7 hariç hafta zayıf ve dar:** 18 Reels'in hepsi 1081-1626 arasında; ort. 1219, medyan 1190 (önceki hafta boşluk ve 8:63
-  hariç 1381 / 1260). Kayıt/reach %1.96 → %1.46, paylaşım/reach %0.77 → %0.47. İkinci bir patlama yok.
-- **Erişim boşluğu tekrarlamadı** (S-028): bu hafta 150 civarında kalan Reels yok, en düşüğü 1081.
-- **Slotlar (48 sa+):** reel-eu n=5 ort. 3482, medyan 1205 (65:7 hariç 1190); reel-us n=4 1319 (medyan 1274, en yüksek medyan);
-  reel-pk n=5 1215 (1175); **reel-eu-am n=5 1166 (1162), bu hafta en düşük**. İki hafta (48 sa+): eu-am 1711 / pk 1343 / eu 2000 /
-  us 1179; medyanlar 1242 / 1189 / 1184 / 1236. Medyanlar 1184-1242 arasında; slotlar arası fark yine patlamalardan geliyor.
-- **Büyüme (Instagram günü, 13-19 Ara):** **148 yeni takip, 15 takipten çıkma (net +133)**; önceki hafta net +78. Takipçi
-  sayısıyla tutarlı: 13 Ara 02:16 UTC 1052 → 20 Ara 01:27 UTC 1181 (+129). **Günlük ortalama erişim 6.9 bin** (önceki 5.4 bin),
-  etkileşen hesap günde 862 (630), görüntüleme günde 8.3 bin (6.8 bin); erişimin %98'i takipçi olmayanlardan. **1.000 takipçi-dışı
-  erişim başına takip 3.1** (önceki 2.4): 22-28 Kasım haftasından (3.4) beri en iyisi; artış 17-18 Aralık'tan (65:7). Bu hafta elle paylaşım
-  hiç yoktu (önceki 3); 65:7'siz günler (14-16 Ara) 4.9-5.5 bin, önceki haftanın olağan günleriyle aynı.
-- **Kitle:** takipçiler en çok **00-11 UTC** (543-639, zirve 05 UTC), en az **14-20 UTC** (307-380, dip 17 UTC) çevrimiçi. Takipçi:
-  Hindistan 219, Pakistan 140, ABD 105, İngiltere 93, Malezya 48; yaş 25-34 (592), 35-44 (276), 18-24 (193); kadın 373, erkek 504.
-  Etkileşen kitle: Hindistan 4429, Pakistan 1954, ABD 1605, İngiltere 1346; 25-34 (8623), 18-24 (5273); şehirler Haydarabad,
-  Lahor, Bengaluru, Karaçi, Mumbai, Dubai.
-- **İzleyiciyi tutma:** izlenme 5.1 sn, videonun %22'si (önceki 5.7 sn, %25); atlanma %71.5 (önceki %70.0): ikisi de biraz
-  kötüleşti. Süre grupları (24 sa+, 65:7 hariç): 20 sn altı n=7 ort. 1235; 20-30 sn n=11 1266; 30 sn üstü n=4 1226. Süre etkisi
-  yine yok. Atlanması en düşük: 65:7 (%63.1), 28:56 (%65.4), 20:7 (%65.6); en yüksek: 20:2-3 (%76.1), 3:160 ve 12:18 (%74.7).
-- **Story (Reels'in kopyası):** 20 sa+ ölçülen 7 Story ort. 16 reach, 0 takip; 97 ileri dokunma, 12 çıkış. Maliyeti yok, devam.
-- **Kâri (30 Eki+, 48 sa+, ayet):** Sudais n=15 ort. 2063 (medyan 1390), atlanma %68.1 (yine en iyi); Dosari n=28 1965 (medyan
-  1512, en yüksek medyan; 65:7 ile); Muaiqly n=29 1929 (1296); Alafasy n=42 1453 (1368); Minshawi n=5 1377; Abdul Basit n=32 1351
-  (1222), atlanma %71.2; Husary n=6 1320; Ajmi n=6 1319. **Ağırlıklar değiştirilmedi.** Öneri (sahibine/ana ajana) aynı:
-  Sudais 2 → 3, Abdul Basit 3 → 2 (Abdul Basit bu hafta 5 Reels'te, en altta kalan 4:149 dahil; son iki hafta n=11 ort. 1112).
+- **Patlamasız, yatay bir hafta.** Boşluk hariç 21 Reels 1083-1554 arasında; en yükseği 4:114 (1554). Boşluk hariç ortalama
+  1280 / medyan 1240, önceki haftanın 65:7 hariç değerleriyle (1262 / 1229) aynı. Kayıt/reach %1.56 → %1.47, paylaşım/reach
+  %0.51 → %0.60. 65:7 gibi bir patlama olmadığı için hafta ortalaması 1708'den 1223'e indi.
+- **Erişim boşluğu yine oldu (yeni açık sorun S-034):** 21:107 (26 Ara 01:27 UTC, 149), 17:84 (26 Ara 15:27, 142) ve 60:7
+  (26 Ara 18:04, 212) ~150-210'da kaldı; aradaki 21:47 (07:20, 1267) ve sonraki 27:86 (27 Ara 01:30, 1127) normal. 10-11 Aralık
+  boşluğuna (S-028) benziyor, ama bu kez kesintili. Aynı günlerde iki kez elle paylaşılan arı videosu (25 Ara 19:35 ve 26 Ara
+  12:35 UTC) `manual_posts`'ta yok (arşivlenmiş ya da silinmiş olabilir); düşük üç Reels'in hepsi bu paylaşımlardan sonraki ~6 saat
+  içinde. Bağlantı kanıtlanmış değil.
+- **Slotlar (48 sa+, bu hafta):** reel-eu n=5 ort. 1359, medyan 1452 (en iyi; 4:114, 92:5-7, 2:280); reel-pk n=5 1267 (1194);
+  reel-eu-am n=5 1258 (1240); reel-us n=5 1009 (1150), boşluk (21:107) hariç n=4 1224 (1198). İki hafta (48 sa+, boşluk hariç):
+  medyanlar eu-am 1232 / pk 1209 / eu 1265 / us 1245; fark yine küçük, slotlar arası ayrışma patlamalardan geliyor.
+- **Büyüme (Instagram günü, 20-26 Ara):** **79 yeni takip, 15 takipten çıkma (net +64)**; önceki hafta net +133, ondan önce +78.
+  Takipçi sayısıyla tutarlı: 21 Ara 01:34 UTC 1193 → 28 Ara 02:24 UTC 1258 (+65). **Günlük ortalama erişim 5.0 bin** (önceki 6.9 bin),
+  etkileşen hesap günde 451 (862), görüntüleme günde 6.1 bin (8.3 bin); erişimin %97'si takipçi olmayanlardan. **1.000 takipçi-dışı
+  erişim başına takip 2.3** (önceki 3.1, ondan önce 2.4). Hafta içinde düzenli düşüş: 21 Ara 6.7 bin → 26 Ara 3.1 bin erişim,
+  takip günde 17-21'den 5-8'e. Sebepler: patlama yok, 25-26 Aralık boşluğu, elle paylaşımların zayıf kalması; tatil haftası da
+  etkili olabilir (veride ayırt edilemiyor).
+- **Kitle:** takipçiler en çok **00-11 UTC** (534-672, zirve 08 UTC), en az **14-20 UTC** (340-432, dip 17 UTC) çevrimiçi. Takipçi:
+  Hindistan 233, Pakistan 142, ABD 114, İngiltere 99, Malezya 53; şehirler Karaçi, Lahor, Singapur, Haydarabad, Londra. Etkileşen
+  kitle: Hindistan 4105, Pakistan 1815, ABD 1521, İngiltere 1299, Malezya 744; şehirler Haydarabad, Lahor, Bengaluru, Karaçi, Mumbai.
+  Dağılım önceki haftalarla aynı.
+- **İzleyiciyi tutma:** izlenme 4.6 sn, videonun %24'ü (önceki 5.0 sn, %24); **atlanma %73.9 (önceki %71.1), şimdiye kadarki en
+  kötü haftalık değer.** Süre grupları (24 sa+, boşluk hariç): 20 sn altı n=9 ort. 1313; 20-30 sn n=11 1241; 30 sn üstü n=1 (42:12,
+  1234, izlenme 15.1 sn ile haftanın en uzunu). Süre etkisi yine zayıf. Atlanması en düşük: 4:114 (%55.3, aynı zamanda en yüksek
+  erişim), 23:96-98 (%67.5), 35:5 (%70.5); en yüksek: 96:1-5 (%83.4), 70:19-22 (%81.5), 10:26 (%81.0). En çok atlananların kancası
+  genel ("For every student...", "Allah promises the best reward"), en az atlanan 4:114'ün kancası somut bir sahne ("Two people you
+  love aren't talking to each other").
+- **Story (Reels'in kopyası):** 20 sa+ ölçülen 7 Story ort. 16 reach, 0 takip; 83 ileri dokunma, 18 çıkış. Maliyeti yok, devam.
+- **Kâri (30 Eki+, 48 sa+, ayet):** Sudais n=15 ort. 2015 (medyan 1406), atlanma %67.8 (yine en iyi); Dosari n=28 1925 (1345);
+  Muaiqly n=31 1619 (1320); Minshawi n=6 1380; Alafasy n=42 1376 (1304); Abdul Basit n=35 1320 (1229), atlanma %72.4; Husary
+  n=6 1311; Ajmi n=6 1311. Bu hafta Abdul Basit 5 Reels'te (48 sa+) ort. 1179; haftanın en zayıf ikisi (17:66, 70:19-22) onun.
+  Son üç hafta Abdul Basit n=11 ort. 1204. **Ağırlıklar değiştirilmedi.** Öneri (sahibine/ana ajana) aynı: Sudais 2 → 3, Abdul
+  Basit 3 → 2.
 
-### En iyi 3 tema (Reels, reach, 14-19 Aralık, 24 sa+)
-1. Para sıkıntısı / "Allah zorluktan sonra kolaylık verecek" (65:7, reel-eu, Dosari): **12652 reach, 871 kayıt, 337 paylaşım**
-2. Uyku ve dinlenme / gece dinlenmek için yaratıldı (40:61, reel-us, Alafasy): 1626 reach, 27 kayıt, 10 paylaşım
-3. Yaşlanan anne baba / zayıflık, güç, sonra yine zayıflık (30:54, reel-eu, Sudais; 32 sa): 1465 reach, 24 kayıt, 11 paylaşım
+### En iyi 3 tema (Reels, reach, 21-26 Aralık, 24 sa+)
+1. Barıştırma / iki kişinin arasını bulmak için gizli konuşma (4:114, reel-eu, Sudais): **1554 reach, 31 kayıt, 11 paylaşım, atlanma %55.3**
+2. Sadaka / veren için Allah yolu kolaylaştırır (92:5-7, reel-eu, Alafasy): 1547 reach, 33 kayıt
+3. Akran baskısı / kötünün çokluğu onu iyi yapmaz (5:100, reel-pk, Alafasy): 1502 reach, 18 kayıt
 
-Yakından izleyenler: 17:36 söylenti ve zan (1460, 28 kayıt), 16:119 geçmiş hatalar ve tövbe (1394, 15 paylaşım), 28:56 sevdiğin
-biri için kaygı (1385, 39 kayıt, atlanma %65.4). Çizgi geçen haftalarla aynı: **gündelik bir derde ya da ilişkiye (para, uyku,
-anne baba, dedikodu) bağlanan ayet** öne çıkıyor; peygamber kıssası ve soyut ayetler geride.
+Yakından izleyenler: 2:280 borç ("For the friend who still owes you money", 1452, **40 paylaşım**, haftanın en çok paylaşılanı),
+23:96-98 kötülüğe iyilikle karşılık (1419, atlanma %67.5), 42:12 iş arayışı (1234, **39 kayıt**, izlenme 15.1 sn). Çizgi aynı:
+**bir ilişkiye ya da gündelik bir derde (küs iki yakın, borç, iş, akran baskısı) bağlanan ayet** öne çıkıyor; "kime gönderilecek" belli
+olan 2:280 paylaşımı, somut bir dert olan 42:12 kaydı taşıdı.
 
-### En zayıf 3 tema (Reels, reach, 14-19 Aralık, 48 sa+)
-1. Gizli iyilik / "iyiliği açıkça ya da gizlice yaparsanız" (4:149, reel-eu-am, Abdul Basit): 1081, 1 paylaşım
-2. İhanet / Yakup: "sabr-ı cemil" (12:18, reel-pk, Husary): 1085, atlanma %74.7
-3. Yas ve özlem / Yakup'un Yusuf için hüznü (12:84, reel-us, Muaiqly): 1102, 9 kayıt
+### En zayıf 3 tema (Reels, reach, 21-26 Aralık, 48 sa+, erişim boşluğu hariç)
+1. Yolculuk / gemileri sizin için yürüten Rab (17:66, reel-us, Abdul Basit): 1083, 2 paylaşım
+2. Sabırsızlık / namaz kılanlar hariç (70:19-22, reel-eu, Abdul Basit): 1086, atlanma %81.5
+3. Öğrenciler ve sınavlar / kalemle öğreten (96:1-5, reel-pk, Alafasy): 1134, atlanma %83.4 (haftanın en kötüsü)
 
-Hemen üstlerinde 18:7 (dünya bir sınav, 1103, 11 kayıt) ve 30:50 (1119, **0 paylaşım**). Fark küçük (1081-1119). İki Yakup ayeti
-(12:18, 12:84) de altta: kıssa bağlamı bilinmeden ilk 3 saniyede anlaşılmıyor olabilir. Pazartesi-çarşamba sabahı (reel-eu-am)
-genel öğüt ayetleri (17:70, 18:7, 4:149) yine zayıf.
+Hemen üstlerinde 16:125 (1150) ve 17:30 (1154). Fark küçük (1083-1154). Boşluktaki üç Reels (21:107, 17:84, 60:7) içerikten
+bağımsız düşük kaldığı için sıralamaya katılmadı. Zayıfların ortak yanı: kanca bir durum yerine genel bir hitap ya da vaat.
 
 ### Önerilen tür oranı
 - **4 ayet Reels'i devam.** Hadis Reels'i yalnızca sahibi isterse.
-- Ayet seçiminde öncelik: **somut gündelik dertler** (para/rızık, uyku, iş, kaygı), ilişkiler (anne baba, arkadaş, eş, kardeş) ve
-  dua. 65:7, 30:21, 7:151 ve 8:63'ün dördü de "kime gönderileceği belli" bir konuydu; bu hafta 65:7 ayrıca kaydedilecek bir teselli
-  oldu. Kıssa ayetleri (Yakup, Nuh) ve soyut öğüt ayetleri haftada en fazla 2; kıssa seçilirse kanca bağlamı kendisi versin.
-- **Kanca ve kapanış:** 65:7'nin kancası bir duruma isim koyuyor ("When money is tight this month"), kapanışı kime gönderileceğini
-  tarif ediyor. Bu kalıp (durum + "Send this to someone who…") en büyük dört patlamanın hepsinde var; sıklığı artırılsın, ama
-  kanca türleri yine dönüşümlü kalsın.
-- **Elle Reels (sistem dışı):** bu hafta hiç elle paylaşım yoktu (önceki hafta 3, ondan önce 12). Hesap erişimi buna rağmen
-  65:7 sayesinde arttı; 65:7'siz günler önceki haftanın olağan günleri düzeyinde. Öneri aynı: haftada birkaç elle dua/duygu videosu
-  (en iyisi "Every Muslim must know these du'as", 1845 reach, 97 kayıt); "Comment X if…" kalıbından kaçınılsın.
+- Ayet seçiminde öncelik: **ilişkiler** (küs yakınlar, borç, arkadaş, anne baba, eş) ve **somut gündelik dertler** (para, iş, uyku,
+  kaygı). Soyut vaat ayetleri (10:26) ve sınav/öğrenci gibi dar kitleli konular haftada en fazla 2.
+- **Kanca:** somut bir sahne ("Two people you love aren't talking to each other") genel hitaptan ("For every student studying late
+  tonight") daha az atlanıyor. Atlanma rekor düzeyde (%73.9); ilk 3 saniyeyi güçlendirmek bu haftanın ana önceliği. Kapanışta
+  "Send this to someone who/For the friend who..." kalıbı 2:280'de yine en çok paylaşımı getirdi.
+- **Elle videolar:** bu haftaki hikâye/hayvan videoları zayıf (deve 137, at 13 sa'te 216); arı videosu iki kez paylaşıldı ve iki
+  paylaşım da artık listede yok. Guess the Surah 1150 ile ayet Reels'inin biraz altında. Öneri: elle paylaşımda dua/duygu
+  videolarına (en iyisi "Every Muslim must know these du'as", 1845 reach, 97 kayıt) dönülsün; aynı videoyu kısa arayla ikinci kez
+  paylaşmaktan kaçınılsın (S-034 ile ilişkisi kesin değil, ama risk almaya değmez).
 
 ### Saat önerisi
-**Değişiklik yok.** Son slot saati değişikliğinden (30 Ekim) 14 gün geçti, ama güçlü kanıt yok. Geçen hafta en zayıf olan reel-eu
-bu hafta hesabın en büyük Reels'ini (65:7) çıkardı; 65:7 hariç de medyanı (1184) diğerlerine yakın. Bu hafta en düşük reel-eu-am
-(medyan 1162), ama iki haftalık medyanda en yüksek o (1242). Slot medyanları iki haftadır 1184-1242 arasında, n=4-5; fark saatten
-değil konudan geliyor. Geçen haftaki "reel-eu iki hafta daha en altta kalırsa 16:00 UTC denensin" önerisinin şartı oluşmadı, geri
-çekildi. Takipçilerin en az çevrimiçi olduğu saatler (14-20 UTC) yine reel-eu (18:00 UTC) ve reel-pk'ye (15:30 UTC) denk geliyor,
-ama erişimin %98'i takipçi olmayanlardan.
+**Değişiklik yok.** Son slot saati değişikliğinden (30 Ekim) 14 gün geçti, ama güçlü kanıt yok. İki haftalık slot medyanları
+(48 sa+, boşluk hariç) 1209-1265 arasında, n=11-12; fark saatten değil konudan ve patlamalardan geliyor. Bu hafta en iyi slot
+reel-eu (18:00 UTC), takipçilerin en az çevrimiçi olduğu saatlere denk gelmesine rağmen; erişimin %97'si takipçi olmayanlardan
+geldiği için takipçi çevrimiçi saatleri belirleyici değil. reel-us'un bu haftaki düşüklüğü erişim boşluğundan (21:107).
 
 ### Format karşılaştırması: fotoğraf, Reels, carousel (sahibinin isteğiyle ek analiz, 2026-10-29)
 
@@ -234,6 +237,20 @@ Karşılaştırma (7-10 Ara, 48 sa+): elle n=3 ort. 691 reach (dua videosu 1845,
 önce (21 Ara 01:35 UTC) "Worried about the week ahead?" paylaşıldı; 24 saatten genç, gelecek hafta değerlendirilecek.
 Karşılaştırma: veri yok (48 sa+ elle paylaşım yok).
 
+**Nightly `manual_posts` (2026-12-28 02:24 UTC ölçümü; 21-27 Ara paylaşımları):**
+
+| Paylaşım (UTC) | İlk satır | Yaş | Reach | Görüntüleme | Beğeni | Yorum | Kayıt | Paylaşım | İzlenme | Atlanma |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-21 11:52 | Can you name all 4 Surahs? The last one is hard. | 159 sa | 1150 | 1275 | 62 | 6 | 9 | 1 | 8.4 sn | %73.2 |
+| 2026-12-22 17:05 | You have probably seen a camel before. Have you ev | 129 sa | 137 | 155 | 12 | 0 | 1 | 0 | 18.4 sn | %49.3 |
+| 2026-12-27 13:34 | One toe on each foot. Up to 70 km/h. | 13 sa | 216 | 272 | 12 | 0 | 1 | 8 | 21.3 sn | %37 |
+
+Arı videosu (16:68; 25 Ara 19:35 ve 26 Ara 12:35 UTC, iki sürüm) `posted.jsonl`'da var ama `manual_posts`'ta yok: arşive alınmış
+ya da silinmiş, istatistiği yok. Karşılaştırma (21-22 Ara, 48 sa+): elle n=2 ort. 644 reach (Guess the Surah 1150, deve 137);
+aynı haftanın ayet Reels'i n=19 (56-163 sa, boşluk hariç) 1280. Deve videosu ayet Reels'lerinin normal olduğu bir saatte
+paylaşıldı (yakınındaki 92:5-7: 1547), düşüklüğü kendine ait. Hikâye/hayvan videoları izleyeni tutuyor (atlanma %37-49, izlenme
+18-21 sn) ama dağıtım almıyor. At videosu 24 saatten genç, gelecek hafta değerlendirilecek.
+
 ## Değişiklik notları
 - 2026-10-26: İlk haftalık analiz. Saat değişikliği yok (kanıt zayıf, online_followers yok).
 - 2026-10-29: İkinci haftalık analiz. Ayet Reels'i yeni slotlarda ~5 kat büyüdü; saat değişikliği yok (slotlar 27 ve 30 Ekim'de değişti, 14 gün dolmadı).
@@ -249,3 +266,4 @@ Karşılaştırma: veri yok (48 sa+ elle paylaşım yok).
 - 2026-12-07: Sekizinci haftalık analiz. Takipçi 884 → 1002 (29 Kas - 5 Ara net +99, önceki hafta +96; takipçi kaydıyla tutarlı). Ayet Reels'i erişimi yatay (ort. 1372 → 1362), günlük hesap erişimi 6.0 → 7.1 bin (büyük olasılıkla artan elle paylaşımdan), takibe dönüşüm 1.000 takipçi-dışı erişim başına 2.6 → 2.3. En iyi temalar 48:4, 63:9, 2:268; en zayıf 20:132, 13:10, 42:5. Kâri önerisi: Sudais 2 → 3, Abdul Basit 3 → 2 (Dosari önerisi geri çekildi). Elle `manual_posts` tablosu eklendi. Saat değişikliği yok (güçlü kanıt yok), config.yaml'a dokunulmadı.
 - 2026-12-14: Dokuzuncu haftalık analiz. Takipçi 1002 → 1064 (6-12 Ara net +78, önceki hafta +99; takipçi kaydıyla tutarlı). 8:63 (dostluk) 7619 reach ve 655 paylaşımla patladı; 10 Ara 18:00 - 11 Ara 18:00 UTC arasında art arda beş Reels ve bir elle paylaşım ~150 reach'te kaldı (sebep veride yok, açık sorun kaydedildi). Bunlar hariç ayet Reels'i yatay (ort. 1250, medyan 1225). Günlük hesap erişimi 7.1 → 5.4 bin (elle paylaşım 12 → 3). Takibe dönüşüm 2.3 → 2.4 (düşüş durdu). reel-eu-am beş haftalık sonunculuktan ilk sıraya çıktı; en zayıf slot artık reel-eu. En iyi temalar 8:63, 37:99-100, 10:67; en zayıf 4:40, 15:45-48, 21:69. Kâri önerisi aynı (Sudais 2 → 3, Abdul Basit 3 → 2). Saat değişikliği yok (güçlü kanıt yok), config.yaml'a dokunulmadı.
 - 2026-12-21: Onuncu haftalık analiz. Takipçi 1064 → 1193 (13-19 Ara net +133, önceki hafta +78; takipçi kaydıyla tutarlı). **65:7 (para sıkıntısı, "zorluktan sonra kolaylık") 12652 reach ve 871 kayıtla hesabın en büyük Reels'i oldu**; 17-18 Aralık'ta günde 43 takip. Bu hariç ayet Reels'i zayıfladı (ort. 1381 → 1219, medyan 1260 → 1190; kayıt/reach %1.96 → %1.46), atlanma %70.0 → %71.5. Takibe dönüşüm 2.4 → 3.1. 10-11 Aralık erişim boşluğu tekrarlamadı. Elle paylaşım yok. En iyi temalar 65:7, 40:61, 30:54; en zayıf 4:149, 12:18, 12:84. Kâri önerisi aynı (Sudais 2 → 3, Abdul Basit 3 → 2). reel-eu için saat denemesi önerisi geri çekildi. Saat değişikliği yok (güçlü kanıt yok), config.yaml'a dokunulmadı.
+- 2026-12-28: On birinci haftalık analiz. Takipçi 1193 → 1258 (20-26 Ara net +64, önceki hafta +133; takipçi kaydıyla tutarlı). Patlamasız yatay hafta: ayet Reels'i 48 sa+ ort. 1223 (boşluk hariç 1280, medyan 1240; önceki hafta 65:7 hariç 1262). **25-26 Aralık'ta üç Reels ~150-210'da kaldı** (S-034 açıldı; arı videosunun iki kez paylaşıldığı günler). Günlük hesap erişimi 6.9 → 5.0 bin, takibe dönüşüm 3.1 → 2.3. **Atlanma %73.9, en kötü haftalık değer.** En iyi temalar 4:114, 92:5-7, 5:100; en zayıf 17:66, 70:19-22, 96:1-5. Elle hikâye videoları zayıf (deve 137). Kâri önerisi aynı (Sudais 2 → 3, Abdul Basit 3 → 2). Saat değişikliği yok (güçlü kanıt yok), config.yaml'a dokunulmadı.

@@ -367,5 +367,15 @@
     "opened_at": "2026-12-24T05:48:33Z",
     "closed_at": "2026-12-24T07:36:39Z",
     "resolution": "Kapatıldı (24 Ara): S-024 ile aynı gönderi. Sahibi 7 Aralık'ta bunu hiç yapılmamış saymıştı. Kayıt panelden kaldırıldı. Kod başarısız gönderinin ayetini kullanılmış sayıyordu; düzeltildi, 31:22 yeniden seçilebilir."
+  },
+  {
+    "id": "S-034",
+    "kind": "other",
+    "title": "25-26 Aralık'ta üç ayet Reels'i ~150-210 erişimde kaldı (S-028 benzeri)",
+    "detail": "21:107 (26 Ara 01:27 UTC, 149 reach, 49 sa), 17:84 (26 Ara 15:27 UTC, 142, 35 sa) ve 60:7 (26 Ara 18:04 UTC, 212, 32 sa) olağan düzeyin (hafta medyanı 1240) çok altında kaldı; aradaki 21:47 (26 Ara 07:20, 1267) ve sonraki 27:86 (27 Ara 01:30, 1127) normal. Hepsi published, hata yok. Aynı günlerde elle paylaşılan iki arı videosu (25 Ara 19:35 ve 26 Ara 12:35 UTC, aynı içeriğin iki sürümü) insights.json manual_posts listesinde yok (arşive alınmış ya da silinmiş olabilir); düşük Reels'lerin üçü de bu paylaşımlardan sonraki ~6 saat içinde. Bağlantı kesin değil, sebep veride görünmüyor. Ayrıca hesap günlük erişimi hafta boyunca 6.7 binden 3.1 bine indi. Öneri: sahibi Ayarlar > Hesap durumu'na baksın; aynı videonun kısa arayla ikinci kez paylaşılmasından kaçınılsın; 4 Ocak analizinde tekrar edip etmediğine bakılsın.",
+    "ref": "2026-12-25_reel-us, 2026-12-26_reel-pk, 2026-12-26_reel-eu",
+    "source": "Analist, 2026-12-28",
+    "status": "open",
+    "opened_at": "2026-12-28T06:25:37Z"
   }
 ]
