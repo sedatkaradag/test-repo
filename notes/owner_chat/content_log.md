@@ -25,6 +25,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 - 2 Ara, Alafasy: Al-Baqarah 2:153 · Al-Falaq 113:4-5 · Ghafir 40:44 · At-Talaq 65:3
 - 3 Ara, Alafasy: Al-An'am 6:162 · Al-Kafirun 109:2-3 · Al-Anbiya 21:35 · Fatir 35:15
 - 21 Ara, Alafasy: Yunus 10:62 · An-Nasr 110:2 · Luqman 31:17 · An-Najm 53:39
+- 28 Ara, Alafasy: Al-A'raf 7:56 · Al-'Adiyat 100:6 · Qaf 50:16 · Al-Hashr 59:22
 - Denenip kullanılmayan: Az-Zumar 39:53 (okuma uzun, video 111 sn oldu; yerine 54:17). Kullanılabilir.
 
 **Finish the Ayah**
@@ -123,6 +124,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 | 2026-12-25 19:35 | 3D arı videosu · kanal sesi · tilavet · müziksiz (72,4 sn) | An-Nahl 16:68 · Alafasy | Try building an animal lighter than a paperclip that turns flowers into food. | — | — | — | — | — | — | — | — |
 | 2026-12-26 12:35 | 3D arı videosu, yeni bal girişi · kanal sesi · tilavet · müziksiz (74,3 sn) | An-Nahl 16:68 · Alafasy | It took one animal its whole life to make this much honey. | — | — | — | — | — | — | — | — |
 | 2026-12-27 13:34 | 3D at videosu, her ayete bir sahne · kanal sesi · tilavet · müziksiz (71,4 sn) | Al-'Adiyat 100:1-6 · Alafasy | One toe on each foot. Up to 70 km/h. | — | — | — | — | — | — | — | — |
+| 2026-12-28 12:49 | Guess the Surah (88,9 sn) | 7:56, 100:6, 50:16, 59:22 · Alafasy | Can you name all 4 Surahs? The last one is hard. | — | — | — | — | — | — | — | — |
 
 İlk iki quiz için uygulama içi ek istatistikler (tutma eğrisi, kaynak, takip) `notes/strategy.md` →
 "Elle yapılan testler" bölümünde.
@@ -671,6 +673,22 @@ Recitation: Mishary Rashid Alafasy
 Follow @thehalalalgorithm for more.
 
 #quran #horses #creation #islam #reflect
+```
+
+**Guess the Surah, 28 Aralık** (sahibinin panelde onayladığı caption; 12:49 UTC'de paylaşıldı)
+```
+Can you name all 4 Surahs? The last one is hard.
+
+Listen to the verse, pick your answer before the timer ends, then see if you got it right.
+
+Comment your score below (?/4) and send this to a friend to compare.
+
+Verses: Al-A'raf 7:56 · Al-'Adiyat 100:6 · Qaf 50:16 · Al-Hashr 59:22
+Recitation: Mishary Rashid Alafasy
+
+Follow @thehalalalgorithm for more.
+
+#quran #guessthesurah #quranquiz #islamicquiz #quranverses #islam #muslim #alafasy
 ```
 
 - 2026-12-08 SubhanAllah x100 first-person cloud run (trial, samples/story_video/tasbih_run): owner posted as a trial Reel; did not take off ("tutmadı"). Owner: the same format works well on other channels, so do not draw conclusions from this one result.
