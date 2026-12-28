@@ -17,7 +17,7 @@
   "review": "Independent reviewer approved: Arabic word by word, English, reference, frame, caption",
   "flags": [],
   "integrity": "passed",
-  "status": "publishing",
+  "status": "published",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -154,5 +154,9 @@
     ],
     "timing": "verse by verse",
     "added_at": "2026-12-27T05:49:58+00:00"
-  }
+  },
+  "story_media_id": "17927844546535649",
+  "story_kind": "video",
+  "media_id": "18141679888825096",
+  "posted_at": "2026-12-28T15:31:02+00:00"
 }
