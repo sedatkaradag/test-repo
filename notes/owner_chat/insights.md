@@ -120,3 +120,22 @@ Atlanma %34,4: elimizdeki 251 Reels'in en düşüğü (normal ortanca ~%72). Ort
 - Yeni öneri yaparken önce ilgili analiz dosyasına bak; öneriyi ona dayandır.
 - Arı üçüncü kez paylaşılmasın.
 - **Yapay ses sorun değil (sahibi haklı, 27 Ara):** 2 Aralık kuralından sonraki beş yapay sesli, etiketsiz videomuz 1.196-3.680 kişiye ulaştı; etiketli üçü 136-174. Sessiz sürüm önerisi geri çekildi. Ayrıntı: `animal_videos/README.md` bölüm 6.
+
+## At da takıldı, etiketsiz: etiket sebep değil (28 Ara 2026)
+**Düzeltme:** 27 Ara'daki "en güçlü şüphe AI etiketi" tutmadı. At (27 Ara 13:34 UTC, `ai_label` kapalı, yayında etiket görünmüyor) 3,5 saatte 188, 13 saatte 216, 23 saatte 219 kişi (284 görüntülenme). Etiketli deve/arı 1/arı 2: 137/151/174. Aynı bant.
+- İzleyici tepkisi tek başına açıklamıyor: atlanma %37 (haftanın ayet Reels'i %74), ortalama izleme 21 sn, gönderme %3,7 (ayet ~%0,6). Zayıf yanları: beğeni %5,5 (ayet ~%7,6), 0 yorum, 0 takip.
+- Resmî kısıt görünmüyor: görüntülemelerin %78'i takipçi dışı (öneriye girmiş, ilk ~170 yabancıdan sonra genişlememiş); Hesap Durumu'nda üç başlık da yeşil (28 Ara).
+- Attan sonraki ayet Reels'leri takılmadı (16:72 1.574, 58:10 1.591, 42:43 1.415, 3:200 5,5 saatte 1.189 görüntülenme). Yani "elle video ardından gelenleri düşürüyor" kuralı da kesin değil; S-034'teki "aynı video iki kez" açıklaması atı açıklamıyor.
+- **Ayrım çizgisi 7-8 Aralık.** 3-7 Ara'da yapay sesli/elle videolar geçti (1.196-3.692). 8 Ara'dan beri 7 elle paylaşımın 6'sı 114-219'da kaldı; geçen tek video Guess the Surah (21 Ara, 1.150: tanıdık şablon, yapay ses yok, 3D yok).
+  | 8 Ara'dan beri | 3D | yapay ses | trial | kişi |
+  |---|---|---|---|---|
+  | SubhanAllah koşusu 8 Ara | var | yok | evet | 114 |
+  | Rajab 10 Ara | yok | yalnız Arapça dua (SILMA) | evet | 115 |
+  | Guess the Surah 21 Ara | yok | yok | hayır | 1.150 |
+  | Deve 22 Ara | var | var | evet | 137 |
+  | Arı 1 / Arı 2 | var | var | hayır | 151 / 174 |
+  | At 27 Ara | var | var | hayır | 219 |
+- "Yapay ses sorun değil" sonucu yalnız 3-7 Ara videolarına dayanıyordu; 8 Ara'dan sonra yapay İngilizce anlatımla geçen video yok. İki şüpheli kaldı: 3D görsel/konu uyumsuzluğu ve yapay ses. Bugünkü veri ikisini ayıramıyor.
+- Etiketin faydası ya da zararı görülmediğine göre yapay sesli videolarda açık kalması daha güvenli (etiketsiz tekrarında bütün profil önerilerden çıkabiliyor).
+- **Önerilen sınama (sahibine soruldu):** (A) atın son bölümü, 100:1-6, yalnız tilavet: 3D var, yapay ses yok. (B) A-Z quiz yeni bölüm: yapay ses var, 3D yok. İkisi de sonuçlanmadan yeni 3D hayvan filmine başlanmasın.
+

@@ -59,7 +59,9 @@ Yeniden kullanılacaklar: `stage.py` (çayır, masa, çiçek), `common.py` (kame
 |---|---|---|
 | Kaş 3 Ara · Dört zikir 3 Ara · Eş bekleyenler 4 Ara · Seyyidü'l-istiğfar 5 Ara · A-Z 1 5 Ara | yok (webden bakıldı) | 1.512 · 1.196 · 3.680 · 1.410 · 1.497 |
 | Deve 22 Ara (trial) · Arı 1 · Arı 2 | var | 136 · 151 · 174 |
-- Yani yapay ses tek başına sorun değil; referans hesaplarda da ses yapay ve etiket görünmüyor. En belirgin fark etiket.
+| At 27 Ara (anahtar kapalı) | yok | 219 (23 saat) |
+- **28 Ara güncellemesi:** at etiketsiz de takıldı, etiket sebep değil. 8 Ara'dan sonra yapay anlatımla ya da 3D ile geçen video yok; ayrıntı ve sınama planı `insights.md` son bölüm.
+- (27 Ara'daki yorum) Yapay ses tek başına sorun değil; referans hesaplarda da ses yapay ve etiket görünmüyor. En belirgin fark etiket.
 - Kanıt değil: etiketli üçü aynı zamanda 3D hayvan ve caption'ında "AI voice" yazan tek üç video. 10-11 Aralık'taki düşüşte etiketli gönderi de yoktu.
 - Instagram'ın kuralı: gerçek sanılabilecek yapay ses/görüntü etiket ister; etiketsiz yakalanan gönderi önerilmez, tekrarı bütün hesabı etkileyebilir. Meta etiketin erişimi düşürmediğini söylüyor.
 - Karar sahibinin: panelde "AI etiketi ekle" anahtarı (varsayılan kapalı). Her paylaşımdan sonra etiket durumunu ve ardından gelen 2-3 Reels'in erişimini buraya yaz.
