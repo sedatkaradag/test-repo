@@ -1,0 +1,136 @@
+{
+  "entry_id": "quran:6:60",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-An'aam 6:60",
+  "slot": "2026-12-30_reel-eu-am",
+  "publish_at": "2026-12-30T07:15:40Z",
+  "local_slot": "2026-12-30 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-30_reel-eu-am.jpg",
+  "video": "queue/2026-12-30_reel-eu-am.mp4",
+  "cover": "queue/2026-12-30_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "You woke up this morning because He raised you\n\nAllah takes our souls by night and raises us up in the day, and He knows what we do in it. Begin this Wednesday with alhamdulillah for one more day.\n\nSurah Al-An'aam 6:60\n\nSay alhamdulillah before you check your phone this morning.\n\n#morningdua #alhamdulillah #wakeupreminder #surahanam\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "It is He Who takes your souls by night and knows what you do during daytime, then He raises you up therein so that an appointed term may be fulfilled. Then to Him is your return, and He will inform you of what you used to do (Surah Al-An'aam 6:60)",
+  "theme": "waking up / He takes souls by night and raises you by day (Wednesday)",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked word by word and mark by mark, English/reference match, frame ok, caption ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:6:60",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "You woke up this morning because He raised you",
+    "hook_lines": [
+      "You woke up this morning",
+      "because He raised you"
+    ],
+    "hook_size": 82,
+    "arabic_size": 62,
+    "verses": [
+      {
+        "ayah": "006060",
+        "lines": [
+          "وَهُوَ ٱلَّذِي يَتَوَفَّىٰكُم بِٱلَّيۡلِ وَيَعۡلَمُ مَا جَرَحۡتُم",
+          "بِٱلنَّهَارِ ثُمَّ يَبۡعَثُكُمۡ فِيهِ لِيُقۡضَىٰٓ أَجَلٞ مُّسَمّٗىۖ ثُمَّ",
+          "إِلَيۡهِ مَرۡجِعُكُمۡ ثُمَّ يُنَبِّئُكُم بِمَا كُنتُمۡ تَعۡمَلُونَ ٦٠"
+        ],
+        "y": 602.8,
+        "meal": [
+          "It is He Who takes your souls by night and",
+          "knows what you do during daytime, then He",
+          "raises you up therein so that an appointed term",
+          "may be fulfilled. Then to Him is your return, and",
+          "He will inform you of what you used to do."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 992.8,
+    "full": "It is He Who takes your souls by night and knows what you do during daytime, then He raises you up therein so that an appointed term may be fulfilled. Then to Him is your return, and He will inform you of what you used to do.",
+    "full_lines": [
+      "It is He Who takes your souls by night and",
+      "knows what you do during daytime, then He",
+      "raises you up therein so that an appointed term",
+      "may be fulfilled. Then to Him is your return, and",
+      "He will inform you of what you used to do."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-An'aam 6:60",
+    "ref_y": 1331.8,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Say alhamdulillah before you check your phone this morning.",
+    "cta_lines": [
+      "Say alhamdulillah before you check your",
+      "phone this morning."
+    ],
+    "cta_size": 48,
+    "line_y": 1389.8,
+    "handle_y": 1535.8,
+    "handle_size": 27
+  },
+  "layout_hash": "aab134f56678406dd9ac9cec",
+  "created_at": "2026-12-29T05:43:50+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "006060"
+    ],
+    "done": false
+  }
+}

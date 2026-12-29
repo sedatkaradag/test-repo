@@ -1,0 +1,121 @@
+{
+  "entry_id": "quran:4:58",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah An-Nisaa 4:58",
+  "slot": "2026-12-30_reel-eu",
+  "publish_at": "2026-12-30T17:56:24Z",
+  "local_slot": "2026-12-30 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-30_reel-eu.jpg",
+  "video": "queue/2026-12-30_reel-eu.mp4",
+  "cover": "queue/2026-12-30_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Something you borrowed is still on your shelf\n\nAllah commands us to return trusts to their owners and to judge between people with justice. A borrowed book, a lent charger, money from a friend: give it back with care.\n\nSurah An-Nisaa 4:58\n\nReturn one borrowed thing this week, with a thank you.\n\n#amanah #honesty #muslimhabits #surahnisa\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "Indeed, Allah commands you to return trusts to their owners, and when you judge between people, judge with justice. What an excellent exhortation from Allah to you! Indeed, Allah is All-Hearing, All-Seeing (Surah An-Nisaa 4:58)",
+  "theme": "amanah / return trusts to their owners, judge with justice",
+  "review": "Independent reviewer approved: integrity ok, Arabic checked word by word and mark by mark, English/reference match, frame ok, caption ok",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:4:58",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Something you borrowed is still on your shelf",
+    "hook_lines": [
+      "Something you borrowed is",
+      "still on your shelf"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "004058",
+        "lines": [
+          "إِنَّ ٱللَّهَ يَأۡمُرُكُمۡ أَن تُؤَدُّواْ ٱلۡأَمَٰنَٰتِ إِلَىٰٓ أَهۡلِهَا وَإِذَا",
+          "حَكَمۡتُم بَيۡنَ ٱلنَّاسِ أَن تَحۡكُمُواْ بِٱلۡعَدۡلِۚ إِنَّ ٱللَّهَ",
+          "نِعِمَّا يَعِظُكُم بِهِۦٓۗ إِنَّ ٱللَّهَ كَانَ سَمِيعَۢا بَصِيرٗا ٥٨"
+        ],
+        "y": 598.0,
+        "meal": [
+          "Indeed, Allah commands you to return trusts to",
+          "their owners, and when you judge between",
+          "people, judge with justice. What an excellent",
+          "exhortation from Allah to you! Indeed, Allah is",
+          "All-Hearing, All-Seeing."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1000.0,
+    "full": "Indeed, Allah commands you to return trusts to their owners, and when you judge between people, judge with justice. What an excellent exhortation from Allah to you! Indeed, Allah is All-Hearing, All-Seeing.",
+    "full_lines": [
+      "Indeed, Allah commands you to return trusts to",
+      "their owners, and when you judge between",
+      "people, judge with justice. What an excellent",
+      "exhortation from Allah to you! Indeed, Allah is",
+      "All-Hearing, All-Seeing."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah An-Nisaa 4:58",
+    "ref_y": 1339.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Return one borrowed thing this week, with a thank you.",
+    "cta_lines": [
+      "Return one borrowed thing this week, with a",
+      "thank you."
+    ],
+    "cta_size": 48,
+    "line_y": 1397.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "f99959849a01cb77700fc680",
+  "created_at": "2026-12-29T05:45:09+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "004058"
+    ],
+    "done": false
+  }
+}
