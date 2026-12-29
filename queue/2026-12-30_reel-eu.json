@@ -17,7 +17,7 @@
   "review": "Independent reviewer approved: integrity ok, Arabic checked word by word and mark by mark, English/reference match, frame ok, caption ok",
   "flags": [],
   "integrity": "passed",
-  "status": "audio_pending",
+  "status": "ready",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -116,6 +116,15 @@
     "ayahs": [
       "004058"
     ],
-    "done": false
+    "done": true,
+    "failed": false,
+    "tried": [],
+    "seconds": 21.5,
+    "video_seconds": 24.7,
+    "verse_seconds": [
+      21.52
+    ],
+    "timing": "verse by verse",
+    "added_at": "2026-12-29T05:50:08+00:00"
   }
 }
