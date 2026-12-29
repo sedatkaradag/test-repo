@@ -26,6 +26,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 - 3 Ara, Alafasy: Al-An'am 6:162 · Al-Kafirun 109:2-3 · Al-Anbiya 21:35 · Fatir 35:15
 - 21 Ara, Alafasy: Yunus 10:62 · An-Nasr 110:2 · Luqman 31:17 · An-Najm 53:39
 - 28 Ara, Alafasy: Al-A'raf 7:56 · Al-'Adiyat 100:6 · Qaf 50:16 · Al-Hashr 59:22
+- 29 Ara, Alafasy: Ar-Rahman 55:26-27 · Ad-Duha 93:4-5 · Al-Hijr 15:9 · Al-Ahzab 33:41-42
 - Denenip kullanılmayan: Az-Zumar 39:53 (okuma uzun, video 111 sn oldu; yerine 54:17). Kullanılabilir.
 
 **Finish the Ayah**
@@ -125,6 +126,7 @@ Reels olarak paylaşılmış olması önemli değil; ona bakılmaz.
 | 2026-12-26 12:35 | 3D arı videosu, yeni bal girişi · kanal sesi · tilavet · müziksiz (74,3 sn) | An-Nahl 16:68 · Alafasy | It took one animal its whole life to make this much honey. | — | — | — | — | — | — | — | — |
 | 2026-12-27 13:34 | 3D at videosu, her ayete bir sahne · kanal sesi · tilavet · müziksiz (71,4 sn) | Al-'Adiyat 100:1-6 · Alafasy | One toe on each foot. Up to 70 km/h. | — | — | — | — | — | — | — | — |
 | 2026-12-28 12:49 | Guess the Surah (88,9 sn) | 7:56, 100:6, 50:16, 59:22 · Alafasy | Can you name all 4 Surahs? The last one is hard. | — | — | — | — | — | — | — | — |
+| 2026-12-29 12:55 | Guess the Surah (79,3 sn) | 55:26-27, 93:4-5, 15:9, 33:41-42 · Alafasy | Can you name all 4 Surahs? The last one is hard. | — | — | — | — | — | — | — | — |
 
 İlk iki quiz için uygulama içi ek istatistikler (tutma eğrisi, kaynak, takip) `notes/strategy.md` →
 "Elle yapılan testler" bölümünde.
@@ -694,3 +696,18 @@ Follow @thehalalalgorithm for more.
 - 2026-12-08 SubhanAllah x100 first-person cloud run (trial, samples/story_video/tasbih_run): owner posted as a trial Reel; did not take off ("tutmadı"). Owner: the same format works well on other channels, so do not draw conclusions from this one result.
 - 2026-12-10 Rajab has begun (trial, samples/story_video/rajab_begun): 9:36 Alafasy to anfusakum + Rajab du'a (Mishkat 1369, weak, owner's one-off exception), 12-month ring, 41 s. Caption first line: "Rajab has begun. And it comes with a warning from Allah."
 - 2026-12-22 Building a camel (trial, samples/story_video/camel_built): 3D camel built piece by piece, 88:17 Alafasy, female voice (af_heart), logo ending, 74.6 s. Posted by the owner as a trial Reel on 22 Dec 17:05 UTC; 137 viewers after 38 h, skip 48 %, 0 shares. Caption first line: "You have probably seen a camel before. Have you ever really looked at one?"
+
+**Guess the Surah, 29 Aralık** (sahibinin panelde onayladığı caption; 12:55 UTC'de paylaşıldı)
+
+Can you name all 4 Surahs? The last one is hard.
+
+Listen to the verse, pick your answer before the timer ends, then see if you got it right.
+
+Comment your score below (?/4) and send this to a friend to compare.
+
+Verses: Ar-Rahman 55:26-27 · Ad-Duha 93:4-5 · Al-Hijr 15:9 · Al-Ahzab 33:41-42
+Recitation: Mishary Rashid Alafasy
+
+Follow @thehalalalgorithm for more.
+
+#quran #guessthesurah #quranquiz #islamicquiz #quranverses #islam #muslim #alafasy
