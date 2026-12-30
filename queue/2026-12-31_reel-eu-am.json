@@ -17,7 +17,7 @@
   "review": "Approved round 2 (35:3 rejected round 1: unmarked question ending): integrity ok, Arabic and marks correct, English/reference match",
   "flags": [],
   "integrity": "passed",
-  "status": "audio_pending",
+  "status": "ready",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -84,6 +84,15 @@
     "ayahs": [
       "091009"
     ],
-    "done": false
+    "done": true,
+    "failed": false,
+    "tried": [],
+    "seconds": 3.6,
+    "video_seconds": 6.8,
+    "verse_seconds": [
+      3.55
+    ],
+    "timing": "verse by verse",
+    "added_at": "2026-12-30T05:51:35+00:00"
   }
 }

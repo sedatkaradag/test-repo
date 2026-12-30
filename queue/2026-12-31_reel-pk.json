@@ -17,7 +17,7 @@
   "review": "Approved round 1: integrity ok, Arabic and marks correct on card and Reel, English/reference match, caption accurate",
   "flags": [],
   "integrity": "passed",
-  "status": "audio_pending",
+  "status": "ready",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -102,6 +102,15 @@
     "ayahs": [
       "028016"
     ],
-    "done": false
+    "done": true,
+    "failed": false,
+    "tried": [],
+    "seconds": 17.2,
+    "video_seconds": 20.4,
+    "verse_seconds": [
+      17.16
+    ],
+    "timing": "verse by verse",
+    "added_at": "2026-12-30T05:52:51+00:00"
   }
 }

@@ -17,7 +17,7 @@
   "review": "Approved round 1: integrity ok, Arabic 27 words and marks correct, English/reference match, caption accurate",
   "flags": [],
   "integrity": "passed",
-  "status": "audio_pending",
+  "status": "ready",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -125,6 +125,15 @@
     "ayahs": [
       "031034"
     ],
-    "done": false
+    "done": true,
+    "failed": false,
+    "tried": [],
+    "seconds": 21.0,
+    "video_seconds": 24.2,
+    "verse_seconds": [
+      20.98
+    ],
+    "timing": "verse by verse",
+    "added_at": "2026-12-30T05:51:52+00:00"
   }
 }
