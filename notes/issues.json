@@ -377,5 +377,15 @@
     "source": "Analist, 2026-12-28",
     "status": "open",
     "opened_at": "2026-12-28T06:25:37Z"
+  },
+  {
+    "id": "S-035",
+    "kind": "code",
+    "title": "Kart soru cümlesi olan ayet sonuna soru işareti koymadı (35:3)",
+    "detail": "35:3 meali 'How can you then be deluded' ile işaretsiz bitiyor; kart ve Reels karesi sonuna '?' eklemedi, denetçi bu yüzden reddetti. İçerik 91:9 ile değiştirildi. Öneri: render/reels noktalama kuralı 'How can' gibi soru başlangıçlarını da tanısın.",
+    "ref": "quran:35:3",
+    "source": "Günlük içerik, 2026-12-30",
+    "status": "open",
+    "opened_at": "2026-12-30T05:49:26Z"
   }
 ]

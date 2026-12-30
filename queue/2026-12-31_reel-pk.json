@@ -1,0 +1,107 @@
+{
+  "entry_id": "quran:28:16",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Qasas 28:16",
+  "slot": "2026-12-31_reel-pk",
+  "publish_at": "2026-12-31T15:32:51Z",
+  "local_slot": "2026-12-31 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2026-12-31_reel-pk.jpg",
+  "video": "queue/2026-12-31_reel-pk.mp4",
+  "cover": "queue/2026-12-31_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "What Musa said after his mistake\n\nMusa said, “My Lord, I have wronged myself, so forgive me,” and Allah forgave him. He is the All-Forgiving, the Most Merciful, so turn to Him tonight with your own regret.\n\nSurah Al-Qasas 28:16\n\nSend this to someone carrying an old regret.\n\n#istighfar #tawbah #prophetmusa #surahqasas\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "He said, “My Lord, I have wronged myself, so forgive me,” Then He forgave him, for He is indeed the All-Forgiving, the Most Merciful (Surah Al-Qasas 28:16)",
+  "theme": "regret after a mistake / Musa's dua: I have wronged myself, so forgive me",
+  "review": "Approved round 1: integrity ok, Arabic and marks correct on card and Reel, English/reference match, caption accurate",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:28:16",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "What Musa said after his mistake",
+    "hook_lines": [
+      "What Musa said after his",
+      "mistake"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "028016",
+        "lines": [
+          "قَالَ رَبِّ إِنِّي ظَلَمۡتُ نَفۡسِي فَٱغۡفِرۡ لِي",
+          "فَغَفَرَ لَهُۥٓۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ ١٦"
+        ],
+        "y": 698.8,
+        "meal": [
+          "He said, “My Lord, I have wronged myself, so",
+          "forgive me,” Then He forgave him, for He is",
+          "indeed the All-Forgiving, the Most Merciful."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1040.8,
+    "full": "He said, “My Lord, I have wronged myself, so forgive me,” Then He forgave him, for He is indeed the All-Forgiving, the Most Merciful.",
+    "full_lines": [
+      "He said, “My Lord, I have wronged myself, so",
+      "forgive me,” Then He forgave him, for He is",
+      "indeed the All-Forgiving, the Most Merciful."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Qasas 28:16",
+    "ref_y": 1253.8,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone carrying an old regret.",
+    "cta_lines": [
+      "Send this to someone carrying an old regret."
+    ],
+    "cta_size": 48,
+    "line_y": 1311.8,
+    "handle_y": 1391.8,
+    "handle_size": 27
+  },
+  "layout_hash": "d9584972b55919d6185a745a",
+  "created_at": "2026-12-30T05:48:11+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "028016"
+    ],
+    "done": false
+  }
+}

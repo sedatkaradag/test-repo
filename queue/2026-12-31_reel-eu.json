@@ -1,0 +1,130 @@
+{
+  "entry_id": "quran:31:34",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Luqman 31:34",
+  "slot": "2026-12-31_reel-eu",
+  "publish_at": "2026-12-31T17:55:02Z",
+  "local_slot": "2026-12-31 13:00 America/New_York (±5 min)",
+  "image": "queue/2026-12-31_reel-eu.jpg",
+  "video": "queue/2026-12-31_reel-eu.mp4",
+  "cover": "queue/2026-12-31_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Nobody knows what 2027 holds. Allah does.\n\nThis ayah reminds us that no soul knows what it will do tomorrow, and that Allah is All-Knowing, All-Aware. Step into the new year leaning on the One who knows.\n\nSurah Luqman 31:34\n\nWhat is one worry you are leaving in Allah's hands for 2027?\n\n#newyear2027 #tawakkul #trustinallah #surahluqman\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "Indeed, Allah has the knowledge of the Hour. He sends down the rain and knows what is in the wombs. No soul knows what it will do tomorrow, nor does any soul know in which land it will die. Indeed, Allah is All-Knowing, All-Aware (Surah Luqman 31:34)",
+  "theme": "new year uncertainty / no soul knows what it will do tomorrow (New Year's Eve)",
+  "review": "Approved round 1: integrity ok, Arabic 27 words and marks correct, English/reference match, caption accurate",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:31:34",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Nobody knows what 2027 holds. Allah does.",
+    "hook_lines": [
+      "Nobody knows what 2027",
+      "holds. Allah does."
+    ],
+    "hook_size": 82,
+    "arabic_size": 58,
+    "verses": [
+      {
+        "ayah": "031034",
+        "lines": [
+          "إِنَّ ٱللَّهَ عِندَهُۥ عِلۡمُ ٱلسَّاعَةِ وَيُنَزِّلُ ٱلۡغَيۡثَ وَيَعۡلَمُ مَا",
+          "فِي ٱلۡأَرۡحَامِۖ وَمَا تَدۡرِي نَفۡسٞ مَّاذَا تَكۡسِبُ غَدٗاۖ وَمَا",
+          "تَدۡرِي نَفۡسُۢ بِأَيِّ أَرۡضٖ تَمُوتُۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرُۢ ٣٤"
+        ],
+        "y": 696.8,
+        "meal": [
+          "Indeed, Allah has the knowledge of the Hour. He sends down the",
+          "rain and knows what is in the wombs. No soul knows what it will",
+          "do tomorrow, nor does any soul know in which land it will die.",
+          "Indeed, Allah is All-Knowing, All-Aware."
+        ]
+      }
+    ],
+    "meal_size": 34,
+    "meal_y": 1065.8,
+    "full": "Indeed, Allah has the knowledge of the Hour. He sends down the rain and knows what is in the wombs. No soul knows what it will do tomorrow, nor does any soul know in which land it will die. Indeed, Allah is All-Knowing, All-Aware.",
+    "full_lines": [
+      "Indeed, Allah has the knowledge of the Hour. He sends down the",
+      "rain and knows what is in the wombs. No soul knows what it will",
+      "do tomorrow, nor does any soul know in which land it will die.",
+      "Indeed, Allah is All-Knowing, All-Aware."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Luqman 31:34",
+    "ref_y": 1273.8,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "What is one worry you are leaving in Allah's hands for 2027?",
+    "cta_lines": [
+      "What is one worry you are leaving in Allah's hands for 2027?"
+    ],
+    "cta_size": 36,
+    "line_y": 1331.8,
+    "handle_y": 1394.8,
+    "handle_size": 27
+  },
+  "layout_hash": "764a32e35fbf6d4b4282b037",
+  "created_at": "2026-12-30T05:48:43+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "031034"
+    ],
+    "done": false
+  }
+}

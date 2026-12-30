@@ -1,0 +1,94 @@
+{
+  "entry_id": "quran:73:10",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Muzzammil 73:10",
+  "slot": "2026-12-31_reel-us",
+  "publish_at": "2027-01-01T01:30:16Z",
+  "local_slot": "2026-12-31 20:30 America/New_York (±5 min)",
+  "image": "queue/2026-12-31_reel-us.jpg",
+  "video": "queue/2026-12-31_reel-us.mp4",
+  "cover": "queue/2026-12-31_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "For the words that still sting tonight\n\nThis ayah says to bear patiently what they say, and to avoid them in a gracious manner. Not every hurtful word needs an answer from you.\n\nSurah Al-Muzzammil 73:10\n\nSend this to someone who is hurt by what people say.\n\n#patience #sabr #hurtfulwords #surahmuzzammil\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "Bear patiently what they say, and avoid them in a gracious manner (Surah Al-Muzzammil 73:10)",
+  "theme": "hurtful words / bear patiently what they say, avoid them graciously (Thursday night)",
+  "review": "Approved round 1: integrity ok, Arabic and marks correct, English/reference match, caption faithful and calm",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:73:10",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "For the words that still sting tonight",
+    "hook_lines": [
+      "For the words that still sting",
+      "tonight"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "073010",
+        "lines": [
+          "وَٱصۡبِرۡ عَلَىٰ مَا يَقُولُونَ وَٱهۡجُرۡهُمۡ هَجۡرٗا",
+          "جَمِيلٗا ١٠"
+        ],
+        "y": 697.6,
+        "meal": [
+          "Bear patiently what they say, and avoid them in a",
+          "gracious manner."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1039.6,
+    "full": "Bear patiently what they say, and avoid them in a gracious manner.",
+    "full_lines": [
+      "Bear patiently what they say, and avoid them in a",
+      "gracious manner."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Muzzammil 73:10",
+    "ref_y": 1189.6,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who is hurt by what people say.",
+    "cta_lines": [
+      "Send this to someone who is hurt by what",
+      "people say."
+    ],
+    "cta_size": 48,
+    "line_y": 1247.6,
+    "handle_y": 1393.6,
+    "handle_size": 27
+  },
+  "layout_hash": "d732499470938d3345ca3d5d",
+  "created_at": "2026-12-30T05:49:00+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "073010"
+    ],
+    "done": false
+  }
+}

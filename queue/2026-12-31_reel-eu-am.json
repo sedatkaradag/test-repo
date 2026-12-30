@@ -1,0 +1,89 @@
+{
+  "entry_id": "quran:91:9",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Ash-Shams 91:9",
+  "slot": "2026-12-31_reel-eu-am",
+  "publish_at": "2026-12-31T07:14:30Z",
+  "local_slot": "2026-12-31 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2026-12-31_reel-eu-am.jpg",
+  "video": "queue/2026-12-31_reel-eu-am.mp4",
+  "cover": "queue/2026-12-31_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "A self-improvement goal for the last day of 2026\n\nThis ayah ties success to one thing: purifying your soul. Before the new year begins, pick one habit that cleans your heart and start it this morning.\n\nSurah Ash-Shams 91:9\n\nPick one bad habit to drop before 2027 begins.\n\n#selfimprovement #tazkiyah #purifyyoursoul #surahshams\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "Indeed, he who purifies his soul will attain success (Surah Ash-Shams 91:9)",
+  "theme": "self-improvement / he who purifies his soul will attain success (Thursday)",
+  "review": "Approved round 2 (35:3 rejected round 1: unmarked question ending): integrity ok, Arabic and marks correct, English/reference match",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:91:9",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "A self-improvement goal for the last day of 2026",
+    "hook_lines": [
+      "A self-improvement goal for",
+      "the last day of 2026"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "091009",
+        "lines": [
+          "قَدۡ أَفۡلَحَ مَن زَكَّىٰهَا ٩"
+        ],
+        "y": 786.4,
+        "meal": [
+          "Indeed, he who purifies his soul will attain",
+          "success."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 972.4,
+    "full": "Indeed, he who purifies his soul will attain success.",
+    "full_lines": [
+      "Indeed, he who purifies his soul will attain",
+      "success."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Ash-Shams 91:9",
+    "ref_y": 1122.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Pick one bad habit to drop before 2027 begins.",
+    "cta_lines": [
+      "Pick one bad habit to drop before 2027 begins."
+    ],
+    "cta_size": 48,
+    "line_y": 1180.4,
+    "handle_y": 1260.4,
+    "handle_size": 27
+  },
+  "layout_hash": "b0b182d0174a7b065c827a4f",
+  "created_at": "2026-12-30T05:49:16+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "091009"
+    ],
+    "done": false
+  }
+}
