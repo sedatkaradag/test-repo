@@ -17,7 +17,7 @@
   "review": "Approved round 2 (35:3 rejected round 1: unmarked question ending): integrity ok, Arabic and marks correct, English/reference match",
   "flags": [],
   "integrity": "passed",
-  "status": "publishing",
+  "status": "published",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -94,5 +94,9 @@
     ],
     "timing": "verse by verse",
     "added_at": "2026-12-30T05:51:35+00:00"
-  }
+  },
+  "story_media_id": "17895864981620424",
+  "story_kind": "video",
+  "media_id": "18358676035265585",
+  "posted_at": "2026-12-31T07:15:47+00:00"
 }
