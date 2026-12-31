@@ -17,7 +17,7 @@
   "review": "Approved round 1: integrity ok, Arabic and marks correct on card and Reel, English/reference match, caption accurate",
   "flags": [],
   "integrity": "passed",
-  "status": "publishing",
+  "status": "published",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -112,5 +112,9 @@
     ],
     "timing": "verse by verse",
     "added_at": "2026-12-30T05:52:51+00:00"
-  }
+  },
+  "story_media_id": "18179661523454318",
+  "story_kind": "video",
+  "media_id": "18354225304248508",
+  "posted_at": "2026-12-31T15:33:57+00:00"
 }
