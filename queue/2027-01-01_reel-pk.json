@@ -1,0 +1,139 @@
+{
+  "entry_id": "quran:4:1",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah An-Nisaa 4:1",
+  "slot": "2027-01-01_reel-pk",
+  "publish_at": "2027-01-01T15:31:23Z",
+  "local_slot": "2027-01-01 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2027-01-01_reel-pk.jpg",
+  "video": "queue/2027-01-01_reel-pk.mp4",
+  "cover": "queue/2027-01-01_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "When did you last call that relative?\n\nThis ayah reminds us that we all come from a single soul, and tells us to be mindful of our kinship ties, for Allah is ever Watchful. One phone call tonight can keep a tie alive.\n\nSurah An-Nisaa 4:1\n\nCall one relative you have not spoken to in months.\n\n#silaturahim #familyties #surahnisa #muslimfamily\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "O mankind, fear your Lord Who created you from a single soul, and created from it its mate, and from both of them created countless men and women. Fear Allah in Whose name you ask one another, and be mindful of your kinship ties, for Allah is ever Watchful over you (Surah An-Nisaa 4:1)",
+  "theme": "family ties / be mindful of your kinship ties",
+  "review": "approve r1: Arabic and pause signs checked, English/reference match, reel frame ok, caption accurate",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:4:1",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "When did you last call that relative?",
+    "hook_lines": [
+      "When did you last call that",
+      "relative?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 50,
+    "verses": [
+      {
+        "ayah": "004001",
+        "lines": [
+          "يَٰٓأَيُّهَا ٱلنَّاسُ ٱتَّقُواْ رَبَّكُمُ ٱلَّذِي خَلَقَكُم مِّن نَّفۡسٖ وَٰحِدَةٖ",
+          "وَخَلَقَ مِنۡهَا زَوۡجَهَا وَبَثَّ مِنۡهُمَا رِجَالٗا كَثِيرٗا وَنِسَآءٗۚ وَٱتَّقُواْ ٱللَّهَ",
+          "ٱلَّذِي تَسَآءَلُونَ بِهِۦ وَٱلۡأَرۡحَامَۚ إِنَّ ٱللَّهَ كَانَ عَلَيۡكُمۡ رَقِيبٗا ١"
+        ],
+        "y": 697.6,
+        "meal": [
+          "O mankind, fear your Lord Who created you from a single soul,",
+          "and created from it its mate, and from both of them created",
+          "countless men and women. Fear Allah in Whose name you ask one",
+          "another, and be mindful of your kinship ties, for Allah is ever",
+          "Watchful over you."
+        ]
+      }
+    ],
+    "meal_size": 34,
+    "meal_y": 1018.6,
+    "full": "O mankind, fear your Lord Who created you from a single soul, and created from it its mate, and from both of them created countless men and women. Fear Allah in Whose name you ask one another, and be mindful of your kinship ties, for Allah is ever Watchful over you.",
+    "full_lines": [
+      "O mankind, fear your Lord Who created you from a single soul,",
+      "and created from it its mate, and from both of them created",
+      "countless men and women. Fear Allah in Whose name you ask one",
+      "another, and be mindful of your kinship ties, for Allah is ever",
+      "Watchful over you."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah An-Nisaa 4:1",
+    "ref_y": 1272.6,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Call one relative you have not spoken to in months.",
+    "cta_lines": [
+      "Call one relative you have not spoken to in months."
+    ],
+    "cta_size": 36,
+    "line_y": 1330.6,
+    "handle_y": 1393.6,
+    "handle_size": 27
+  },
+  "layout_hash": "7906afe2b30c3789b0e14bea",
+  "created_at": "2026-12-31T05:45:03+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "004001"
+    ],
+    "done": false
+  }
+}

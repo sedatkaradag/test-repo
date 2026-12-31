@@ -1,0 +1,96 @@
+{
+  "entry_id": "quran:36:82",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Yaseen 36:82",
+  "slot": "2027-01-01_reel-eu-am",
+  "publish_at": "2027-01-01T07:11:04Z",
+  "local_slot": "2027-01-01 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2027-01-01_reel-eu-am.jpg",
+  "video": "queue/2027-01-01_reel-eu-am.mp4",
+  "cover": "queue/2027-01-01_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "What feels impossible to you takes one word for Allah\n\nThis ayah says that whenever Allah wills something to be, He only says to it, “Be”, and it is. On this first Friday of 2027, ask Him again for the thing you stopped asking for.\n\nSurah Yaseen 36:82\n\nMake one dua today that you had given up on.\n\n#jummahmubarak #dua #surahyaseen #neverlosehope\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Whenever He wills something to be, He only says to it, “Be”, and it is (Surah Yaseen 36:82)",
+  "theme": "the impossible / Allah only says Be, and it is (Friday, New Year's Day)",
+  "review": "approve r1: Arabic checked mark by mark, English/reference match, reel frame ok, caption correct",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:36:82",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "What feels impossible to you takes one word for Allah",
+    "hook_lines": [
+      "What feels impossible to you",
+      "takes one word for Allah"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "036082",
+        "lines": [
+          "إِنَّمَآ أَمۡرُهُۥٓ إِذَآ أَرَادَ شَيۡـًٔا أَن يَقُولَ لَهُۥ",
+          "كُن فَيَكُونُ ٨٢"
+        ],
+        "y": 724.0,
+        "meal": [
+          "Whenever He wills something to be, He only",
+          "says to it, “Be”, and it is."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1066.0,
+    "full": "Whenever He wills something to be, He only says to it, “Be”, and it is.",
+    "full_lines": [
+      "Whenever He wills something to be, He only",
+      "says to it, “Be”, and it is."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Yaseen 36:82",
+    "ref_y": 1216.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Make one dua today that you had given up on.",
+    "cta_lines": [
+      "Make one dua today that you had given up on."
+    ],
+    "cta_size": 48,
+    "line_y": 1274.0,
+    "handle_y": 1354.0,
+    "handle_size": 27
+  },
+  "layout_hash": "a3675ee3e735f1cb6fc9f79f",
+  "created_at": "2026-12-31T05:44:31+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "036082"
+    ],
+    "done": false
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "entry_id": "quran:17:29",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Israa 17:29",
+  "slot": "2027-01-01_reel-eu",
+  "publish_at": "2027-01-01T17:55:16Z",
+  "local_slot": "2027-01-01 13:00 America/New_York (±5 min)",
+  "image": "queue/2027-01-01_reel-eu.jpg",
+  "video": "queue/2027-01-01_reel-eu.mp4",
+  "cover": "queue/2027-01-01_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "Your January budget, in one ayah\n\nThis ayah warns against both extremes: holding back too much and giving too freely, for either one ends in blame and loss. Plan this month's spending in the balance between them.\n\nSurah Al-Israa 17:29\n\nWhich one do you lean toward, holding back or overspending?\n\n#muslimfinance #budgeting #moneytips #surahisra\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Do not be too tight-fisted, nor too open-handed, for you will end up blameworthy and destitute (Surah Al-Israa 17:29)",
+  "theme": "money balance / neither tight-fisted nor open-handed (January budget)",
+  "review": "approve r1: Arabic checked mark by mark, English/reference match, reel frame ok, caption fair paraphrase",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:17:29",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Your January budget, in one ayah",
+    "hook_lines": [
+      "Your January budget, in one",
+      "ayah"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "017029",
+        "lines": [
+          "وَلَا تَجۡعَلۡ يَدَكَ مَغۡلُولَةً إِلَىٰ عُنُقِكَ وَلَا",
+          "تَبۡسُطۡهَا كُلَّ ٱلۡبَسۡطِ فَتَقۡعُدَ مَلُومٗا",
+          "مَّحۡسُورًا ٢٩"
+        ],
+        "y": 635.2,
+        "meal": [
+          "Do not be too tight-fisted, nor too open-handed,",
+          "for you will end up blameworthy and destitute."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1133.2,
+    "full": "Do not be too tight-fisted, nor too open-handed, for you will end up blameworthy and destitute.",
+    "full_lines": [
+      "Do not be too tight-fisted, nor too open-handed,",
+      "for you will end up blameworthy and destitute."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Israa 17:29",
+    "ref_y": 1283.2,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Which one do you lean toward, holding back or overspending?",
+    "cta_lines": [
+      "Which one do you lean toward, holding back",
+      "or overspending?"
+    ],
+    "cta_size": 48,
+    "line_y": 1341.2,
+    "handle_y": 1487.2,
+    "handle_size": 27
+  },
+  "layout_hash": "5deac6dcbfad245c729c47b9",
+  "created_at": "2026-12-31T05:45:25+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "017029"
+    ],
+    "done": false
+  }
+}
