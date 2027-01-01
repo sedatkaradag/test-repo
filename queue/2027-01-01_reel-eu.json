@@ -17,7 +17,7 @@
   "review": "approve r1: Arabic checked mark by mark, English/reference match, reel frame ok, caption fair paraphrase",
   "flags": [],
   "integrity": "passed",
-  "status": "publishing",
+  "status": "published",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -104,5 +104,9 @@
     ],
     "timing": "verse by verse",
     "added_at": "2026-12-31T05:49:25+00:00"
-  }
+  },
+  "story_media_id": "18115939244305275",
+  "story_kind": "video",
+  "media_id": "17920666158481937",
+  "posted_at": "2027-01-01T17:56:20+00:00"
 }
