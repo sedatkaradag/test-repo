@@ -1,0 +1,122 @@
+{
+  "entry_id": "quran:6:63",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-An'aam 6:63",
+  "slot": "2027-01-02_reel-eu",
+  "publish_at": "2027-01-02T17:56:26Z",
+  "local_slot": "2027-01-02 13:00 America/New_York (±5 min)",
+  "image": "queue/2027-01-02_reel-eu.jpg",
+  "video": "queue/2027-01-02_reel-eu.mp4",
+  "cover": "queue/2027-01-02_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "You promised Allah something when things were bad\n\nThis ayah asks who rescues you from the darkness of land and sea, when you call on Him humbly and privately, promising to be grateful if He saves you. Now that the hard days have passed, keep that promise.\n\nSurah Al-An'aam 6:63\n\nName one promise you made to Allah in a hard time.\n\n#gratitude #shukr #keepyourpromise #surahanam\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "Say, “Who rescues you from the darkness of the land and sea? You invoke Him humbly and privately, ‘If only He rescues us from this, we will certainly be among those who are grateful.’” (Surah Al-An'aam 6:63)",
+  "theme": "promises made in hardship / who rescues you from the darkness",
+  "review": "approve: integrity ok, Arabic checked mark by mark, English/reference match, caption accurate and calm",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:6:63",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "You promised Allah something when things were bad",
+    "hook_lines": [
+      "You promised Allah",
+      "something when things were",
+      "bad"
+    ],
+    "hook_size": 82,
+    "arabic_size": 62,
+    "verses": [
+      {
+        "ayah": "006063",
+        "lines": [
+          "قُلۡ مَن يُنَجِّيكُم مِّن ظُلُمَٰتِ ٱلۡبَرِّ وَٱلۡبَحۡرِ",
+          "تَدۡعُونَهُۥ تَضَرُّعٗا وَخُفۡيَةٗ لَّئِنۡ أَنجَىٰنَا مِنۡ هَٰذِهِۦ",
+          "لَنَكُونَنَّ مِنَ ٱلشَّٰكِرِينَ ٦٣"
+        ],
+        "y": 710.2,
+        "meal": [
+          "Say, “Who rescues you from the darkness of the land",
+          "and sea? You invoke Him humbly and privately, ‘If",
+          "only He rescues us from this, we will certainly be",
+          "among those who are grateful.’”"
+        ]
+      }
+    ],
+    "meal_size": 42,
+    "meal_y": 1100.2,
+    "full": "Say, “Who rescues you from the darkness of the land and sea? You invoke Him humbly and privately, ‘If only He rescues us from this, we will certainly be among those who are grateful.’”",
+    "full_lines": [
+      "Say, “Who rescues you from the darkness of the land",
+      "and sea? You invoke Him humbly and privately, ‘If",
+      "only He rescues us from this, we will certainly be",
+      "among those who are grateful.’”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-An'aam 6:63",
+    "ref_y": 1352.2,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Name one promise you made to Allah in a hard time.",
+    "cta_lines": [
+      "Name one promise you made to Allah in a hard",
+      "time."
+    ],
+    "cta_size": 44,
+    "line_y": 1410.2,
+    "handle_y": 1544.2,
+    "handle_size": 27
+  },
+  "layout_hash": "dd1f40886d43515d718ba314",
+  "created_at": "2027-01-01T05:46:29+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "006063"
+    ],
+    "done": false
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "entry_id": "quran:7:200",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-A'raaf 7:200",
+  "slot": "2027-01-02_reel-pk",
+  "publish_at": "2027-01-02T15:30:01Z",
+  "local_slot": "2027-01-02 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2027-01-02_reel-pk.jpg",
+  "video": "queue/2027-01-02_reel-pk.mp4",
+  "cover": "queue/2027-01-02_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "Try this the next time temptation hits\n\nThis ayah teaches that when you are tempted by Satan, you should seek refuge with Allah, who is All-Hearing, All-Knowing. Pause, and turn to the One who hears you.\n\nSurah Al-A'raaf 7:200\n\nTeach this to someone younger than you this week.\n\n#temptation #audhubillah #selfcontrol #surahaaraf\n\nRecitation: Mishary Alafasy",
+  "alt_text": "If you are tempted by Satan, seek refuge with Allah, for He is All-Hearing, All-Knowing (Surah Al-A'raaf 7:200)",
+  "theme": "temptation / seek refuge with Allah",
+  "review": "approve (round 3): integrity ok, Arabic checked mark by mark, English/reference match, caption accurate",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:7:200",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Try this the next time temptation hits",
+    "hook_lines": [
+      "Try this the next time",
+      "temptation hits"
+    ],
+    "hook_size": 82,
+    "arabic_size": 80,
+    "verses": [
+      {
+        "ayah": "007200",
+        "lines": [
+          "وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيۡطَٰنِ نَزۡغٞ",
+          "فَٱسۡتَعِذۡ بِٱللَّهِۚ إِنَّهُۥ سَمِيعٌ عَلِيمٌ ٢٠٠"
+        ],
+        "y": 697.6,
+        "meal": [
+          "If you are tempted by Satan, seek refuge with",
+          "Allah, for He is All-Hearing, All-Knowing."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1039.6,
+    "full": "If you are tempted by Satan, seek refuge with Allah, for He is All-Hearing, All-Knowing.",
+    "full_lines": [
+      "If you are tempted by Satan, seek refuge with",
+      "Allah, for He is All-Hearing, All-Knowing."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-A'raaf 7:200",
+    "ref_y": 1189.6,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Teach this to someone younger than you this week.",
+    "cta_lines": [
+      "Teach this to someone younger than you this",
+      "week."
+    ],
+    "cta_size": 48,
+    "line_y": 1247.6,
+    "handle_y": 1393.6,
+    "handle_size": 27
+  },
+  "layout_hash": "aab98edb68a208e14bef27e0",
+  "created_at": "2027-01-01T05:49:37+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "007200"
+    ],
+    "done": false
+  }
+}

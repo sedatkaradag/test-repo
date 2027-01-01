@@ -1,0 +1,128 @@
+{
+  "entry_id": "quran:24:41",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah An-Noor 24:41",
+  "slot": "2027-01-02_reel-eu-am",
+  "publish_at": "2027-01-02T07:17:25Z",
+  "local_slot": "2027-01-02 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2027-01-02_reel-eu-am.jpg",
+  "video": "queue/2027-01-02_reel-eu-am.mp4",
+  "cover": "queue/2027-01-02_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Morning dhikr: even the birds know theirs\n\nThis ayah says all who are in the heavens and earth glorify Allah, as do the birds with wings outspread, and each knows its way of praying and glorification. Join them before the day gets busy.\n\nSurah An-Noor 24:41\n\nSay SubhanAllah each time you hear a bird today.\n\n#morningdhikr #subhanallah #dhikr #surahnoor\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "Do you not see that all those who are in the heavens and earth glorify Allah, as do the birds with wings outspread? Each knows its [way of] praying and glorification. And Allah is All-Knowing of what they do (Surah An-Noor 24:41)",
+  "theme": "morning dhikr / the birds glorify Allah (Saturday morning)",
+  "review": "approve: integrity ok, Arabic checked mark by mark on card and reel, English/reference match, caption correct",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:24:41",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Morning dhikr: even the birds know theirs",
+    "hook_lines": [
+      "Morning dhikr: even the",
+      "birds know theirs"
+    ],
+    "hook_size": 82,
+    "arabic_size": 64,
+    "verses": [
+      {
+        "ayah": "024041",
+        "lines": [
+          "أَلَمۡ تَرَ أَنَّ ٱللَّهَ يُسَبِّحُ لَهُۥ مَن فِي ٱلسَّمَٰوَٰتِ",
+          "وَٱلۡأَرۡضِ وَٱلطَّيۡرُ صَٰٓفَّٰتٖۖ كُلّٞ قَدۡ عَلِمَ صَلَاتَهُۥ",
+          "وَتَسۡبِيحَهُۥۗ وَٱللَّهُ عَلِيمُۢ بِمَا يَفۡعَلُونَ ٤١"
+        ],
+        "y": 598.0,
+        "meal": [
+          "Do you not see that all those who are in the",
+          "heavens and earth glorify Allah, as do the birds",
+          "with wings outspread? Each knows its [way of]",
+          "praying and glorification. And Allah is",
+          "All-Knowing of what they do."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1000.0,
+    "full": "Do you not see that all those who are in the heavens and earth glorify Allah, as do the birds with wings outspread? Each knows its [way of] praying and glorification. And Allah is All-Knowing of what they do.",
+    "full_lines": [
+      "Do you not see that all those who are in the",
+      "heavens and earth glorify Allah, as do the birds",
+      "with wings outspread? Each knows its [way of]",
+      "praying and glorification. And Allah is",
+      "All-Knowing of what they do."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah An-Noor 24:41",
+    "ref_y": 1339.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Say SubhanAllah each time you hear a bird today.",
+    "cta_lines": [
+      "Say SubhanAllah each time you hear a bird",
+      "today."
+    ],
+    "cta_size": 48,
+    "line_y": 1397.0,
+    "handle_y": 1543.0,
+    "handle_size": 27
+  },
+  "layout_hash": "74b28249aed04701b7b45e91",
+  "created_at": "2027-01-01T05:46:08+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "024041"
+    ],
+    "done": false
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "entry_id": "quran:28:79-80",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Qasas 28:79-80",
+  "slot": "2027-01-02_reel-us",
+  "publish_at": "2027-01-03T01:33:30Z",
+  "local_slot": "2027-01-02 20:30 America/New_York (±5 min)",
+  "image": "queue/2027-01-02_reel-us.jpg",
+  "video": "queue/2027-01-02_reel-us.mp4",
+  "cover": "queue/2027-01-02_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "Scrolling through lives you wish you had?\n\nWhen Korah came out in all his glamor, some wished for what he had. Those given knowledge said Allah's reward is better for those who believe and do good. Put the phone down with that thought tonight.\n\nSurah Al-Qasas 28:79-80\n\nSend this to someone who keeps comparing their life online.\n\n#envy #comparison #contentment #surahqasas\n\nRecitation: Yasser Al-Dosari",
+  "alt_text": "He came out before his people in all his glamor. Those who desired the life of this world said, “Oh, would that we had the like of what Korah has been given! He is indeed a man of great fortune.” But those who were given knowledge said, “Woe to you! Allah’s reward is better for those who believe and do righteous deeds. But none will attain this except those who are steadfast.” (Surah Al-Qasas 28:79-80)",
+  "theme": "envy and comparison / Korah's glamor vs Allah's reward (Saturday night)",
+  "review": "approve: integrity ok, Arabic checked mark by mark, verse numbers correct, English matches, caption accurate",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:28:79-80",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Scrolling through lives you wish you had?",
+    "hook_lines": [
+      "Scrolling through lives you",
+      "wish you had?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 50,
+    "verses": [
+      {
+        "ayah": "028079",
+        "lines": [
+          "فَخَرَجَ عَلَىٰ قَوۡمِهِۦ فِي زِينَتِهِۦۖ قَالَ ٱلَّذِينَ يُرِيدُونَ ٱلۡحَيَوٰةَ ٱلدُّنۡيَا",
+          "يَٰلَيۡتَ لَنَا مِثۡلَ مَآ أُوتِيَ قَٰرُونُ إِنَّهُۥ لَذُو حَظٍّ عَظِيمٖ ٧٩"
+        ],
+        "y": 640.4,
+        "meal": [
+          "He came out before his people in all his glamor. Those who",
+          "desired the life of this world said, “Oh, would that we had the like",
+          "of what Korah has been given! He is indeed a man of great",
+          "fortune.”"
+        ]
+      },
+      {
+        "ayah": "028080",
+        "lines": [
+          "وَقَالَ ٱلَّذِينَ أُوتُواْ ٱلۡعِلۡمَ وَيۡلَكُمۡ ثَوَابُ ٱللَّهِ خَيۡرٞ لِّمَنۡ ءَامَنَ",
+          "وَعَمِلَ صَٰلِحٗاۚ وَلَا يُلَقَّىٰهَآ إِلَّا ٱلصَّٰبِرُونَ ٨٠"
+        ],
+        "y": 834.4,
+        "meal": [
+          "But those who were given knowledge said, “Woe to you! Allah’s",
+          "reward is better for those who believe and do righteous deeds. But",
+          "none will attain this except those who are steadfast.”"
+        ]
+      }
+    ],
+    "meal_size": 34,
+    "meal_y": 1058.4,
+    "full": "He came out before his people in all his glamor. Those who desired the life of this world said, “Oh, would that we had the like of what Korah has been given! He is indeed a man of great fortune.” But those who were given knowledge said, “Woe to you! Allah’s reward is better for those who believe and do righteous deeds. But none will attain this except those who are steadfast.”",
+    "full_lines": [
+      "He came out before his people in all his glamor. Those who",
+      "desired the life of this world said, “Oh, would that we had the like",
+      "of what Korah has been given! He is indeed a man of great",
+      "fortune.” But those who were given knowledge said, “Woe to you!",
+      "Allah’s reward is better for those who believe and do righteous",
+      "deeds. But none will attain this except those who are steadfast.”"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "ref": "Surah Al-Qasas 28:79-80",
+    "ref_y": 1358.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who keeps comparing their life online.",
+    "cta_lines": [
+      "Send this to someone who keeps comparing their life online."
+    ],
+    "cta_size": 36,
+    "line_y": 1416.4,
+    "handle_y": 1479.4,
+    "handle_size": 27
+  },
+  "layout_hash": "50f436af2d7d34783941747b",
+  "created_at": "2027-01-01T05:47:04+00:00",
+  "audio": {
+    "reciter": "Yasser_Ad-Dussary_128kbps",
+    "reciter_name": "Yasser Al-Dosari",
+    "ayahs": [
+      "028079",
+      "028080"
+    ],
+    "done": false
+  }
+}
