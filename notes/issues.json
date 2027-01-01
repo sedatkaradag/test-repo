@@ -387,5 +387,15 @@
     "source": "Günlük içerik, 2026-12-30",
     "status": "open",
     "opened_at": "2026-12-30T05:49:26Z"
+  },
+  {
+    "id": "S-036",
+    "kind": "code",
+    "title": "Hesap istatistikleri tutarsız (takipçi kontrolü)",
+    "detail": "followers 1317; counts that do not fit the daily follows: [{'at': '2027-01-01T03:16:25+00:00', 'followers_count': 1317, 'range': [53, 58], 'common_so_far': [50, 50]}]; differences from Instagram's daily series: []",
+    "ref": "",
+    "source": "Gece istatistik",
+    "status": "open",
+    "opened_at": "2027-01-01T18:36:32Z"
   }
 ]
