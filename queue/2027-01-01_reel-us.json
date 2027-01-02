@@ -17,7 +17,7 @@
   "review": "approve r2: Arabic checked mark by mark, English/reference match, reel frame ok, caption grammar fixed after r1",
   "flags": [],
   "integrity": "passed",
-  "status": "ready",
+  "status": "publishing",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
