@@ -1,0 +1,130 @@
+{
+  "entry_id": "quran:5:8",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Maaida 5:8",
+  "slot": "2027-01-03_reel-eu-am",
+  "publish_at": "2027-01-03T07:11:20Z",
+  "local_slot": "2027-01-03 08:15 Europe/Berlin (±5 min)",
+  "image": "queue/2027-01-03_reel-eu-am.jpg",
+  "video": "queue/2027-01-03_reel-eu-am.mp4",
+  "cover": "queue/2027-01-03_reel-eu-am_cover.jpg",
+  "trial": false,
+  "caption": "Someone you dislike deserves justice from you too\n\nThis ayah tells the believers to stand firm for Allah as true witnesses, and not to let the hatred of a people lead them away from justice. Being just, it says, is closer to righteousness.\n\nSurah Al-Maaida 5:8\n\nBe fair today to one person you find hard to like.\n\n#justice #fairness #surahmaidah #muslimcharacter\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "O you who believe, stand firm for Allah by bearing true testimony, and do not let the hatred of a people lead you away from justice. Be just; that is closer to righteousness. And fear Allah, for Allah is All-Aware of what you do (Surah Al-Maaida 5:8)",
+  "theme": "justice toward those you dislike / do not let hatred lead you away from justice (Sunday)",
+  "review": "approve: Arabic checked word by word on card and reel, English and reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:5:8",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Someone you dislike deserves justice from you too",
+    "hook_lines": [
+      "Someone you dislike",
+      "deserves justice from you too"
+    ],
+    "hook_size": 82,
+    "arabic_size": 56,
+    "verses": [
+      {
+        "ayah": "005008",
+        "lines": [
+          "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ كُونُواْ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ بِٱلۡقِسۡطِۖ",
+          "وَلَا يَجۡرِمَنَّكُمۡ شَنَـَٔانُ قَوۡمٍ عَلَىٰٓ أَلَّا تَعۡدِلُواْۚ ٱعۡدِلُواْ هُوَ",
+          "أَقۡرَبُ لِلتَّقۡوَىٰۖ وَٱتَّقُواْ ٱللَّهَۚ إِنَّ ٱللَّهَ خَبِيرُۢ بِمَا تَعۡمَلُونَ ٨"
+        ],
+        "y": 701.6,
+        "meal": [
+          "O you who believe, stand firm for Allah by bearing true testimony,",
+          "and do not let the hatred of a people lead you away from justice.",
+          "Be just; that is closer to righteousness. And fear Allah, for Allah is",
+          "All-Aware of what you do."
+        ]
+      }
+    ],
+    "meal_size": 34,
+    "meal_y": 1058.6,
+    "full": "O you who believe, stand firm for Allah by bearing true testimony, and do not let the hatred of a people lead you away from justice. Be just; that is closer to righteousness. And fear Allah, for Allah is All-Aware of what you do.",
+    "full_lines": [
+      "O you who believe, stand firm for Allah by bearing true testimony,",
+      "and do not let the hatred of a people lead you away from justice.",
+      "Be just; that is closer to righteousness. And fear Allah, for Allah is",
+      "All-Aware of what you do."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Maaida 5:8",
+    "ref_y": 1266.6,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Be fair today to one person you find hard to like.",
+    "cta_lines": [
+      "Be fair today to one person you find hard to like."
+    ],
+    "cta_size": 36,
+    "line_y": 1324.6,
+    "handle_y": 1387.6,
+    "handle_size": 27
+  },
+  "layout_hash": "441dfe163166cbad6be71be0",
+  "created_at": "2027-01-02T05:44:01+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "005008"
+    ],
+    "done": false
+  }
+}

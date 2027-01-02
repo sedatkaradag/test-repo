@@ -1,0 +1,118 @@
+{
+  "entry_id": "quran:12:53",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Yusuf 12:53",
+  "slot": "2027-01-03_reel-eu",
+  "publish_at": "2027-01-03T18:04:00Z",
+  "local_slot": "2027-01-03 13:00 America/New_York (±5 min)",
+  "image": "queue/2027-01-03_reel-eu.jpg",
+  "video": "queue/2027-01-03_reel-eu.mp4",
+  "cover": "queue/2027-01-03_reel-eu_cover.jpg",
+  "trial": false,
+  "caption": "The sentence most of us find hard to say\n\n\"I do not absolve myself of blame.\" This ayah says the human soul prompts one to evil, except those to whom Allah shows mercy, and that He is All-Forgiving, Most Merciful. Admit the mistake, then turn to the One who forgives.\n\nSurah Yusuf 12:53\n\nWhich mistake will you own today instead of excusing it?\n\n#selfaccountability #ownyourmistakes #surahyusuf #tawbah\n\nRecitation: Maher Al-Muaiqly",
+  "alt_text": "I do not absolve myself of blame. Indeed, the human soul prompts one to evil, except those to whom my Lord may show mercy. Indeed, my Lord is All-Forgiving, Most Merciful.” (Surah Yusuf 12:53)",
+  "theme": "owning your mistakes / I do not absolve myself of blame",
+  "review": "approve: Arabic checked word by word on card and reel, English and reference match, quoted phrase exact",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:12:53",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "The sentence most of us find hard to say",
+    "hook_lines": [
+      "The sentence most of us find",
+      "hard to say"
+    ],
+    "hook_size": 82,
+    "arabic_size": 76,
+    "verses": [
+      {
+        "ayah": "012053",
+        "lines": [
+          "وَمَآ أُبَرِّئُ نَفۡسِيٓۚ إِنَّ ٱلنَّفۡسَ لَأَمَّارَةُۢ",
+          "بِٱلسُّوٓءِ إِلَّا مَا رَحِمَ رَبِّيٓۚ إِنَّ رَبِّي غَفُورٞ",
+          "رَّحِيمٞ ٥٣"
+        ],
+        "y": 594.4,
+        "meal": [
+          "I do not absolve myself of blame. Indeed, the",
+          "human soul prompts one to evil, except those to",
+          "whom my Lord may show mercy. Indeed, my",
+          "Lord is All-Forgiving, Most Merciful."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1068.4,
+    "full": "I do not absolve myself of blame. Indeed, the human soul prompts one to evil, except those to whom my Lord may show mercy. Indeed, my Lord is All-Forgiving, Most Merciful.",
+    "full_lines": [
+      "I do not absolve myself of blame. Indeed, the",
+      "human soul prompts one to evil, except those to",
+      "whom my Lord may show mercy. Indeed, my",
+      "Lord is All-Forgiving, Most Merciful."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Yusuf 12:53",
+    "ref_y": 1344.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Which mistake will you own today instead of excusing it?",
+    "cta_lines": [
+      "Which mistake will you own today instead of",
+      "excusing it?"
+    ],
+    "cta_size": 48,
+    "line_y": 1402.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "b0357431a3ab263855c319a7",
+  "created_at": "2027-01-02T05:44:43+00:00",
+  "audio": {
+    "reciter": "MaherAlMuaiqly128kbps",
+    "reciter_name": "Maher Al-Muaiqly",
+    "ayahs": [
+      "012053"
+    ],
+    "done": false
+  }
+}

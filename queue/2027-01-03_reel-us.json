@@ -1,0 +1,125 @@
+{
+  "entry_id": "quran:59:21",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Al-Hashr 59:21",
+  "slot": "2027-01-03_reel-us",
+  "publish_at": "2027-01-04T01:26:19Z",
+  "local_slot": "2027-01-03 20:30 America/New_York (±5 min)",
+  "image": "queue/2027-01-03_reel-us.jpg",
+  "video": "queue/2027-01-03_reel-us.mp4",
+  "cover": "queue/2027-01-03_reel-us_cover.jpg",
+  "trial": false,
+  "caption": "If this Qur'an came down on a mountain\n\nThis ayah says that had the Qur'an been sent down upon a mountain, you would see it humbled and breaking apart out of awe of Allah. Allah sets these examples so that people may reflect. Let one ayah reach your heart tonight.\n\nSurah Al-Hashr 59:21\n\nRead one ayah slowly before you sleep tonight.\n\n#quranreflection #tadabbur #surahhashr #nightreminder\n\nRecitation: Mishary Alafasy",
+  "alt_text": "Had We sent down this Qur’an upon a mountain, you would have seen it humbled and break asunder out of awe of Allah. Such are the similitudes We set forth for people so that they may reflect (Surah Al-Hashr 59:21)",
+  "theme": "the weight of the Qur'an / a mountain humbled out of awe (Sunday night)",
+  "review": "approve: Arabic checked word by word on card and reel, English and reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:59:21",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "If this Qur'an came down on a mountain",
+    "hook_lines": [
+      "If this Qur'an came down",
+      "on a mountain"
+    ],
+    "hook_size": 82,
+    "arabic_size": 70,
+    "verses": [
+      {
+        "ayah": "059021",
+        "lines": [
+          "لَوۡ أَنزَلۡنَا هَٰذَا ٱلۡقُرۡءَانَ عَلَىٰ جَبَلٖ لَّرَأَيۡتَهُۥ",
+          "خَٰشِعٗا مُّتَصَدِّعٗا مِّنۡ خَشۡيَةِ ٱللَّهِۚ وَتِلۡكَ",
+          "ٱلۡأَمۡثَٰلُ نَضۡرِبُهَا لِلنَّاسِ لَعَلَّهُمۡ يَتَفَكَّرُونَ ٢١"
+        ],
+        "y": 610.0,
+        "meal": [
+          "Had We sent down this Qur’an upon a",
+          "mountain, you would have seen it humbled and",
+          "break asunder out of awe of Allah. Such are the",
+          "similitudes We set forth for people so that they",
+          "may reflect."
+        ]
+      }
+    ],
+    "meal_size": 46,
+    "meal_y": 1048.0,
+    "full": "Had We sent down this Qur’an upon a mountain, you would have seen it humbled and break asunder out of awe of Allah. Such are the similitudes We set forth for people so that they may reflect.",
+    "full_lines": [
+      "Had We sent down this Qur’an upon a",
+      "mountain, you would have seen it humbled and",
+      "break asunder out of awe of Allah. Such are the",
+      "similitudes We set forth for people so that they",
+      "may reflect."
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ref": "Surah Al-Hashr 59:21",
+    "ref_y": 1387.0,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Read one ayah slowly before you sleep tonight.",
+    "cta_lines": [
+      "Read one ayah slowly before you sleep tonight."
+    ],
+    "cta_size": 48,
+    "line_y": 1445.0,
+    "handle_y": 1525.0,
+    "handle_size": 27
+  },
+  "layout_hash": "5a51e1ea636ded7ad96c113a",
+  "created_at": "2027-01-02T05:45:10+00:00",
+  "audio": {
+    "reciter": "Alafasy_128kbps",
+    "reciter_name": "Mishary Alafasy",
+    "ayahs": [
+      "059021"
+    ],
+    "done": false
+  }
+}

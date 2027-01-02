@@ -1,0 +1,144 @@
+{
+  "entry_id": "quran:94:1-4",
+  "type": "reel",
+  "content_type": "quran",
+  "template": "v3",
+  "reference": "Surah Ash-Sharh 94:1-4",
+  "slot": "2027-01-03_reel-pk",
+  "publish_at": "2027-01-03T15:26:19Z",
+  "local_slot": "2027-01-03 20:30 Asia/Karachi (±5 min)",
+  "image": "queue/2027-01-03_reel-pk.jpg",
+  "video": "queue/2027-01-03_reel-pk.mp4",
+  "cover": "queue/2027-01-03_reel-pk_cover.jpg",
+  "trial": false,
+  "caption": "Carrying a weight nobody else can see?\n\nSurah Ash-Sharh opens with Allah reminding the Prophet ﷺ that He reassured his heart and relieved him of a burden that weighed down his back. Read it slowly, then ask Him to ease what weighs on you.\n\nSurah Ash-Sharh 94:1-4\n\nSend this to someone who is carrying too much right now.\n\n#heavyheart #surahsharh #quranforthesoul #hopeinallah\n\nRecitation: Abdul Basit Abdus-Samad",
+  "alt_text": "Have We not reassured your heart for you [O Prophet]; and relieved you of your burden; that weighed down your back; and raised high your fame for you (Surah Ash-Sharh 94:1-4)",
+  "theme": "heavy heart / He relieved you of the burden that weighed down your back",
+  "review": "approve: Arabic checked word by word on card and reel, English and reference match, caption faithful",
+  "flags": [],
+  "integrity": "passed",
+  "status": "audio_pending",
+  "reel_layout": {
+    "template": "v3",
+    "kind": "quran",
+    "entry_id": "quran:94:1-4",
+    "label": "THE NOBLE QUR'AN",
+    "hook": "Carrying a weight nobody else can see?",
+    "hook_lines": [
+      "Carrying a weight nobody",
+      "else can see?"
+    ],
+    "hook_size": 82,
+    "arabic_size": 62,
+    "verses": [
+      {
+        "ayah": "094001",
+        "lines": [
+          "أَلَمۡ نَشۡرَحۡ لَكَ صَدۡرَكَ ١"
+        ],
+        "y": 594.4,
+        "meal": [
+          "Have We not reassured your heart for you [O",
+          "Prophet];"
+        ]
+      },
+      {
+        "ayah": "094002",
+        "lines": [
+          "وَوَضَعۡنَا عَنكَ وِزۡرَكَ ٢"
+        ],
+        "y": 714.4,
+        "meal": [
+          "and relieved you of your burden;"
+        ]
+      },
+      {
+        "ayah": "094003",
+        "lines": [
+          "ٱلَّذِيٓ أَنقَضَ ظَهۡرَكَ ٣"
+        ],
+        "y": 834.4,
+        "meal": [
+          "that weighed down your back;"
+        ]
+      },
+      {
+        "ayah": "094004",
+        "lines": [
+          "وَرَفَعۡنَا لَكَ ذِكۡرَكَ ٤"
+        ],
+        "y": 954.4,
+        "meal": [
+          "and raised high your fame for you?"
+        ]
+      }
+    ],
+    "meal_size": 42,
+    "meal_y": 1104.4,
+    "full": "Have We not reassured your heart for you [O Prophet]; and relieved you of your burden; that weighed down your back; and raised high your fame for you?",
+    "full_lines": [
+      "Have We not reassured your heart for you [O",
+      "Prophet]; and relieved you of your burden; that",
+      "weighed down your back; and raised high your fame",
+      "for you?"
+    ],
+    "full_owner": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "ref": "Surah Ash-Sharh 94:1-4",
+    "ref_y": 1356.4,
+    "slogan": "Follow & Share The Qur'an",
+    "slogan_lines": [
+      "Follow & Share The Qur'an"
+    ],
+    "cta": "Send this to someone who is carrying too much right now.",
+    "cta_lines": [
+      "Send this to someone who is carrying too much",
+      "right now."
+    ],
+    "cta_size": 44,
+    "line_y": 1414.4,
+    "handle_y": 1548.4,
+    "handle_size": 27
+  },
+  "layout_hash": "b70bae12f206fd7e068061e2",
+  "created_at": "2027-01-02T05:44:22+00:00",
+  "audio": {
+    "reciter": "Abdul_Basit_Murattal_192kbps",
+    "reciter_name": "Abdul Basit Abdus-Samad",
+    "ayahs": [
+      "094001",
+      "094002",
+      "094003",
+      "094004"
+    ],
+    "done": false
+  }
+}
