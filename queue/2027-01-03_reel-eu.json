@@ -17,7 +17,7 @@
   "review": "approve: Arabic checked word by word on card and reel, English and reference match, quoted phrase exact",
   "flags": [],
   "integrity": "passed",
-  "status": "audio_pending",
+  "status": "ready",
   "reel_layout": {
     "template": "v3",
     "kind": "quran",
@@ -113,6 +113,15 @@
     "ayahs": [
       "012053"
     ],
-    "done": false
+    "done": true,
+    "failed": false,
+    "tried": [],
+    "seconds": 20.7,
+    "video_seconds": 23.9,
+    "verse_seconds": [
+      20.66
+    ],
+    "timing": "verse by verse",
+    "added_at": "2027-01-02T05:48:34+00:00"
   }
 }
